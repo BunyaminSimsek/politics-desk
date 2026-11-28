@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T19:54:54+00:00",
+ "generatedAt": "2026-11-28T20:04:01+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -188,7 +188,7 @@
   {
    "id": "d59109fec35cac7a",
    "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-   "summary": "Prime Ministerial hopeful Eisenkot offers talks with Netanyahu to test whether Likud is 'ready for genuine unity'.",
+   "summary": "Prime Ministerial hopeful Eisenkot proposes talks with Netanyahu to test whether Likud is 'ready for genuine unity'.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
    "date": "2026-11-28T18:48:52+00:00",
@@ -392,6 +392,25 @@
    },
    "breaking": false,
    "addedAt": "2026-11-28T15:45:00+00:00"
+  },
+  {
+   "id": "0035dd6061341f34",
+   "title": "World Aquatics moving 2 World Cup events out of Canada over stance on Russia, Belarus in international sports",
+   "summary": "The world governing body for aquatic sports has decided to move a pair of events out of Canada due to the federal government's stance that Russian and Belarusian athletes can't enter the country unless they compete as neutral athletes.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/sports/olympics/summer/aquatics/world-cup-aquatics-diving-artistic-swimming-montreal-9.7438213?cmp=rss",
+   "date": "2026-11-28T15:17:12+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/64e4a68a-d7b4-4ed5-ba5d-f1a9f023cfe7,1795875811356/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C7008%2C3942%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-11-28T20:04:01+00:00"
   },
   {
    "id": "e6aef8c0a47aa160",
@@ -6924,27 +6943,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-25T20:33:56+00:00"
-  },
-  {
-   "id": "69c16b0bbd41031a",
-   "title": "NATO's No. 2 commander strikes different tone on Canada than Pentagon",
-   "summary": "NATO's deputy commander offers a markedly different assessment of Canada's military than the Pentagon, praising its contribution to European deterrence and efforts to rebuild its forces in an exclusive broadcast interview with CBC News.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/politics/defence-spending-pentagon-nato-carney-9.7435919?cmp=rss",
-   "date": "2026-11-25T19:59:43+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/f4914af2-0625-4a31-8794-a19731dcd709,1795635682295/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1%2C2768%2C1557%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-25T20:06:16+00:00"
   }
  ]
 }

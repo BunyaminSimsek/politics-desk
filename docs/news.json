@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T19:18:12+00:00",
+ "generatedAt": "2026-11-28T19:27:21+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "2162f02bfc7ad104",
+   "title": "Netanyahu offers to rotate Israeli premiership with main rival Eisenkot",
+   "summary": "Caretaker prime minister proposes unity government after Yashar party leader accuses Likud of stalling coalition talks Israel’s caretaker prime minister, Benjamin Netanyahu, on Saturday proposed a rotating premiership with his main rival, Gadi Eisenkot, who…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+   "date": "2026-11-28T19:16:32+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/92fb2499439ae67fe5cdbbb54d4ac0153bd599e0/1072_115_3332_2665/master/3332.jpg?width=700&quality=85&auto=format&fit=max&s=6e0d5d763375b830423715c9a6ea04ff",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Abir Sultan/EPA"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-28T19:27:21+00:00"
+  },
   {
    "id": "d59109fec35cac7a",
    "title": "Israel’s Eisenkot offers immediate talks with Netanyahu to test seriousness",
@@ -2275,7 +2295,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/attorney-general-self-defence-home-invasion-9.7438545?cmp=rss",
    "date": "2026-11-27T15:34:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "defence"
@@ -7030,50 +7050,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-25T19:56:31+00:00"
-  },
-  {
-   "id": "882812167e628a89",
-   "title": "UK food inflation could hit 5% next year, Bank of England says",
-   "summary": "Sharp rise expected as cost pressures mount, with experts factoring in energy price cap hike and potential impact of El Niño Food price inflation in the UK could hit 5% next year, the Bank of England has said, despite rising less sharply than feared since the…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england",
-   "date": "2026-11-25T19:25:57+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Andy Rain/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/6dc206e833865c9dd5429c7d1b0d08abb0b3bfde/79_0_3491_2793/master/3491.jpg?width=700&quality=85&auto=format&fit=max&s=e94fb6f6732d7f6ca6e6f9de80513f05",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-25T19:28:25+00:00"
-  },
-  {
-   "id": "a87455069b89efa4",
-   "title": "Kilmar Ábrego García arrives in Spain, ending Trump deportation battle",
-   "summary": "His deportation to and return from El Salvador became a flashpoint in the debate the US president's immigration agenda.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6808pyy5dl9o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-25T19:22:18+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/92f9/live/30ceb970-e8cd-11f1-a094-5fdc692f3e33.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/92f9/live/30ceb970-e8cd-11f1-a094-5fdc692f3e33.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-25T02:02:33+00:00"
   }
  ]
 }

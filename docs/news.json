@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T17:45:58+00:00",
+ "generatedAt": "2026-11-28T17:55:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "b6ec5dd91363cbd7",
+   "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+   "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , doubling the number of constituencies it controls, in an outcome expected…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+   "date": "2026-11-28T17:39:53+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Chiang Ying-ying/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=d54e8fa26df3557b5a832995d55721bf",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-11-28T15:45:00+00:00"
+  },
   {
    "id": "622db370b40b9363",
    "title": "Dozens reported killed in series of Myanmar air attacks",
@@ -310,26 +330,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-28T16:22:34+00:00"
-  },
-  {
-   "id": "b6ec5dd91363cbd7",
-   "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
-   "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , nearly doubling the number of constituencies it controls, in an outcome…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
-   "date": "2026-11-28T15:29:52+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Chiang Ying-ying/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=d54e8fa26df3557b5a832995d55721bf",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-28T15:45:00+00:00"
   },
   {
    "id": "5e8c1153e506e7c9",
@@ -7339,28 +7339,6 @@
     "h": 817,
     "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/aa/8aa07e1b-a1f0-5f44-8a98-49002dc01d9e/6b0723522e37b.image.jpg?resize=640%2C",
     "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/aa/8aa07e1b-a1f0-5f44-8a98-49002dc01d9e/6b0723522e37b.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-25T18:50:53+00:00"
-  },
-  {
-   "id": "08d4df77bc7d0f89",
-   "title": "Ecuador and US review joint military operations, official says",
-   "summary": "Joint military efforts have been paused as the US investigates a lethal operation carried out by Ecuador.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/25/ecuador-and-us-review-joint-military-operations-official-says?traffic_source=rss",
-   "date": "2026-11-25T17:50:41+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0702d2-1795621586.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0702d2-1795621586.jpg?resize=1200%2C800",
     "w": 1200
    },
    "breaking": false,

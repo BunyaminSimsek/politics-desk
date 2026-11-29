@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T20:25:04+00:00",
+ "generatedAt": "2026-11-29T20:34:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -171,7 +171,7 @@
    "summary": "The snap general election could put a far-right party in government for the first time since the country’s return to democracy in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading..",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
-   "date": "2026-11-29T20:04:02+00:00",
+   "date": "2026-11-29T20:19:22+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [
@@ -186,6 +186,26 @@
    },
    "breaking": false,
    "addedAt": "2026-11-29T16:15:05+00:00"
+  },
+  {
+   "id": "4d0be66fd8608a21",
+   "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+   "summary": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+   "date": "2026-11-29T20:16:24+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae3e169a30c-1793319273.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae3e169a30c-1793319273.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-29T20:34:09+00:00"
   },
   {
    "id": "19b434bfd60ce398",
@@ -251,16 +271,14 @@
   },
   {
    "id": "6d4d2831d919ad95",
-   "title": "Exit poll puts Spain’s conservatives and far right within reach of majority",
+   "title": "Voter survey puts Spain’s conservatives, far right within reach of majority",
    "summary": "Socialist Prime Minister Pedro Sanchez's party projected to finish second.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
    "date": "2026-11-29T19:20:37+00:00",
    "topic": "federal",
    "region": "local",
-   "tags": [
-    "elections"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
     "h": 800,
@@ -334,7 +352,7 @@
   },
   {
    "id": "68dc3a00c4b46d78",
-   "title": "Spain election results live: Exit polls project People’s Party win",
+   "title": "Spain election results live: Votes counted as polls indicate close result",
    "summary": "Millions of people have cast ballots in snap general election called by Prime Minister Pedro Sanchez.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
@@ -4288,7 +4306,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/attorney-general-self-defence-home-invasion-9.7438545?cmp=rss",
    "date": "2026-11-27T15:34:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "defence"
@@ -6162,65 +6180,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-26T21:01:12+00:00"
-  },
-  {
-   "id": "c6adc1595901df8b",
-   "title": "‘Disaster’ unfolding as Sydney fire ant outbreak partly blamed on ignored biosecurity recommendations",
-   "summary": "Farmers’ Federation president says Australia ‘can’t even keep [illicit] cigarettes out of the country … let alone some of these difficult-to-detect pests’ Get our breaking news email , free app or daily news podcast Years-old recommendations by Australia’s…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/nov/27/sydney-fire-ants-outbreak-biosecurity-experts-ignored",
-   "date": "2026-11-26T20:33:26+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mathisa_s/Getty Images/iStockphoto",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/99d2feb195ab09ebe90cf8d6c5c285f643644dc3/159_0_4000_3201/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=c7241f0826dcc4a0b1b2e03f762732a3",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-26T14:09:57+00:00"
-  },
-  {
-   "id": "f8fe753b1e7bebe4",
-   "title": "Mexico seeks US talks about suspected SpaceX debris",
-   "summary": "Mexico concerned as SpaceX ramps up rocket launches from Starbase near border in Texas.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/26/mexico-seeks-us-talks-about-suspected-spacex-debris?traffic_source=rss",
-   "date": "2026-11-26T20:31:50+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b085ca3eccb-1795710115.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b085ca3eccb-1795710115.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-26T20:41:50+00:00"
-  },
-  {
-   "id": "02dffc73e6620ca0",
-   "title": "Ford, Unifor call on Ottawa to exempt Canadian automakers from exhaust pollution penalties",
-   "summary": "Ontario Premier Doug Ford and Unifor president Lana Payne are calling on Ottawa to exempt automakers from penalties for failing to comply with the government's tailpipe emission standards.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/canada/toronto/doug-ford-unifor-exhaust-penalties-ottawa-9.7437680?cmp=rss",
-   "date": "2026-11-26T20:31:24+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/83a10ccf-6789-4710-9a92-6039b64f8950,1795723434723/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C21%2C4800%2C2700%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-26T20:41:50+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T21:21:03+00:00",
+ "generatedAt": "2026-11-29T21:30:04+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -166,12 +166,32 @@
  ],
  "items": [
   {
+   "id": "0006df8d1b04d014",
+   "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+   "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T21:25:49+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-29T21:30:04+00:00"
+  },
+  {
    "id": "eef7045cce38def0",
    "title": "Spain’s rightwing parties closing on parliamentary majority, partial results show – Europe live",
    "summary": "With 50% of votes counted, PP and Vox expected to clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime minister Follow official results on our interactive tool in Madrid Meanwhile, our Spain correspondent Sam Jones and I…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
-   "date": "2026-11-29T21:07:14+00:00",
+   "date": "2026-11-29T21:21:46+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
@@ -6160,47 +6180,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-26T21:38:25+00:00"
-  },
-  {
-   "id": "701b90bf6bec82f9",
-   "title": "12 First Nations in B.C. buy stake in Coastal GasLink pipeline",
-   "summary": "A group of 12 First Nations in British Columbia are buying an indirect ownership stake in the Coastal GasLink Pipeline, backed by a $168-million loan guarantee from the federal Indigenous Loan Guarantee Program.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/coastal-gaslink-pipeline-ownership-9.7437694?cmp=rss",
-   "date": "2026-11-26T21:30:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "climate"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/1.5901410,1726186999000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C119%2C1280%2C720%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-26T21:38:25+00:00"
-  },
-  {
-   "id": "e3dcb038e64d8da0",
-   "title": "Doug Ford says he would use his own gun to shoot a home invader. Others share his sentiments",
-   "summary": "In the wake of musician Michael Eckert's shooting death in a Toronto home invasion, Ford says people should \"fight back.\"",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/provincial/doug-ford-says-he-would-use-his-own-gun-to-blow-away-a-home-invader/article_7a283d4b-8e56-404a-82af-9481551572e7.html",
-   "date": "2026-11-26T21:30:00+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/ce/ece5b06e-745f-5847-91a7-dbccfa62ca69/6b0873a2c695c.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/ce/ece5b06e-745f-5847-91a7-dbccfa62ca69/6b0873a2c695c.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-26T18:11:03+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T17:47:31+00:00",
+ "generatedAt": "2026-11-29T17:56:38+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 21
   },
   {
    "source": "The Guardian",
@@ -166,34 +166,12 @@
  ],
  "items": [
   {
-   "id": "914b370acd357f3b",
-   "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-   "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-29T17:36:28+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg",
-    "w": 1200,
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T17:47:31+00:00"
-  },
-  {
    "id": "eef7045cce38def0",
    "title": "Sánchez’s political future hangs in balance as Spain votes in high-stakes election – Europe live",
    "summary": "The snap general election could put a far-right party in government for the first time since the country’s return to democracy in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading..",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
-   "date": "2026-11-29T17:34:04+00:00",
+   "date": "2026-11-29T17:47:10+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [
@@ -210,6 +188,28 @@
    "addedAt": "2026-11-29T16:15:05+00:00"
   },
   {
+   "id": "914b370acd357f3b",
+   "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+   "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T17:36:28+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-11-29T17:47:31+00:00"
+  },
+  {
    "id": "ac4b158fe06db1c6",
    "title": "Myanmar air raids kill at least 70 civilians, including children",
    "summary": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
@@ -221,10 +221,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0c4d2df1b2-1795968302.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0c4d2df1b2-1795968302.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0c4d2df1b2-1795968302.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0c4d2df1b2-1795968302.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-29T17:47:31+00:00"
@@ -4078,7 +4078,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/attorney-general-self-defence-home-invasion-9.7438545?cmp=rss",
    "date": "2026-11-27T15:34:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "defence"
@@ -6399,68 +6399,6 @@
     "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/4f/a4ffe260-de34-50c2-8eaf-a2d6774aea1a/6b0874dfda2da.image.jpg?resize=640%2C",
     "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/4f/a4ffe260-de34-50c2-8eaf-a2d6774aea1a/6b0874dfda2da.image.jpg?resize=1200%2C",
     "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-26T18:11:03+00:00"
-  },
-  {
-   "id": "569073855f687cfd",
-   "title": "EU leaders struggle to agree on long-term budget, $49bn Ukraine loan",
-   "summary": "The bloc is holding an extraordinary summit in Brussels to discuss its budget proposal for 2028 to 2034.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/11/26/eu-leaders-struggle-to-agree-on-long-term-budget-more-money-for-ukraine?traffic_source=rss",
-   "date": "2026-11-26T17:53:44+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261126__D8NR9MQ__v1__HighRes__BelgiumEuCouncilSummit-1795708617.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261126__D8NR9MQ__v1__HighRes__BelgiumEuCouncilSummit-1795708617.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-26T18:11:03+00:00"
-  },
-  {
-   "id": "34ecedf13eaf1daf",
-   "title": "EU leaders wrestle over Ukraine aid as potential Le Pen victory sparks fear",
-   "summary": "Slovakia, Hungary and Czechia want to opt out of €45bn Ukraine loan, as Germany tries to protect funding from possible far-right French presidency Europe live – latest updates EU leaders were bracing for a clash over long-term financial aid for Ukraine amid…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/26/eu-leaders-braced-for-clashes-over-ukraine-aid-at-budget-talks",
-   "date": "2026-11-26T17:51:17+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Sergey Kozlov/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/55402a74845f3146fdf5477c09fca1aa110ba6ed/86_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=eb1298aaa07406dfce025ffc910d7bef",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-26T12:27:47+00:00"
-  },
-  {
-   "id": "b158ddd83fcdef71",
-   "title": "Spain’s Pablo Hernández de Cos wins race to be next ECB president",
-   "summary": "Former Bank of Spain governor chosen to succeed Christine Lagarde after winning support of EU’s biggest countries Spain’s Pablo Hernández de Cos has been chosen as the next president of the European Central Bank, to succeed Christine Lagarde, after winning…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president",
-   "date": "2026-11-26T17:50:54+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Rodrigo Jimenez/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/47d2f9781397baf313cb89ec9480624dbe557b02/1058_252_3184_2548/master/3184.jpg?width=700&quality=85&auto=format&fit=max&s=7515379fe2e18ffa424c5d66501d820f",
-    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-11-26T18:11:03+00:00"

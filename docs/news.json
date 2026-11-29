@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T16:52:08+00:00",
+ "generatedAt": "2026-11-29T17:01:41+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 15
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795970994.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795970994.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795970994.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795970994.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-29T16:52:08+00:00"
@@ -472,9 +472,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/79c2e459-f538-459e-a240-f4318a6b0c81,1795960883933/full/max/0/default.jpg?im=Crop%2Crect%3D%28394%2C0%2C4712%2C2650%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/79c2e459-f538-459e-a240-f4318a6b0c81,1795960883933/full/max/0/default.jpg?im=Crop%2Crect%3D%28394%2C0%2C4712%2C2650%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-11-29T14:43:01+00:00"
@@ -3996,7 +3996,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/attorney-general-self-defence-home-invasion-9.7438545?cmp=rss",
    "date": "2026-11-27T15:34:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "defence"
@@ -6528,26 +6528,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-26T18:11:03+00:00"
-  },
-  {
-   "id": "6c6e2b62768821c7",
-   "title": "Labour’s EU reset deal will be ‘floor not ceiling’, says Burnham cabinet ally",
-   "summary": "Scottish secretary Douglas Alexander to say Britain cannot secure the change it needs ‘without changing our relationship with Europe’ Labour’s EU reset deal will be a “floor not a ceiling”, according to a close cabinet ally of Andy Burnham, who says the UK…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/nov/26/uk-bill-to-implement-eu-deal-closer-future-ties",
-   "date": "2026-11-26T17:00:52+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Hannah McKay/Reuters Pool/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/9f619d89b9be2fe6b15f51d5f2a5acaa898ac34a/316_0_2459_1968/master/2459.jpg?width=700&quality=85&auto=format&fit=max&s=d76a3445b99d179925ae3cd53f4a1df7",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-26T17:15:02+00:00"
   }
  ]
 }

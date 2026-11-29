@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T07:14:36+00:00",
+ "generatedAt": "2026-11-29T07:23:46+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "bf248ceefbb68c9a",
+   "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+   "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T07:19:21+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-29T03:35:26+00:00"
+  },
+  {
    "id": "62999298ed0daff6",
    "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
    "summary": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into space European leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme.",
@@ -177,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/a53ac149c39c41c998fa98053ccaacf5a4725460/681_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=a31132ee2a2a4b96c01065126bb8b5ac",
-    "w": 700,
+    "credit": "Photograph: Ronan Lietar/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Ronan Lietar/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/a53ac149c39c41c998fa98053ccaacf5a4725460/681_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=a31132ee2a2a4b96c01065126bb8b5ac",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-11-29T07:14:36+00:00"
@@ -219,11 +241,11 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/f066b38187d1de7d9ac684c7e07df75021399ca1/630_0_5456_4365/master/5456.jpg?width=700&quality=85&auto=format&fit=max&s=12e046ca00f83b7a747f399da664aed6",
-    "w": 700,
-    "h": 560,
+    "caption": "One Nation federal leader Pauline Hanson campaigned in several Labor-held seats on Friday, but before that, her campaigning in the Victorian election was…",
     "credit": "Photograph: William West/AFP/Getty Images",
-    "caption": "One Nation federal leader Pauline Hanson campaigned in several Labor-held seats on Friday, but before that, her campaigning in the Victorian election was…"
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/f066b38187d1de7d9ac684c7e07df75021399ca1/630_0_5456_4365/master/5456.jpg?width=700&quality=85&auto=format&fit=max&s=12e046ca00f83b7a747f399da664aed6",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-11-29T07:14:36+00:00"
@@ -311,28 +333,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-29T04:39:23+00:00"
-  },
-  {
-   "id": "bf248ceefbb68c9a",
-   "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-   "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-29T04:12:53+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T03:35:26+00:00"
   },
   {
    "id": "3ac89d26e7da792c",
@@ -2954,7 +2954,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/attorney-general-self-defence-home-invasion-9.7438545?cmp=rss",
    "date": "2026-11-27T15:34:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "defence"
@@ -6687,26 +6687,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-26T08:09:30+00:00"
-  },
-  {
-   "id": "2a5908302fac455f",
-   "title": "Ugandan president's son angers DR Congo with social media posts",
-   "summary": "Gen Kainerugaba threatened a rebel takeover of a mineral-rich area in DR Congo in controversial X posts.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwz0k90rgpm8o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-26T07:19:26+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1533/live/659d3900-e964-11f1-82b3-2f50a9074536.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1533/live/659d3900-e964-11f1-82b3-2f50a9074536.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-26T07:23:39+00:00"
   }
  ]
 }

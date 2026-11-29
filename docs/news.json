@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T23:02:38+00:00",
+ "generatedAt": "2026-11-29T23:11:51+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -171,19 +171,39 @@
    "summary": "PP and Vox clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime minister Follow official results on our interactive tool in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
-   "date": "2026-11-29T22:54:56+00:00",
+   "date": "2026-11-29T23:08:59+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/fffe6eab3eccfbdab3d574466379db1bccc15700/370_0_3703_2963/master/3703.jpg?width=700&quality=85&auto=format&fit=max&s=f82a89f9229a2a9e4fd9e869b849fd3b",
-    "w": 700,
+    "credit": "Photograph: Sergio R Moreno/GTRES/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Sergio R Moreno/GTRES/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/fffe6eab3eccfbdab3d574466379db1bccc15700/370_0_3703_2963/master/3703.jpg?width=700&quality=85&auto=format&fit=max&s=f82a89f9229a2a9e4fd9e869b849fd3b",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-11-29T16:15:05+00:00"
+  },
+  {
+   "id": "b478add78d0cf545",
+   "title": "'905 Day' calls for more funding to GTA regions",
+   "summary": "Leaders from Peel, York, Durham and Halton say a $1.4 billion provincial shortfall is leaving social services behind as their populations grow.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/news/gta/905-day-calls-for-more-funding-to-gta-regions/article_5415f932-a565-4659-8098-95fa22922695.html",
+   "date": "2026-11-29T22:51:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/de/8de80b80-1959-5926-93a9-9f5737cb84e9/6b0c97f2b29c8.image.jpg?crop=213%2C213%2C0%2C53&order=crop%2Cresize&resize=1200%2C",
+    "w": 1200,
+    "h": 1200,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/de/8de80b80-1959-5926-93a9-9f5737cb84e9/6b0c97f2b29c8.image.jpg?crop=213%2C213%2C0%2C53&order=crop%2Cresize&resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-29T23:11:51+00:00"
   },
   {
    "id": "19b434bfd60ce398",
@@ -426,9 +446,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/33a26ef3-c3f8-4ba7-9ff7-1d47e3080cde,1795976515002/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4500%2C2531%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/33a26ef3-c3f8-4ba7-9ff7-1d47e3080cde,1795976515002/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4500%2C2531%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-11-29T19:02:09+00:00"
@@ -660,9 +680,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/6900fa35-29f9-481a-9daa-86835d58ff1f,1795993569658/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/6900fa35-29f9-481a-9daa-86835d58ff1f,1795986221209/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-11-29T22:16:18+00:00"
@@ -4452,7 +4472,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/attorney-general-self-defence-home-invasion-9.7438545?cmp=rss",
    "date": "2026-11-27T15:34:23+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "defence"
@@ -5984,62 +6004,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-27T13:49:56+00:00"
-  },
-  {
-   "id": "dec9084abf8da539",
-   "title": "Israeli settlers damage Palestinian family’s homes in West Bank attack",
-   "summary": "The Tubasi family was forced out months ago and has been denied a return by settlers despite an Israeli court order.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/26/israeli-settlers-damage-palestinian-familys-homes-in-west-bank-attack?traffic_source=rss",
-   "date": "2026-11-26T23:07:36+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b08ac77-1795730551.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b08ac77-1795730551.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-26T23:31:31+00:00"
-  },
-  {
-   "id": "35cbdb99ddaa346f",
-   "title": "Defence minister 'very concerned' after Poilievre claims constituent's job was threatened",
-   "summary": "Defence Minister David McGuinty says he's asked his deputy to raise concerns about a Wainwright, Alta., nurse's job being threatened after she was photographed with Conservative Leader Pierre Poilievre.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/defence-minister-wainwright-nurse-claims-job-threatened-9.7437979?cmp=rss",
-   "date": "2026-11-26T23:07:26+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/89c3aa54-8807-4e7e-a60c-1b27f4bd671e,1795732785627/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C5006%2C2815%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-26T23:12:51+00:00"
-  },
-  {
-   "id": "41a5dbeca937075e",
-   "title": "After Democrats' midterm wins, some hope attacks on DEI will ease",
-   "summary": "After the midterms, a Democratic congressman declared that DEI is back. What does Democrats' ascendance portend for diversity initiatives that the Trump administration relentlessly attacked?",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/11/26/nx-s1-6036795-e1/after-democrats-midterm-wins-some-hope-attacks-on-dei-will-ease",
-   "date": "2026-11-26T23:06:14+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-11-26T23:12:51+00:00"
   }
  ]
 }

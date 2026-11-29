@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T07:05:31+00:00",
+ "generatedAt": "2026-11-29T07:14:36+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 18
+   "kept": 20
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "62999298ed0daff6",
+   "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
+   "summary": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into space European leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
+   "date": "2026-11-29T07:00:03+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/a53ac149c39c41c998fa98053ccaacf5a4725460/681_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=a31132ee2a2a4b96c01065126bb8b5ac",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Ronan Lietar/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-29T07:14:36+00:00"
+  },
+  {
    "id": "a401906e95613277",
    "title": "Journalism is quietly stifled across Latin America",
    "summary": "Journalists face not just brutal violence but also growing political and economic pressure that silences them.",
@@ -184,6 +204,29 @@
    },
    "breaking": false,
    "addedAt": "2026-11-29T06:56:28+00:00"
+  },
+  {
+   "id": "f4e7c5231815ce08",
+   "title": "‘Spent nothing and got nothing’: One Nation candidates question Victorian election campaign strategy",
+   "summary": "Candidates and campaigners ask whether party did all it could to secure expected number of lower house seats given surge in statewide primary vote Live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast Victorian…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb",
+   "date": "2026-11-29T06:15:54+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/f066b38187d1de7d9ac684c7e07df75021399ca1/630_0_5456_4365/master/5456.jpg?width=700&quality=85&auto=format&fit=max&s=12e046ca00f83b7a747f399da664aed6",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: William West/AFP/Getty Images",
+    "caption": "One Nation federal leader Pauline Hanson campaigned in several Labor-held seats on Friday, but before that, her campaigning in the Victorian election was…"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-29T07:14:36+00:00"
   },
   {
    "id": "38825b3ab8084e14",
@@ -2911,7 +2954,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/attorney-general-self-defence-home-invasion-9.7438545?cmp=rss",
    "date": "2026-11-27T15:34:23+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "defence"

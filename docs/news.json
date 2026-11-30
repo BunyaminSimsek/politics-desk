@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T17:32:31+00:00",
+ "generatedAt": "2026-11-30T17:41:42+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -29,7 +29,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/toronto/feed/",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "CTV News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,85 @@
  ],
  "items": [
   {
+   "id": "670bbd3cb6e85550",
+   "title": "Burnham urges Channel 4 to listen to Huw Edwards documentary critics before taking decision on airing – UK politics live",
+   "summary": "PM is answering committee questions on domestic and global challenges for first time Andy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns about the speed at which advanced artificial intelligence…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+   "date": "2026-11-30T17:38:50+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/a29ce465f371f9983cdca1599af7d205f924bbc6/901_0_4491_3592/master/4491.jpg?width=700&quality=85&auto=format&fit=max&s=b2b2f6ecd89de073a9dc3e75e097f518",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Justin Tallis/PA"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T10:33:01+00:00"
+  },
+  {
+   "id": "dca221f18d058127",
+   "title": "What is Masar Badil, group at the centre of disrupted Toronto event?",
+   "summary": "Toronto Police Service shut down an event downtown being hosted by a group that was recently designated a terrorist group by the federal government.",
+   "source": "Global News Toronto",
+   "url": "https://globalnews.ca/news/12171413/masar-badil-toronto-police-event/",
+   "date": "2026-11-30T17:34:39+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/11/Masar-Badil-Toronto-Police-event.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/11/Masar-Badil-Toronto-Police-event.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T17:41:42+00:00"
+  },
+  {
+   "id": "28a163a210739a5d",
+   "title": "Ontario data centres to pay higher electricity rate under new industry framework",
+   "summary": "Data centres built in Ontario will pay more for electricity under a new rate to make up for electricity usage, the province's energy minister announced Monday.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/news/canada/toronto/ontario-data-centres-electricity-rate-9.7441927?cmp=rss",
+   "date": "2026-11-30T17:32:47+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/aa7f2fd1-a9f5-444b-af4e-8163134cd830,1796057318756/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T17:41:42+00:00"
+  },
+  {
+   "id": "fa737c9a1113c4e5",
+   "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
+   "summary": "Party leader cites national priority and ‘remigration’ policies as it prepares for key role in formation of next government Sánchez’s defeat is latest stage of centre left’s vertiginous fall across EU Spanish general election: full results Europe live –…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
+   "date": "2026-11-30T17:28:42+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Thomas Coex/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/708fb90977d3de9086cad9415cb18cc1d35aefad/2165_1173_1129_903/master/1129.jpg?width=700&quality=85&auto=format&fit=max&s=088869f40052b1f4cb022c05c67e5578",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T15:02:56+00:00"
+  },
+  {
    "id": "4dd6d49f64da9172",
    "title": "Kinew stands by comments critical of Quebec law despite pushback",
    "summary": "Manitoba Premier Wab Kinew is not backing down on critical comments he made about a Quebec law after getting pushback from the French-speaking province.",
@@ -177,10 +256,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/11/3b3e54479741f452bdce563893ae55dc367e572cbf294b7562445d4f17a35961_8ee987.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/11/3b3e54479741f452bdce563893ae55dc367e572cbf294b7562445d4f17a35961_8ee987.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/11/3b3e54479741f452bdce563893ae55dc367e572cbf294b7562445d4f17a35961_8ee987.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/11/3b3e54479741f452bdce563893ae55dc367e572cbf294b7562445d4f17a35961_8ee987.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-11-30T17:32:31+00:00"
@@ -206,24 +285,46 @@
    "addedAt": "2026-11-30T11:47:00+00:00"
   },
   {
-   "id": "670bbd3cb6e85550",
-   "title": "Burnham says he wants global agreement on AI controls – UK politics live",
-   "summary": "PM is answering committee questions on domestic and global challenges for first time Andy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns about the speed at which advanced artificial intelligence…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
-   "date": "2026-11-30T17:18:12+00:00",
+   "id": "93ef5e0dacd236f5",
+   "title": "What is Ireland’s ‘triple lock’ on military neutrality?",
+   "summary": "Ireland’s government says reforms will support peacekeeping, but critics fear they could undermine military neutrality.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/30/what-is-irelands-triple-lock-on-military-neutrality?traffic_source=rss",
+   "date": "2026-11-30T17:19:22+00:00",
    "topic": "europe",
    "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2024/10/2023-11-30T132621Z_1118385716_RC20N4A9S5AH_RTRMADP_3_ISRAEL-PALESTINIANS-LEBANON-UNIFIL-1728672724.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2024/10/2023-11-30T132621Z_1118385716_RC20N4A9S5AH_RTRMADP_3_ISRAEL-PALESTINIANS-LEBANON-UNIFIL-1728672724.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T17:41:42+00:00"
+  },
+  {
+   "id": "4c980a7296709629",
+   "title": "Energy minister makes case for Canada-U.S. co-operation in Washington",
+   "summary": "WASHINGTON - Energy Minister Tim Hodgson says Canada and the United States are stronger together but China is seeking more Canadian energy to fuel its push to win the global artificial intelligence race.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/news/canada/energy-minister-makes-case-for-canada-u-s-co-operation-in-washington/article_de743254-38ed-52a3-a45f-5117cd06bbd6.html",
+   "date": "2026-11-30T17:18:57+00:00",
+   "topic": "federal",
+   "region": "local",
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: House of Commons/PA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/f759063bb994a73d19d0d75247471dbcc3b72c83/293_0_1349_1080/master/1349.jpg?width=700&quality=85&auto=format&fit=max&s=8b1bb268fb6d03de86d81adc428cc93b",
-    "w": 700
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/6b/f6b9c538-05ab-5763-8e7e-3fb4b26cdc27/6b0db16fab568.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/6b/f6b9c538-05ab-5763-8e7e-3fb4b26cdc27/6b0db16fab568.image.jpg?resize=640%2C"
    },
    "breaking": false,
-   "addedAt": "2026-11-30T10:33:01+00:00"
+   "addedAt": "2026-11-30T17:41:42+00:00"
   },
   {
    "id": "3689cd3a64a221ac",
@@ -239,9 +340,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/babf5911-e587-4a78-a645-d54d3e106a8d,1796060054773/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C64%2C5500%2C3093%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/674fde86-14db-4357-86b3-062033c410e6,1796054112955/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C124%2C8337%2C4689%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-11-30T17:22:50+00:00"
@@ -513,7 +614,7 @@
   },
   {
    "id": "fb66827ceb07099c",
-   "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+   "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
    "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
@@ -735,26 +836,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T06:33:51+00:00"
-  },
-  {
-   "id": "fa737c9a1113c4e5",
-   "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
-   "summary": "Party leader cites national priority and ‘remigration’ policies as it prepares for key role in formation of next government Sánchez’s defeat is latest stage of centre left’s vertiginous fall across EU Spanish general election: full results Europe live –…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
-   "date": "2026-11-30T14:44:46+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Thomas Coex/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/708fb90977d3de9086cad9415cb18cc1d35aefad/2165_1173_1129_903/master/1129.jpg?width=700&quality=85&auto=format&fit=max&s=088869f40052b1f4cb022c05c67e5578",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T15:02:56+00:00"
   },
   {
    "id": "bf1efcfea8ab6ef8",
@@ -1216,6 +1297,26 @@
    },
    "breaking": false,
    "addedAt": "2026-11-29T22:44:15+00:00"
+  },
+  {
+   "id": "58445f5d0dc92f06",
+   "title": "Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey",
+   "summary": "Rep. Glenn Ivey, D-Md., says another government shutdown would distract his party from addressing the cost of living as Democrats prepare to take control of Congress in January.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations",
+   "date": "2026-11-30T11:52:42+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2001+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa1%2F31%2F6342e46c4ee2a6478e7ce2041f00%2Fgettyimages-2046527275.jpg",
+    "w": 1200,
+    "h": 800,
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2001+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa1%2F31%2F6342e46c4ee2a6478e7ce2041f00%2Fgettyimages-2046527275.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T17:41:42+00:00"
   },
   {
    "id": "09a97c82dc830b7d",
@@ -6180,45 +6281,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-27T18:05:09+00:00"
-  },
-  {
-   "id": "d334c99d326907b8",
-   "title": "Mecca pact allies condemn ‘heinous’ Houthi attacks on Saudi Arabia",
-   "summary": "Officials from Pakistan, Saudi Arabia and Turkiye pledge to protect the kingdom's security during talks in Islamabad.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia?traffic_source=rss",
-   "date": "2026-11-27T17:41:24+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261127__D8RQ9WE__v2__HighRes__PakistanSaudiTurkeyDiplomacyYemen-1795798226.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261127__D8RQ9WE__v2__HighRes__PakistanSaudiTurkeyDiplomacyYemen-1795798226.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T18:05:09+00:00"
-  },
-  {
-   "id": "ecabf2f51c7c6d49",
-   "title": "Zelenskyy criticizes Trump for cozying up to Putin as EU kicks Ukraine funding down the road",
-   "summary": "Ukrainian President Volodymyr Zelenskyy criticized Donald Trump for cozying up to Russian President Vladimir Putin, delaying delivery of promised Patriot missiles and not paying enough attention to the Ukraine war in an interview with the BBC that aired just…",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/zelensky-eu-ukraine-funding-9.7438377?cmp=rss",
-   "date": "2026-11-27T17:41:21+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/4f45694f-caa5-4a98-96a6-341aa8da7724,1795781411165/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C194%2C3725%2C2095%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T17:55:28+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T13:10:53+00:00",
+ "generatedAt": "2026-11-30T13:20:38+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -188,6 +188,26 @@
    "addedAt": "2026-11-30T09:46:58+00:00"
   },
   {
+   "id": "78abb8bea19001f7",
+   "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+   "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+   "date": "2026-11-30T13:04:52+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Leah Millis/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=700&quality=85&auto=format&fit=max&s=4600315b58f5dea8ae3e31b24ff49feb",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T11:47:00+00:00"
+  },
+  {
    "id": "6c65794bc5784925",
    "title": "Wilson government needs to plug 500-megawatt power shortfall by mid-2029, energy market operator says",
    "summary": "AEMO outlook shows Victoria will be hit by energy supply gaps a year earlier than expected, partly due to Snowy 2.0 delays Get our breaking news email , free app or daily news podcast The newly elected Wilson government will need to build more than 500…",
@@ -199,13 +219,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b54f2bca898b2745afa0f7b1863b7f84da348e2f/125_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=1cb701592fb6308f9a0727e71723f1f8",
-    "w": 700,
+    "credit": "Photograph: Stuart Walmsley/The Guardian",
     "h": 560,
-    "credit": "Photograph: Stuart Walmsley/The Guardian"
+    "url": "https://i.guim.co.uk/img/media/b54f2bca898b2745afa0f7b1863b7f84da348e2f/125_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=1cb701592fb6308f9a0727e71723f1f8",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-11-30T13:10:53+00:00"
+  },
+  {
+   "id": "6de3e00ceebe232c",
+   "title": "Another lesson from the 2026 midterms: we must remove the barriers to youth voting | Jonathan Becker",
+   "summary": "Young Americans helped usher in change. But it’s hard to claim a healthy democracy when only 27% of 18-29 year olds voted Youth voters, including those enrolled in college, have been celebrated as one of the groups that mobilized to fuel the blue tsunami that…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/commentisfree/2026/nov/30/young-people-voting-barriers",
+   "date": "2026-11-30T13:00:53+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/4eb66d65d2cc570af62d4ff69792f5859920ffa7/289_0_2892_2314/master/2892.jpg?width=700&quality=85&auto=format&fit=max&s=acc55aec5978edb8d7d6a998aeaa6b67",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Los Angeles Times/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T13:20:38+00:00"
   },
   {
    "id": "486e4494da3c64e3",
@@ -221,10 +263,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-30T110957Z_170481018_RC2AYOAQ47NS_RTRMADP_3_SPAIN-ELECTION-PSOE-1796040043.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-30T110957Z_170481018_RC2AYOAQ47NS_RTRMADP_3_SPAIN-ELECTION-PSOE-1796040043.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-30T110957Z_170481018_RC2AYOAQ47NS_RTRMADP_3_SPAIN-ELECTION-PSOE-1796040043.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-30T110957Z_170481018_RC2AYOAQ47NS_RTRMADP_3_SPAIN-ELECTION-PSOE-1796040043.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-30T13:10:53+00:00"
@@ -268,26 +310,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T10:33:01+00:00"
-  },
-  {
-   "id": "78abb8bea19001f7",
-   "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
-   "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-   "date": "2026-11-30T12:43:50+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Leah Millis/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=700&quality=85&auto=format&fit=max&s=4600315b58f5dea8ae3e31b24ff49feb",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T11:47:00+00:00"
   },
   {
    "id": "41b2b093a22d2e76",
@@ -843,10 +865,10 @@
   {
    "id": "ece21ea675626d4a",
    "title": "Cultural long-term care homes in Ontario are losing the people they were built for",
-   "summary": "TORONTO - Some of Ontario's cultural long-term care homes are losing their culture.",
+   "summary": "Problems stem from changes the province made in 2022 under Bill 7, the More Beds, Better Care Act, as it tried to alleviate massive pressures on packed hospitals.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/news/ontario/cultural-long-term-care-homes-in-ontario-are-losing-the-people-they-were-built-for/article_6d5f11c2-b7b8-5da6-8036-d57fe2d09f03.html",
-   "date": "2026-11-30T09:00:08+00:00",
+   "date": "2026-11-30T09:00:00+00:00",
    "topic": "ontario",
    "region": "local",
    "tags": [],
@@ -872,9 +894,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/abe7d609-a421-45e4-8869-a1192c495d75,1795807786835/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C466%2C262%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/abe7d609-a421-45e4-8869-a1192c495d75,1795807786835/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C466%2C262%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-11-30T09:09:49+00:00"
@@ -6101,28 +6123,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-27T13:40:49+00:00"
-  },
-  {
-   "id": "1fc29e75de5b1e86",
-   "title": "Spanish election: What you need to know and what's at stake",
-   "summary": "After eight years of Socialist-led rule, snap elections are taking place on Sunday with conservative Alberto Núñez Feijóo vying to win office.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy4ejnyvdyo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-27T13:11:03+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/980a/live/67fb7f80-e910-11f1-8383-53f283141713.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/980a/live/67fb7f80-e910-11f1-8383-53f283141713.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-26T07:32:52+00:00"
   }
  ]
 }

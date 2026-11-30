@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T18:38:41+00:00",
+ "generatedAt": "2026-11-30T18:48:21+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "BBC News",
@@ -59,7 +59,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
    "ok": true,
-   "kept": 15
+   "kept": 16
   },
   {
    "source": "BBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 15
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "a5d1c6f9075fa1e0",
+   "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+   "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T18:41:40+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4209/live/b5bca840-ece2-11f1-bea7-dbdff43ac2cf.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4209/live/b5bca840-ece2-11f1-bea7-dbdff43ac2cf.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T18:48:21+00:00"
+  },
+  {
    "id": "e9fbc3f0637a27e9",
    "title": "Canada calls out Russian ambassador after missiles launched into Poland",
    "summary": "Global Affairs Canada has again summoned Russia's ambassador over the launch of missiles into Polish airspace earlier this month.",
@@ -179,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/11/CP177309305-e1796063424819.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1120,
     "h": 747,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/11/CP177309305-e1796063424819.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/11/CP177309305-e1796063424819.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/11/CP177309305-e1796063424819.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1120
    },
    "breaking": false,
    "addedAt": "2026-11-30T18:38:41+00:00"
@@ -199,13 +219,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796057540.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796057540.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796057540.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796057540.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-30T18:38:41+00:00"
+  },
+  {
+   "id": "fb1107e0430f1c53",
+   "title": "Quebec Court of Appeal keeps oath to King optional for now",
+   "summary": "The ruling reverses a Superior Court decision and comes a day before Quebec's national assembly was scheduled to reconvene for the first time since the provincial election.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/news/canada/quebec/cp-newsalert-quebec-court-of-appeal-keeps-oath-to-king-optional-for-now/article_3447a1fd-7faf-5ef2-a562-a766073c1185.html",
+   "date": "2026-11-30T18:20:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/2c/82cfddbc-ec71-566e-b157-0a631abefbac/68950b9eb1d5a.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 816,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/2c/82cfddbc-ec71-566e-b157-0a631abefbac/68950b9eb1d5a.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T18:48:21+00:00"
   },
   {
    "id": "73ae22df47a1ff31",
@@ -219,10 +259,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0da00d9ef1-1796055053.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0da00d9ef1-1796055053.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0da00d9ef1-1796055053.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0da00d9ef1-1796055053.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-30T18:38:41+00:00"
@@ -278,10 +318,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0dbbc614a6-1796062150.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0dbbc614a6-1796062150.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0dbbc614a6-1796062150.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0dbbc614a6-1796062150.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-30T18:38:41+00:00"
@@ -317,9 +357,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/0af52f58-97f3-414c-8f23-8b15859ffad2,1795828212248/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C94%2C4000%2C2250%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/0af52f58-97f3-414c-8f23-8b15859ffad2,1795828212248/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C94%2C4000%2C2250%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-11-30T18:38:41+00:00"
@@ -6334,87 +6374,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-27T19:10:55+00:00"
-  },
-  {
-   "id": "5f291dd900c5d899",
-   "title": "Seven teams chosen for 24 Sussex Drive design competition",
-   "summary": "Public Services and Procurement Canada says the successful design team is expected to be chosen and announced by Canada Day next year.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/seven-teams-chosen-for-24-sussex-drive-design-competition/article_f356bcab-8867-5185-a63c-88bc016bbb1c.html",
-   "date": "2026-11-27T18:46:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/11/c11ac208-bce1-525f-b664-80c4cecd20e9/6b09d0dd64c32.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/11/c11ac208-bce1-525f-b664-80c4cecd20e9/6b09d0dd64c32.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T19:01:49+00:00"
-  },
-  {
-   "id": "140e6ef0d1f9c2f7",
-   "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-   "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-27T18:42:50+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9fca/live/2dd32240-e9b5-11f1-99b6-a35a62fa4264.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9fca/live/2dd32240-e9b5-11f1-99b6-a35a62fa4264.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T18:52:38+00:00"
-  },
-  {
-   "id": "87c3c76c213f83d8",
-   "title": "Ontario calls for Criminal Code changes to give home invasion victims more protection",
-   "summary": "Ontario is calling on Ottawa to amend federal law to give Canadians stronger protections to confront attackers in their homes after a spate of violent home invasions in Toronto.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12168990/ontario-home-invasions-legal-protections/",
-   "date": "2026-11-27T18:39:38+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 752,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/11/0c68a125a50ddb16041144ce2f4faf49a5d4bf01e8e89a09a07d24dde0ed79b1.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/11/0c68a125a50ddb16041144ce2f4faf49a5d4bf01e8e89a09a07d24dde0ed79b1.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T18:43:00+00:00"
-  },
-  {
-   "id": "d39d8e189a521db9",
-   "title": "Poilievre heading to Washington next week in push for tariff-free trade with U.S.",
-   "summary": "Conservative Leader Pierre Poilievre is heading to Washington next week as trade talks between Canada and the United States continue.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/poilievre-washington-trip-9.7439098?cmp=rss",
-   "date": "2026-11-27T18:39:26+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "trade"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/c7e2384b-3b6a-4e1f-9cc6-d97e7b9a4362,1795804145822/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C319%2C5927%2C3333%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T18:43:00+00:00"
   }
  ]
 }

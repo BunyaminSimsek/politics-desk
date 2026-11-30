@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T15:12:35+00:00",
+ "generatedAt": "2026-11-30T15:21:52+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "source": "CBC World",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,25 @@
  ],
  "items": [
   {
+   "id": "b4d92729903ea1b2",
+   "title": "Ontario's cultural long-term care homes in danger of losing culture after recent bill",
+   "summary": "The province has about 60 long-term care homes dedicated to a variety of communities, including Italian, Ukrainian, Jewish and Indigenous.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/news/canada/toronto/long-term-care-homes-losing-culture-9.7441480?cmp=rss",
+   "date": "2026-11-30T15:17:36+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/78dd606f-ea84-479a-8031-12eb5435409a,1796047262045/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C414%2C7950%2C4471%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T15:21:52+00:00"
+  },
+  {
    "id": "670bbd3cb6e85550",
    "title": "Burnham tells liaison committee cyber-attack on DWP was ‘enabled by AI’ – UK politics live",
    "summary": "PM is answering committee questions on domestic and global challenges for first time Andy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns about the speed at which advanced artificial intelligence…",
@@ -184,6 +203,26 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T10:33:01+00:00"
+  },
+  {
+   "id": "78abb8bea19001f7",
+   "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+   "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+   "date": "2026-11-30T15:08:01+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Leah Millis/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=700&quality=85&auto=format&fit=max&s=4600315b58f5dea8ae3e31b24ff49feb",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T11:47:00+00:00"
   },
   {
    "id": "a325daff1d84ebae",
@@ -268,26 +307,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T14:44:27+00:00"
-  },
-  {
-   "id": "78abb8bea19001f7",
-   "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
-   "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-   "date": "2026-11-30T14:33:14+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Leah Millis/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=700&quality=85&auto=format&fit=max&s=4600315b58f5dea8ae3e31b24ff49feb",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T11:47:00+00:00"
   },
   {
    "id": "fb66827ceb07099c",
@@ -386,7 +405,7 @@
   },
   {
    "id": "0e925ad81a7e0844",
-   "title": "French court rejects Sarkozy’s appeal in Libya financing case",
+   "title": "French appeal court confirms Sarkozy’s 5-year sentence in Libya funds case",
    "summary": "Former president fails in bid to overturn conviction over illegal campaign funding from Muammar Gaddafi.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss",
@@ -1044,7 +1063,7 @@
   {
    "id": "2beb843ef705bc92",
    "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-   "summary": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries has reported, possibly leaving as soon as…",
+   "summary": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
    "date": "2026-11-30T09:13:58+00:00",
@@ -6068,7 +6087,7 @@
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/canada/toronto/attorney-general-self-defence-home-invasion-9.7438545?cmp=rss",
    "date": "2026-11-27T15:34:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "defence"
@@ -6101,25 +6120,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-27T15:42:28+00:00"
-  },
-  {
-   "id": "800954b8057d5375",
-   "title": "CRTC orders Bell, Rogers, Telus to stop charging prohibited wireless fees by Dec. 27",
-   "summary": "Canada's telecommunications regulator says Bell, Rogers and Telus have charged consumers fees that are prohibited under the Telecommunications Act, and has ordered them to stop by Dec. 27.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/business/bell-rogers-telus-fees-9.7438448?cmp=rss",
-   "date": "2026-11-27T15:21:35+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/1.5484128,1622163030000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T15:32:41+00:00"
   }
  ]
 }

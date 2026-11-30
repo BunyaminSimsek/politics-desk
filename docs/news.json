@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T20:03:54+00:00",
+ "generatedAt": "2026-11-30T20:13:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -29,7 +29,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/toronto/feed/",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "source": "CTV News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "24a0e42a2b6fafbc",
+   "title": "Ford stands by gun comments as as critics point to court, jail failures",
+   "summary": "The Ford government's actions, so far, were met with ridicule from other political parties who suggested the province's actions didn't meet the political bluster.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12171841/ontario-doug-ford-gun-comments/",
+   "date": "2026-11-30T20:04:24+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/11/CP177298197.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/11/CP177298197.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T20:13:27+00:00"
+  },
+  {
    "id": "a37d4c0f5e9c53b7",
    "title": "Liberals limit debate on controversial major projects legislation",
    "summary": "The Liberals have limited debate on their controversial major projects bill, even as opposition parties call for closer study of the sweeping proposed legislation.",
@@ -177,9 +197,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/21be7d2b-f5d7-40fb-8aaa-29e77cb337f3,1796068552024/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C5492%2C3089%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/21be7d2b-f5d7-40fb-8aaa-29e77cb337f3,1796068552024/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C5492%2C3089%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-11-30T20:03:54+00:00"
@@ -236,10 +256,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/9707875537a020371e4dcc30e347a4e46ba13c14/643_0_6402_5125/master/6402.jpg?width=700&quality=85&auto=format&fit=max&s=b0e010bed474e948ebfc9bec36a00c0c",
-    "w": 700,
+    "credit": "Photograph: Dilara Irem Sancar/Anadolu/Getty Images",
     "h": 560,
-    "credit": "Photograph: Dilara Irem Sancar/Anadolu/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/9707875537a020371e4dcc30e347a4e46ba13c14/643_0_6402_5125/master/6402.jpg?width=700&quality=85&auto=format&fit=max&s=b0e010bed474e948ebfc9bec36a00c0c",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-11-30T20:03:54+00:00"
@@ -575,8 +595,8 @@
   },
   {
    "id": "d2ebd61cd73fbce6",
-   "title": "Board of Peace officials due to brief Trump on Gaza ‘Stabilization Force”",
-   "summary": "US-backed body's envoy Nickolay Mladenov says Israel has approved move to stand up Gaza \"Stabilization Force\".",
+   "title": "Board of Peace officials due to brief Trump on Gaza stabilization force",
+   "summary": "Board of Peace envoy Mladenov says Israel has approved an initial deployment of the International Stabilization Force.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
    "date": "2026-11-30T18:13:33+00:00",

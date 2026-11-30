@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T20:13:27+00:00",
+ "generatedAt": "2026-11-30T20:22:46+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,8 +166,70 @@
  ],
  "items": [
   {
+   "id": "78abb8bea19001f7",
+   "title": "Nvidia announces new export controls before lawmakers grill reinstated CEO on Capitol Hill – live",
+   "summary": "Jensen Huang, who was reinstalled as Nvidia CEO after he was ousted for a relationship with an alleged Chinese spy, will face House lawmakers tomorrow",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+   "date": "2026-11-30T20:14:55+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Leah Millis/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=700&quality=85&auto=format&fit=max&s=4600315b58f5dea8ae3e31b24ff49feb",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T11:47:00+00:00"
+  },
+  {
+   "id": "e3c0f65a31f2d16a",
+   "title": "Knicks reportedly skipping White House visit despite owner Dolan’s desire to accept invite",
+   "summary": "No NBA champion has visited Trump’s White House Knicks owner is ally of US president The New York Knicks appear to be the latest NBA champions to skip a visit to Donald Trump’s White House.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/sport/2026/nov/30/knicks-reportedly-skipping-white-house-visit-despite-owner-dolans-desire-to-accept-invite",
+   "date": "2026-11-30T20:11:05+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/152c1792dfbc6db4a835ea4c18d30c64c7f8f3b4/379_0_3777_3023/master/3777.jpg?width=700&quality=85&auto=format&fit=max&s=baae225e5e5709ac33208fff9aecdb9e",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Ronald Cortes/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T20:22:46+00:00"
+  },
+  {
+   "id": "b7f685edd14b354e",
+   "title": "Anthropic has found a theoretical way to crack advanced encryption",
+   "summary": "Experts say the attack poses no immediate risk to the public, and may never be truly useable.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+   "date": "2026-11-30T20:10:35+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fff%2Fa5%2F6f950459473bb52ab423428ce6eb%2Fgettyimages-2307043789.jpg",
+    "w": 1024,
+    "h": 683,
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fff%2Fa5%2F6f950459473bb52ab423428ce6eb%2Fgettyimages-2307043789.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T20:22:46+00:00"
+  },
+  {
    "id": "24a0e42a2b6fafbc",
-   "title": "Ford stands by gun comments as as critics point to court, jail failures",
+   "title": "Ford stands by gun comments as critics point to court, jail failures",
    "summary": "The Ford government's actions, so far, were met with ridicule from other political parties who suggested the province's actions didn't meet the political bluster.",
    "source": "Global News",
    "url": "https://globalnews.ca/news/12171841/ontario-doug-ford-gun-comments/",
@@ -177,10 +239,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/11/CP177298197.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/11/CP177298197.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/11/CP177298197.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/11/CP177298197.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-30T20:13:27+00:00"
@@ -203,6 +265,28 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T20:03:54+00:00"
+  },
+  {
+   "id": "3c2700e5764e2474",
+   "title": "Trudeau-era emissions plan bent the curve but wasn't built to last, Dabrusin says",
+   "summary": "OTTAWA - Federal Environment Minister Julie Dabrusin says the Trudeau-era emissions plan bent Canada's emissions curve but was not \"built to last.\"",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/trudeau-era-emissions-plan-bent-the-curve-but-wasn-t-built-to-last-dabrusin-says/article_e7f63472-7864-5f87-9082-d26f36502f17.html",
+   "date": "2026-11-30T19:58:23+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "climate"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/1b/21baf2d3-b9ca-50db-b5fb-a8df26bf0457/6b0dd5c55d776.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 846,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/1b/21baf2d3-b9ca-50db-b5fb-a8df26bf0457/6b0dd5c55d776.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T20:22:46+00:00"
   },
   {
    "id": "a782cd175514613a",
@@ -323,28 +407,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T19:45:03+00:00"
-  },
-  {
-   "id": "78abb8bea19001f7",
-   "title": "Nvidia announces new export controls before lawmakers grill reinstated CEO on Capitol Hill – live",
-   "summary": "Jensen Huang, who was reinstalled as Nvidia CEO after he was ousted for a relationship with an alleged Chinese spy, will face House lawmakers tomorrow",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-   "date": "2026-11-30T19:36:54+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Leah Millis/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=700&quality=85&auto=format&fit=max&s=4600315b58f5dea8ae3e31b24ff49feb",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T11:47:00+00:00"
   },
   {
    "id": "d0c08d1f54e13c68",
@@ -625,9 +687,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/b74b4115-0807-4957-a6f5-f14da66324b3,1796061385798/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C400%2C7696%2C4329%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/b74b4115-0807-4957-a6f5-f14da66324b3,1796061385798/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C400%2C7696%2C4329%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-11-30T18:19:32+00:00"
@@ -1478,9 +1540,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/f4e9223b-e8ec-48e1-810f-82051ead63b5,1795572633322/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/f4e9223b-e8ec-48e1-810f-82051ead63b5,1795572633322/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-11-30T16:17:26+00:00"
@@ -6539,26 +6601,6 @@
     "caption": "",
     "credit": "",
     "url": "https://i.cbc.ca/ais/fa055ed2-a213-4af2-afa5-8a9a7596c781,1795718033067/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C6238%2C3508%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T20:55:50+00:00"
-  },
-  {
-   "id": "190a20f2d9bd25f9",
-   "title": "Hamas chief’s last surviving son escapes Israeli strike in Gaza",
-   "summary": "Hamas leader Khalil al-Hayya's last surviving son Izzeldeen survived an Israeli assassination attempt on Friday.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_-hamas-chiefs-son-escapes-israeli-strike-gaza-271126?traffic_source=rss",
-   "date": "2026-11-27T20:18:45+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795810674.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795810674.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-27T20:55:50+00:00"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T18:19:32+00:00",
+ "generatedAt": "2026-11-30T18:29:02+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 15
+   "kept": 16
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 17
+   "kept": 15
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,25 @@
  ],
  "items": [
   {
+   "id": "e0e3efba05a6af1a",
+   "title": "Conservatives want public registry of private-sector employees working for feds",
+   "summary": "The Conservatives are calling for expanded scrutiny of private-sector employees seconded to work with the federal government in order to identify what they say are potential conflicts of interest.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/public-registry-seconded-conservatives-mpo-9.7441978?cmp=rss",
+   "date": "2026-11-30T18:19:04+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/a662916b-c649-434f-9e73-d2cf9808a133,1796059671995/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C460%2C7373%2C4147%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T18:29:02+00:00"
+  },
+  {
    "id": "76ba5e01807a7d09",
    "title": "Ontario walks back policy requiring employers to pay for workers' uniforms",
    "summary": "Ontario is reversing course on a policy that would have forced employers to pay for their workers' uniforms, citing concerns from the restaurant industry over the proposed changes.",
@@ -177,9 +196,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/b74b4115-0807-4957-a6f5-f14da66324b3,1796061385798/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C400%2C7696%2C4329%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/b74b4115-0807-4957-a6f5-f14da66324b3,1796061385798/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C400%2C7696%2C4329%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-11-30T18:19:32+00:00"
@@ -196,10 +215,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796061531.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796061531.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796061531.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796061531.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-30T18:19:32+00:00"
@@ -236,10 +255,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/IMG_4152-1796048370.jpeg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/IMG_4152-1796048370.jpeg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/IMG_4152-1796048370.jpeg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/IMG_4152-1796048370.jpeg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-30T18:19:32+00:00"
@@ -276,10 +295,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0d715a3bb74-1796043098.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0d715a3bb74-1796043098.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0d715a3bb74-1796043098.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0d715a3bb74-1796043098.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-30T18:19:32+00:00"
@@ -691,7 +710,7 @@
   },
   {
    "id": "55f44d89cbc69495",
-   "title": "Modi gov’t advances bid to expand India’s parliament, set quota for women",
+   "title": "Modi government advances bid to expand parliament, set quota for women",
    "summary": "The government of India's Prime Minister Narendra Modi pushes for a 50 percent increase and reserved seats for women.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women?traffic_source=rss",
@@ -1010,9 +1029,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/f4e9223b-e8ec-48e1-810f-82051ead63b5,1795572633322/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/f4e9223b-e8ec-48e1-810f-82051ead63b5,1795572633322/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-11-30T16:17:26+00:00"

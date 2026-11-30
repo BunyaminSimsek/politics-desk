@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T18:29:02+00:00",
+ "generatedAt": "2026-11-30T18:38:41+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 16
+   "kept": 15
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,68 @@
  ],
  "items": [
   {
+   "id": "e9fbc3f0637a27e9",
+   "title": "Canada calls out Russian ambassador after missiles launched into Poland",
+   "summary": "Global Affairs Canada has again summoned Russia's ambassador over the launch of missiles into Polish airspace earlier this month.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12171672/canada-russia-missiles-poland/",
+   "date": "2026-11-30T18:31:39+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/11/CP177309305-e1796063424819.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1120,
+    "h": 747,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/11/CP177309305-e1796063424819.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T18:38:41+00:00"
+  },
+  {
+   "id": "379d99ea07783c5d",
+   "title": "Can Eisenkot break Israel’s political deadlock?",
+   "summary": "The prime minister-designate faces a December 6 deadline to form a coalition.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss",
+   "date": "2026-11-30T18:30:09+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796057540.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796057540.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T18:38:41+00:00"
+  },
+  {
+   "id": "73ae22df47a1ff31",
+   "title": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
+   "summary": "Paris court hands down six-month suspended prison sentence over social media post on 1972 airport attack in Israel.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
+   "date": "2026-11-30T18:19:46+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0da00d9ef1-1796055053.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0da00d9ef1-1796055053.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T18:38:41+00:00"
+  },
+  {
    "id": "e0e3efba05a6af1a",
    "title": "Conservatives want public registry of private-sector employees working for feds",
    "summary": "The Conservatives are calling for expanded scrutiny of private-sector employees seconded to work with the federal government in order to identify what they say are potential conflicts of interest.",
@@ -177,12 +239,52 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/a662916b-c649-434f-9e73-d2cf9808a133,1796059671995/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C460%2C7373%2C4147%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/a662916b-c649-434f-9e73-d2cf9808a133,1796059671995/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C460%2C7373%2C4147%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-11-30T18:29:02+00:00"
+  },
+  {
+   "id": "78abb8bea19001f7",
+   "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+   "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+   "date": "2026-11-30T18:19:02+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Leah Millis/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=700&quality=85&auto=format&fit=max&s=4600315b58f5dea8ae3e31b24ff49feb",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T11:47:00+00:00"
+  },
+  {
+   "id": "d2ebd61cd73fbce6",
+   "title": "Kosovo, Albania and Morocco sign onto Board of Peace Gaza force",
+   "summary": "US-backed body's envoy Nickolay Mladenov says Israel has approved the move to stand up Gaza \"Stabilization Force\".",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
+   "date": "2026-11-30T18:13:33+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0dbbc614a6-1796062150.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0dbbc614a6-1796062150.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T18:38:41+00:00"
   },
   {
    "id": "76ba5e01807a7d09",
@@ -202,6 +304,25 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T18:19:32+00:00"
+  },
+  {
+   "id": "c9bf3787a6821e78",
+   "title": "Quebec Court of Appeal rules MNAs can begin session without swearing oath to King",
+   "summary": "",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/canada/montreal/livestory/oath-to-king-quebec-appeal-court-national-assembly-mnas-9.7439998?cmp=rss",
+   "date": "2026-11-30T18:00:49+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/0af52f58-97f3-414c-8f23-8b15859ffad2,1795828212248/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C94%2C4000%2C2250%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T18:38:41+00:00"
   },
   {
    "id": "6ea2668fdbde0d8e",
@@ -302,26 +423,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T18:19:32+00:00"
-  },
-  {
-   "id": "78abb8bea19001f7",
-   "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
-   "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-   "date": "2026-11-30T17:39:02+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Leah Millis/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=700&quality=85&auto=format&fit=max&s=4600315b58f5dea8ae3e31b24ff49feb",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T11:47:00+00:00"
   },
   {
    "id": "7ae827f2b5d804cd",
@@ -710,7 +811,7 @@
   },
   {
    "id": "55f44d89cbc69495",
-   "title": "Modi government advances bid to expand parliament, set quota for women",
+   "title": "Modi gov’t advances bid to expand India’s parliament, set quota for women",
    "summary": "The government of India's Prime Minister Narendra Modi pushes for a 50 percent increase and reserved seats for women.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women?traffic_source=rss",

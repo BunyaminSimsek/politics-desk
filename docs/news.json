@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-11-30T14:44:27+00:00",
+ "generatedAt": "2026-11-30T14:53:39+00:00",
  "feeds": [
   {
    "source": "CBC News",
    "url": "https://www.cbc.ca/webfeed/rss/rss-politics",
    "ok": true,
-   "kept": 20
+   "kept": 19
   },
   {
    "source": "CBC Toronto",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "bf1efcfea8ab6ef8",
+   "title": "Premier Danielle Smith’s government brings American-style gerrymandering to Canada",
+   "summary": "Electoral boundary redistributions are normally uneventful affairs carried out by impartial commissions to create fair voter representation.",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/premier-danielle-smiths-government-brings-american-style-gerrymandering-to-canada-297123",
+   "date": "2026-11-30T14:44:25+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "elections"
+   ],
+   "kind": "analysis",
+   "image": {
+    "url": "https://images.theconversation.com/files/774229/original/file-20261125-62-i7ngs7.JPG?ixlib=rb-4.1.1&rect=0%2C0%2C5042%2C2521&q=45&auto=format&h=668&w=1200&fit=clip",
+    "w": 1200,
+    "h": 600,
+    "small": "https://images.theconversation.com/files/774229/original/file-20261125-62-i7ngs7.JPG?ixlib=rb-4.1.1&rect=0%2C0%2C5042%2C2521&q=45&auto=format&h=668&w=640&fit=clip"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T14:53:39+00:00"
+  },
+  {
    "id": "670bbd3cb6e85550",
    "title": "Burnham tells liaison committee cyberattack on DWP was ‘enabled by AI’ – UK politics live",
    "summary": "PM is answering committee questions on domestic and global challenges for first time Andy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns about the speed at which advanced artificial intelligence…",
@@ -177,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/f759063bb994a73d19d0d75247471dbcc3b72c83/293_0_1349_1080/master/1349.jpg?width=700&quality=85&auto=format&fit=max&s=8b1bb268fb6d03de86d81adc428cc93b",
-    "w": 700,
+    "credit": "Photograph: House of Commons/PA",
     "h": 560,
-    "credit": "Photograph: House of Commons/PA"
+    "url": "https://i.guim.co.uk/img/media/f759063bb994a73d19d0d75247471dbcc3b72c83/293_0_1349_1080/master/1349.jpg?width=700&quality=85&auto=format&fit=max&s=8b1bb268fb6d03de86d81adc428cc93b",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-11-30T10:33:01+00:00"
@@ -197,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/0d82e1461d1d579ccc389c5c6840749137a2819f/390_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=16f3e6b295deaf5ed16387b9f3b908ec",
-    "w": 700,
+    "credit": "Photograph: Yui Mok/PA",
     "h": 560,
-    "credit": "Photograph: Yui Mok/PA"
+    "url": "https://i.guim.co.uk/img/media/0d82e1461d1d579ccc389c5c6840749137a2819f/390_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=16f3e6b295deaf5ed16387b9f3b908ec",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-11-30T14:44:27+00:00"
@@ -6026,7 +6048,7 @@
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/canada/toronto/attorney-general-self-defence-home-invasion-9.7438545?cmp=rss",
    "date": "2026-11-27T15:34:23+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "defence"
@@ -6117,26 +6139,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-27T18:33:21+00:00"
-  },
-  {
-   "id": "78c24ce40768640a",
-   "title": "Supreme Court of Canada upholds most portions of Quebec secularism law",
-   "summary": "The case stems from a Quebec law known as Bill 21, which bans public servants in positions of authority from wearing religious symbols while on the job.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/news/canada/quebec/supreme-court-ruling-on-quebec-s-secularism-law-expected-friday-morning/article_c31e9234-8324-53f4-8a27-8c103c51c0d5.html",
-   "date": "2026-11-27T14:45:20+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/37/b3767a63-a787-5c9e-b33f-b046d03048d5/6a2c133d1c6f3.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/37/b3767a63-a787-5c9e-b33f-b046d03048d5/6a2c133d1c6f3.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T09:13:24+00:00"
   }
  ]
 }

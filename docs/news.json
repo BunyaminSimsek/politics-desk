@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T19:16:35+00:00",
+ "generatedAt": "2026-11-30T19:26:06+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 14
+   "kept": 15
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,48 @@
   }
  ],
  "items": [
+  {
+   "id": "7b697704d81b8c4a",
+   "title": "House Democrats plan to ban US officials from prediction market betting",
+   "summary": "The proposed legislation comes after multiple cases of political candidates or federal staffers placing bets on platforms like Kalshi and Polymarket Two congressional Democrats are pushing for a ban on US leaders from using prediction markets and limit other…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/nov/30/democrats-propose-prediction-market-ban-on-officials",
+   "date": "2026-11-30T19:21:58+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/83511516c20f56ea8426763b924287ba618567ad/763_0_6829_5464/master/6829.jpg?width=700&quality=85&auto=format&fit=max&s=c28a6e76940e84e395b8b796ccc87c16",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Nathan Posner/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T19:26:06+00:00"
+  },
+  {
+   "id": "78abb8bea19001f7",
+   "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+   "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+   "date": "2026-11-30T19:07:22+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Leah Millis/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=700&quality=85&auto=format&fit=max&s=4600315b58f5dea8ae3e31b24ff49feb",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T11:47:00+00:00"
+  },
   {
    "id": "ef7426948faab374",
    "title": "The detonation of 10,000lbs of lead in Iowa reveals the rot in American politics | Francine Prose",
@@ -307,29 +349,9 @@
    "addedAt": "2026-11-30T18:29:02+00:00"
   },
   {
-   "id": "78abb8bea19001f7",
-   "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
-   "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-   "date": "2026-11-30T18:19:02+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Leah Millis/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=700&quality=85&auto=format&fit=max&s=4600315b58f5dea8ae3e31b24ff49feb",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T11:47:00+00:00"
-  },
-  {
    "id": "d2ebd61cd73fbce6",
-   "title": "Board of Peace officials due to brief Trump on Gaza ‘Stabilization Force”",
-   "summary": "US-backed body's envoy Nickolay Mladenov says Israel has approved move to stand up Gaza \"Stabilization Force\".",
+   "title": "Kosovo, Albania and Morocco sign onto Board of Peace Gaza force",
+   "summary": "US-backed body's envoy Nickolay Mladenov says Israel has approved the move to stand up Gaza \"Stabilization Force\".",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
    "date": "2026-11-30T18:13:33+00:00",
@@ -667,6 +689,26 @@
    "addedAt": "2026-11-30T16:54:46+00:00"
   },
   {
+   "id": "e7cc87f09f5fe42e",
+   "title": "Deadline closes for David Jones bids as workers offered government lifeline",
+   "summary": "Tycoons Brett Blundy and Solomon Lew among potential buyers as Services Australia poised to take on laid off staff Get our breaking news email , free app or daily news podcast A deadline closed overnight on Monday for bidders to submit tentative offers for…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/nov/30/deadline-closes-for-david-jones-bids-as-workers-offered-government-lifeline",
+   "date": "2026-11-30T17:12:40+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/f07af57027c8a42b929fdd6ee612075812653290/1571_0_7857_6286/master/7857.jpg?width=700&quality=85&auto=format&fit=max&s=fb4694e10080c81a85fab53d61a1ce42",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Bianca de Marchi/AAP"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T19:26:06+00:00"
+  },
+  {
    "id": "f3a431a9001b2528",
    "title": "What does a Senate majority leader actually do anyway?",
    "summary": "As Senate Democrats continue to debate who's best to lead them when they take control of the chamber in January, here's a look at what that job actually entails.",
@@ -955,7 +997,7 @@
   },
   {
    "id": "96685a9727a85f79",
-   "title": "Ontario reversing course on requiring employers to pay for workers' uniforms",
+   "title": "Ontario reversing course on employers paying for workers' uniforms, WSIB changes",
    "summary": "TORONTO - Ontario is reversing course on a policy that would have forced employers to pay for their workers' uniforms, citing concerns from the restaurant industry over the proposed changes.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/news/ontario/ontario-reversing-course-on-requiring-employers-to-pay-for-workers-uniforms/article_a461a0df-4501-50da-b16d-d729736473a5.html",
@@ -1109,9 +1151,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/78dd606f-ea84-479a-8031-12eb5435409a,1796047262045/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C414%2C7950%2C4471%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/78dd606f-ea84-479a-8031-12eb5435409a,1796047262045/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C414%2C7950%2C4471%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-11-30T15:21:52+00:00"
@@ -1192,9 +1234,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/5b4f1b88-2d2e-4d1d-87da-fb09c8419520,1796049000475/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C319%2C6500%2C3656%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/5b4f1b88-2d2e-4d1d-87da-fb09c8419520,1796049000475/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C319%2C6500%2C3656%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-11-30T19:16:35+00:00"
@@ -6377,25 +6419,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-27T19:49:17+00:00"
-  },
-  {
-   "id": "d8503e2f48f8eb85",
-   "title": "Canada Post narrows Q3 loss to $451M as parcel and flyer business picks up",
-   "summary": "The third-quarter loss is an improvement of nearly 17 per cent, compared with the $541-million loss in the same period last year. The postal carrier has been struggling as fewer people send letter mail.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/business/canada-post-results-q3-2026-9.7439127?cmp=rss",
-   "date": "2026-11-27T19:23:46+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/1.7384304,1734128410000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C196%2C3300%2C1856%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T19:30:11+00:00"
   }
  ]
 }

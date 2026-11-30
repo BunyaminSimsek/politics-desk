@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T17:41:42+00:00",
+ "generatedAt": "2026-11-30T17:51:21+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "78abb8bea19001f7",
+   "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+   "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+   "date": "2026-11-30T17:39:02+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Leah Millis/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=700&quality=85&auto=format&fit=max&s=4600315b58f5dea8ae3e31b24ff49feb",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T11:47:00+00:00"
+  },
+  {
    "id": "670bbd3cb6e85550",
    "title": "Burnham urges Channel 4 to listen to Huw Edwards documentary critics before taking decision on airing – UK politics live",
    "summary": "PM is answering committee questions on domestic and global challenges for first time Andy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns about the speed at which advanced artificial intelligence…",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/a29ce465f371f9983cdca1599af7d205f924bbc6/901_0_4491_3592/master/4491.jpg?width=700&quality=85&auto=format&fit=max&s=b2b2f6ecd89de073a9dc3e75e097f518",
-    "w": 700,
+    "credit": "Photograph: Justin Tallis/PA",
     "h": 560,
-    "credit": "Photograph: Justin Tallis/PA"
+    "url": "https://i.guim.co.uk/img/media/a29ce465f371f9983cdca1599af7d205f924bbc6/901_0_4491_3592/master/4491.jpg?width=700&quality=85&auto=format&fit=max&s=b2b2f6ecd89de073a9dc3e75e097f518",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-11-30T10:33:01+00:00"
@@ -197,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/11/Masar-Badil-Toronto-Police-event.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/11/Masar-Badil-Toronto-Police-event.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/11/Masar-Badil-Toronto-Police-event.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/11/Masar-Badil-Toronto-Police-event.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-30T17:41:42+00:00"
@@ -217,9 +237,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/aa7f2fd1-a9f5-444b-af4e-8163134cd830,1796057318756/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/aa7f2fd1-a9f5-444b-af4e-8163134cd830,1796057318756/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-11-30T17:41:42+00:00"
@@ -265,26 +285,6 @@
    "addedAt": "2026-11-30T17:32:31+00:00"
   },
   {
-   "id": "78abb8bea19001f7",
-   "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
-   "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-   "date": "2026-11-30T17:22:43+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Leah Millis/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=700&quality=85&auto=format&fit=max&s=4600315b58f5dea8ae3e31b24ff49feb",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T11:47:00+00:00"
-  },
-  {
    "id": "93ef5e0dacd236f5",
    "title": "What is Ireland’s ‘triple lock’ on military neutrality?",
    "summary": "Ireland’s government says reforms will support peacekeeping, but critics fear they could undermine military neutrality.",
@@ -298,10 +298,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2024/10/2023-11-30T132621Z_1118385716_RC20N4A9S5AH_RTRMADP_3_ISRAEL-PALESTINIANS-LEBANON-UNIFIL-1728672724.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2024/10/2023-11-30T132621Z_1118385716_RC20N4A9S5AH_RTRMADP_3_ISRAEL-PALESTINIANS-LEBANON-UNIFIL-1728672724.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2024/10/2023-11-30T132621Z_1118385716_RC20N4A9S5AH_RTRMADP_3_ISRAEL-PALESTINIANS-LEBANON-UNIFIL-1728672724.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2024/10/2023-11-30T132621Z_1118385716_RC20N4A9S5AH_RTRMADP_3_ISRAEL-PALESTINIANS-LEBANON-UNIFIL-1728672724.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-30T17:41:42+00:00"
@@ -318,10 +318,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/6b/f6b9c538-05ab-5763-8e7e-3fb4b26cdc27/6b0db16fab568.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/6b/f6b9c538-05ab-5763-8e7e-3fb4b26cdc27/6b0db16fab568.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/6b/f6b9c538-05ab-5763-8e7e-3fb4b26cdc27/6b0db16fab568.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/6b/f6b9c538-05ab-5763-8e7e-3fb4b26cdc27/6b0db16fab568.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-30T17:41:42+00:00"
@@ -340,9 +340,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/babf5911-e587-4a78-a645-d54d3e106a8d,1796060054773/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C64%2C5500%2C3093%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/babf5911-e587-4a78-a645-d54d3e106a8d,1796060054773/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C64%2C5500%2C3093%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-11-30T17:22:50+00:00"
@@ -1310,10 +1310,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2001+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa1%2F31%2F6342e46c4ee2a6478e7ce2041f00%2Fgettyimages-2046527275.jpg",
-    "w": 1200,
     "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2001+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa1%2F31%2F6342e46c4ee2a6478e7ce2041f00%2Fgettyimages-2046527275.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2001+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa1%2F31%2F6342e46c4ee2a6478e7ce2041f00%2Fgettyimages-2046527275.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2001+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa1%2F31%2F6342e46c4ee2a6478e7ce2041f00%2Fgettyimages-2046527275.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-30T17:41:42+00:00"
@@ -6236,51 +6236,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-26T23:03:19+00:00"
-  },
-  {
-   "id": "8338c1d2792a9992",
-   "title": "Spanish rescuers treat migrants as hundreds arrive in Canary Islands",
-   "summary": "Spain's Military Emergencies Unit has been sent to treat migrants brought ashore on the island of El Hierro",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/spanish-rescuers-treat-migrants-as-hundreds-arrive-in-canary-islands?traffic_source=rss",
-   "date": "2026-11-27T17:44:50+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795801461.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795801461.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T18:05:09+00:00"
-  },
-  {
-   "id": "067d5b72ffc43d1d",
-   "title": "Kyiv offers Black Sea ceasefire to protect grain exports",
-   "summary": "The proposal comes as President Zelenskyy criticises Trump’s ‘friendship’ with Putin.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy?traffic_source=rss",
-   "date": "2026-11-27T17:44:33+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "trade",
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b09af2d-1795796781.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b09af2d-1795796781.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T18:05:09+00:00"
   }
  ]
 }

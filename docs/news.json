@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T13:39:16+00:00",
+ "generatedAt": "2026-11-30T13:48:25+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -171,7 +171,7 @@
    "summary": "Sánchez lost majority to rightwing parties in snap election after eight years in office Spain’s rightwing parties win majority, ending Sánchez era Sánchez also repeated his upbeat message of hope at the end of his address there: “ I know that Spain will once…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
-   "date": "2026-11-30T13:23:53+00:00",
+   "date": "2026-11-30T13:39:53+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [
@@ -188,12 +188,27 @@
    "addedAt": "2026-11-30T09:46:58+00:00"
   },
   {
+   "id": "0463cac4db064073",
+   "title": "The Supreme Court case that could change America's gun laws",
+   "summary": "The Supreme Court this week is hearing arguments testing what — if any — power states have to make their own judgments about semi-automatic weapons.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
+   "date": "2026-11-30T13:38:52+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-11-30T13:48:25+00:00"
+  },
+  {
    "id": "670bbd3cb6e85550",
    "title": "Burnham to face liaison committee as report says tactical voting could deliver 300-seat progressive majority – UK politics live",
    "summary": "PM has not talked about electoral reform since party conference speech, when he said he would set up commission on PR Andy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns about the speed at which…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
-   "date": "2026-11-30T13:21:04+00:00",
+   "date": "2026-11-30T13:37:26+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
@@ -206,6 +221,28 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T10:33:01+00:00"
+  },
+  {
+   "id": "78abb8bea19001f7",
+   "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+   "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+   "date": "2026-11-30T13:29:01+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Leah Millis/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=700&quality=85&auto=format&fit=max&s=4600315b58f5dea8ae3e31b24ff49feb",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T11:47:00+00:00"
   },
   {
    "id": "857d2a3d6d3d4cde",
@@ -248,26 +285,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T13:30:00+00:00"
-  },
-  {
-   "id": "78abb8bea19001f7",
-   "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
-   "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-   "date": "2026-11-30T13:04:52+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Leah Millis/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=700&quality=85&auto=format&fit=max&s=4600315b58f5dea8ae3e31b24ff49feb",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T11:47:00+00:00"
   },
   {
    "id": "6c65794bc5784925",
@@ -5891,7 +5908,7 @@
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/canada/toronto/attorney-general-self-defence-home-invasion-9.7438545?cmp=rss",
    "date": "2026-11-27T15:34:23+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "defence"
@@ -6106,25 +6123,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-27T14:09:11+00:00"
-  },
-  {
-   "id": "a72e7111a1b9a786",
-   "title": "Canada's top court upholds Quebec law banning some workers from wearing religious symbols",
-   "summary": "",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/canada/montreal/livestory/quebec-bill-21-supreme-court-of-canada-ruling-9.7434446?cmp=rss",
-   "date": "2026-11-27T13:45:52+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/8f556cd7-bced-4bc4-a26b-0b0ae5c875da,1795816613955/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C676%2C8299%2C4668%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T13:59:44+00:00"
   }
  ]
 }

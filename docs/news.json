@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T11:19:31+00:00",
+ "generatedAt": "2026-11-30T11:28:40+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,34 +166,12 @@
  ],
  "items": [
   {
-   "id": "a325daff1d84ebae",
-   "title": "Sánchez resigns as leader of Spain’s Socialist party after election defeat – Europe live",
-   "summary": "Conservative People’s party led by Alberto Núñez Feijóo will likely enter in coalition with anti-immigrant far-right Vox Spain’s rightwing parties win majority, ending Sánchez era Speaking after the party executive’s meeting, Sánchez also confirms he will not…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
-   "date": "2026-11-30T11:07:41+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "url": "https://i.guim.co.uk/img/media/35ff105f6dfce863d01926f8f889e0fd9b517786/793_204_2754_2203/master/2754.jpg?width=700&quality=85&auto=format&fit=max&s=16dd3957fe6cbc0c6e35a919c5b5641c",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: Isabel Infantes/Reuters"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T09:46:58+00:00"
-  },
-  {
    "id": "670bbd3cb6e85550",
    "title": "Burnham to face liaison committee as report says tactical voting could deliver 300-seat progressive majority – UK politics live",
-   "summary": "PM has not talked about electoral reform since party conference speech, when he said he would set up commission on PR Jess Phillips , the former safeguarding minister, has claimed that a planned Channel 4 documentary about Huw Edwards, to be shown tomorrow…",
+   "summary": "PM has not talked about electoral reform since party conference speech, when he said he would set up commission on PR Jonathan Gullis has been speaking at the Reform UK press conference in Newcastle-under-Lyme.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
-   "date": "2026-11-30T11:06:56+00:00",
+   "date": "2026-11-30T11:17:09+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
@@ -206,6 +184,28 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T10:33:01+00:00"
+  },
+  {
+   "id": "a325daff1d84ebae",
+   "title": "Sánchez resigns as leader of Spain’s Socialist party after election defeat – Europe live",
+   "summary": "Conservative People’s party led by Alberto Núñez Feijóo will likely enter in coalition with anti-immigrant far-right Vox Spain’s rightwing parties win majority, ending Sánchez era Madrid correspondent Sánchez has just delivered a brief statement after a…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+   "date": "2026-11-30T11:14:41+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Isabel Infantes/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/35ff105f6dfce863d01926f8f889e0fd9b517786/793_204_2754_2203/master/2754.jpg?width=700&quality=85&auto=format&fit=max&s=16dd3957fe6cbc0c6e35a919c5b5641c",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T09:46:58+00:00"
   },
   {
    "id": "232b5b6b624938c7",
@@ -5548,7 +5548,7 @@
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/canada/toronto/attorney-general-self-defence-home-invasion-9.7438545?cmp=rss",
    "date": "2026-11-27T15:34:23+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "defence"

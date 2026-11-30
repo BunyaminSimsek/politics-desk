@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T19:35:48+00:00",
+ "generatedAt": "2026-11-30T19:45:03+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "BBC News",
@@ -59,7 +59,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
    "ok": true,
-   "kept": 16
+   "kept": 17
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "23e4105ca05509c4",
+   "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+   "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T19:37:09+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T19:45:03+00:00"
+  },
+  {
+   "id": "d0c08d1f54e13c68",
+   "title": "Doug Ford and Navdeep Bains spar over home invasions",
+   "summary": "Ford accused the new Liberal leader of driving 'the getaway car' when former prime minister Justin Trudeau weakened the bail system.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/provincial/doug-ford-and-navdeep-bains-spar-over-home-invasions/article_50d661f1-eebe-4543-8a9d-04e11be4f480.html",
+   "date": "2026-11-30T19:30:00+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/a5/9a53a96d-ac8d-5b60-a1ef-7199132783ed/6b0dcf6e0a168.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/a5/9a53a96d-ac8d-5b60-a1ef-7199132783ed/6b0dcf6e0a168.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T19:45:03+00:00"
+  },
+  {
    "id": "f4b692f9c4996521",
    "title": "Ontario reversing course on employers paying for workers’ uniforms, WSIB changes",
    "summary": "Ontario is reversing course on a policy that would have forced employers to pay for their workers' uniforms, citing concerns from the restaurant industry over the proposed changes.",
@@ -177,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/11/ef6d89a37ca1573a12b9e243f7509fffb997b4a8c5e5bc37da89667a1ebf7875.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/11/ef6d89a37ca1573a12b9e243f7509fffb997b4a8c5e5bc37da89667a1ebf7875.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/11/ef6d89a37ca1573a12b9e243f7509fffb997b4a8c5e5bc37da89667a1ebf7875.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/11/ef6d89a37ca1573a12b9e243f7509fffb997b4a8c5e5bc37da89667a1ebf7875.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-11-30T19:35:48+00:00"
@@ -199,10 +239,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg",
-    "w": 1200,
     "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-30T19:35:48+00:00"
@@ -272,6 +312,28 @@
    "addedAt": "2026-11-30T19:07:06+00:00"
   },
   {
+   "id": "efd842d515bff54f",
+   "title": "The NDP’s proposed wealth tax could raise billions. But would it work as intended?",
+   "summary": "Avi Lewis, leader of Canada’s NDP, recently proposed a wealth tax on Canada’s wealthiest families. The tax, as outlined on his website , would apply only to net wealth above $10 million and could generate as much as $40 billion a year.",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/the-ndps-proposed-wealth-tax-could-raise-billions-but-would-it-work-as-intended-297032",
+   "date": "2026-11-30T18:59:38+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "economy"
+   ],
+   "kind": "analysis",
+   "image": {
+    "url": "https://images.theconversation.com/files/774776/original/file-20261127-62-crt2fy.JPG?ixlib=rb-4.1.1&rect=0%2C532%2C3600%2C1800&q=45&auto=format&h=668&w=1200&fit=clip",
+    "w": 1200,
+    "h": 600,
+    "small": "https://images.theconversation.com/files/774776/original/file-20261127-62-crt2fy.JPG?ixlib=rb-4.1.1&rect=0%2C532%2C3600%2C1800&q=45&auto=format&h=668&w=640&fit=clip"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T19:45:03+00:00"
+  },
+  {
    "id": "a5d1c6f9075fa1e0",
    "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
    "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
@@ -335,7 +397,7 @@
   },
   {
    "id": "fb1107e0430f1c53",
-   "title": "Quebec Court of Appeal keeps oath to King optional for now",
+   "title": "Quebec Court of Appeal suspends lower court decision about oath to the King",
    "summary": "The ruling reverses a Superior Court decision and comes a day before Quebec's national assembly was scheduled to reconvene for the first time since the provincial election.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/news/canada/quebec/cp-newsalert-quebec-court-of-appeal-keeps-oath-to-king-optional-for-now/article_3447a1fd-7faf-5ef2-a562-a766073c1185.html",
@@ -602,9 +664,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/aa7f2fd1-a9f5-444b-af4e-8163134cd830,1796057318756/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/aa7f2fd1-a9f5-444b-af4e-8163134cd830,1796057318756/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-11-30T17:41:42+00:00"
@@ -705,9 +767,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/babf5911-e587-4a78-a645-d54d3e106a8d,1796060054773/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C64%2C5500%2C3093%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/babf5911-e587-4a78-a645-d54d3e106a8d,1796060054773/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C64%2C5500%2C3093%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-11-30T17:22:50+00:00"
@@ -6421,26 +6483,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-27T11:22:25+00:00"
-  },
-  {
-   "id": "3347e1aeb98950ad",
-   "title": "Ford government demands Criminal Code changes for home invasions",
-   "summary": "A letter tells the federal government to \"strengthen and clarify the legal protections available to homeowners confronted with a home invasion.\"",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/provincial/ford-government-demands-criminal-code-changes-for-home-invasions/article_709795c0-02cb-498b-b0c8-594847c15df0.html",
-   "date": "2026-11-27T19:45:00+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/34/d34fd2a1-fb29-5333-af60-16a350fdd100/6b099c5a9b605.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/34/d34fd2a1-fb29-5333-af60-16a350fdd100/6b099c5a9b605.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T15:32:41+00:00"
   }
  ]
 }

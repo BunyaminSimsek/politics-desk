@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T20:51:44+00:00",
+ "generatedAt": "2026-11-30T21:00:55+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 15
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "b26e4bed47f08513",
+   "title": "Poland’s president blocks bid to ease restrictions on abortion",
+   "summary": "The bills would have allowed abortions in ⁠cases of foetal ⁠abnormalities and decriminalised assistance in obtaining one",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss",
+   "date": "2026-11-30T20:54:48+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0dd669b81f-1796068969.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0dd669b81f-1796068969.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T21:00:55+00:00"
+  },
+  {
    "id": "1ab4a2271c57ae9e",
    "title": "These identical twins are making history, with one replacing the other in Congress",
    "summary": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4002x3001+255+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F5e%2Fd059eb4e4ad0bf1c7d8563839855%2F20261117-dctwincongress-aschukar-032.JPG",
-    "w": 1200,
     "h": 900,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4002x3001+255+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F5e%2Fd059eb4e4ad0bf1c7d8563839855%2F20261117-dctwincongress-aschukar-032.JPG"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4002x3001+255+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F5e%2Fd059eb4e4ad0bf1c7d8563839855%2F20261117-dctwincongress-aschukar-032.JPG",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4002x3001+255+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F5e%2Fd059eb4e4ad0bf1c7d8563839855%2F20261117-dctwincongress-aschukar-032.JPG",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-30T20:51:44+00:00"
@@ -915,7 +935,7 @@
   },
   {
    "id": "28a163a210739a5d",
-   "title": "Ontario data centres to pay higher electricity rate under new industry framework",
+   "title": "Ontario plans to charge data centres more for electricity under new industry framework",
    "summary": "Data centres built in Ontario will pay more for electricity under a new rate to make up for electricity usage, the province's energy minister announced Monday.",
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ontario-data-centres-electricity-rate-9.7441927?cmp=rss",
@@ -1187,9 +1207,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/4cd59d45-906c-4715-b602-9926ba1dc429,1796056281511/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C255%2C6000%2C3375%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/4cd59d45-906c-4715-b602-9926ba1dc429,1796056281511/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C255%2C6000%2C3375%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-11-30T16:54:46+00:00"
@@ -6605,26 +6625,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-27T21:34:12+00:00"
-  },
-  {
-   "id": "54d6e63b64d6c9d1",
-   "title": "Five takeaways from the Supreme Court's ruling on Quebec secularism law",
-   "summary": "The Supreme Court's historic decision provides more clarity on how governments can use the so-called notwithstanding clause of the Constitution.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/news/canada/quebec/five-takeaways-from-the-supreme-court-s-ruling-on-quebec-secularism-law/article_7dc95f6d-3ec6-56bb-9f93-6d3145c33bb9.html",
-   "date": "2026-11-27T20:57:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 845,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/32/d3294400-9bea-5268-8ca8-d1c0bb292279/6b09ef57cee6b.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/32/d3294400-9bea-5268-8ca8-d1c0bb292279/6b09ef57cee6b.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T21:15:04+00:00"
   }
  ]
 }

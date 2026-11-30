@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T18:57:26+00:00",
+ "generatedAt": "2026-11-30T19:07:06+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "ef7426948faab374",
+   "title": "The detonation of 10,000lbs of lead in Iowa reveals the rot in American politics | Francine Prose",
+   "summary": "We’ve seen once again how little those currently in power consider the wellbeing and safety of Americans Any Republican who still wonders why they lost the midterm elections might consider what happened at 9am on 25 November, when the US army detonated…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/commentisfree/2026/nov/30/iowa-lead-bomb-politics-opinion",
+   "date": "2026-11-30T19:00:01+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/f02c1a60138f2276a12ac04e02059217ea704df1/1301_0_6503_5203/master/6503.jpg?width=700&quality=85&auto=format&fit=max&s=b2501e7cc2f142a9040518e166568b11",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Matthew Putney/EPA"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T19:07:06+00:00"
+  },
+  {
    "id": "a5d1c6f9075fa1e0",
    "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
    "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4209/live/b5bca840-ece2-11f1-bea7-dbdff43ac2cf.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4209/live/b5bca840-ece2-11f1-bea7-dbdff43ac2cf.jpg",
-    "w": 1200
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/8d3e/live/87c0ff20-ecee-11f1-9371-396fb86471bd.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8d3e/live/87c0ff20-ecee-11f1-9371-396fb86471bd.jpg"
    },
    "breaking": false,
    "addedAt": "2026-11-30T18:48:21+00:00"
@@ -758,9 +778,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/4cd59d45-906c-4715-b602-9926ba1dc429,1796056281511/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C255%2C6000%2C3375%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/4cd59d45-906c-4715-b602-9926ba1dc429,1796056281511/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C255%2C6000%2C3375%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-11-30T16:54:46+00:00"
@@ -6355,25 +6375,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-27T19:30:11+00:00"
-  },
-  {
-   "id": "c0de59e5fc793775",
-   "title": "Government reveals contractor shortlist for 24 Sussex overhaul",
-   "summary": "The federal government has made a shortlist of seven contractors it is considering to renovate 24 Sussex Drive into a habitable residence once again.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/contractor-shortlist-24-sussex-renovation-9.7439108?cmp=rss",
-   "date": "2026-11-27T18:57:58+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/9e507151-5853-4649-a50a-12ceb7e0d86c,1795804436036/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5765%2C3242%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T19:10:55+00:00"
   }
  ]
 }

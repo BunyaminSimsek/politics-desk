@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T19:26:06+00:00",
+ "generatedAt": "2026-11-30T19:35:48+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -29,7 +29,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/toronto/feed/",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "source": "CTV News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "BBC News",
@@ -53,7 +53,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
    "ok": true,
-   "kept": 20
+   "kept": 22
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "f4b692f9c4996521",
+   "title": "Ontario reversing course on employers paying for workers’ uniforms, WSIB changes",
+   "summary": "Ontario is reversing course on a policy that would have forced employers to pay for their workers' uniforms, citing concerns from the restaurant industry over the proposed changes.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12171845/ontario-wsib-changes-uniform-changes/",
+   "date": "2026-11-30T19:29:18+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/11/ef6d89a37ca1573a12b9e243f7509fffb997b4a8c5e5bc37da89667a1ebf7875.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024,
+    "h": 682,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/11/ef6d89a37ca1573a12b9e243f7509fffb997b4a8c5e5bc37da89667a1ebf7875.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T19:35:48+00:00"
+  },
+  {
+   "id": "d8bee2f107db5d1e",
+   "title": "What Spain's election means for Europe",
+   "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T19:23:04+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T19:35:48+00:00"
+  },
+  {
    "id": "7b697704d81b8c4a",
    "title": "House Democrats plan to ban US officials from prediction market betting",
    "summary": "The proposed legislation comes after multiple cases of political candidates or federal staffers placing bets on platforms like Kalshi and Polymarket Two congressional Democrats are pushing for a ban on US leaders from using prediction markets and limit other…",
@@ -179,24 +221,26 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/83511516c20f56ea8426763b924287ba618567ad/763_0_6829_5464/master/6829.jpg?width=700&quality=85&auto=format&fit=max&s=c28a6e76940e84e395b8b796ccc87c16",
-    "w": 700,
+    "credit": "Photograph: Nathan Posner/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Nathan Posner/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/83511516c20f56ea8426763b924287ba618567ad/763_0_6829_5464/master/6829.jpg?width=700&quality=85&auto=format&fit=max&s=c28a6e76940e84e395b8b796ccc87c16",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-11-30T19:26:06+00:00"
   },
   {
    "id": "78abb8bea19001f7",
-   "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
-   "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate",
+   "title": "Nvidia announces new export controls before lawmakers grill reinstated CEO on Capitol Hill – live",
+   "summary": "Jensen Huang, who was reinstalled as Nvidia CEO after he was ousted for a relationship with an alleged Chinese spy, will face House lawmakers tomorrow",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
    "date": "2026-11-30T19:07:22+00:00",
    "topic": "us",
    "region": "world",
-   "tags": [],
+   "tags": [
+    "defence"
+   ],
    "kind": "news",
    "image": {
     "credit": "Photograph: Leah Millis/Reuters",
@@ -700,10 +744,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/f07af57027c8a42b929fdd6ee612075812653290/1571_0_7857_6286/master/7857.jpg?width=700&quality=85&auto=format&fit=max&s=fb4694e10080c81a85fab53d61a1ce42",
-    "w": 700,
+    "credit": "Photograph: Bianca de Marchi/AAP",
     "h": 560,
-    "credit": "Photograph: Bianca de Marchi/AAP"
+    "url": "https://i.guim.co.uk/img/media/f07af57027c8a42b929fdd6ee612075812653290/1571_0_7857_6286/master/7857.jpg?width=700&quality=85&auto=format&fit=max&s=fb4694e10080c81a85fab53d61a1ce42",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-11-30T19:26:06+00:00"
@@ -1151,9 +1195,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/78dd606f-ea84-479a-8031-12eb5435409a,1796047262045/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C414%2C7950%2C4471%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/78dd606f-ea84-479a-8031-12eb5435409a,1796047262045/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C414%2C7950%2C4471%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-11-30T15:21:52+00:00"
@@ -6397,28 +6441,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-27T15:32:41+00:00"
-  },
-  {
-   "id": "348af45eab9e6cc5",
-   "title": "The US army just detonated a poison bomb over Iowa | Steven Donziger",
-   "summary": "The shocking situation in Iowa is a metaphor for much of what is wrong with the United States There’s no way to hide it: the US government just deliberately detonated a poison bomb of lead azide over the state of Iowa when a totally safe alternative was…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/27/army-lead-poison-bomb-iowa",
-   "date": "2026-11-27T19:30:18+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Scott Olson/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b2b2564f0b22b48d1db251eafb21a222e021cacd/481_0_7209_5768/master/7209.jpg?width=700&quality=85&auto=format&fit=max&s=1b217e4df2075da1c0b941f0d3bfc891",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T19:49:17+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T09:46:58+00:00",
+ "generatedAt": "2026-11-30T09:56:21+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "BBC News",
@@ -65,7 +65,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "Al Jazeera",
@@ -166,6 +166,90 @@
  ],
  "items": [
   {
+   "id": "90880279be81d4e9",
+   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T09:52:04+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T06:33:51+00:00"
+  },
+  {
+   "id": "a325daff1d84ebae",
+   "title": "Spain faces government backed by far right for first time since Franco era – Europe live",
+   "summary": "Conservative People’s party led by Alberto Núñez Feijóo will likely enter in coalition with anti-immigrant far-right Vox Spain’s rightwing parties win majority, ending Sánchez era Madrid correspondent The far right looks set to enter a Spanish government for…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+   "date": "2026-11-30T09:47:42+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Patrícia de Melo Moreira/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/8efd5dfcd03a3f161109e8d47e0f63ae8855dc07/486_0_4863_3890/master/4863.jpg?width=700&quality=85&auto=format&fit=max&s=5dbf17e9c2d7458543573976063ca210",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T09:46:58+00:00"
+  },
+  {
+   "id": "41b2b093a22d2e76",
+   "title": "Chancellor to write to households advising them to fix energy bill tariffs",
+   "summary": "Millions of people face jump in costs when price cap in Great Britain rises by 26% in January Energy bills jump: how to switch providers and is it worth it? Stick or switch?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
+   "date": "2026-11-30T09:44:51+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "trade"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Alamy/PA",
+    "h": 561,
+    "url": "https://i.guim.co.uk/img/media/dfcddaef1fd008f51fcf6bb82943f25fbdd90140/278_0_2444_1957/master/2444.jpg?width=700&quality=85&auto=format&fit=max&s=69dda7e069bfcde465068832d4fa80d5",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T08:33:15+00:00"
+  },
+  {
+   "id": "e560aa47d7350afa",
+   "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
+   "summary": "Pakistan’s military says it is sending troops to support Saudi Arabia as it continues to be attacked by Yemen’s Houthis.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
+   "date": "2026-11-30T09:43:01+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796031768.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796031768.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T09:56:21+00:00"
+  },
+  {
    "id": "b22e9aaed6e4813f",
    "title": "Fort Hood shooter seeks to delay execution with last-minute legal challenge",
    "summary": "Nidal Hasan, the former Army psychiatrist who killed 13 people in a mass shooting at Fort Hood in 2009, argues in a District Court Monday for his execution to be postponed.",
@@ -207,26 +291,6 @@
    "tags": [],
    "kind": "news",
    "image": null,
-   "breaking": false,
-   "addedAt": "2026-11-30T09:46:58+00:00"
-  },
-  {
-   "id": "a325daff1d84ebae",
-   "title": "Spain faces government backed by far right for first time since Franco era – Europe live",
-   "summary": "Conservative People’s party led by Alberto Núñez Feijóo will likely enter in coalition with anti-immigrant far-right Vox in Madrid Spain is waking up to the prospect of a new rightwing government backed by a far-right party for the first time since the…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
-   "date": "2026-11-30T09:32:53+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://i.guim.co.uk/img/media/8efd5dfcd03a3f161109e8d47e0f63ae8855dc07/486_0_4863_3890/master/4863.jpg?width=700&quality=85&auto=format&fit=max&s=5dbf17e9c2d7458543573976063ca210",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: Patrícia de Melo Moreira/AFP/Getty Images"
-   },
    "breaking": false,
    "addedAt": "2026-11-30T09:46:58+00:00"
   },
@@ -348,28 +412,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T09:00:42+00:00"
-  },
-  {
-   "id": "41b2b093a22d2e76",
-   "title": "Chancellor to write to households advising them to fix energy bill tariffs",
-   "summary": "Millions of people face jump in costs when price cap in Great Britain rises by 26% in January Energy bills jump: how to switch providers and is it worth it? Stick or switch?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
-   "date": "2026-11-30T08:30:02+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "trade"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Alamy/PA",
-    "h": 561,
-    "url": "https://i.guim.co.uk/img/media/dfcddaef1fd008f51fcf6bb82943f25fbdd90140/278_0_2444_1957/master/2444.jpg?width=700&quality=85&auto=format&fit=max&s=69dda7e069bfcde465068832d4fa80d5",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T08:33:15+00:00"
   },
   {
    "id": "19b434bfd60ce398",
@@ -495,26 +537,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T03:21:34+00:00"
-  },
-  {
-   "id": "90880279be81d4e9",
-   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-   "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-30T06:02:15+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T06:33:51+00:00"
   },
   {
    "id": "e39c1ad57fbab93f",
@@ -705,7 +727,7 @@
   {
    "id": "ad1cd59ce6892684",
    "title": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
-   "summary": "French presidential frontrunner among the loudest voices proclaiming the triumph of the People’s party and Vox as sign of the right’s rise across the EU Spain’s rightwing parties win majority, ending Sánchez era Rightwing leaders across Europe have leapt on…",
+   "summary": "French presidential frontrunner among the loudest voices proclaiming the triumph of the People’s party and Vox as sign of the right’s rise across the EU Spain’s rightwing parties win majority, ending Sánchez era Spanish election – latest updates Rightwing…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
    "date": "2026-11-30T03:17:40+00:00",
@@ -949,13 +971,15 @@
   {
    "id": "7ba2d9cef5aabc78",
    "title": "Triumph of the right in Spain will send shockwaves across Europe",
-   "summary": "The defeat of Pedro Sánchez’s Socialist party will embolden conservatives in elections in other EU member states Spain’s rightwing parties win majority, ending Sánchez era People across Spain turned up in record numbers to vote on Sunday, setting the stage…",
+   "summary": "The defeat of Pedro Sánchez’s Socialist party will embolden conservatives in elections in other EU member states Spain’s rightwing parties win majority, ending Sánchez era Spanish election – latest updates People across Spain turned up in record numbers to…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
    "date": "2026-11-30T00:00:22+00:00",
    "topic": "europe",
    "region": "world",
-   "tags": [],
+   "tags": [
+    "elections"
+   ],
    "kind": "news",
    "image": {
     "credit": "Photograph: Óscar del Pozo/AFP/Getty Images",
@@ -5335,7 +5359,7 @@
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/canada/toronto/attorney-general-self-defence-home-invasion-9.7438545?cmp=rss",
    "date": "2026-11-27T15:34:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "defence"

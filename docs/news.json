@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T05:02:18+00:00",
+ "generatedAt": "2026-11-30T05:11:26+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 19
+   "kept": 18
   },
   {
    "source": "The Guardian",
@@ -177,13 +177,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/15b758e981809618e91cf62f9e1d189ac6dc395f/593_0_1455_1163/master/1455.jpg?width=700&quality=85&auto=format&fit=max&s=35f7b667799e9bd03315236cbc20a4bd",
-    "w": 700,
+    "credit": "Photograph: Combined Joint Task Force - Horn of Africa",
     "h": 560,
-    "credit": "Photograph: Combined Joint Task Force - Horn of Africa"
+    "url": "https://i.guim.co.uk/img/media/15b758e981809618e91cf62f9e1d189ac6dc395f/593_0_1455_1163/master/1455.jpg?width=700&quality=85&auto=format&fit=max&s=35f7b667799e9bd03315236cbc20a4bd",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-11-30T05:02:18+00:00"
+  },
+  {
+   "id": "cb2c65725347225b",
+   "title": "PNG leader says he closed Taiwan office to win China’s UN backing",
+   "summary": "James Marape also ties the move to Bougainville’s push for independence, ahead of a parliamentary vote on Wednesday.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss",
+   "date": "2026-11-30T04:47:46+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0ce40bc8f6-1796006923.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0ce40bc8f6-1796006923.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T05:11:26+00:00"
   },
   {
    "id": "e3c753ae6b0ec307",
@@ -299,10 +319,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/02ff/live/5516aa30-ec7a-11f1-a094-5fdc692f3e33.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/02ff/live/5516aa30-ec7a-11f1-a094-5fdc692f3e33.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/02ff/live/5516aa30-ec7a-11f1-a094-5fdc692f3e33.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/02ff/live/5516aa30-ec7a-11f1-a094-5fdc692f3e33.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-30T03:21:34+00:00"
@@ -511,16 +531,14 @@
   },
   {
    "id": "173233fd42ab609e",
-   "title": "Iran war live: US claims to destroy Iranian mine-laying drone in Hormuz",
+   "title": "Iran war live: US claims to destroy Iranian mine-laying vessel in Hormuz",
    "summary": "Araghchi says 'no new development' in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
    "date": "2026-11-30T00:00:00+00:00",
    "topic": "mideast",
    "region": "world",
-   "tags": [
-    "defence"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
     "h": 800,

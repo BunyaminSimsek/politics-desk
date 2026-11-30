@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T21:29:44+00:00",
+ "generatedAt": "2026-11-30T21:39:00+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "CBC World",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "8f20219aaae8098c",
+   "title": "Environment minister outlines 'building blocks' of climate plan",
+   "summary": "Environment and Climate Change Minister Julie Dabrusin outlined in broad strokes the Carney government's approach to dealing with climate change, but stopped short of saying when Canadians will see a detailed plan.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/carney-government-climate-plan-9.7442324?cmp=rss",
+   "date": "2026-11-30T21:37:02+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "climate"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/61413a74-38f5-47c0-a2fc-5fb2baf9a404,1796073765813/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C197%2C8305%2C4671%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T21:39:00+00:00"
+  },
+  {
+   "id": "98ea49f28999bc5c",
+   "title": "Ontario career college lays off a third of workforce, citing OSAP pause",
+   "summary": "An Ontario career college has had to lay off one-third of its workforce and has reached a critical point in its future viability, as a government freeze on financial assistance has left many of its students unable to pay tuition, its CEO said Monday.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/news/canada/toronto/osap-carreer-college-layoffs-9.7442390?cmp=rss",
+   "date": "2026-11-30T21:27:02+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/78919fc3-61a1-4949-91f3-48bd05512519,1796073241821/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C323%2C6190%2C3481%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T21:39:00+00:00"
+  },
+  {
    "id": "72fb411c854c3834",
    "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
    "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a…",
@@ -177,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/6367da6972439aeaad5dd5f7242e4f26d44ce970/0_768_5504_4403/master/5504.jpg?width=700&quality=85&auto=format&fit=max&s=8f99b9d9237d15ee3966786ee8d4951c",
-    "w": 700,
+    "credit": "Photograph: Lukas Coch/AAP",
     "h": 560,
-    "credit": "Photograph: Lukas Coch/AAP"
+    "url": "https://i.guim.co.uk/img/media/6367da6972439aeaad5dd5f7242e4f26d44ce970/0_768_5504_4403/master/5504.jpg?width=700&quality=85&auto=format&fit=max&s=8f99b9d9237d15ee3966786ee8d4951c",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-11-30T21:29:44+00:00"
@@ -240,10 +280,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/d5fb09657851d45f8199440035f90c04a0776673/1220_19_5122_4098/master/5122.jpg?width=700&quality=85&auto=format&fit=max&s=3a472a5f774b001d6effefa50a47ddc2",
-    "w": 700,
+    "credit": "Photograph: Mick Tsikas/AAP",
     "h": 560,
-    "credit": "Photograph: Mick Tsikas/AAP"
+    "url": "https://i.guim.co.uk/img/media/d5fb09657851d45f8199440035f90c04a0776673/1220_19_5122_4098/master/5122.jpg?width=700&quality=85&auto=format&fit=max&s=3a472a5f774b001d6effefa50a47ddc2",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-11-30T21:29:44+00:00"
@@ -1081,7 +1121,7 @@
    "summary": "WASHINGTON - Canada and the United States are stronger together but China is seeking more Canadian energy to fuel its push to win the global artificial intelligence race, Energy Minister Tim Hodgson told an audience in Washington, D.C. on Monday.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/news/canada/energy-minister-makes-case-for-canada-u-s-co-operation-in-washington/article_de743254-38ed-52a3-a45f-5117cd06bbd6.html",
-   "date": "2026-11-30T17:18:57+00:00",
+   "date": "2026-11-30T17:18:00+00:00",
    "topic": "federal",
    "region": "local",
    "tags": [],
@@ -6605,26 +6645,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-27T14:56:06+00:00"
-  },
-  {
-   "id": "f8bf0c16b24fde30",
-   "title": "Quebec Court of Appeal to rule Monday on oath to the King by legislators",
-   "summary": "MONTREAL - Quebec's Court of Appeal will rule Monday on the provincial government's bid to allow elected officials to sit in the legislature without swearing allegiance to the King.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/news/canada/quebec/quebec-court-of-appeal-to-rule-monday-about-oath-to-the-king-by-legislators/article_34313a07-aa83-50b5-87fe-259a48230de0.html",
-   "date": "2026-11-27T21:30:47+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 816,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/2c/82cfddbc-ec71-566e-b157-0a631abefbac/68950b9eb1d5a.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/2c/82cfddbc-ec71-566e-b157-0a631abefbac/68950b9eb1d5a.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-27T21:43:48+00:00"
   }
  ]
 }

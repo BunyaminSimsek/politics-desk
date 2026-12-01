@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T12:17:56+00:00",
+ "generatedAt": "2026-12-01T12:27:47+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "337d739ecd005961",
+   "title": "Nvidia’s Jensen Huang to appear on Capitol Hill as hearings begin – US politics live",
+   "summary": "Boss of chipmaker will be grilled during closed-door sessions with House committees today",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+   "date": "2026-12-01T12:18:59+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Evelyn Hockstein/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/ceb80f0c98ca568192f20919fd57e8bd01d8d1da/0_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=61e642e264a34d66404b2ef2b54935a4",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T11:31:07+00:00"
+  },
+  {
    "id": "219cb23e39e9e288",
    "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
    "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
@@ -204,11 +226,11 @@
   },
   {
    "id": "0e32a492eb7becb9",
-   "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities – Europe live",
+   "title": "Russia launches wave of deadly attacks on Ukrainian cities as Estonia closes land border – Europe live",
    "summary": "Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-   "date": "2026-12-01T12:07:57+00:00",
+   "date": "2026-12-01T12:11:20+00:00",
    "topic": "ukraine",
    "region": "world",
    "tags": [
@@ -217,10 +239,10 @@
    ],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Sergei Grits/AP",
+    "url": "https://i.guim.co.uk/img/media/c725f82c6e1b12f4811fa29c0def108b793739cd/714_0_6215_4972/master/6215.jpg?width=700&quality=85&auto=format&fit=max&s=cb80d99829dc1a67a17d7b9bb8bd0d40",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/869afcd562f1df92f7a58ce66f1f8be1fbc3e1a9/617_0_5370_4299/master/5370.jpg?width=700&quality=85&auto=format&fit=max&s=3ec97e4ecf4e0cb1a139f02240a76a31",
-    "w": 700
+    "credit": "Photograph: Efrem Lukatsky/AP"
    },
    "breaking": false,
    "addedAt": "2026-12-01T08:45:12+00:00"
@@ -237,35 +259,13 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "credit": "Photograph: Mamoun Wazwaz/APAImages/Shutterstock",
+    "h": 560,
     "url": "https://i.guim.co.uk/img/media/284cf817d325cc1ebf295b3a6467d73f39d825c2/412_0_5600_4480/master/5600.jpg?width=700&quality=85&auto=format&fit=max&s=80f075559a54328cd3c2dadb6e32b4a7",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: Mamoun Wazwaz/APAImages/Shutterstock"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T12:17:56+00:00"
-  },
-  {
-   "id": "337d739ecd005961",
-   "title": "Nvidia’s Jensen Huang to appear on Capitol Hill as hearings begin – US politics live",
-   "summary": "Boss of chipmaker will be grilled during closed-door sessions with House committees today",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-   "date": "2026-12-01T12:06:35+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Evelyn Hockstein/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ceb80f0c98ca568192f20919fd57e8bd01d8d1da/0_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=61e642e264a34d66404b2ef2b54935a4",
     "w": 700
    },
    "breaking": false,
-   "addedAt": "2026-12-01T11:31:07+00:00"
+   "addedAt": "2026-12-01T12:17:56+00:00"
   },
   {
    "id": "cd003a5d70b47bbd",
@@ -279,10 +279,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/174a5a7dcac0cacbb4dfba1c0102d84e9b07d9be/0_133_6493_5197/master/6493.jpg?width=700&quality=85&auto=format&fit=max&s=1641f47b11fd6ea1babab800789d6e93",
-    "w": 700,
+    "credit": "Photograph: Reginald Mathalone/NurPhoto/Getty Images",
     "h": 560,
-    "credit": "Photograph: Reginald Mathalone/NurPhoto/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/174a5a7dcac0cacbb4dfba1c0102d84e9b07d9be/0_133_6493_5197/master/6493.jpg?width=700&quality=85&auto=format&fit=max&s=1641f47b11fd6ea1babab800789d6e93",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-01T12:17:56+00:00"
@@ -361,9 +361,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/7836addf-eead-4ba5-bb54-0a7d90006459,1796121435224/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C2200%2C1237%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/7836addf-eead-4ba5-bb54-0a7d90006459,1796121435224/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C2200%2C1237%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-01T12:17:56+00:00"
@@ -725,9 +725,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/7b3dc8fa-bf6d-43cb-99c4-3f739dbefe2b,1796112347025/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/7b3dc8fa-bf6d-43cb-99c4-3f739dbefe2b,1796112347025/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-01T12:17:56+00:00"

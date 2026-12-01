@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T10:45:19+00:00",
+ "generatedAt": "2026-12-01T10:54:30+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b064caa608876affe1624e5a54f442e4ecec85c6/0_0_3743_2995/master/3743.jpg?width=700&quality=85&auto=format&fit=max&s=c2776195718328afc8e895ad9760238c",
-    "w": 700,
+    "credit": "Photograph: Maureen McLean/REX/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Maureen McLean/REX/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/b064caa608876affe1624e5a54f442e4ecec85c6/0_0_3743_2995/master/3743.jpg?width=700&quality=85&auto=format&fit=max&s=c2776195718328afc8e895ad9760238c",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-01T10:45:19+00:00"
@@ -582,10 +582,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/6e/d6e455aa-65d7-5c17-b433-c17e5e0b89c0/6b0e8dc3d3b7a.image.jpg?crop=896%2C673%2C216%2C3&order=crop%2Cresize&resize=1200%2C",
-    "w": 1200,
     "h": 901,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/6e/d6e455aa-65d7-5c17-b433-c17e5e0b89c0/6b0e8dc3d3b7a.image.jpg?crop=896%2C673%2C216%2C3&order=crop%2Cresize&resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/6e/d6e455aa-65d7-5c17-b433-c17e5e0b89c0/6b0e8dc3d3b7a.image.jpg?crop=896%2C673%2C216%2C3&order=crop%2Cresize&resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/6e/d6e455aa-65d7-5c17-b433-c17e5e0b89c0/6b0e8dc3d3b7a.image.jpg?crop=896%2C673%2C216%2C3&order=crop%2Cresize&resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-01T09:12:36+00:00"
@@ -7384,26 +7384,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-28T12:39:16+00:00"
-  },
-  {
-   "id": "2fa7919f9904adc6",
-   "title": "DWP cyber incident ‘probably an attack’, says former UK chief technology officer",
-   "summary": "Government took down pensions and benefits portal on Thursday but said regular payments will not be affected A serious cyber incident that forced ministers to take down online benefits and pension services was “probably an attack”, the UK’s former chief…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott",
-   "date": "2026-11-28T10:52:00+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Yui Mok/PA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/9c0f72972aa5ff583dcf1f4067cbe06973b8aefb/1099_136_2191_1753/master/2191.jpg?width=700&quality=85&auto=format&fit=max&s=d0f739775b394a925d2b17982916f222",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-28T11:15:53+00:00"
   }
  ]
 }

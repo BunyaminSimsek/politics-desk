@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T19:23:35+00:00",
+ "generatedAt": "2026-12-01T19:33:17+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 26
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "1bc087f68136e861",
+   "title": "Drag queens dressed as Dolly Parton fight Ohio drag ban: ‘She was part of this community’",
+   "summary": "Performers in big wigs and colorful dresses rallied to stop house bill 249, which targets gender presentation Dozens of Ohioans in bleach-blond wigs and tight colorful dresses arrived at the statehouse on Tuesday to protest a “drag ban” that lawmakers are…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/01/ohio-drag-ban-dolly-parton",
+   "date": "2026-12-01T19:11:17+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/4e2fd06d7704c63900aea38b6e26f61d285e7637/83_0_2921_2336/master/2921.jpg?width=700&quality=85&auto=format&fit=max&s=56eca77273c37e09e6c06dab4c91b1b5",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Samantha Madar/Columbus Dispatch/USA TODAY Network/Reuters Connect"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T19:33:17+00:00"
+  },
+  {
    "id": "8a1827f50b2d08c5",
    "title": "Chuck Schumer wins vote for Senate majority leader – video",
    "summary": "Chuck Schumer, a Democratic senator from New York, defeated his challenger, Chris Van Hollen from Maryland, to again secure his position as Senate majority leader Democrats pick Chuck Schumer for Senate leader in first test of party unity Continue reading...",
@@ -177,13 +197,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/677a59729e5f790479f280f282ae33911fb191cd/316_0_4453_3562/master/4453.jpg?width=700&quality=85&auto=format&fit=max&s=354506e6405a1d7aeed05718094fefba",
-    "w": 700,
+    "credit": "Photograph: Getty Images",
     "h": 560,
-    "credit": "Photograph: Getty Images"
+    "url": "https://i.guim.co.uk/img/media/677a59729e5f790479f280f282ae33911fb191cd/316_0_4453_3562/master/4453.jpg?width=700&quality=85&auto=format&fit=max&s=354506e6405a1d7aeed05718094fefba",
+    "w": 700
    },
    "breaking": true,
    "addedAt": "2026-12-01T19:23:35+00:00"
+  },
+  {
+   "id": "f8df524df83cada5",
+   "title": "14 years after Sandy Hook, could US assault weapons bans be overturned?",
+   "summary": "The US Supreme Court is hearing new challenges to assault weapons bans.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/14-years-after-sandy-hook-could-us-assault-weapons-bans-be-overturned?traffic_source=rss",
+   "date": "2026-12-01T19:08:48+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796152103.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796152103.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T19:33:17+00:00"
   },
   {
    "id": "337d739ecd005961",
@@ -219,10 +259,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e75a/live/dc885490-ed98-11f1-a094-5fdc692f3e33.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e75a/live/dc885490-ed98-11f1-a094-5fdc692f3e33.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e75a/live/dc885490-ed98-11f1-a094-5fdc692f3e33.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e75a/live/dc885490-ed98-11f1-a094-5fdc692f3e33.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-01T19:23:35+00:00"
@@ -248,6 +288,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T15:53:59+00:00"
+  },
+  {
+   "id": "82406d36635b708f",
+   "title": "Russia and Pakistan seek to expand economic cooperation",
+   "summary": "Russian President Vladimir Putin and visiting Prime Minister of Pakistan Shehbaz Sharif discussed closer economic ties.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/aje-onl-nf_russia-and-pakistan-seek-to-expand-economic-ties-011226?traffic_source=rss",
+   "date": "2026-12-01T19:01:13+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796151665.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796151665.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T19:33:17+00:00"
   },
   {
    "id": "35ec65f845816f1e",
@@ -313,8 +375,8 @@
   },
   {
    "id": "c8f473b30a1af81a",
-   "title": "Protests erupt as Lebanon refers Hezbollah case to Judicial Council",
-   "summary": "Protesters set tyres on fire and block roads in Beirut in response to the referral over the smuggling of explosives.",
+   "title": "Lebanese soldier killed during pro-Hezbollah rally in Beirut",
+   "summary": "The soldier was run over during protests against a decision to refer a Hezbollah-linked case to the Judicial Council.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council?traffic_source=rss",
    "date": "2026-12-01T18:20:59+00:00",
@@ -524,7 +586,7 @@
   },
   {
    "id": "6f56601494c4252c",
-   "title": "National dental care to cost $2B less over next 5 years than AG report: budget watchdog",
+   "title": "National dental care to cost $2B less over next 5 years than AG report projected: budget watchdog",
    "summary": "The Parliamentary Budget Office projects the Canadian Dental Care Plan will cost taxpayers $19.5 billion over the next five years, with annual costs falling over time.",
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/pbo-canadian-dental-care-plan-costing-9.7443314?cmp=rss",
@@ -924,9 +986,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/1b32a134-31a6-47e0-9225-956d18a4b827,1796144918737/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C149%2C7297%2C4104%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/1b32a134-31a6-47e0-9225-956d18a4b827,1796144918737/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C149%2C7297%2C4104%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-01T16:50:59+00:00"
@@ -2613,9 +2675,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/d89acb28-6d6b-40af-929d-70f506f8f386,1777992193909/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C1191%2C669%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/d89acb28-6d6b-40af-929d-70f506f8f386,1777992193909/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C1191%2C669%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-01T17:19:46+00:00"
@@ -8197,70 +8259,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-29T04:48:24+00:00"
-  },
-  {
-   "id": "cfe60f80d1ae8b1e",
-   "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
-   "summary": "Taipei responds by urging Beijing to take a pragmatic approach to the election results and engage in dialogue.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
-   "date": "2026-11-29T04:14:06+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/03/2025-10-23T080131Z_465742535_RC2KFHA1JXEN_RTRMADP_3_TAIWAN-KINMEN-1773891800.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/03/2025-10-23T080131Z_465742535_RC2KFHA1JXEN_RTRMADP_3_TAIWAN-KINMEN-1773891800.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T04:39:23+00:00"
-  },
-  {
-   "id": "3ac89d26e7da792c",
-   "title": "Labor insiders say Victorian election result shows party ‘consumed by its own hubris’",
-   "summary": "Factional system, culture and candidate selection come under fire as Labor’s current primary vote at lowest since federation Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals celebrate historic victory Get our breaking…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/nov/29/labor-reckoning-victorian-election-result-party-insiders-hubris",
-   "date": "2026-11-29T04:01:11+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jesse Thompson/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/d48320e9d03107bcc313ff1d9b68306c1669dc14/573_0_6586_5271/master/6586.jpg?width=700&quality=85&auto=format&fit=max&s=a8aa97abd1476480beafb6f05e4870a4",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T04:57:37+00:00"
-  },
-  {
-   "id": "7c231f34f55d7e34",
-   "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-   "summary": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC)…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
-   "date": "2026-11-29T04:00:04+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Piroschka Van De Wouw/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/d876e405d879c692e26f165e93db79428b084124/691_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=e58bc0bee489136e3c689c1e6837d8a7",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T04:11:50+00:00"
   }
  ]
 }

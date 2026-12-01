@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T11:03:31+00:00",
+ "generatedAt": "2026-12-01T11:12:39+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 22
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,51 @@
  ],
  "items": [
   {
+   "id": "0e32a492eb7becb9",
+   "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities – Europe live",
+   "summary": "Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+   "date": "2026-12-01T11:02:25+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "immigration",
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Sergei Grits/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/869afcd562f1df92f7a58ce66f1f8be1fbc3e1a9/617_0_5370_4299/master/5370.jpg?width=700&quality=85&auto=format&fit=max&s=3ec97e4ecf4e0cb1a139f02240a76a31",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T08:45:12+00:00"
+  },
+  {
+   "id": "63b2406c0c9ac3db",
+   "title": "Democrats to pick Senate leader as Chris Van Hollen challenges Chuck Schumer",
+   "summary": "Senators make their pick in behind-closed-doors vote, in first major test of party unity since blue midterms wave Nearly a month after their sweeping victories in the midterm elections, Democratic senators will on Tuesday make their pick for the powerful role…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer",
+   "date": "2026-12-01T11:00:51+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/ac0ddd7ad657bd5a2e35035d09809eebce24312a/2196_351_3775_3020/master/3775.jpg?width=700&quality=85&auto=format&fit=max&s=55d94dee194345248f178de2bc464246",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Drew Angerer/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T11:12:39+00:00"
+  },
+  {
    "id": "ca50cd961a031252",
    "title": "How the west’s ‘anti-gender’ movement was able to take hold in Africa",
    "summary": "Christian campaigners from the US and Europe have spent decades nurturing networks to suppress reproductive and gay rights across the continent For years, African feminists and LGBTQ+ activists have warned that hard-won gains in gender equality – and ongoing…",
@@ -177,13 +222,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/4f1be1d89170e7a4af241ef71d88226e023778ed/0_616_4000_3198/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=8ea6faf57ed8af05bdc9f42a7bdbf6ae",
-    "w": 700,
+    "credit": "Illustration: Jenya Polosina/The Guardian",
     "h": 560,
-    "credit": "Illustration: Jenya Polosina/The Guardian"
+    "url": "https://i.guim.co.uk/img/media/4f1be1d89170e7a4af241ef71d88226e023778ed/0_616_4000_3198/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=8ea6faf57ed8af05bdc9f42a7bdbf6ae",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-01T11:03:31+00:00"
+  },
+  {
+   "id": "bc4c316fa31c19d7",
+   "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+   "summary": "Trip underscores importance of Beijing-Pyongyang relationship, with two leaders discussing ‘issues of common concern’ Xi Jinping and Kim Jong-un have held talks in Beijing, hours after the North Korean leader arrived in China’s capital on a surprise state…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+   "date": "2026-12-01T10:58:57+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: KCNA VIA KNS/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/5c1087289d3fccaa1104e492a8b50216a8973aa5/369_781_3056_2445/master/3056.jpg?width=700&quality=85&auto=format&fit=max&s=81d61968ab596ee800734e37853626c7",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T07:04:23+00:00"
   },
   {
    "id": "b23ed4dd9d1f0715",
@@ -204,29 +269,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T09:03:23+00:00"
-  },
-  {
-   "id": "0e32a492eb7becb9",
-   "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities – Europe live",
-   "summary": "Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months Following a night of drone strikes on Kyiv , Moscow launched three waves of balliastic and cruises missiles from strategic bombers and warships, seeing the…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-   "date": "2026-12-01T10:52:20+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "immigration",
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Sergei Grits/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/869afcd562f1df92f7a58ce66f1f8be1fbc3e1a9/617_0_5370_4299/master/5370.jpg?width=700&quality=85&auto=format&fit=max&s=3ec97e4ecf4e0cb1a139f02240a76a31",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T08:45:12+00:00"
   },
   {
    "id": "f585d31836bacd67",
@@ -509,7 +551,7 @@
   },
   {
    "id": "d72bac5628af7824",
-   "title": "UN investigation says Israel committed war crimes in Lebanon",
+   "title": "UN investigation says Israel likely committed war crimes in Lebanon",
    "summary": "Lebanon says Israeli attacks since March have killed more than 4,300 people.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
@@ -732,26 +774,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T08:08:30+00:00"
-  },
-  {
-   "id": "bc4c316fa31c19d7",
-   "title": "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
-   "summary": "Trip underscores importance of Beijing-Pyongyang relationship, with Kim to hold talks with Xi Jinping on ‘issues of common concern’ The North Korean leader, Kim Jong-un, arrived in Beijing on Tuesday on a surprise trip that reflects his deepening relationship…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-   "date": "2026-12-01T06:46:14+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: KCNA VIA KNS/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/5c1087289d3fccaa1104e492a8b50216a8973aa5/369_781_3056_2445/master/3056.jpg?width=700&quality=85&auto=format&fit=max&s=81d61968ab596ee800734e37853626c7",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T07:04:23+00:00"
   },
   {
    "id": "4cf2512ff44f0e62",

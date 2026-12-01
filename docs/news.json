@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T01:17:03+00:00",
+ "generatedAt": "2026-12-01T01:26:41+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,13 +11,13 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "Global News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 13
+   "kept": 11
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "78abb8bea19001f7",
+   "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live",
+   "summary": "Progressive senator from Maryland is running for Senate majority leader against Chuck Schumer",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+   "date": "2026-12-01T01:14:28+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Nathan Posner/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/e90b668e71cdbbfc68890fe897dd62dce5726ee8/844_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=3ec6586883ef2245d5cad3ac912fc65a",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T11:47:00+00:00"
+  },
+  {
    "id": "995b508e7bae6f1b",
    "title": "Lawmakers in Chile vote down impeachment bid against justice minister",
    "summary": "Minister Fernando Rabat has been accused of violating a 2022 law that bars sentence reductions for child sexual abuse.",
@@ -184,26 +204,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T00:58:03+00:00"
-  },
-  {
-   "id": "78abb8bea19001f7",
-   "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live",
-   "summary": "Progressive senator from Maryland is running for Senate majority leader against Chuck Schumer",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-   "date": "2026-12-01T00:42:18+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Nathan Posner/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e90b668e71cdbbfc68890fe897dd62dce5726ee8/844_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=3ec6586883ef2245d5cad3ac912fc65a",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T11:47:00+00:00"
   },
   {
    "id": "aacbd9920a2c81e0",
@@ -227,8 +227,8 @@
   },
   {
    "id": "b92e380781e91a1d",
-   "title": "Iran war live: Gas facility hit in Saudi Arabia, Houthis claim attack",
-   "summary": "Yemen's Houthis claim responsibility for a drone attack that hits a private gas facility in southern Saudi Arabia.",
+   "title": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
+   "summary": "Iranian Navy Commander Shahram Irani says Tehran will \"soon\" take new actions at sea to counter the US naval blockade.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
    "date": "2026-12-01T00:00:00+00:00",
@@ -244,6 +244,25 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T00:30:04+00:00"
+  },
+  {
+   "id": "f2d2b089658fda4d",
+   "title": "Bill C-39 is 'solid' and will 'stand the test of time': Liberal caucus chair",
+   "summary": "Several senators have signalled they may push for amendments to the federal government's Bill C-39, the Carney government's latest major projects legislation, ahead of the holiday break.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/player/play/9.7442506?cmp=rss",
+   "date": "2026-11-30T23:42:13+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/12696af0-6e98-482a-8e10-8e3e149cc082,1796082100089/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T01:26:41+00:00"
   },
   {
    "id": "48b38410e32eea0a",
@@ -478,6 +497,25 @@
    "addedAt": "2026-11-30T21:58:15+00:00"
   },
   {
+   "id": "22fc27ca9210c6fb",
+   "title": "905-area leaders call for Ontario to boost social services funding, citing $1.4B gap",
+   "summary": "On Monday, business, not-for-profit, and municipal leaders from communities across the 905 gathered together at Queen's Park for 905 Day.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/news/canada/toronto/905-businesses-not-for-profits-municipal-leaders-ask-province-for-social-services-funding-9.7442008?cmp=rss",
+   "date": "2026-11-30T21:55:20+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/14c951a7-8d18-4a2e-8a6c-deeb8e4c9cf4,1796067566815/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C293%2C5625%2C3164%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T01:26:41+00:00"
+  },
+  {
    "id": "8f20219aaae8098c",
    "title": "Environment minister outlines 'building blocks' of climate plan",
    "summary": "Environment and Climate Change Minister Julie Dabrusin outlined in broad strokes the Carney government's approach to dealing with climate change, but stopped short of saying when Canadians will see a detailed plan.",
@@ -589,9 +627,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/4ac99096-5a49-43e0-8622-1edc025a540f,1796072203665/full/max/0/default.jpg?im=Crop%2Crect%3D%28100%2C10%2C1711%2C962%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/4ac99096-5a49-43e0-8622-1edc025a540f,1796072203665/full/max/0/default.jpg?im=Crop%2Crect%3D%28100%2C10%2C1711%2C962%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-11-30T21:10:31+00:00"
@@ -6679,28 +6717,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-28T02:24:22+00:00"
-  },
-  {
-   "id": "0e2625e24350c5b2",
-   "title": "Victorian election 2026 live: voters head to the polls as Coalition seeks to topple Labor – latest news",
-   "summary": "Follow live updates today and results tonight as Labor’s Ben Carroll and Liberal leader Jess Wilson seek victory in Victoria’s state election Victorian election 2026 guide: what you need to know Confused about who to vote for?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
-   "date": "2026-11-28T01:24:42+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Composite: Guardian Design/AAP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/bb2db059012c85c6edac6613a79e6cc7f16055f1/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=0936667ff4e961110f2f29ce094eac83",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-28T01:28:47+00:00"
   }
  ]
 }

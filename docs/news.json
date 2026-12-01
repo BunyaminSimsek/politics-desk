@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T16:41:18+00:00",
+ "generatedAt": "2026-12-01T16:50:59+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "Global News",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "BBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 25
+   "kept": 26
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,45 @@
  ],
  "items": [
   {
+   "id": "b5a0bdc0efa1d1bd",
+   "title": "Chuck Schumer will be Senate majority leader again, after fending off Democratic challenger",
+   "summary": "Democrats have elected Chuck Schumer of New York as Senate majority leader for the next Congress, rejecting a challenge from Maryland's Chris Van Hollen that was fuelled by calls for change after the party's massive wins in November's midterm elections.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/senate-democrats-vote-schumer-van-hollen-9.7442920?cmp=rss",
+   "date": "2026-12-01T16:46:51+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/25ecdd19-baa7-4258-b53d-1f3448ef1e9c,1796141727726/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C156%2C5500%2C3093%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T16:50:59+00:00"
+  },
+  {
+   "id": "d5e32c3344795efa",
+   "title": "Ontario repeatedly skirted environmental consultation rules: auditor general",
+   "summary": "Key findings within the audit found the Ford government repealed parts of the Cap and Trade Cancellation Act in November 2025 without consulting the public first.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12173603/ontario-auditor-environmental-consultation-bill-140/",
+   "date": "2026-12-01T16:43:45+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/09/CP175270417.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/09/CP175270417.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T16:50:59+00:00"
+  },
+  {
    "id": "159c89a4a56c721b",
    "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
    "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
@@ -201,12 +240,76 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/83ff749b-4276-4fa3-bfc1-606bd1fa7aad,1760119129926/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C237%2C4546%2C2557%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/83ff749b-4276-4fa3-bfc1-606bd1fa7aad,1760119129926/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C237%2C4546%2C2557%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-01T16:41:18+00:00"
+  },
+  {
+   "id": "b23ed4dd9d1f0715",
+   "title": "Former Ofcom chief condemns ‘pile-on’ over Huw Edwards documentary by politicians who haven’t seen it – UK politics live",
+   "summary": "Channel 4 earlier responded to culture secretary by saying there is public interest in ‘confronting [Edwards] with what he did’ Lisa Nandy , the culture secretary, did not get the chance to talk about it much in her interviews this morning, but she was on the…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
+   "date": "2026-12-01T16:35:01+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Channel 4",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/edb6fc79fa57857d7f749d50e55491b9a34c8a0b/522_0_2700_2160/master/2700.jpg?width=700&quality=85&auto=format&fit=max&s=14154d9146ff655170311632136a1ff8",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T09:03:23+00:00"
+  },
+  {
+   "id": "507d53730fecbbf2",
+   "title": "House leaders question Jensen Huang over affair with alleged Chinese spy",
+   "summary": "After revelations of his affair with former Megaspeed CEO Alice Huang, concerns that the chips Nvidia designs may have been intercepted by China US politics – live updates Jensen Huang , the CEO of Nvidia , is appearing before two congressional committees on…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+   "date": "2026-12-01T16:31:35+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/c3381ded4b2c3d7af961c2e06b9e9238be48c73d/226_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=50979c6197bb4c124d03f26709c2151c",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Jim Lo Scalzo/EPA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T10:17:42+00:00"
+  },
+  {
+   "id": "337d739ecd005961",
+   "title": "Chuck Schumer wins closed-door election to become next Senate majority leader – US politics live",
+   "summary": "Democratic senator from New York fends off challenge from progressive Chris Van Hollen to serve as majority leader for second time Jensen Huang questioned over affair with alleged Chinese spy",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+   "date": "2026-12-01T16:31:08+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Kylie Cooper/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/4a70ae645132e398beed5c47ecacb5e5eaf7610b/155_0_3019_2416/master/3019.jpg?width=700&quality=85&auto=format&fit=max&s=9335a799b4f01cb03ec106818e907922",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T11:31:07+00:00"
   },
   {
    "id": "1b6048b2982c206b",
@@ -262,33 +365,13 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/ff/0ff16742-55e6-5c4d-8969-bb7cb35757d9/6b0ef4e1df83a.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 843,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/ff/0ff16742-55e6-5c4d-8969-bb7cb35757d9/6b0ef4e1df83a.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/ff/0ff16742-55e6-5c4d-8969-bb7cb35757d9/6b0ef4e1df83a.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/ff/0ff16742-55e6-5c4d-8969-bb7cb35757d9/6b0ef4e1df83a.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-01T16:41:18+00:00"
-  },
-  {
-   "id": "b23ed4dd9d1f0715",
-   "title": "Former Ofcom chief condemns ‘pile-on’ over Huw Edwards documentary by politicians who haven’t seen it – UK politics live",
-   "summary": "Channel 4 earlier responded to culture secretary by saying there is public interest in ‘confronting [Edwards] with what he did’ Lisa Nandy , the culture secretary, did not get the chance to talk about it much in her interviews this morning, but she was on the…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
-   "date": "2026-12-01T16:22:32+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Channel 4",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/edb6fc79fa57857d7f749d50e55491b9a34c8a0b/522_0_2700_2160/master/2700.jpg?width=700&quality=85&auto=format&fit=max&s=14154d9146ff655170311632136a1ff8",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T09:03:23+00:00"
   },
   {
    "id": "abd8d4823d54b426",
@@ -342,10 +425,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/99/a991e9f8-0d7b-537a-af7a-87674cd90d6f/6962520724052.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/99/a991e9f8-0d7b-537a-af7a-87674cd90d6f/6962520724052.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/99/a991e9f8-0d7b-537a-af7a-87674cd90d6f/6962520724052.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/99/a991e9f8-0d7b-537a-af7a-87674cd90d6f/6962520724052.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-01T16:41:18+00:00"
@@ -371,26 +454,24 @@
    "addedAt": "2026-12-01T16:31:58+00:00"
   },
   {
-   "id": "337d739ecd005961",
-   "title": "Chuck Schumer wins closed-door election to become next Senate majority leader – US politics live",
-   "summary": "Democratic senator from New York fends off challenge from progressive Chris Van Hollen to serve as majority leader for second time Jensen Huang questioned over affair with alleged Chinese spy",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-   "date": "2026-12-01T16:10:24+00:00",
+   "id": "f1f802d8b90b8974",
+   "title": "Democrats select Chuck Schumer as US Senate majority leader",
+   "summary": "Schumer fended off a challenge from Maryland Senator Chris Van-Hollen who argued Americans wanted a new wave of leadership in the party.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T16:13:11+00:00",
    "topic": "us",
    "region": "world",
-   "tags": [
-    "elections"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Kylie Cooper/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/4a70ae645132e398beed5c47ecacb5e5eaf7610b/155_0_3019_2416/master/3019.jpg?width=700&quality=85&auto=format&fit=max&s=9335a799b4f01cb03ec106818e907922",
-    "w": 700
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9753/live/3d10c090-ece5-11f1-bea7-dbdff43ac2cf.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9753/live/3d10c090-ece5-11f1-bea7-dbdff43ac2cf.jpg"
    },
    "breaking": false,
-   "addedAt": "2026-12-01T11:31:07+00:00"
+   "addedAt": "2026-12-01T16:50:59+00:00"
   },
   {
    "id": "0e32a492eb7becb9",
@@ -530,10 +611,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/64/764d9c9a-da17-58df-b024-b5692197c140/6b0ef51b5f3ae.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 900,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/64/764d9c9a-da17-58df-b024-b5692197c140/6b0ef51b5f3ae.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/64/764d9c9a-da17-58df-b024-b5692197c140/6b0ef51b5f3ae.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/64/764d9c9a-da17-58df-b024-b5692197c140/6b0ef51b5f3ae.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-01T16:13:10+00:00"
@@ -560,7 +641,7 @@
   },
   {
    "id": "a6ad436c5b7671a1",
-   "title": "Democrats pick ‘old guard’ Schumer in Senate majority leader race",
+   "title": "Democrats pick Chuck Schumer over Van Hollen as US Senate majority leader",
    "summary": "Schumer will continue decade-long leadership of Senate Democrats, in defeat over party's progressive flank.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race?traffic_source=rss",
@@ -1185,9 +1266,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/008fb4e3-22f4-4984-98bb-c0872dd1dfb9,1796136133867/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C284%2C6629%2C3728%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/008fb4e3-22f4-4984-98bb-c0872dd1dfb9,1796136133867/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C284%2C6629%2C3728%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-01T12:46:13+00:00"
@@ -1290,7 +1371,7 @@
   {
    "id": "d8f442766c47550c",
    "title": "'We lost our stuff and our flats ... but we're still alive,' says Kyiv resident after missile barrage kills 5",
-   "summary": "Russia launched a drone attack on Kyiv and other Ukrainian cities early Tuesday, shortly after President Volodymyr Zelenskyy warned of possible ballistic missile strikes.",
+   "summary": "Russia launched an attack on Kyiv and other Ukrainian cities early Tuesday that the Ukrainian military says included four ballistic missiles, 36 cruise missiles and nearly 100 drones.",
    "source": "CBC World",
    "url": "https://www.cbc.ca/news/world/russia-ukraine-missile-attack-day-1742-9.7442876?cmp=rss",
    "date": "2026-12-01T11:33:53+00:00",
@@ -1489,28 +1570,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T10:45:19+00:00"
-  },
-  {
-   "id": "507d53730fecbbf2",
-   "title": "Jensen Huang faces questioning by House leaders over affair with alleged Chinese spy",
-   "summary": "After revelations of his affair with former Megaspeed CEO Alice Huang, concerns that the chips Nvidia designs may have been intercepted by China US politics – live updates Jensen Huang , the CEO of Nvidia , is set to appear before two congressional committees…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
-   "date": "2026-12-01T10:00:20+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Alex Kraus/Bloomberg via Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/75252f757f9b8ce14f60328d9003e70612a9f19e/88_0_4490_3594/master/4490.jpg?width=700&quality=85&auto=format&fit=max&s=cff3688c61d171f3514a498491a46b04",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T10:17:42+00:00"
   },
   {
    "id": "a9fd9a185a9e6412",
@@ -8112,28 +8171,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-28T17:27:35+00:00"
-  },
-  {
-   "id": "d91925022f59a6d3",
-   "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
-   "summary": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
-   "date": "2026-11-28T16:43:01+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-10.13.40-AM-1795878996.png?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-10.13.40-AM-1795878996.png?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-28T16:59:50+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T00:48:42+00:00",
+ "generatedAt": "2026-12-01T00:58:03+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "995b508e7bae6f1b",
+   "title": "Lawmakers in Chile vote down impeachment bid against justice minister",
+   "summary": "Minister Fernando Rabat has been accused of violating a 2022 law that bars sentence reductions for child sexual abuse.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister?traffic_source=rss",
+   "date": "2026-12-01T00:48:30+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0e019b1ffe-1796080027.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0e019b1ffe-1796080027.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T00:58:03+00:00"
+  },
+  {
+   "id": "78abb8bea19001f7",
+   "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live",
+   "summary": "Progressive senator from Maryland is running for Senate majority leader against Chuck Schumer",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+   "date": "2026-12-01T00:42:18+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Nathan Posner/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/e90b668e71cdbbfc68890fe897dd62dce5726ee8/844_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=3ec6586883ef2245d5cad3ac912fc65a",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-11-30T11:47:00+00:00"
+  },
+  {
    "id": "aacbd9920a2c81e0",
    "title": "Questions swirl around arrests of 84 at Toronto conference of newly listed terror group. Here’s what police are saying",
    "summary": "The event was allegedly held by Masar Badil. The detainees have been released with no immediate charges.",
@@ -184,26 +224,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T00:30:04+00:00"
-  },
-  {
-   "id": "78abb8bea19001f7",
-   "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live",
-   "summary": "Progressive senator from Maryland is running for Senate majority leader against Chuck Schumer",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-   "date": "2026-12-01T00:02:39+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Nathan Posner/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e90b668e71cdbbfc68890fe897dd62dce5726ee8/844_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=3ec6586883ef2245d5cad3ac912fc65a",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T11:47:00+00:00"
   },
   {
    "id": "b92e380781e91a1d",
@@ -314,9 +334,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/78a920c6-3115-4249-8e35-92363229053d,1796077772238/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C185%2C1920%2C1080%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/78a920c6-3115-4249-8e35-92363229053d,1796077772238/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C185%2C1920%2C1080%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-11-30T22:55:35+00:00"

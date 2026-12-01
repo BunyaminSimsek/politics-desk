@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T11:21:52+00:00",
+ "generatedAt": "2026-12-01T11:31:07+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,13 +77,13 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 21
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/us-politics/rss",
    "ok": true,
-   "kept": 16
+   "kept": 17
   },
   {
    "source": "NPR",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -166,12 +166,94 @@
  ],
  "items": [
   {
+   "id": "10a840d642e2f26c",
+   "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
+   "summary": "This is the most significant advance since former President Joseph Kabila was named leader of the new rebel alliance.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T11:29:49+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6f97/live/1c1102c0-ed66-11f1-ae3c-8f16736f1535.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6f97/live/1c1102c0-ed66-11f1-ae3c-8f16736f1535.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T11:31:07+00:00"
+  },
+  {
+   "id": "b23ed4dd9d1f0715",
+   "title": "Nandy ‘extremely sceptical’ there is public interest justification for Huw Edwards documentary – UK politics live",
+   "summary": "Channel 4 responds to culture secretary by saying there is public interest in ‘confronting [Edwards] with what he did’ AI data scientists will be embedded around the country to design tools to join up health, housing and welfare services in five towns, Louise…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
+   "date": "2026-12-01T11:22:26+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Channel 4",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/ff433c4bb333e8881edc2d0d0584e06bed513970/592_0_1808_1447/master/1808.jpg?width=700&quality=85&auto=format&fit=max&s=f060a9267e26fdb5281a2e48de1b9937",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T09:03:23+00:00"
+  },
+  {
+   "id": "337d739ecd005961",
+   "title": "Nvidia’s Jensen Huang to appear on Capitol Hill as hearings begin – US politics live",
+   "summary": "Boss of chipmaker will be grilled during closed-door sessions with House committees today",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+   "date": "2026-12-01T11:16:34+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/ceb80f0c98ca568192f20919fd57e8bd01d8d1da/0_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=61e642e264a34d66404b2ef2b54935a4",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Evelyn Hockstein/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T11:31:07+00:00"
+  },
+  {
+   "id": "0b072730061a13d6",
+   "title": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
+   "summary": "The strikes occurred just after President Zelenskyy put cities on high alert and roads and bridges were closed.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss",
+   "date": "2026-12-01T11:15:45+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0eac23-1796123683.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0eac23-1796123683.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T11:31:07+00:00"
+  },
+  {
    "id": "0e32a492eb7becb9",
    "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities – Europe live",
    "summary": "Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-   "date": "2026-12-01T11:02:25+00:00",
+   "date": "2026-12-01T11:13:19+00:00",
    "topic": "ukraine",
    "region": "world",
    "tags": [
@@ -222,10 +304,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/9daf28a7a6b77dabb21bb4d62738e091cc2dd44d/0_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=6cf9220045795a2e17de0084f86b3b3d",
-    "w": 700,
+    "credit": "Photograph: Grid",
     "h": 560,
-    "credit": "Photograph: Grid"
+    "url": "https://i.guim.co.uk/img/media/9daf28a7a6b77dabb21bb4d62738e091cc2dd44d/0_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=6cf9220045795a2e17de0084f86b3b3d",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-01T11:21:52+00:00"
@@ -282,33 +364,13 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0ae6ea3227f-1795876586.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0ae6ea3227f-1795876586.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0ae6ea3227f-1795876586.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0ae6ea3227f-1795876586.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-01T11:21:52+00:00"
-  },
-  {
-   "id": "b23ed4dd9d1f0715",
-   "title": "Nandy ‘extremely sceptical’ there is public interest justification for Huw Edwards documentary – UK politics live",
-   "summary": "Channel 4 responds to culture secretary by saying there is public interest in ‘confronting [Edwards] with what he did’ Robert Jenrick , the Reform UK Treasury spokesperson, has just finished giving a speech on the economic case against rejoining the EU.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
-   "date": "2026-12-01T10:54:33+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Channel 4",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ff433c4bb333e8881edc2d0d0584e06bed513970/592_0_1808_1447/master/1808.jpg?width=700&quality=85&auto=format&fit=max&s=f060a9267e26fdb5281a2e48de1b9937",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T09:03:23+00:00"
   },
   {
    "id": "f585d31836bacd67",
@@ -7387,46 +7449,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-28T12:11:22+00:00"
-  },
-  {
-   "id": "3913041d9bfe9bec",
-   "title": "Israel unity government talks stall: What happens now?",
-   "summary": "Eisenkot struggles to form a government as talks with Netanyahu stall over rotation deal and coalition compromises.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now?traffic_source=rss",
-   "date": "2026-11-28T11:29:21+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6af59859b365e-1794480217_7d04da-1795858876.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6af59859b365e-1794480217_7d04da-1795858876.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-28T11:43:55+00:00"
-  },
-  {
-   "id": "66ce294d97305d1f",
-   "title": "The perfect storm behind Congo’s deadliest Ebola outbreak",
-   "summary": "Patients and health workers pay a staggering cost as war and a failing health system collide with a deadly virus.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss",
-   "date": "2026-11-28T11:27:34+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/MSF383283High-1795791613_9a629d-1795792064.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/MSF383283High-1795791613_9a629d-1795792064.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-28T11:43:55+00:00"
   }
  ]
 }

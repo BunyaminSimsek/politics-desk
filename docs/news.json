@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T12:08:19+00:00",
+ "generatedAt": "2026-12-01T12:17:56+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "Global News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,148 @@
  ],
  "items": [
   {
+   "id": "219cb23e39e9e288",
+   "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+   "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T12:13:15+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T07:41:03+00:00"
+  },
+  {
+   "id": "7471d87a51ff3621",
+   "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+   "summary": "Sen. Chuck Schumer has more public support than Sen. Chris Van Hollen ahead of today's secret ballot vote. And, SCOTUS weighs a case on states' rights regarding decisions on semi-automatic weapons.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+   "date": "2026-12-01T12:12:59+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-01T12:17:56+00:00"
+  },
+  {
+   "id": "0e32a492eb7becb9",
+   "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities – Europe live",
+   "summary": "Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+   "date": "2026-12-01T12:07:57+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "immigration",
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Sergei Grits/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/869afcd562f1df92f7a58ce66f1f8be1fbc3e1a9/617_0_5370_4299/master/5370.jpg?width=700&quality=85&auto=format&fit=max&s=3ec97e4ecf4e0cb1a139f02240a76a31",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T08:45:12+00:00"
+  },
+  {
+   "id": "572e078e3f99d014",
+   "title": "UK charity that donated to illegal Israeli settlement shuts after Guardian report",
+   "summary": "Friends of Yeshivat Shavei Hevron had sent nearly £200,000 to Israeli school in Palestinian city of Hebron in West Bank A British charity has stopped operating after the Guardian revealed it was funding a religious school at the heart of expansion plans for…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/01/uk-charity-shuts-friends-of-yeshivat-shavei-hevron-illegal-israeli-settlement-school",
+   "date": "2026-12-01T12:07:01+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/284cf817d325cc1ebf295b3a6467d73f39d825c2/412_0_5600_4480/master/5600.jpg?width=700&quality=85&auto=format&fit=max&s=80f075559a54328cd3c2dadb6e32b4a7",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Mamoun Wazwaz/APAImages/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T12:17:56+00:00"
+  },
+  {
+   "id": "337d739ecd005961",
+   "title": "Nvidia’s Jensen Huang to appear on Capitol Hill as hearings begin – US politics live",
+   "summary": "Boss of chipmaker will be grilled during closed-door sessions with House committees today",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+   "date": "2026-12-01T12:06:35+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Evelyn Hockstein/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/ceb80f0c98ca568192f20919fd57e8bd01d8d1da/0_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=61e642e264a34d66404b2ef2b54935a4",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T11:31:07+00:00"
+  },
+  {
+   "id": "cd003a5d70b47bbd",
+   "title": "It’s time for Democrats to fight dirty | Mehdi Hasan",
+   "summary": "Democrats need to prepare an ambitious plan to dismantle the Republicans’ entrenched minority rule Welcome back to How We Win , a Guardian opinion series with bold ideas for America’s political future.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/global/2026/nov/30/its-time-to-fight-dirty",
+   "date": "2026-12-01T12:00:52+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/174a5a7dcac0cacbb4dfba1c0102d84e9b07d9be/0_133_6493_5197/master/6493.jpg?width=700&quality=85&auto=format&fit=max&s=1641f47b11fd6ea1babab800789d6e93",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Reginald Mathalone/NurPhoto/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T12:17:56+00:00"
+  },
+  {
+   "id": "b23ed4dd9d1f0715",
+   "title": "Nandy ‘extremely sceptical’ there is public interest justification for Huw Edwards documentary – UK politics live",
+   "summary": "Channel 4 responds to culture secretary by saying there is public interest in ‘confronting [Edwards] with what he did’ Lisa Nandy , the culture secretary, did not get the chance to talk about it much in her interviews this morning, but she was on the morning…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
+   "date": "2026-12-01T11:58:08+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Channel 4",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/ff433c4bb333e8881edc2d0d0584e06bed513970/592_0_1808_1447/master/1808.jpg?width=700&quality=85&auto=format&fit=max&s=f060a9267e26fdb5281a2e48de1b9937",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T09:03:23+00:00"
+  },
+  {
    "id": "aaa9b9f4a918e09b",
    "title": "Anthropic delays AI development for six weeks after encryption breakthrough | First Thing",
    "summary": "Company says it has developed algorithm that can crack encryption designed to be secure against future quantum computers. Plus a first look at Ryan Gosling in the Star Wars universe Good morning.",
@@ -186,69 +328,6 @@
    "addedAt": "2026-12-01T11:59:00+00:00"
   },
   {
-   "id": "0e32a492eb7becb9",
-   "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities – Europe live",
-   "summary": "Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-   "date": "2026-12-01T11:54:32+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "immigration",
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Sergei Grits/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/869afcd562f1df92f7a58ce66f1f8be1fbc3e1a9/617_0_5370_4299/master/5370.jpg?width=700&quality=85&auto=format&fit=max&s=3ec97e4ecf4e0cb1a139f02240a76a31",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T08:45:12+00:00"
-  },
-  {
-   "id": "337d739ecd005961",
-   "title": "Nvidia’s Jensen Huang to appear on Capitol Hill as hearings begin – US politics live",
-   "summary": "Boss of chipmaker will be grilled during closed-door sessions with House committees today",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-   "date": "2026-12-01T11:38:30+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Evelyn Hockstein/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ceb80f0c98ca568192f20919fd57e8bd01d8d1da/0_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=61e642e264a34d66404b2ef2b54935a4",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T11:31:07+00:00"
-  },
-  {
-   "id": "b23ed4dd9d1f0715",
-   "title": "Nandy ‘extremely sceptical’ there is public interest justification for Huw Edwards documentary – UK politics live",
-   "summary": "Channel 4 responds to culture secretary by saying there is public interest in ‘confronting [Edwards] with what he did’ Lisa Nandy , the culture secretary, did not get the chance to talk about it much in her interviews this morning, but she was on the morning…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
-   "date": "2026-12-01T11:38:22+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Channel 4",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ff433c4bb333e8881edc2d0d0584e06bed513970/592_0_1808_1447/master/1808.jpg?width=700&quality=85&auto=format&fit=max&s=f060a9267e26fdb5281a2e48de1b9937",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T09:03:23+00:00"
-  },
-  {
    "id": "8b82b192b79578e7",
    "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
    "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
@@ -267,6 +346,27 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T11:40:19+00:00"
+  },
+  {
+   "id": "d8f442766c47550c",
+   "title": "Russian missile attacks kill 5 in Ukraine, leading to early morning panic in Kyiv",
+   "summary": "Russia launched a drone attack on Kyiv and other Ukrainian cities early Tuesday, shortly after President Volodymyr Zelenskyy warned of possible ballistic missile strikes.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/russia-ukraine-missile-attack-day-1742-9.7442876?cmp=rss",
+   "date": "2026-12-01T11:33:53+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/7836addf-eead-4ba5-bb54-0a7d90006459,1796121435224/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C2200%2C1237%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T12:17:56+00:00"
   },
   {
    "id": "7b44ac24ac387e5c",
@@ -353,7 +453,7 @@
   {
    "id": "0b072730061a13d6",
    "title": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
-   "summary": "The strikes occurred just after President Zelenskyy put cities on high alert and roads and bridges were closed.",
+   "summary": "Strikes occur after President Zelenskyy put cities on high alert, ordered closure of roads and bridges.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss",
    "date": "2026-12-01T11:15:45+00:00",
@@ -526,9 +626,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/40bed60f-1d91-4c0c-b658-c4148363b811,1795278429739/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C241%2C4630%2C2604%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/40bed60f-1d91-4c0c-b658-c4148363b811,1795278429739/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C241%2C4630%2C2604%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-01T10:08:07+00:00"
@@ -612,6 +712,25 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T10:17:42+00:00"
+  },
+  {
+   "id": "27998aa1efbb8d5e",
+   "title": "North Korea's Kim Jong Un arrives in Beijing for visit that will help both leaders consolidate power at home",
+   "summary": "North Korean leader Kim Jong Un arrived in Beijing on Tuesday in an armoured train for a two-day visit, the first official state visit by a North Korean leader to China in 44 years.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/kim-jong-un-visit-china-9.7442859?cmp=rss",
+   "date": "2026-12-01T09:55:08+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/7b3dc8fa-bf6d-43cb-99c4-3f739dbefe2b,1796112347025/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T12:17:56+00:00"
   },
   {
    "id": "2bc3b4c192c8400a",
@@ -934,28 +1053,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T08:08:30+00:00"
-  },
-  {
-   "id": "219cb23e39e9e288",
-   "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-   "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-01T07:59:30+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T07:41:03+00:00"
   },
   {
    "id": "fbee81938b84c902",
@@ -4894,11 +4991,11 @@
    "id": "357a4776939af52f",
    "title": "Anand joins other foreign ministers in call for Palestinian elections early next year",
    "summary": "Canada has joined seven other countries in expressing \"deep regret\" over the postponement of Palestinian elections, saying they are essential to preserve democratic principles and must take place early next year.",
-   "source": "CBC World",
+   "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/anita-anand-palestinian-elections-foreign-ministers-9.7441192?cmp=rss",
    "date": "2026-11-29T21:52:36+00:00",
-   "topic": "mideast",
-   "region": "world",
+   "topic": "federal",
+   "region": "local",
    "tags": [
     "elections"
    ],
@@ -7430,26 +7527,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-28T12:58:12+00:00"
-  },
-  {
-   "id": "9ccfcb69a5935c8c",
-   "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
-   "summary": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City, killing two of its staff members, the organisation has said.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
-   "date": "2026-11-28T12:14:49+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Omar Ashtawy/HL/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/2b407f70dc48284cb361ed01b3cabb77ccda0da2/516_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=6fdc5ccc3745acb97f81a0a79f31fb74",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-28T12:30:10+00:00"
   }
  ]
 }

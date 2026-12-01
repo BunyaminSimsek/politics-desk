@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T02:41:59+00:00",
+ "generatedAt": "2026-12-01T02:51:43+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,13 +177,32 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/6f14ce05a6fd293ed1facfe073136eb6ad568aa3/229_0_5501_4401/master/5501.jpg?width=700&quality=85&auto=format&fit=max&s=198534f076ac04bcb9e7c66dc0441c29",
-    "w": 700,
+    "credit": "Photograph: Andrew Kelly/Reuters",
     "h": 560,
-    "credit": "Photograph: Andrew Kelly/Reuters"
+    "url": "https://i.guim.co.uk/img/media/6f14ce05a6fd293ed1facfe073136eb6ad568aa3/229_0_5501_4401/master/5501.jpg?width=700&quality=85&auto=format&fit=max&s=198534f076ac04bcb9e7c66dc0441c29",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-01T02:41:59+00:00"
+  },
+  {
+   "id": "70545a1d2beb1ff9",
+   "title": "Federal government says it has detected suspected AI-assisted cyberattack, may take some services offline",
+   "summary": "The federal government has detected unauthorized activity on its digital networks in recent weeks by hackers who appear ‌to be using AI-enabled tools, the Office of the Chief Information Officer said on Monday.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795?cmp=rss",
+   "date": "2026-12-01T02:38:53+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/733e61bd-da6f-4fd6-9e5a-7d6d01ef145b,1784333033131/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T02:51:43+00:00"
   },
   {
    "id": "6c8939cc12912475",
@@ -199,10 +218,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/29969636dd4bc63918545363a41198f75c2f4496/406_0_1800_1440/master/1800.jpg?width=700&quality=85&auto=format&fit=max&s=ec05c68a1d93c6855ce3814d72a9b9ff",
-    "w": 700,
+    "credit": "Photograph: Us Southern Command/Reuters",
     "h": 560,
-    "credit": "Photograph: Us Southern Command/Reuters"
+    "url": "https://i.guim.co.uk/img/media/29969636dd4bc63918545363a41198f75c2f4496/406_0_1800_1440/master/1800.jpg?width=700&quality=85&auto=format&fit=max&s=ec05c68a1d93c6855ce3814d72a9b9ff",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-01T02:41:59+00:00"

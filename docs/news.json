@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T21:27:15+00:00",
+ "generatedAt": "2026-12-01T21:37:04+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "CBC World",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,27 @@
  ],
  "items": [
   {
+   "id": "ddb6edadebc0b9df",
+   "title": "U.S. Federal Reserve to stop processing Canadian, foreign cheques",
+   "summary": "The U.S. Federal Reserve will stop processing Canadian cheques through its foreign and Canadian Cheque Service (FCCS) as of Dec. 4, 2026, according to an updated travel advisory issued by the Canadian government.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/canada/us-federal-reserve-canadian-cheques-9.7443830?cmp=rss",
+   "date": "2026-12-01T21:28:32+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/9538f802-471c-4ea0-a30a-e07db02e7d0a,1796159856168/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T21:37:04+00:00"
+  },
+  {
    "id": "49ba47cdcb7b0e2e",
    "title": "Ontario failed to investigate 423 disability complaints, auditor general finds",
    "summary": "Ontario’s failure to address complaints is just one of a swath of issues the audit found with the province’s ability to enforce the AODA.",
@@ -177,13 +198,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2024/02/WheelChair.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2024/02/WheelChair.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2024/02/WheelChair.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2024/02/WheelChair.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-01T21:27:15+00:00"
+  },
+  {
+   "id": "2f1a5e09c034e0fa",
+   "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
+   "summary": "Washington, DC-based group submits evidence to ICC it says shows US aided war crimes, sought to subvert justice.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss",
+   "date": "2026-12-01T21:13:49+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b0f25099b63-1796154633.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b0f25099b63-1796154633.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T21:37:04+00:00"
   },
   {
    "id": "8ad6d3d893bf1338",
@@ -227,6 +268,66 @@
    "addedAt": "2026-12-01T15:53:59+00:00"
   },
   {
+   "id": "56cf7267d552b5d1",
+   "title": "Nvidia CEO tells Congress he did nothing wrong",
+   "summary": "Reinstated Nvidia CEO Jensen Huang denies wrongdoing amid national security breach allegations.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss",
+   "date": "2026-12-01T21:08:37+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796159221.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796159221.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T21:37:04+00:00"
+  },
+  {
+   "id": "56f9f8d894b4b37a",
+   "title": "Can a progressive born in Gaza unseat pro-Israel Senator John Fetterman?",
+   "summary": "Building on momentum from the 2026 midterm election, Ahmed Moor has launched an early bid for Senate in the 2028 race.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman?traffic_source=rss",
+   "date": "2026-12-01T21:06:24+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Ahmed-Moor-for-Senate-02-1796149470.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/Ahmed-Moor-for-Senate-02-1796149470.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T21:37:04+00:00"
+  },
+  {
+   "id": "d05dd09c5159aced",
+   "title": "Who is Chuck Schumer, US Senate majority leader?",
+   "summary": "Schumer, 76, secures another term as Democrat caucus leader, a role the New York senator has held for nearly a decade.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/1/who-is-chuck-schumer-us-senate-majority-leader?traffic_source=rss",
+   "date": "2026-12-01T21:02:33+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f15ec9f1c7-1796150764.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f15ec9f1c7-1796150764.jpg?resize=640%2C427"
+   },
+   "breaking": true,
+   "addedAt": "2026-12-01T21:37:04+00:00"
+  },
+  {
    "id": "db5affcfa243550d",
    "title": "It's time for provinces to 'do their part' on home invasions, Carney government says",
    "summary": "Justice Minister Sean Fraser says he’s open to hearing what more could be done about home invasions, but that Ottawa has already done what it was asked.",
@@ -258,10 +359,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/f1/8f1ac026-7ede-5fd7-97e0-2c8bea79cc8c/6b0f35cbd586a.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/f1/8f1ac026-7ede-5fd7-97e0-2c8bea79cc8c/6b0f35cbd586a.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/f1/8f1ac026-7ede-5fd7-97e0-2c8bea79cc8c/6b0f35cbd586a.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/f1/8f1ac026-7ede-5fd7-97e0-2c8bea79cc8c/6b0f35cbd586a.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-01T21:27:15+00:00"
@@ -285,7 +386,7 @@
     "url": "https://i.guim.co.uk/img/media/b74eaa6232a4b494cf28f37764264cc79da50493/1677_688_4155_3325/master/4155.jpg?width=700&quality=85&auto=format&fit=max&s=eb167509eb68fdcb744f55a67f2cbcfd",
     "w": 700
    },
-   "breaking": true,
+   "breaking": false,
    "addedAt": "2026-12-01T11:12:39+00:00"
   },
   {
@@ -1519,6 +1620,28 @@
    "addedAt": "2026-12-01T16:13:10+00:00"
   },
   {
+   "id": "74e1b1f3eee45193",
+   "title": "Ontario government ad spending at record high: auditor general",
+   "summary": "TORONTO - Ontario's auditor general reports that government advertising spending has reached a new record high of $114.8 million dollars.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/news/ontario/ontario-government-ad-spending-at-record-high-auditor-general/article_268453dc-4ab8-595a-8d7a-a87f738648bd.html",
+   "date": "2026-12-01T16:03:00+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/00/8006ea26-e65e-50d4-bf64-3b3081bd1b8d/6b0ef0304e7b3.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/00/8006ea26-e65e-50d4-bf64-3b3081bd1b8d/6b0ef0304e7b3.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T21:37:04+00:00"
+  },
+  {
    "id": "4ae15683d7c33611",
    "title": "Ontario debt surges past $500B as spending plan fuels borrowing: AG",
    "summary": "The fresh outlook on the province's debt comes after the Ford government received a public warning that it could face a credit rating downgrade if it doesn't change course.",
@@ -1866,6 +1989,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T07:04:23+00:00"
+  },
+  {
+   "id": "9a196e56fb500ce7",
+   "title": "AI-driven cyberattacks will only increase, PM says as Ottawa responds to intrusion",
+   "summary": "OTTAWA - Prime Minister Mark Carney warned Tuesday that cyberattacks driven by artificial intelligence will become more common as federal officials worked to determine how much personal information was compromised by an apparent online assault on government…",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/news/canada/cp-newsalert-carney-says-threat-of-ai-powered-cyberattacks-will-only-increase/article_d0a0098d-a8ab-52fc-a519-13db6c9b713e.html",
+   "date": "2026-12-01T14:45:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/07/707ff157-16c0-5d89-969b-e2ee8230bd8d/6b0ede9d45f6b.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 790,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/07/707ff157-16c0-5d89-969b-e2ee8230bd8d/6b0ede9d45f6b.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T21:37:04+00:00"
   },
   {
    "id": "4f07a144a030d7e3",
@@ -2913,9 +3056,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/d89acb28-6d6b-40af-929d-70f506f8f386,1777992193909/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C1191%2C669%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/d89acb28-6d6b-40af-929d-70f506f8f386,1777992193909/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C1191%2C669%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-01T17:19:46+00:00"
@@ -8095,153 +8238,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-28T11:15:53+00:00"
-  },
-  {
-   "id": "0a0343644cf4ad4b",
-   "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-   "summary": "Announcement comes as Houthi media report Saudi attack on Yemen's Ras Isa port.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
-   "date": "2026-11-29T10:19:27+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261127__D8V46NQ__v1__HighRes__PakistanSaudiTurkeyDiplomacy-1795937859.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261127__D8V46NQ__v1__HighRes__PakistanSaudiTurkeyDiplomacy-1795937859.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T10:27:06+00:00"
-  },
-  {
-   "id": "a38991a4a6d2e97d",
-   "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
-   "summary": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe The European Union has been urged by Estonia’s leader to ban Russians from taking part in sports events that he says are…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
-   "date": "2026-11-29T10:00:06+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mikhail Metzel/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/448fe7dd5412d735660901676cd559405a75aa6f/225_96_4865_3892/master/4865.jpg?width=700&quality=85&auto=format&fit=max&s=e7cb8f0ec75750ef1977ec9f733db10d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T10:18:00+00:00"
-  },
-  {
-   "id": "ab000e083f45a2dc",
-   "title": "5 ways states could expand voting access after Democrats' election gains",
-   "summary": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
-   "date": "2026-11-29T10:00:00+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6a%2F3d%2Fdbc590ce4f35b9e39ac3b4cfaa35%2Fgettyimages-2302892630.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6a%2F3d%2Fdbc590ce4f35b9e39ac3b4cfaa35%2Fgettyimages-2302892630.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T10:08:49+00:00"
-  },
-  {
-   "id": "2e3ebee30c0af521",
-   "title": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
-   "summary": "Voters across Spain are heading to the polls to decide future of PM Sanchez's government.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
-   "date": "2026-11-29T09:40:55+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b09b547f029a-1795798343.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b09b547f029a-1795798343.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T09:50:33+00:00"
-  },
-  {
-   "id": "d9303cb88aa82ca3",
-   "title": "Spaniards vote in contentious election that could see far-right gains",
-   "summary": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
-   "date": "2026-11-29T09:38:16+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4756x3171+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F52%2Fe5%2Fea5e4cc141889c2aa69e0a55f084%2Fap26333312366438.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4756x3171+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F52%2Fe5%2Fea5e4cc141889c2aa69e0a55f084%2Fap26333312366438.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T09:50:33+00:00"
-  },
-  {
-   "id": "f698346ee01ceed5",
-   "title": "Saudi-led coalition strikes Houthi targets in Yemen",
-   "summary": "Saudi-led coalition released video showing strikes in Yemen targeting ‘vital resources’ of Houthi missile production.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
-   "date": "2026-11-29T09:05:49+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795943018.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795943018.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T09:22:57+00:00"
-  },
-  {
-   "id": "62ee11399d5875df",
-   "title": "905-area leaders ask Queen's Park for $1.4B to boost struggling services",
-   "summary": "Leaders in Peel, Halton, Durham and York are calling on the Ontario government to increase funding for local community services, saying population growth is straining their regions.",
-   "source": "CBC Toronto",
-   "url": "https://www.cbc.ca/news/canada/toronto/905-area-leaders-ask-queen-s-park-for-1-4b-to-boost-struggling-services-9.7439863?cmp=rss",
-   "date": "2026-11-29T09:00:00+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/c36e554b-92c5-4f6d-920d-3d281a08088d,1795975577326/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T09:04:14+00:00"
   }
  ]
 }

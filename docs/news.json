@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T22:33:47+00:00",
+ "generatedAt": "2026-12-01T22:42:55+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,12 +166,32 @@
  ],
  "items": [
   {
+   "id": "9a196e56fb500ce7",
+   "title": "CP NewsAlert: Cyberattack affected 4,600 people, organizations, 125,000 documents",
+   "summary": "OTTAWA - Foreign Affairs Minister Anita Anand says about 4,600 people and organizations were affected by a breach of Global Affairs Canada's online export control system.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/news/canada/cp-newsalert-carney-says-threat-of-ai-powered-cyberattacks-will-only-increase/article_d0a0098d-a8ab-52fc-a519-13db6c9b713e.html",
+   "date": "2026-12-01T22:35:09+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 790,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/07/707ff157-16c0-5d89-969b-e2ee8230bd8d/6b0ede9d45f6b.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/07/707ff157-16c0-5d89-969b-e2ee8230bd8d/6b0ede9d45f6b.image.jpg?resize=1200%2C",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T21:37:04+00:00"
+  },
+  {
    "id": "337d739ecd005961",
    "title": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live",
    "summary": "Democratic senator from New York fends off challenge from progressive Chris Van Hollen to serve as majority leader for second time Democrats pick Schumer for Senate leader despite progressive challenge",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-   "date": "2026-12-01T22:21:22+00:00",
+   "date": "2026-12-01T22:27:06+00:00",
    "topic": "us",
    "region": "world",
    "tags": [
@@ -248,6 +268,26 @@
    "addedAt": "2026-12-01T22:24:36+00:00"
   },
   {
+   "id": "1f6793fd93dd690a",
+   "title": "Ontario auditor faults Ford government on animal welfare, vaccinations and $504M Metrolinx writedown",
+   "summary": "The 532-page exposé from watchdog Shelley Spence blasted Premier Doug Ford's Progressive Conservative government.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/provincial/ontario-auditor-faults-ford-government-on-animal-welfare-vaccinations-and-504m-metrolinx-writedown/article_cf43ec08-7ad3-400f-8674-2374bd0a93e7.html",
+   "date": "2026-12-01T22:00:00+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 900,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/64/764d9c9a-da17-58df-b024-b5692197c140/6b0ef51b5f3ae.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/64/764d9c9a-da17-58df-b024-b5692197c140/6b0ef51b5f3ae.image.jpg?resize=1200%2C",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T16:13:10+00:00"
+  },
+  {
    "id": "3d5d15be4e85a9c6",
    "title": "China extends visa-free travel to Canadians, others until end of 2028",
    "summary": "OTTAWA - China has extended visa-free access for Canadians visiting the country until late 2028.",
@@ -290,7 +330,7 @@
    "summary": "EDMONTON - Another soldier injured in a deadly fire at an Alberta military base has been discharged from hospital.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/news/canada/alberta/one-more-soldier-injured-in-fire-at-cfb-wainwright-released-from-alberta-hospital/article_3ffcbd09-48f1-5565-a8e7-cce93636f2e3.html",
-   "date": "2026-12-01T21:35:34+00:00",
+   "date": "2026-12-01T21:35:00+00:00",
    "topic": "federal",
    "region": "local",
    "tags": [],
@@ -540,9 +580,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/1.7343456,1728073554000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C131%2C4032%2C2268%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/1.7343456,1728073554000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C131%2C4032%2C2268%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-01T20:39:40+00:00"
@@ -1580,7 +1620,7 @@
    "summary": "OTTAWA - New Brunswick Sen. Rene Cormier introduced a bill Tuesday that would decriminalize the non-disclosure of HIV status in cases where transmission is not possible.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/senator-tables-bill-to-decriminalize-some-cases-of-hiv-non-disclosure/article_210383ef-ed10-5321-801e-ed2e6f1c24e2.html",
-   "date": "2026-12-01T16:22:45+00:00",
+   "date": "2026-12-01T16:22:00+00:00",
    "topic": "federal",
    "region": "local",
    "tags": [],
@@ -1799,26 +1839,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T16:03:24+00:00"
-  },
-  {
-   "id": "1f6793fd93dd690a",
-   "title": "Ontario auditor faults Ford government on animal welfare, vaccinations and $504M Metrolinx writedown",
-   "summary": "The 532-page expose from watchdog Shelley Spence blasted Premier Doug Ford's Progressive Conservative government.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/provincial/ontario-auditor-faults-ford-government-on-animal-welfare-vaccinations-and-504m-metrolinx-writedown/article_cf43ec08-7ad3-400f-8674-2374bd0a93e7.html",
-   "date": "2026-12-01T16:00:00+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 900,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/64/764d9c9a-da17-58df-b024-b5692197c140/6b0ef51b5f3ae.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/64/764d9c9a-da17-58df-b024-b5692197c140/6b0ef51b5f3ae.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T16:13:10+00:00"
   },
   {
    "id": "64e5df435b04d615",
@@ -2106,26 +2126,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T07:04:23+00:00"
-  },
-  {
-   "id": "9a196e56fb500ce7",
-   "title": "AI-driven cyberattacks will only increase, PM says as Ottawa responds to intrusion",
-   "summary": "OTTAWA - Prime Minister Mark Carney warned Tuesday that cyberattacks driven by artificial intelligence will become more common as federal officials worked to determine how much personal information was compromised by an apparent online assault on government…",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/news/canada/cp-newsalert-carney-says-threat-of-ai-powered-cyberattacks-will-only-increase/article_d0a0098d-a8ab-52fc-a519-13db6c9b713e.html",
-   "date": "2026-12-01T14:45:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 790,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/07/707ff157-16c0-5d89-969b-e2ee8230bd8d/6b0ede9d45f6b.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/07/707ff157-16c0-5d89-969b-e2ee8230bd8d/6b0ede9d45f6b.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T21:37:04+00:00"
   },
   {
    "id": "4f07a144a030d7e3",

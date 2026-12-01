@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T10:17:42+00:00",
+ "generatedAt": "2026-12-01T10:26:55+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -166,34 +166,12 @@
  ],
  "items": [
   {
-   "id": "0e32a492eb7becb9",
-   "title": "Estonia closes land border with Russia; explosions reported in Kyiv – Europe live",
-   "summary": "Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months The Reuters news agency has reported multiple explosions heard in the centre of Kyiv , with many residents taking shelter in the capital’s metro stations.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-   "date": "2026-12-01T10:03:29+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "url": "https://i.guim.co.uk/img/media/869afcd562f1df92f7a58ce66f1f8be1fbc3e1a9/617_0_5370_4299/master/5370.jpg?width=700&quality=85&auto=format&fit=max&s=3ec97e4ecf4e0cb1a139f02240a76a31",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: Sergei Grits/AP"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T08:45:12+00:00"
-  },
-  {
    "id": "b23ed4dd9d1f0715",
    "title": "Channel 4 could face consequences if Huw Edwards documentary fails public interest test, Nandy says – UK politics live",
-   "summary": "Culture secretary Lisa Nandy says Ofcom has the ‘ability to fine, to impose penalties and to take other meadures’ Louisa Compton , the director of news at Channel 4, was on the Today programme this morning defending the decision to broadcast the Huw Edwards…",
+   "summary": "Culture secretary Lisa Nandy says Ofcom has the ‘ability to fine, to impose penalties and to take other meadures’ In her own interview on the Today programme, Lisa Nandy , the culture secretary, said she was “extremely sceptical” about whether the public…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
-   "date": "2026-12-01T10:00:28+00:00",
+   "date": "2026-12-01T10:25:02+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
@@ -206,6 +184,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T09:03:23+00:00"
+  },
+  {
+   "id": "0e32a492eb7becb9",
+   "title": "Estonia closes land border with Russia; two dead in Kyiv after attacks on Ukrainian cities – Europe live",
+   "summary": "Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months The Nato secretary general, Mark Rutte , is holding a news conference in Brussels at about 11.45 local time (10.45am GMT) ahead of a foreign ministers…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+   "date": "2026-12-01T10:23:02+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Sergei Grits/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/869afcd562f1df92f7a58ce66f1f8be1fbc3e1a9/617_0_5370_4299/master/5370.jpg?width=700&quality=85&auto=format&fit=max&s=3ec97e4ecf4e0cb1a139f02240a76a31",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T08:45:12+00:00"
   },
   {
    "id": "507d53730fecbbf2",
@@ -221,10 +221,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/75252f757f9b8ce14f60328d9003e70612a9f19e/88_0_4490_3594/master/4490.jpg?width=700&quality=85&auto=format&fit=max&s=cff3688c61d171f3514a498491a46b04",
-    "w": 700,
+    "credit": "Photograph: Alex Kraus/Bloomberg via Getty Images",
     "h": 560,
-    "credit": "Photograph: Alex Kraus/Bloomberg via Getty Images"
+    "url": "https://i.guim.co.uk/img/media/75252f757f9b8ce14f60328d9003e70612a9f19e/88_0_4490_3594/master/4490.jpg?width=700&quality=85&auto=format&fit=max&s=cff3688c61d171f3514a498491a46b04",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-01T10:17:42+00:00"
@@ -280,10 +280,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F2f%2F704ef30b4a9391e93196200c8258%2Fhollen-schumer.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F2f%2F704ef30b4a9391e93196200c8258%2Fhollen-schumer.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F2f%2F704ef30b4a9391e93196200c8258%2Fhollen-schumer.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F2f%2F704ef30b4a9391e93196200c8258%2Fhollen-schumer.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-01T10:17:42+00:00"
@@ -300,10 +300,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5902x3966+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F25%2F66%2F0351a804483885f736a5852264d0%2Fgettyimages-2301328017.jpg",
-    "w": 1200,
     "h": 806,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5902x3966+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F25%2F66%2F0351a804483885f736a5852264d0%2Fgettyimages-2301328017.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5902x3966+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F25%2F66%2F0351a804483885f736a5852264d0%2Fgettyimages-2301328017.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5902x3966+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F25%2F66%2F0351a804483885f736a5852264d0%2Fgettyimages-2301328017.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-01T10:17:42+00:00"
@@ -320,10 +320,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F21%2F13%2Fffbfeb0f48dc8fa2454e3de1dda9%2Fgettyimages-1246358690.jpg",
-    "w": 1200,
     "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F21%2F13%2Fffbfeb0f48dc8fa2454e3de1dda9%2Fgettyimages-1246358690.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F21%2F13%2Fffbfeb0f48dc8fa2454e3de1dda9%2Fgettyimages-1246358690.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F21%2F13%2Fffbfeb0f48dc8fa2454e3de1dda9%2Fgettyimages-1246358690.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-01T10:17:42+00:00"
@@ -468,7 +468,7 @@
   },
   {
    "id": "d72bac5628af7824",
-   "title": "UN investigation says Israel committed war crimes in Lebanon",
+   "title": "UN investigation says Israel likely committed war crimes in Lebanon",
    "summary": "Lebanon says Israeli attacks since March have killed more than 4,300 people.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",

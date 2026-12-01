@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T12:36:56+00:00",
+ "generatedAt": "2026-12-01T12:46:13+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "BBC News",
@@ -166,17 +166,54 @@
  ],
  "items": [
   {
+   "id": "ed8014eb8438ad80",
+   "title": "Ontario auditor general releasing annual report on subway routes, animal welfare",
+   "summary": "Ontario's auditor general is set to release her annual report Tuesday, with audits focusing on issues including subway routes, animal welfare services and childhood immunizations.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12173198/auditor-general-ontario-reports-december-2026/",
+   "date": "2026-12-01T12:44:26+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2025/09/CP173631549.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2025/09/CP173631549.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T12:46:13+00:00"
+  },
+  {
+   "id": "f7f02e3a15e2059f",
+   "title": "Canada warns it could take some services offline amid suspected AI cyberattack",
+   "summary": "",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930?cmp=rss",
+   "date": "2026-12-01T12:38:41+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/285ec622-de14-460c-9cce-ad4a2cdd2b67,1796127770215/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5981%2C3364%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T12:46:13+00:00"
+  },
+  {
    "id": "337d739ecd005961",
    "title": "Nvidia’s Jensen Huang to appear on Capitol Hill as hearings begin – US politics live",
    "summary": "Boss of chipmaker will be grilled during closed-door sessions with House committees today",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-   "date": "2026-12-01T12:18:59+00:00",
+   "date": "2026-12-01T12:38:35+00:00",
    "topic": "us",
    "region": "world",
-   "tags": [
-    "elections"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
     "credit": "Photograph: Evelyn Hockstein/Reuters",
@@ -186,6 +223,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T11:31:07+00:00"
+  },
+  {
+   "id": "f2e1d0b8cddbd8f3",
+   "title": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
+   "summary": "This is a breaking news story.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid?traffic_source=rss",
+   "date": "2026-12-01T12:25:28+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b27065605-1795892998.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b27065605-1795892998.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T12:46:13+00:00"
   },
   {
    "id": "219cb23e39e9e288",
@@ -226,7 +283,7 @@
   },
   {
    "id": "0e32a492eb7becb9",
-   "title": "Russia launches wave of deadly attacks on Ukrainian cities as Estonia closes land border – Europe live",
+   "title": "Russia launches wave of deadly attacks on Ukrainian cities as Estonia closes eastern land border – Europe live",
    "summary": "Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
@@ -310,7 +367,7 @@
   {
    "id": "aaa9b9f4a918e09b",
    "title": "Anthropic delays AI development for six weeks after encryption breakthrough | First Thing",
-   "summary": "Company says it has developed algorithm that can crack encryption designed to be secure against future quantum computers. Plus a first look at Ryan Gosling in the Star Wars universe Good morning.",
+   "summary": "Company says it has developed algorithm that can crack encryption designed to be secure against future quantum computers. Plus a first look at Ryan Gosling in the Star Wars universe Don’t already get First Thing in your inbox? Sign up here Good morning.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/01/first-thing-anthropic-delays-ai-development-for-six-weeks-after-encryption-breakthrough",
    "date": "2026-12-01T11:54:33+00:00",
@@ -361,9 +418,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/020051af-98ed-41db-b80b-5479d8e7d22d,1796128668076/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C8640%2C4860%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/7836addf-eead-4ba5-bb54-0a7d90006459,1796121435224/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C2200%2C1237%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-01T12:17:56+00:00"
@@ -7490,21 +7547,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-28T13:07:17+00:00"
-  },
-  {
-   "id": "509276d54536f572",
-   "title": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
-   "summary": "We look at President Trump's messaging over Thanksgiving, as well as what Congress can get done before the holidays.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list",
-   "date": "2026-11-28T12:39:24+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-11-28T12:48:50+00:00"
   }
  ]
 }

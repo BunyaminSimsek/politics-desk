@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T19:52:13+00:00",
+ "generatedAt": "2026-12-01T20:01:56+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "337d739ecd005961",
+   "title": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live",
+   "summary": "Democratic senator from New York fends off challenge from progressive Chris Van Hollen to serve as majority leader for second time Democrats pick Schumer for Senate leader despite progressive challenge",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+   "date": "2026-12-01T19:58:14+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Jim Watson/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/6a01b071e0633f7c3eadfe37a8c5fbeeef98aaa4/950_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=7a97aacd7496706070a0227c73ac992b",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T11:31:07+00:00"
+  },
+  {
    "id": "d966bf11a35d5688",
    "title": "Cate Blanchett, Kate Winslet and more sign open letter against AI deepfakes",
    "summary": "The open letter from actors' union Equity calls on the U.K. government 'to combat unauthorised and malicious artificial intelligence-generated digital replicas.'",
@@ -177,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/cate-blanchett-ian-mckellen-kate-winslet-open-letter_b3f436.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/cate-blanchett-ian-mckellen-kate-winslet-open-letter_b3f436.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/cate-blanchett-ian-mckellen-kate-winslet-open-letter_b3f436.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/cate-blanchett-ian-mckellen-kate-winslet-open-letter_b3f436.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-12-01T19:52:13+00:00"
@@ -204,28 +226,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T19:42:56+00:00"
-  },
-  {
-   "id": "337d739ecd005961",
-   "title": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live",
-   "summary": "Democratic senator from New York fends off challenge from progressive Chris Van Hollen to serve as majority leader for second time Democrats pick Schumer for Senate leader despite progressive challenge",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-   "date": "2026-12-01T19:26:58+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jim Watson/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/6a01b071e0633f7c3eadfe37a8c5fbeeef98aaa4/950_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=7a97aacd7496706070a0227c73ac992b",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T11:31:07+00:00"
   },
   {
    "id": "301a63fe7b252973",
@@ -658,9 +658,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/e82511aa-b999-404f-8225-8049e6ea3717,1796146163375/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C151%2C5000%2C2812%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/e82511aa-b999-404f-8225-8049e6ea3717,1796146163375/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C151%2C5000%2C2812%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-01T17:48:29+00:00"

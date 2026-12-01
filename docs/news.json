@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T20:01:56+00:00",
+ "generatedAt": "2026-12-01T20:11:26+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -188,6 +188,46 @@
    "addedAt": "2026-12-01T11:31:07+00:00"
   },
   {
+   "id": "5fe5b5d7f527c059",
+   "title": "Protests erupt in Beirut over Hezbollah explosives case",
+   "summary": "Hezbollah supporters burnt tyres and blocked roads in Beirut.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+   "date": "2026-12-01T19:55:43+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796154912.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796154912.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T20:11:26+00:00"
+  },
+  {
+   "id": "82e81a99ad3d9cd8",
+   "title": "‘Very good conversation’: Eisenkot and Trump speak by phone",
+   "summary": "US President Donald Trump called Israeli opposition leader Gadi Eisenkot for their first conversation.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/very-good-conversation-eisenkot-and-trump-speak-by-phone-2?traffic_source=rss",
+   "date": "2026-12-01T19:52:18+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796154728.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796154728.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T20:11:26+00:00"
+  },
+  {
    "id": "d966bf11a35d5688",
    "title": "Cate Blanchett, Kate Winslet and more sign open letter against AI deepfakes",
    "summary": "The open letter from actors' union Equity calls on the U.K. government 'to combat unauthorised and malicious artificial intelligence-generated digital replicas.'",
@@ -206,6 +246,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T19:52:13+00:00"
+  },
+  {
+   "id": "e581d467aa580c0b",
+   "title": "Ontario auditor general has no plans right now to conduct OSAP audit",
+   "summary": "TORONTO - Ontario's auditor general says she has no plans at the moment to conduct an audit into student financial aid usage at career colleges, in part because the government has hired outside auditors to conduct one.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/news/ontario/ontario-auditor-general-has-no-plans-right-now-to-conduct-osap-audit/article_b979f5cf-d672-503d-80f9-3bad4dc0e56a.html",
+   "date": "2026-12-01T19:47:16+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/40/0409ca65-d48f-5e15-8ff7-948169b98e50/6b0f24fbafc4b.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/40/0409ca65-d48f-5e15-8ff7-948169b98e50/6b0f24fbafc4b.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T20:11:26+00:00"
   },
   {
    "id": "84f5ab6f1d870c50",
@@ -1181,7 +1241,7 @@
   {
    "id": "b60d0dfbbdacfa0b",
    "title": "Senator tables bill to decriminalize some cases of HIV non-disclosure",
-   "summary": "OTTAWA - New Brunswick Sen. Rene Cormier says he will introduce a bill on Tuesday to decriminalize the non-disclosure of HIV status in cases where transmission is not possible.",
+   "summary": "OTTAWA - New Brunswick Sen. Rene Cormier introduced a bill Tuesday that would decriminalize the non-disclosure of HIV status in cases where transmission is not possible.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/senator-tables-bill-to-decriminalize-some-cases-of-hiv-non-disclosure/article_210383ef-ed10-5321-801e-ed2e6f1c24e2.html",
    "date": "2026-12-01T16:22:45+00:00",
@@ -2050,9 +2110,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/008fb4e3-22f4-4984-98bb-c0872dd1dfb9,1796155371523/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C98%2C6629%2C3728%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/008fb4e3-22f4-4984-98bb-c0872dd1dfb9,1796136133867/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C284%2C6629%2C3728%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-01T12:46:13+00:00"
@@ -8194,69 +8254,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-29T03:35:26+00:00"
-  },
-  {
-   "id": "62999298ed0daff6",
-   "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
-   "summary": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into space European leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
-   "date": "2026-11-29T07:00:03+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Ronan Lietar/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/a53ac149c39c41c998fa98053ccaacf5a4725460/681_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=a31132ee2a2a4b96c01065126bb8b5ac",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T07:14:36+00:00"
-  },
-  {
-   "id": "a401906e95613277",
-   "title": "Journalism is quietly stifled across Latin America",
-   "summary": "Journalists face not just brutal violence but also growing political and economic pressure that silences them.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/opinions/2026/11/29/journalism-is-quietly-stifled-across-latin-america?traffic_source=rss",
-   "date": "2026-11-29T06:41:06+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/2025-02-10T194114Z_1523036779_RC2QRCAB83EZ_RTRMADP_3_ECUADOR-ELECTION-1795934111.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/2025-02-10T194114Z_1523036779_RC2QRCAB83EZ_RTRMADP_3_ECUADOR-ELECTION-1795934111.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T06:56:28+00:00"
-  },
-  {
-   "id": "f4e7c5231815ce08",
-   "title": "‘Spent nothing and got nothing’: One Nation candidates question Victorian election campaign strategy",
-   "summary": "Candidates and campaigners ask whether party did all it could to secure expected number of lower house seats given surge in statewide primary vote Live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast Victorian…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb",
-   "date": "2026-11-29T06:15:54+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "One Nation federal leader Pauline Hanson campaigned in several Labor-held seats on Friday, but before that, her campaigning in the Victorian election was…",
-    "credit": "Photograph: William West/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/f066b38187d1de7d9ac684c7e07df75021399ca1/630_0_5456_4365/master/5456.jpg?width=700&quality=85&auto=format&fit=max&s=12e046ca00f83b7a747f399da664aed6",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T07:14:36+00:00"
   }
  ]
 }

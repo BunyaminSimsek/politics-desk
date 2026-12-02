@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T04:50:14+00:00",
+ "generatedAt": "2026-12-02T04:59:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f77e769539-1796175847.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f77e769539-1796175847.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f77e769539-1796175847.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f77e769539-1796175847.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-02T04:50:14+00:00"
@@ -243,10 +243,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/ca52a16b37ff88c6e072902a00ee9f5b487d4d96/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=5df4be7b2e3dde17ae05ed45dbe72fbd",
-    "w": 700,
+    "credit": "Photograph: Mick Tsikas/AAP",
     "h": 560,
-    "credit": "Photograph: Mick Tsikas/AAP"
+    "url": "https://i.guim.co.uk/img/media/ca52a16b37ff88c6e072902a00ee9f5b487d4d96/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=5df4be7b2e3dde17ae05ed45dbe72fbd",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-02T04:50:14+00:00"
@@ -700,7 +700,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "elections"

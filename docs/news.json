@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T11:56:23+00:00",
+ "generatedAt": "2026-12-02T12:05:41+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -166,12 +166,34 @@
  ],
  "items": [
   {
+   "id": "8a1b7faa53aa18a5",
+   "title": "Why a campaign for children to pray at dawn is dividing Algeria",
+   "summary": "Some preachers in Algeria have even offered prizes to children who attend dawn prayers.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq8j4w3xn3k2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T11:55:16+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6ebb/live/c15d7080-ee40-11f1-95b3-bff07e36c896.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6ebb/live/c15d7080-ee40-11f1-95b3-bff07e36c896.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T12:05:41+00:00"
+  },
+  {
    "id": "e88f22cd0945fa82",
    "title": "Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China – US politics live",
-   "summary": "Members of Congress say the Nvidia chief failed to answer key questions and accused him of ‘wilful blindness’ Josiah Bates for the Trace Before winning a seat in the US Senate, Abdul El-Sayed led public health agencies in Detroit and Wayne county, Michigan.",
+   "summary": "Members of Congress say the Nvidia chief failed to answer key questions and accused him of ‘wilful blindness’ The US ⁠House of Representatives has voted to pass legislation that will create the most sweeping reforms of federal permitting rules for big energy…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-   "date": "2026-12-02T11:36:30+00:00",
+   "date": "2026-12-02T11:54:56+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -191,7 +213,7 @@
    "summary": "Prime minister will face questions from leader of the opposition and other MPs Ed Miliband , the foreign secretary, has announced that Britain will be the first Nato country to sanction Russia’s answer to the Starlink satellite system.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
-   "date": "2026-12-02T11:34:51+00:00",
+   "date": "2026-12-02T11:51:05+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [
@@ -199,13 +221,35 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/6291cfc6997e0470339143dc23f80d7e5e0a8635/213_415_6221_4977/master/6221.jpg?width=700&quality=85&auto=format&fit=max&s=dabd5432a3035575d58305e20aed7f7c",
+    "url": "https://i.guim.co.uk/img/media/2866db457557e3b54e42e8a898b29a3bcf88d74b/1893_996_3915_3132/master/3915.jpg?width=700&quality=85&auto=format&fit=max&s=c0e67826e1645a4bdc3a44ed0d528aa7",
     "w": 700,
     "h": 560,
-    "credit": "Photograph: Leon Neal/Getty Images"
+    "credit": "Photograph: Victoria Jones/Shutterstock"
    },
    "breaking": false,
    "addedAt": "2026-12-02T09:19:15+00:00"
+  },
+  {
+   "id": "ca87987f414eba3c",
+   "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
+   "summary": "Nato’s Rutte opens meeting of foreign ministers by urging countries to do ‘all they can’ to help Ukraine during ‘difficult winter’ Oh – interesting.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+   "date": "2026-12-02T11:44:56+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Harry Nakos/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/80bb86787477c17d835c2cc0d58dc6e88079dc6c/1085_447_5045_4036/master/5045.jpg?width=700&quality=85&auto=format&fit=max&s=801573cfb448727eadac381ec6d2f81b",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T09:00:28+00:00"
   },
   {
    "id": "1335caafe3320d7f",
@@ -333,28 +377,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T11:09:49+00:00"
-  },
-  {
-   "id": "ca87987f414eba3c",
-   "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
-   "summary": "Nato’s Rutte opens meeting of foreign ministers by urging countries to do ‘all they can’ to help Ukraine during ‘difficult winter’ Oh – interesting.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
-   "date": "2026-12-02T10:58:13+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Harry Nakos/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/80bb86787477c17d835c2cc0d58dc6e88079dc6c/1085_447_5045_4036/master/5045.jpg?width=700&quality=85&auto=format&fit=max&s=801573cfb448727eadac381ec6d2f81b",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T09:00:28+00:00"
   },
   {
    "id": "eb6ec45434b91989",
@@ -8157,26 +8179,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T03:30:44+00:00"
-  },
-  {
-   "id": "41a008f0fcd98023",
-   "title": "Blaze at Hong Kong warehouse triggers probe and inspections",
-   "summary": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-30T03:06:39+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/eeed/live/b7fa8150-ed45-11f1-ac54-1f38bfb8a783.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/eeed/live/b7fa8150-ed45-11f1-ac54-1f38bfb8a783.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T03:12:22+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T09:09:36+00:00",
+ "generatedAt": "2026-12-02T09:19:15+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "source": "Global News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 24
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "ca87987f414eba3c",
+   "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
+   "summary": "Ministers are meeting amid growing tensions with Russia and concerns about a possible escalation in Ukraine Nato’s secretary general Mark Rutte urged Russia to “play ball” and move towards ending the war in Ukraine, as he also warned against “increasingly…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+   "date": "2026-12-02T09:09:14+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Virginia Mayo/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/e75e21eace86fbffe18b611fb91591c9b92badc3/2149_1651_5137_4109/master/5137.jpg?width=700&quality=85&auto=format&fit=max&s=b8ad1bf1d3068cb79d27b31ad027d368",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T09:00:28+00:00"
+  },
+  {
+   "id": "80139babbd4d91dc",
+   "title": "Badenoch suspends MP selection process over concerns the ‘wrong candidates’ are getting through – UK politics live",
+   "summary": "The party announced a covenant that required candidates to sign up to leaving the ECHR and staying out of the EU Good morning. On Friday last week Kemi Badenoch announced a significant change in the way the Conservative party chooses its election candidates.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
+   "date": "2026-12-02T09:03:30+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/d09cf0dd790036c4248ca1a7a3d1d19deda2bcbb/408_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=9c9e7bdfb5137313a76497985f400ad0",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Stefan Rousseau/PA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T09:19:15+00:00"
+  },
+  {
    "id": "faa1716ac193cac7",
    "title": "Poilievre's Conservatives face an uphill battle in crucial Brantford byelection",
    "summary": "Conservative Leader Pierre Poilievre has given up many of his weekends this fall to campaign in the southwestern Ontario riding of Brantford-Brant South ahead of a critical federal byelection on Monday that could decide his fate.",
@@ -179,9 +221,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/e197efb7-dcd3-4865-a043-ed648f5eba1e,1796174514155/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C4500%2C2531%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/e197efb7-dcd3-4865-a043-ed648f5eba1e,1796174514155/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C4500%2C2531%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-02T09:09:36+00:00"
@@ -198,9 +240,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/afe96c8f-0fa7-4302-9315-cc255861b28e,1796165371441/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C136%2C2672%2C1503%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/afe96c8f-0fa7-4302-9315-cc255861b28e,1796165371441/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C136%2C2672%2C1503%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-02T09:09:36+00:00"
@@ -217,35 +259,13 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b0fdc2e61-1796201518.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b0fdc2e61-1796201518.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b0fdc2e61-1796201518.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b0fdc2e61-1796201518.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-02T09:09:36+00:00"
-  },
-  {
-   "id": "ca87987f414eba3c",
-   "title": "Russia knows our red lines, Nato chief says as foreign ministers meet in Brussels – Europe live",
-   "summary": "Ministers are meeting amid growing tensions with Russia and concerns about a possible escalation in Ukraine Nato’s foreign ministers are meeting in Brussels this morning amid growing tensions with Russia and concerns about a possible escalation as the war in…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
-   "date": "2026-12-02T08:41:09+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Virginia Mayo/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e75e21eace86fbffe18b611fb91591c9b92badc3/2149_1651_5137_4109/master/5137.jpg?width=700&quality=85&auto=format&fit=max&s=b8ad1bf1d3068cb79d27b31ad027d368",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T09:00:28+00:00"
   },
   {
    "id": "6d90be285c914fa3",
@@ -346,6 +366,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T07:18:26+00:00"
+  },
+  {
+   "id": "18cc6769de704b77",
+   "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
+   "summary": "Xi knows it will be a major diplomatic coup if he can deliver Donald Trump a meeting with North Korean leader Walking down the sumptuous red carpet in Beijing’s Great Hall of the People, Kim Jong-un beamed as he approached Xi Jinping, China’s leader.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
+   "date": "2026-12-02T06:28:52+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/8465a2ec6ae84d38b1c83ac83f7dc60a38e55bdd/393_0_3100_2479/master/3100.jpg?width=700&quality=85&auto=format&fit=max&s=437eb07c3670d59fd5fe786429660306",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: KCNA VIA KNS/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T09:19:15+00:00"
   },
   {
    "id": "9568f5c19d2e1320",
@@ -8167,48 +8207,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-29T19:57:43+00:00"
-  },
-  {
-   "id": "887120c6c6e74c98",
-   "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
-   "summary": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
-   "date": "2026-11-29T19:30:23+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795979625.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795979625.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T19:39:12+00:00"
-  },
-  {
-   "id": "6d4d2831d919ad95",
-   "title": "Right, far-right parties set to win Spain’s elections",
-   "summary": "Alliance between People's Party and Vox may bring far right into national government for the first time since Franco.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
-   "date": "2026-11-29T19:20:37+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T143253Z_1272635676_RC2OXOA2XSFZ_RTRMADP_3_SPAIN-ELECTION-1795964426.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T143253Z_1272635676_RC2OXOA2XSFZ_RTRMADP_3_SPAIN-ELECTION-1795964426.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T19:39:12+00:00"
   }
  ]
 }

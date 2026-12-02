@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T09:19:15+00:00",
+ "generatedAt": "2026-12-02T09:28:24+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -168,13 +168,15 @@
   {
    "id": "ca87987f414eba3c",
    "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
-   "summary": "Ministers are meeting amid growing tensions with Russia and concerns about a possible escalation in Ukraine Nato’s secretary general Mark Rutte urged Russia to “play ball” and move towards ending the war in Ukraine, as he also warned against “increasingly…",
+   "summary": "Nato’s Rutte opens meeting of foreign ministers by urging countries to do ‘all they can’ to help Ukraine during ‘difficult winter’ And the rest of the meeting will continue behind the closed doors.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
-   "date": "2026-12-02T09:09:14+00:00",
+   "date": "2026-12-02T09:13:03+00:00",
    "topic": "ukraine",
    "region": "world",
-   "tags": [],
+   "tags": [
+    "defence"
+   ],
    "kind": "news",
    "image": {
     "credit": "Photograph: Virginia Mayo/AP",
@@ -199,10 +201,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/d09cf0dd790036c4248ca1a7a3d1d19deda2bcbb/408_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=9c9e7bdfb5137313a76497985f400ad0",
-    "w": 700,
+    "credit": "Photograph: Stefan Rousseau/PA",
     "h": 560,
-    "credit": "Photograph: Stefan Rousseau/PA"
+    "url": "https://i.guim.co.uk/img/media/d09cf0dd790036c4248ca1a7a3d1d19deda2bcbb/408_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=9c9e7bdfb5137313a76497985f400ad0",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-02T09:19:15+00:00"
@@ -379,10 +381,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/8465a2ec6ae84d38b1c83ac83f7dc60a38e55bdd/393_0_3100_2479/master/3100.jpg?width=700&quality=85&auto=format&fit=max&s=437eb07c3670d59fd5fe786429660306",
-    "w": 700,
+    "credit": "Photograph: KCNA VIA KNS/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: KCNA VIA KNS/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/8465a2ec6ae84d38b1c83ac83f7dc60a38e55bdd/393_0_3100_2479/master/3100.jpg?width=700&quality=85&auto=format&fit=max&s=437eb07c3670d59fd5fe786429660306",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-02T09:19:15+00:00"
@@ -1106,7 +1108,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "elections"
@@ -2134,6 +2136,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T17:48:29+00:00"
+  },
+  {
+   "id": "de20f12edd8bc396",
+   "title": "Schumer and Van Hollen pledge to 'work together'",
+   "summary": "US Senate Democrats chose Chuck Schumer as majority leader for the next Congress, defeating a challenge from Chris Van Hollen, who argued voters wanted new congressional leadership.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/ck7v2md5n41lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T17:23:07+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7cd4/live/e3d0ef20-edaa-11f1-a094-5fdc692f3e33.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7cd4/live/e3d0ef20-edaa-11f1-a094-5fdc692f3e33.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T09:28:24+00:00"
   },
   {
    "id": "c7f8c626abc3b798",
@@ -8187,26 +8209,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-29T20:34:09+00:00"
-  },
-  {
-   "id": "35de57a5d7da6d7e",
-   "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
-   "summary": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
-   "date": "2026-11-29T19:32:45+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795980753.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795980753.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T19:57:43+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T13:19:50+00:00",
+ "generatedAt": "2026-12-02T13:29:01+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -53,7 +53,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
    "ok": true,
-   "kept": 14
+   "kept": 12
   },
   {
    "source": "BBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 14
+   "kept": 15
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -166,12 +166,34 @@
  ],
  "items": [
   {
+   "id": "90cc24b446c689f1",
+   "title": "Russia’s war against Ukraine could spread across the globe, US warns",
+   "summary": "US secretary of state, Marco Rubio, tells Nato ministers ongoing war now risks ‘metastasising’ and spreading to other countries Europe live – latest updates Russia’s war against Ukraine increasingly risks “metastasising” into other countries, the US secretary…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe",
+   "date": "2026-12-02T13:22:56+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/47df21bcab6cb97dc735f218618c39b19ce7583d/2144_0_6112_4890/master/6112.jpg?width=700&quality=85&auto=format&fit=max&s=140cee09378fdbb61502df72183eb427",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Nicolas Tucat/Pool AFP/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T13:29:01+00:00"
+  },
+  {
    "id": "e88f22cd0945fa82",
    "title": "Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China – live",
    "summary": "Members of Congress say the Nvidia chief failed to answer key questions and accused him of ‘wilful blindness’",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-   "date": "2026-12-02T13:01:44+00:00",
+   "date": "2026-12-02T13:22:18+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -184,6 +206,48 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T11:19:28+00:00"
+  },
+  {
+   "id": "bab0244a76b3dd12",
+   "title": "‘It’s humiliating’: Common Iranians bear the brunt of US siege",
+   "summary": "Iranian economy is projected to take more blows, while US sanctions also isolate people, ostensibly to hurt the state.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/common-iranians-bear-the-brunt-of-us-siege?traffic_source=rss",
+   "date": "2026-12-02T13:13:54+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-28T182617Z_1489603528_RC2XQNAXGT0Z_RTRMADP_3_IRAN-CURRENCY-1-1796212345.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-28T182617Z_1489603528_RC2XQNAXGT0Z_RTRMADP_3_IRAN-CURRENCY-1-1796212345.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T13:29:01+00:00"
+  },
+  {
+   "id": "ca87987f414eba3c",
+   "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
+   "summary": "Nato’s Rutte opens meeting of foreign ministers by urging countries to do ‘all they can’ to help Ukraine during ‘difficult winter’ Oh – interesting.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+   "date": "2026-12-02T13:12:21+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Harry Nakos/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/80bb86787477c17d835c2cc0d58dc6e88079dc6c/1085_447_5045_4036/master/5045.jpg?width=700&quality=85&auto=format&fit=max&s=801573cfb448727eadac381ec6d2f81b",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T09:00:28+00:00"
   },
   {
    "id": "80139babbd4d91dc",
@@ -246,28 +310,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T12:51:50+00:00"
-  },
-  {
-   "id": "ca87987f414eba3c",
-   "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
-   "summary": "Nato’s Rutte opens meeting of foreign ministers by urging countries to do ‘all they can’ to help Ukraine during ‘difficult winter’ Oh – interesting.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
-   "date": "2026-12-02T12:24:52+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Harry Nakos/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/80bb86787477c17d835c2cc0d58dc6e88079dc6c/1085_447_5045_4036/master/5045.jpg?width=700&quality=85&auto=format&fit=max&s=801573cfb448727eadac381ec6d2f81b",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T09:00:28+00:00"
   },
   {
    "id": "8a1b7faa53aa18a5",
@@ -1574,10 +1616,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/cb/fcb78234-e63e-4365-9212-bccb628874dc/6b1018ff7798c.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 820,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/cb/fcb78234-e63e-4365-9212-bccb628874dc/6b1018ff7798c.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/cb/fcb78234-e63e-4365-9212-bccb628874dc/6b1018ff7798c.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/cb/fcb78234-e63e-4365-9212-bccb628874dc/6b1018ff7798c.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-02T00:26:42+00:00"
@@ -1726,7 +1768,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "elections"
@@ -8126,46 +8168,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T07:10:32+00:00"
-  },
-  {
-   "id": "53fdbe5c3edcb540",
-   "title": "Bangladesh must not let political violence take over",
-   "summary": "As Sheikh Hasina talks of her return, violence is spiking. The Bangladeshi authorities must maintain control.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/opinions/2026/11/30/bangladesh-must-not-let-political-violence-take-over?traffic_source=rss",
-   "date": "2026-11-30T06:21:23+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-18T074321Z_1622664540_RC27QOAAFU7J_RTRMADP_3_BANGLADESH-POLITICS-1796019624.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-18T074321Z_1622664540_RC27QOAAFU7J_RTRMADP_3_BANGLADESH-POLITICS-1796019624.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T06:33:51+00:00"
-  },
-  {
-   "id": "441a328aeac39b96",
-   "title": "Spain's far right eyeing role in power for first time in 51 years",
-   "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-30T06:03:19+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8ef7/live/e898f4a0-ec90-11f1-99a1-253766e7ad8b.png",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/8ef7/live/e898f4a0-ec90-11f1-99a1-253766e7ad8b.png",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T03:21:34+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T05:18:12+00:00",
+ "generatedAt": "2026-12-02T05:27:45+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -65,7 +65,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "Al Jazeera",
@@ -177,13 +177,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/41af09636830921923752040cec0f4f3ff2a5116/0_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=4e1ac0ea3dfbdc1a6db8e44bf5c865c8",
-    "w": 700,
+    "credit": "Composite: Jacob Taylor/The Guardian",
     "h": 560,
-    "credit": "Composite: Jacob Taylor/The Guardian"
+    "url": "https://i.guim.co.uk/img/media/41af09636830921923752040cec0f4f3ff2a5116/0_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=4e1ac0ea3dfbdc1a6db8e44bf5c865c8",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-02T05:18:12+00:00"
+  },
+  {
+   "id": "4790667f0e753652",
+   "title": "North Korea and China pledged closer ties in Kim's first state visit",
+   "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T05:04:02+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T05:27:45+00:00"
   },
   {
    "id": "67779946be9bf4b4",
@@ -197,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/e3f13637065900db293bc8ca2e868438abe9b5e8/231_0_2750_2200/master/2750.jpg?width=700&quality=85&auto=format&fit=max&s=af0ff1d9ef92c59295c5ff70451c5fac",
-    "w": 700,
+    "credit": "Photograph: Brook Mitchell/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Brook Mitchell/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/e3f13637065900db293bc8ca2e868438abe9b5e8/231_0_2750_2200/master/2750.jpg?width=700&quality=85&auto=format&fit=max&s=af0ff1d9ef92c59295c5ff70451c5fac",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-02T05:18:12+00:00"
@@ -431,9 +451,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/4758843e-0071-4781-9ef0-5c4f6a66f6da,1796080357543/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C4%2C3938%2C2215%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/4758843e-0071-4781-9ef0-5c4f6a66f6da,1796080357543/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C4%2C3938%2C2215%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-02T01:23:51+00:00"
@@ -450,9 +470,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/8fae458b-723a-43c4-82f9-2cfc22c0ad96,1796173326117/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5760%2C3240%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/8fae458b-723a-43c4-82f9-2cfc22c0ad96,1796173326117/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5760%2C3240%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-02T01:14:06+00:00"
@@ -8195,26 +8215,6 @@
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/3f0f05eef282686f3f0401247b3e7e26a12a7f16/0_933_3500_2800/master/3500.jpg?width=700&quality=85&auto=format&fit=max&s=3ea5f4cec9fafebaa3199739975891bf",
     "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T16:33:21+00:00"
-  },
-  {
-   "id": "bc992df1ae3aa8cf",
-   "title": "Canadian FM: We’re entering this new world in a position of strength",
-   "summary": "Canada's finance minister says his country is building bridges abroad, as US trade war drags on",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
-   "date": "2026-11-29T16:04:53+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795968275.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795968275.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-29T16:33:21+00:00"

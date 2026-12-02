@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T22:16:29+00:00",
+ "generatedAt": "2026-12-02T22:26:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,83 @@
   }
  ],
  "items": [
+  {
+   "id": "96325691b3d6ab35",
+   "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+   "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T22:23:32+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T21:19:25+00:00"
+  },
+  {
+   "id": "3b610f76566fe091",
+   "title": "US Supreme Court weighs state bans on assault-style rifles",
+   "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T22:20:42+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T22:26:09+00:00"
+  },
+  {
+   "id": "f9abc523ee9d3ff3",
+   "title": "Sen. Elizabeth Warren speaks on Nvidia and Jensen Huang ahead of hearing",
+   "summary": "NPR's Sacha Pfeiffer talks with Sen. Elizabeth Warren, D-Mass., about the Senate Banking Committee's hearing with CEO Jensen Huang.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing",
+   "date": "2026-12-02T22:19:02+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-02T22:26:09+00:00"
+  },
+  {
+   "id": "069992cebc275c41",
+   "title": "Pentagon undersecretary escalates Ukraine spat with UK defense secretary",
+   "summary": "Elbridge Colby says he ‘completely disagreed’ with Wes Streeting that US should not tell Ukraine how to fight war Elbridge Colby, the US undersecretary of defense, has said he “completely disagreed” with the British defense secretary’s comments that Kyiv’s…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/02/pentagon-uk-ukraine-russia-war-spat",
+   "date": "2026-12-02T22:15:42+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/92473c491d28c11a8f840b69c65a1f6893a43284/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=2384c64ac54106d1a73fa1c58defb83f",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Dursun Aydemir/Anadolu/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T22:26:09+00:00"
+  },
   {
    "id": "e88f22cd0945fa82",
    "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live",
@@ -244,26 +321,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T21:57:56+00:00"
-  },
-  {
-   "id": "96325691b3d6ab35",
-   "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-   "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-02T21:41:44+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T21:19:25+00:00"
   },
   {
    "id": "125976f642e766c3",
@@ -681,9 +738,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/4540f514-3c41-4d99-98c4-9b2c3173799f,1796238983713/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C453%2C7107%2C3997%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/4540f514-3c41-4d99-98c4-9b2c3173799f,1796238983713/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C453%2C7107%2C3997%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-02T20:22:11+00:00"
@@ -741,9 +798,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/a21f3ecf-8264-4b7c-8ece-cbe7b492b7fb,1796239584841/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C477%2C8545%2C4806%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/a21f3ecf-8264-4b7c-8ece-cbe7b492b7fb,1796239584841/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C477%2C8545%2C4806%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-02T20:12:27+00:00"
@@ -1225,9 +1282,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/56062df9-3938-4ab5-856b-d94d1237783a,1796232216685/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C420%2C7902%2C4444%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/56062df9-3938-4ab5-856b-d94d1237783a,1796232216685/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C420%2C7902%2C4444%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-02T18:08:52+00:00"
@@ -2280,7 +2337,7 @@
   {
    "id": "265aadef04eab83f",
    "title": "Abdul El-Sayed takes his gun violence prevention agenda to Washington",
-   "summary": "Michigan’s new senator, a doctor and epidemiologist, sees gun violence as a public health issue.",
+   "summary": "Michigan’s new senator, a doctor and epidemiologist, sees gun violence as a public health issue. But competing demands could make it hard to move his ideas into policy Tell us: what do you think of Democrats choosing Chuck Schumer as Senate majority leader?",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/02/abdul-el-sayed-gun-violence-prevention-agenda-washington",
    "date": "2026-12-02T11:00:28+00:00",
@@ -8120,66 +8177,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T10:33:01+00:00"
-  },
-  {
-   "id": "72fada7dd902a087",
-   "title": "Israeli opposition leader Bennett ‘visited UAE’ amid government talks",
-   "summary": "Together leader Naftali Bennet left Abu Dhabi with understanding UAE could back a unity gov't with Israeli PM Netanyahu.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report?traffic_source=rss",
-   "date": "2026-11-30T17:44:09+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0d715a3bb74-1796043098.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0d715a3bb74-1796043098.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T18:19:32+00:00"
-  },
-  {
-   "id": "7ae827f2b5d804cd",
-   "title": "Nvidia touts new export control as Huang readies for US Congress hearings",
-   "summary": "Lawmakers set to probe reinstated tech giant CEO's affair with alleged Chinese spy later this week.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings?traffic_source=rss",
-   "date": "2026-11-30T17:36:41+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0d9d761180-1796054390.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0d9d761180-1796054390.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T18:09:55+00:00"
-  },
-  {
-   "id": "dca221f18d058127",
-   "title": "What is Masar Badil, group at the centre of disrupted Toronto event?",
-   "summary": "Toronto Police Service shut down an event downtown being hosted by a group that was recently designated a terrorist group by the federal government.",
-   "source": "Global News Toronto",
-   "url": "https://globalnews.ca/news/12171413/masar-badil-toronto-police-event/",
-   "date": "2026-11-30T17:34:39+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/11/Masar-Badil-Toronto-Police-event.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/11/Masar-Badil-Toronto-Police-event.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T17:41:42+00:00"
   }
  ]
 }

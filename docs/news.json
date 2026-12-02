@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T09:00:28+00:00",
+ "generatedAt": "2026-12-02T09:09:36+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "Global News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,66 @@
  ],
  "items": [
   {
+   "id": "faa1716ac193cac7",
+   "title": "Poilievre's Conservatives face an uphill battle in crucial Brantford byelection",
+   "summary": "Conservative Leader Pierre Poilievre has given up many of his weekends this fall to campaign in the southwestern Ontario riding of Brantford-Brant South ahead of a critical federal byelection on Monday that could decide his fate.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/poilievre-conservative-party-brantford-byelection-9.7443895?cmp=rss",
+   "date": "2026-12-02T09:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/e197efb7-dcd3-4865-a043-ed648f5eba1e,1796174514155/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C4500%2C2531%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T09:09:36+00:00"
+  },
+  {
+   "id": "35f258bc225fb521",
+   "title": "The U.S. has a plan to fast-track big projects. Here's how it compares with Canada's",
+   "summary": "A bill getting bipartisan support in the U.S. Congress aims to streamline approvals for major energy infrastructure projects. It has parallels with Canada's Bill C-39, the Carney government's new legislation meant to fast-track major energy and mining projects.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/world/trump-congress-project-approvals-us-canada-9.7442463?cmp=rss",
+   "date": "2026-12-02T09:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/afe96c8f-0fa7-4302-9315-cc255861b28e,1796165371441/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C136%2C2672%2C1503%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T09:09:36+00:00"
+  },
+  {
+   "id": "e203860c6150ae18",
+   "title": "UAE withdraws from Quad group set up to end war in Sudan",
+   "summary": "The four-country Quad ⁠group set up to end the war in Sudan also included the US, Saudi Arabia, and Egypt.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss",
+   "date": "2026-12-02T08:59:25+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b0fdc2e61-1796201518.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b0fdc2e61-1796201518.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T09:09:36+00:00"
+  },
+  {
    "id": "ca87987f414eba3c",
    "title": "Russia knows our red lines, Nato chief says as foreign ministers meet in Brussels – Europe live",
    "summary": "Ministers are meeting amid growing tensions with Russia and concerns about a possible escalation in Ukraine Nato’s foreign ministers are meeting in Brussels this morning amid growing tensions with Russia and concerns about a possible escalation as the war in…",
@@ -179,10 +239,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/e75e21eace86fbffe18b611fb91591c9b92badc3/2149_1651_5137_4109/master/5137.jpg?width=700&quality=85&auto=format&fit=max&s=b8ad1bf1d3068cb79d27b31ad027d368",
-    "w": 700,
+    "credit": "Photograph: Virginia Mayo/AP",
     "h": 560,
-    "credit": "Photograph: Virginia Mayo/AP"
+    "url": "https://i.guim.co.uk/img/media/e75e21eace86fbffe18b611fb91591c9b92badc3/2149_1651_5137_4109/master/5137.jpg?width=700&quality=85&auto=format&fit=max&s=b8ad1bf1d3068cb79d27b31ad027d368",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-02T09:00:28+00:00"
@@ -8149,67 +8209,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-29T19:39:12+00:00"
-  },
-  {
-   "id": "cacf70569090f48e",
-   "title": "Saudi-led coalition urges Houthis to return to negotiations",
-   "summary": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
-   "date": "2026-11-29T19:14:13+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795979442.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795979442.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T19:20:47+00:00"
-  },
-  {
-   "id": "f451a9d850803d39",
-   "title": "Quebec Conservative leader celebrates Bill 21 ruling but calls it 'huge loss' for separatists",
-   "summary": "Quebec Conservative Party Leader Éric Duhaime is calling the Supreme Court's ruling on Bill 21 — the province's religious symbols law — a victory for Quebecers but a \"huge loss\" for the separatist movement that is aiming to boost support.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/bill-21-ruling-secularism-law-separatists-duhaime-st-pierre-plamondon-9.7441096?cmp=rss",
-   "date": "2026-11-29T18:56:20+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/33a26ef3-c3f8-4ba7-9ff7-1d47e3080cde,1795976515002/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4500%2C2531%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T19:02:09+00:00"
-  },
-  {
-   "id": "72f2a20da88622ea",
-   "title": "Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election",
-   "summary": "Maryland Democrat needs 28 supporters to defeat Chuck Schumer for Senate majority leader on Tuesday Senator Chris Van Hollen said on Sunday he has “north of 15” votes in his bid to become the next Senate majority leader, short of the 28 he needs to defeat…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election",
-   "date": "2026-11-29T18:33:17+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Gina M Randazzo/ZUMA Press Wire/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/6d75338197b0b7a838de04620dd816fe7f4faac6/477_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=e7efa5e4ab4534d6ba4f23eb83d07018",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T18:42:54+00:00"
   }
  ]
 }

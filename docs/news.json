@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T22:35:47+00:00",
+ "generatedAt": "2026-12-02T22:45:00+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 21
+   "kept": 20
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -252,10 +252,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/f82216284f236ad63c5b740ca3215eeb546c6803/589_71_3671_2936/master/3671.jpg?width=700&quality=85&auto=format&fit=max&s=5ba973f2ed343369c80a41101de5394a",
-    "w": 700,
+    "credit": "Photograph: Alejandro Martinez/Europa Press/AP",
     "h": 560,
-    "credit": "Photograph: Alejandro Martinez/Europa Press/AP"
+    "url": "https://i.guim.co.uk/img/media/f82216284f236ad63c5b740ca3215eeb546c6803/589_71_3671_2936/master/3671.jpg?width=700&quality=85&auto=format&fit=max&s=5ba973f2ed343369c80a41101de5394a",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-02T22:35:47+00:00"
@@ -296,10 +296,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/19/219ff61a-7ed0-5591-9293-b6f9b0c002c1/6b109877c2c1e.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 804,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/19/219ff61a-7ed0-5591-9293-b6f9b0c002c1/6b109877c2c1e.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/19/219ff61a-7ed0-5591-9293-b6f9b0c002c1/6b109877c2c1e.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/19/219ff61a-7ed0-5591-9293-b6f9b0c002c1/6b109877c2c1e.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-02T22:35:47+00:00"

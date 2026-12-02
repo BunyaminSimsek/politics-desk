@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T02:11:02+00:00",
+ "generatedAt": "2026-12-02T02:20:31+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,9 +166,71 @@
  ],
  "items": [
   {
+   "id": "337d739ecd005961",
+   "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – live",
+   "summary": "Mike Johnson says bill, championed by Donald Trump, will fix ‘broken’ federal permitting; vote passes 249 to 176, including 46 Democrats who voted with Republicans US House votes to pass sweeping reforms of federal permitting rules",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+   "date": "2026-12-02T02:07:15+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Nathan Posner/Anadolu/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/774a91fed52aa1de851222329de0bcf965f37052/1198_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=3b29f772f3c8c7b2234dc5fe7ef303e0",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T11:31:07+00:00"
+  },
+  {
+   "id": "072ba1a375afed03",
+   "title": "Lebanese soldier killed during Hezbollah protests",
+   "summary": "A Lebanese soldier was killed amid protests against the government’s decision to prosecute 13 people.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss",
+   "date": "2026-12-02T01:53:44+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796176338.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796176338.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T02:20:31+00:00"
+  },
+  {
+   "id": "9efa61fbddbe35cd",
+   "title": "Two explosions rock Mexico’s Zacatecas state amid cartel turf war",
+   "summary": "Authorities have yet to establish whether the explosions are connected as experts report a rise in bomb attacks.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/two-explosions-rock-mexicos-zacatecas-state-amid-cartel-turf-war?traffic_source=rss",
+   "date": "2026-12-02T01:46:52+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0f49b9-1796164025.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0f49b9-1796164025.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T02:20:31+00:00"
+  },
+  {
    "id": "507d53730fecbbf2",
    "title": "Jensen Huang tells lawmakers he doesn’t believe he shared secrets with alleged Chinese spy",
-   "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips Jensen Huang , the CEO of Nvidia , appeared before two congressional committees in closed-door sessions on Tuesday.",
+   "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips Jensen Huang , the CEO of Nvidia , appeared before two congressional committees in closed-door sessions on Tuesday in a marathon questioning that…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
    "date": "2026-12-02T01:35:43+00:00",
@@ -186,28 +248,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T10:17:42+00:00"
-  },
-  {
-   "id": "337d739ecd005961",
-   "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – live",
-   "summary": "Mike Johnson says bill, championed by Donald Trump, will fix ‘broken’ federal permitting; vote passes 249 to 176, including 46 Democrats who voted with Republicans US House votes to pass sweeping reforms of federal permitting rules",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-   "date": "2026-12-02T01:32:52+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Nathan Posner/Anadolu/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/774a91fed52aa1de851222329de0bcf965f37052/1198_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=3b29f772f3c8c7b2234dc5fe7ef303e0",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T11:31:07+00:00"
   },
   {
    "id": "8c933ce52fc4f316",
@@ -8176,49 +8216,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-29T15:01:52+00:00"
-  },
-  {
-   "id": "4650087d834b726e",
-   "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-   "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-29T14:47:03+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T09:22:57+00:00"
-  },
-  {
-   "id": "9d45c37673b1e1bd",
-   "title": "France slips into recession: What next for ailing economy as elections loom",
-   "summary": "France's national statistics office, INSEE, found that the economy had contracted by 0.2 percent.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss",
-   "date": "2026-11-29T14:40:04+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "elections",
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c214b-1795957067.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c214b-1795957067.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T14:43:01+00:00"
   }
  ]
 }

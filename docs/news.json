@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T04:41:04+00:00",
+ "generatedAt": "2026-12-02T04:50:14+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 8
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "a161e387cc9a8183",
+   "title": "US House passes bill to force further Epstein file releases",
+   "summary": "The bill would allow state attorneys general and victims to sue the federal government for the release of more records.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/us-house-passes-bill-to-force-further-epstein-file-releases?traffic_source=rss",
+   "date": "2026-12-02T04:41:23+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f77e769539-1796175847.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f77e769539-1796175847.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T04:50:14+00:00"
+  },
+  {
+   "id": "159c89a4a56c721b",
+   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T04:40:45+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 666,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T15:53:59+00:00"
+  },
+  {
    "id": "507d53730fecbbf2",
    "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
    "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips A top Republican lawmaker accused Nvidia chief Jensen Huang of “wilful blindness” to national security concerns, after the CEO of Nvidia appeared…",
@@ -186,6 +228,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T10:17:42+00:00"
+  },
+  {
+   "id": "e62517463112839b",
+   "title": "Jim Chalmers concedes federal Labor is on notice, but rejects calls for policy reset and gas tax",
+   "summary": "Treasurer defends government reforms as national accounts figures show a slowing economy through the three months to September Get our daily political email , free app or daily news podcast The federal treasurer, Jim Chalmers, says the government has heard…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
+   "date": "2026-12-02T03:42:01+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/ca52a16b37ff88c6e072902a00ee9f5b487d4d96/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=5df4be7b2e3dde17ae05ed45dbe72fbd",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Mick Tsikas/AAP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T04:50:14+00:00"
   },
   {
    "id": "337d739ecd005961",
@@ -636,7 +700,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "elections"
@@ -927,28 +991,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T21:17:27+00:00"
-  },
-  {
-   "id": "159c89a4a56c721b",
-   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-   "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-01T21:10:26+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 666,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T15:53:59+00:00"
   },
   {
    "id": "56cf7267d552b5d1",
@@ -8176,48 +8218,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-29T16:05:57+00:00"
-  },
-  {
-   "id": "f881975f3f20b194",
-   "title": "Labour must go further in tackling child poverty, UK voters say",
-   "summary": "Widespread support across main parties, including 87% of Green voters and 74% of Reform voters, poll finds Most voters want Labour to go further in tackling child poverty, a survey suggests, as campaigners urge Andy Burnham to include action on the issue in…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
-   "date": "2026-11-29T15:16:13+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Christopher Furlong/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/cce2f484cc9c3efd753716a2778eb2d0a251d8ba/540_0_4680_3744/master/4680.jpg?width=700&quality=85&auto=format&fit=max&s=f14dd5128fb1b1927edc6e1879d53856",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T15:29:20+00:00"
-  },
-  {
-   "id": "2162f02bfc7ad104",
-   "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
-   "summary": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-   "date": "2026-11-29T14:58:55+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Amir Levy/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=10025aad7fe35a320ca8d1fef47d3dc0",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-28T19:27:21+00:00"
   }
  ]
 }

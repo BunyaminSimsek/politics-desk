@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T22:26:09+00:00",
+ "generatedAt": "2026-12-02T22:35:47+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 21
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -197,13 +197,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-02T22:26:09+00:00"
+  },
+  {
+   "id": "e88f22cd0945fa82",
+   "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live",
+   "summary": "Todd Blanche tells Fox News Nvidia not investigated for illegal sale of chips; Jensen Huang will publicly testify about his affair with an alleged Chinese spy",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+   "date": "2026-12-02T22:20:29+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Evelyn Hockstein/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/669df37266e65b6503af33afca00f4904ee72442/204_0_3179_2543/master/3179.jpg?width=700&quality=85&auto=format&fit=max&s=dac0d5d5cbb37cbd269af817adb25452",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T11:19:28+00:00"
   },
   {
    "id": "f9abc523ee9d3ff3",
@@ -221,6 +241,26 @@
    "addedAt": "2026-12-02T22:26:09+00:00"
   },
   {
+   "id": "a4c5976d05d1f82f",
+   "title": "Pedro Sánchez denies role in alleged plot targeting corruption investigations",
+   "summary": "Outgoing PM says accusations ‘absolutely false’ after Spanish police ask judge to open investigation into him Pedro Sánchez has denied claims he was involved in an alleged plot to sabotage investigations into government corruption after Spanish police asked a…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/02/pedro-sanchez-denies-role-in-alleged-plot-targeting-corruption-investigations",
+   "date": "2026-12-02T22:17:33+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/f82216284f236ad63c5b740ca3215eeb546c6803/589_71_3671_2936/master/3671.jpg?width=700&quality=85&auto=format&fit=max&s=5ba973f2ed343369c80a41101de5394a",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Alejandro Martinez/Europa Press/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T22:35:47+00:00"
+  },
+  {
    "id": "069992cebc275c41",
    "title": "Pentagon undersecretary escalates Ukraine spat with UK defense secretary",
    "summary": "Elbridge Colby says he ‘completely disagreed’ with Wes Streeting that US should not tell Ukraine how to fight war Elbridge Colby, the US undersecretary of defense, has said he “completely disagreed” with the British defense secretary’s comments that Kyiv’s…",
@@ -234,33 +274,35 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/92473c491d28c11a8f840b69c65a1f6893a43284/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=2384c64ac54106d1a73fa1c58defb83f",
-    "w": 700,
+    "credit": "Photograph: Dursun Aydemir/Anadolu/Getty Images",
     "h": 560,
-    "credit": "Photograph: Dursun Aydemir/Anadolu/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/92473c491d28c11a8f840b69c65a1f6893a43284/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=2384c64ac54106d1a73fa1c58defb83f",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-02T22:26:09+00:00"
   },
   {
-   "id": "e88f22cd0945fa82",
-   "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live",
-   "summary": "Todd Blanche tells Fox News Nvidia not investigated for illegal sale of chips; Jensen Huang will publicly testify about his affair with an alleged Chinese spy",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-   "date": "2026-12-02T22:09:38+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
+   "id": "b1bc5512527ac325",
+   "title": "Quebec premier promises in speech to cut immigration, defend province against Ottawa",
+   "summary": "Quebec Premier Paul St-Pierre Plamondon is promising to cut immigration and to defend the province against a federal government that he says constantly abuses its powers.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/news/canada/quebec/quebec-premier-promises-in-speech-to-cut-immigration-defend-province-against-ottawa/article_cee4c8d6-e734-5aa1-8c3c-6cc5df23cbd2.html",
+   "date": "2026-12-02T22:14:15+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "immigration"
+   ],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Evelyn Hockstein/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/669df37266e65b6503af33afca00f4904ee72442/204_0_3179_2543/master/3179.jpg?width=700&quality=85&auto=format&fit=max&s=dac0d5d5cbb37cbd269af817adb25452",
-    "w": 700
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/19/219ff61a-7ed0-5591-9293-b6f9b0c002c1/6b109877c2c1e.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 804,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/19/219ff61a-7ed0-5591-9293-b6f9b0c002c1/6b109877c2c1e.image.jpg?resize=640%2C"
    },
    "breaking": false,
-   "addedAt": "2026-12-02T11:19:28+00:00"
+   "addedAt": "2026-12-02T22:35:47+00:00"
   },
   {
    "id": "5235bd64537c8d60",
@@ -542,7 +584,7 @@
   },
   {
    "id": "db96e48769d9464e",
-   "title": "Canada’s trade negotiator sees opportunity to reignite U.S. trade talks at G20 meeting",
+   "title": "Canada’s top trade negotiator says G20 offers opening for interim U.S. trade deal",
    "summary": "The upcoming G20 meeting in Florida is a \"logical opportunity\" to try to land an interim trade deal, Janice Charette said Wednesday.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/canada-s-trade-negotiator-sees-opportunity-to-reignite-u-s-trade-talks-at-g20-meeting/article_831de9c8-e42c-4044-8a19-138d934d782a.html",
@@ -738,9 +780,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/4540f514-3c41-4d99-98c4-9b2c3173799f,1796238983713/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C453%2C7107%2C3997%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/4540f514-3c41-4d99-98c4-9b2c3173799f,1796238983713/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C453%2C7107%2C3997%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-02T20:22:11+00:00"
@@ -3529,7 +3571,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "elections"
@@ -8137,46 +8179,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T18:00:41+00:00"
-  },
-  {
-   "id": "2b3f8941bd133670",
-   "title": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
-   "summary": "As war drags on, conflict-related psychological trauma fuels despair and suicidal thoughts among survivors.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss",
-   "date": "2026-11-30T17:50:11+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/IMG_4152-1796048370.jpeg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/IMG_4152-1796048370.jpeg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T18:19:32+00:00"
-  },
-  {
-   "id": "670bbd3cb6e85550",
-   "title": "Burnham urges Channel 4 to listen to Huw Edwards documentary critics before taking decision on airing – UK politics live",
-   "summary": "PM is answering committee questions on domestic and global challenges for first time Andy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns about the speed at which advanced artificial intelligence…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
-   "date": "2026-11-30T17:46:08+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Justin Tallis/PA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/a29ce465f371f9983cdca1599af7d205f924bbc6/901_0_4491_3592/master/4491.jpg?width=700&quality=85&auto=format&fit=max&s=b2b2f6ecd89de073a9dc3e75e097f518",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T10:33:01+00:00"
   }
  ]
 }

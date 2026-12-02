@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T01:23:51+00:00",
+ "generatedAt": "2026-12-02T01:33:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 22
   },
   {
    "source": "The Guardian",
@@ -166,31 +166,12 @@
  ],
  "items": [
   {
-   "id": "8c933ce52fc4f316",
-   "title": "Investor arranged texts from phone of 'Crypto King' during kidnapping, Crown alleges",
-   "summary": "One of so-called \"Crypto King\" Aiden Pleterski's investors, Akil Heywood, orchestrated text messages sent from Pleterski's phone during his kidnapping, the prosecution alleged on cross-examination of Heywood in Ontario Superior Court on Tuesday.",
-   "source": "CBC Toronto",
-   "url": "https://www.cbc.ca/news/canada/toronto/akil-heywood-cross-examination-9.7444207?cmp=rss",
-   "date": "2026-12-02T01:17:38+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://i.cbc.ca/ais/4758843e-0071-4781-9ef0-5c4f6a66f6da,1796080357543/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C4%2C3938%2C2215%29%3B",
-    "credit": "",
-    "caption": ""
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T01:23:51+00:00"
-  },
-  {
    "id": "337d739ecd005961",
    "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – live",
    "summary": "Mike Johnson says bill, championed by Donald Trump, will fix ‘broken’ federal permitting; vote passes 249 to 176, including 46 Democrats who voted with Republicans US House votes to pass sweeping reforms of federal permitting rules",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-   "date": "2026-12-02T01:16:31+00:00",
+   "date": "2026-12-02T01:21:57+00:00",
    "topic": "us",
    "region": "world",
    "tags": [
@@ -205,6 +186,25 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T11:31:07+00:00"
+  },
+  {
+   "id": "8c933ce52fc4f316",
+   "title": "Investor arranged texts from phone of 'Crypto King' during kidnapping, Crown alleges",
+   "summary": "One of so-called \"Crypto King\" Aiden Pleterski's investors, Akil Heywood, orchestrated text messages sent from Pleterski's phone during his kidnapping, the prosecution alleged on cross-examination of Heywood in Ontario Superior Court on Tuesday.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/news/canada/toronto/akil-heywood-cross-examination-9.7444207?cmp=rss",
+   "date": "2026-12-02T01:17:38+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "caption": "",
+    "credit": "",
+    "url": "https://i.cbc.ca/ais/4758843e-0071-4781-9ef0-5c4f6a66f6da,1796080357543/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C4%2C3938%2C2215%29%3B"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T01:23:51+00:00"
   },
   {
    "id": "b7c71e7fa210d6c1",
@@ -346,7 +346,7 @@
   },
   {
    "id": "ae64df39d23d9bef",
-   "title": "Five Quebec suspects charged in Toronto home invasion amid self-defence law debate",
+   "title": "5 Quebec suspects charged in Toronto home invasion amid self-defence law debate",
    "summary": "The arrests come as a string of violent home invasions in Ontario fuels calls for stronger legal protections for people who defend themselves against intruders.",
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/news/12174492/five-quebec-suspects-toronto-home-invasion-self-defence-laws/",
@@ -358,10 +358,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Screenshot-2026-12-01-194843.png?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 643,
     "h": 432,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Screenshot-2026-12-01-194843.png?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Screenshot-2026-12-01-194843.png?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Screenshot-2026-12-01-194843.png?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 643
    },
    "breaking": false,
    "addedAt": "2026-12-02T01:23:51+00:00"
@@ -530,7 +530,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "elections"
@@ -815,9 +815,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/0501efa8-c4b8-477d-a2b1-d8e2b4b6e483,1796158303776/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4194%2C2359%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/0501efa8-c4b8-477d-a2b1-d8e2b4b6e483,1796158303776/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4194%2C2359%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-01T21:17:27+00:00"

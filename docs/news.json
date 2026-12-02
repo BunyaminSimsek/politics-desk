@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T20:51:02+00:00",
+ "generatedAt": "2026-12-02T21:00:38+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,32 +166,12 @@
  ],
  "items": [
   {
-   "id": "188057c8886bacdc",
-   "title": "Construction deadline looms for Ontario child-care operators",
-   "summary": "Updated funding guidelines from the Ministry of Education say that if the child-care centres don't meet the Dec. 31 deadline, they will have to return government money.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12175939/construction-deadline-looms-for-ontario-child-care-operators/",
-   "date": "2026-12-02T20:43:04+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/4eb842e88ed67bbdfa01035d274a28e6a43df894288b38c7c0baaab528cf17d2.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
-    "h": 709,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/4eb842e88ed67bbdfa01035d274a28e6a43df894288b38c7c0baaab528cf17d2.jpg?w=640&h=427&crop=1&quality=70&strip=all"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T20:51:02+00:00"
-  },
-  {
    "id": "e88f22cd0945fa82",
    "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ ahead of Jensen Huang’s public hearing – live",
    "summary": "Todd Blanche tells Fox News Nvidia not investigated for illegal sale of chips; Jensen Huang will publicly testify about his affair with an alleged Chinese spy",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-   "date": "2026-12-02T20:29:38+00:00",
+   "date": "2026-12-02T20:53:06+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -204,6 +184,46 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T11:19:28+00:00"
+  },
+  {
+   "id": "188057c8886bacdc",
+   "title": "Construction deadline looms for Ontario child-care operators",
+   "summary": "Updated funding guidelines from the Ministry of Education say that if the child-care centres don't meet the Dec. 31 deadline, they will have to return government money.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12175939/construction-deadline-looms-for-ontario-child-care-operators/",
+   "date": "2026-12-02T20:43:04+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 709,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/4eb842e88ed67bbdfa01035d274a28e6a43df894288b38c7c0baaab528cf17d2.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/4eb842e88ed67bbdfa01035d274a28e6a43df894288b38c7c0baaab528cf17d2.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T20:51:02+00:00"
+  },
+  {
+   "id": "364778f5e3665310",
+   "title": "Rubio: Russia-Ukraine war could spread across the globe",
+   "summary": "US Secretary of State Marco Rubio warned that Russia’s war in Ukraine risks “metastasising” into NATO territory.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss",
+   "date": "2026-12-02T20:37:33+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b108168-1796243816.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b108168-1796243816.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T21:00:38+00:00"
   },
   {
    "id": "a3602899383bb809",
@@ -318,9 +338,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/6272d3b3-9617-485c-8b8a-9b7fd5699397,1796240472175/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5206%2C2928%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/6272d3b3-9617-485c-8b8a-9b7fd5699397,1796240472175/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5206%2C2928%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-02T20:51:02+00:00"
@@ -642,9 +662,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1c8523c9-0ff5-4494-bebe-54b2d0ee1a47,1796235409143/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C423%2C8119%2C4566%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1c8523c9-0ff5-4494-bebe-54b2d0ee1a47,1796235409143/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C423%2C8119%2C4566%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-02T18:46:33+00:00"
@@ -8160,26 +8180,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T16:54:46+00:00"
-  },
-  {
-   "id": "5313fd753312a63c",
-   "title": "Data centres to face higher electricity charges under Ontario plan",
-   "summary": "TORONTO - New and existing data centres will pay more for electricity than other industrial users, the Ontario government said Monday, unveiling a strategy intended to court major artificial intelligence investments.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/business/data-centres-to-face-higher-electricity-charges-under-ontario-plan/article_b37c2838-8d48-555f-98b9-3aaedc66edd4.html",
-   "date": "2026-11-30T16:31:00+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/ac/dacc7e05-52e0-5b00-8f61-f06573e02ebe/6b0da5b74bbee.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/ac/dacc7e05-52e0-5b00-8f61-f06573e02ebe/6b0da5b74bbee.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T21:48:35+00:00"
   }
  ]
 }

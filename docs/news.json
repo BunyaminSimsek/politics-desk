@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T00:08:12+00:00",
+ "generatedAt": "2026-12-02T00:17:28+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -171,7 +171,7 @@
    "summary": "Mike Johnson says bill, championed by Donald Trump, will fix ‘broken’ federal permitting; vote passes 249 to 176, including 46 Democrats who voted with Republicans US House votes to pass sweeping reforms of federal permitting rules",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-   "date": "2026-12-01T23:53:02+00:00",
+   "date": "2026-12-02T00:01:54+00:00",
    "topic": "us",
    "region": "world",
    "tags": [
@@ -186,6 +186,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T11:31:07+00:00"
+  },
+  {
+   "id": "7ad3ea9fbce90297",
+   "title": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
+   "summary": "Saudi Arabia and Qatar sign a defence pact to strengthen \"joint coordination\" amid heightened regional tensions.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss",
+   "date": "2026-12-02T00:00:00+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26323507953021-1796162421.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26323507953021-1796162421.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T00:17:28+00:00"
   },
   {
    "id": "1d13f3c8d73b6d25",
@@ -309,7 +331,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "elections"
@@ -8205,28 +8227,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-29T21:11:17+00:00"
-  },
-  {
-   "id": "2b7c222313372ccb",
-   "title": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
-   "summary": "Lobby group Made UK says bringing down cost will be one of first tests of Burnham’s reindustrialisation drive in 10-year plan Britain’s manufacturers are calling for a “big bang” reform of electricity prices, claiming it would reduce inflation and increase…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
-   "date": "2026-11-29T14:00:12+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Darren Staples/PA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/2392e781bcf08b221e2140bf7642849901a7a97f/582_27_2418_1934/master/2418.jpg?width=700&quality=85&auto=format&fit=max&s=c9ec9d88a715a8dd536656191514eb88",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T14:15:53+00:00"
   }
  ]
 }

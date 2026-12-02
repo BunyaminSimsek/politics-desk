@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T12:05:41+00:00",
+ "generatedAt": "2026-12-02T12:14:52+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 14
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,63 @@
  ],
  "items": [
   {
+   "id": "80139babbd4d91dc",
+   "title": "Burnham and Badenoch clash over schools at PMQs – UK politics live",
+   "summary": "Prime minister is taking questions from leader of the opposition and other MPs Ed Miliband , the foreign secretary, has announced that Britain will be the first Nato country to sanction Russia’s answer to the Starlink satellite system.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
+   "date": "2026-12-02T12:07:57+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Victoria Jones/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/2866db457557e3b54e42e8a898b29a3bcf88d74b/1893_996_3915_3132/master/3915.jpg?width=700&quality=85&auto=format&fit=max&s=c0e67826e1645a4bdc3a44ed0d528aa7",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T09:19:15+00:00"
+  },
+  {
+   "id": "d7c3fed982dcfd30",
+   "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+   "summary": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+   "date": "2026-12-02T12:06:30+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-02T12:14:52+00:00"
+  },
+  {
+   "id": "2fc9006f493aad88",
+   "title": "New York extends hotel stays for families displaced by Brooklyn building collapse",
+   "summary": "Advocates say families ‘irate’ over city’s response to tragedy in Flatbush that killed eight people and left many homeless After weeks of pressure from city council and local advocates, New York officials have extended hotel accommodations for the 13…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/02/new-york-brooklyn-building-collapse",
+   "date": "2026-12-02T12:00:29+00:00",
+   "topic": "toronto",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/2e7e5db1674c2d6061bb9b2aa92ca96efceba95d/195_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=a9440839f9314573bf6e8542c7d03ef1",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Adam Gray/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T12:14:52+00:00"
+  },
+  {
    "id": "8a1b7faa53aa18a5",
    "title": "Why a campaign for children to pray at dawn is dividing Algeria",
    "summary": "Some preachers in Algeria have even offered prizes to children who attend dawn prayers.",
@@ -179,10 +236,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6ebb/live/c15d7080-ee40-11f1-95b3-bff07e36c896.jpg",
-    "w": 1200,
     "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6ebb/live/c15d7080-ee40-11f1-95b3-bff07e36c896.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6ebb/live/c15d7080-ee40-11f1-95b3-bff07e36c896.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6ebb/live/c15d7080-ee40-11f1-95b3-bff07e36c896.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-02T12:05:41+00:00"
@@ -208,26 +265,24 @@
    "addedAt": "2026-12-02T11:19:28+00:00"
   },
   {
-   "id": "80139babbd4d91dc",
-   "title": "Andy Burnham to face Kemi Badenoch at PMQs – UK politics live",
-   "summary": "Prime minister will face questions from leader of the opposition and other MPs Ed Miliband , the foreign secretary, has announced that Britain will be the first Nato country to sanction Russia’s answer to the Starlink satellite system.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
-   "date": "2026-12-02T11:51:05+00:00",
-   "topic": "europe",
+   "id": "de50a76fa87e6ab5",
+   "title": "Israel’s ‘religious war’ threatens Christian survival in the Holy Land",
+   "summary": "Israeli settler attacks on our churches expose the religious extremism the West continues to enable.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/2/israels-religious-war-threatens-christian-survival-in-the-holy-land?traffic_source=rss",
+   "date": "2026-12-02T11:49:45+00:00",
+   "topic": "mideast",
    "region": "world",
-   "tags": [
-    "defence"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/2866db457557e3b54e42e8a898b29a3bcf88d74b/1893_996_3915_3132/master/3915.jpg?width=700&quality=85&auto=format&fit=max&s=c0e67826e1645a4bdc3a44ed0d528aa7",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: Victoria Jones/Shutterstock"
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b0ece05a5-1796132357.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b0ece05a5-1796132357.jpg?resize=640%2C427"
    },
    "breaking": false,
-   "addedAt": "2026-12-02T09:19:15+00:00"
+   "addedAt": "2026-12-02T12:14:52+00:00"
   },
   {
    "id": "ca87987f414eba3c",
@@ -8117,68 +8172,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T05:11:26+00:00"
-  },
-  {
-   "id": "e3c753ae6b0ec307",
-   "title": "Spain swings to the right, handing Vox kingmaker role",
-   "summary": "The far-right party could enter national government for the first time since Spain returned to democracy in 1975.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss",
-   "date": "2026-11-30T04:34:32+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0cd850-1796003920.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0cd850-1796003920.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T04:43:55+00:00"
-  },
-  {
-   "id": "1331e7779085655e",
-   "title": "Indonesians demand justice after teen dies in alleged bullying attack",
-   "summary": "Protests have erupted in Indonesia after a 17-year-old student died following an alleged assault by four teenage girls.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
-   "date": "2026-11-30T03:56:57+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-03.48.03-1796010908.png?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-03.48.03-1796010908.png?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T04:07:22+00:00"
-  },
-  {
-   "id": "ad1cd59ce6892684",
-   "title": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
-   "summary": "French presidential frontrunner among the loudest voices proclaiming the triumph of the People’s party and Vox as sign of the right’s rise across the EU Spain’s rightwing parties win majority, ending Sánchez era Spanish election – latest updates Rightwing…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
-   "date": "2026-11-30T03:17:40+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Luis Soto/SOPA Images/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/2f55a3e6ff30b0869de54184ae7374fcb0084438/960_0_4800_3840/master/4800.jpg?width=700&quality=85&auto=format&fit=max&s=7c5741c1216a3922680531609c6a6ef3",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T03:30:44+00:00"
   }
  ]
 }

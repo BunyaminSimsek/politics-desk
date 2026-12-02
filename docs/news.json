@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T06:14:06+00:00",
+ "generatedAt": "2026-12-02T06:23:21+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/1a0b27a7c74871a9b8450cf25d610fb45e1aac7c/0_0_6513_5210/master/6513.jpg?width=700&quality=85&auto=format&fit=max&s=a7963f1fc4d7175c168e619d09884e91",
-    "w": 700,
+    "credit": "Photograph: Murdo MacLeod/The Guardian",
     "h": 560,
-    "credit": "Photograph: Murdo MacLeod/The Guardian"
+    "url": "https://i.guim.co.uk/img/media/1a0b27a7c74871a9b8450cf25d610fb45e1aac7c/0_0_6513_5210/master/6513.jpg?width=700&quality=85&auto=format&fit=max&s=a7963f1fc4d7175c168e619d09884e91",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-02T06:14:06+00:00"

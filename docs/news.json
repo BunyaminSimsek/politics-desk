@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T21:38:22+00:00",
+ "generatedAt": "2026-12-02T21:48:05+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,45 @@
  ],
  "items": [
   {
+   "id": "96325691b3d6ab35",
+   "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+   "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T21:41:44+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T21:19:25+00:00"
+  },
+  {
+   "id": "125976f642e766c3",
+   "title": "Podcast host Joe Rogan says he doesn’t want to talk politics anymore",
+   "summary": "Podcast host Joe Rogan, who endorsed U.S. President Donald Trump during the 2024 election, has announced that he no longer wants to interview politicians, calling it a \"dirty business.\"",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/entertainment/joe-rogan-jre-podcast-politics-9.7445246?cmp=rss",
+   "date": "2026-12-02T21:41:38+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/cd064e81-9c47-4bc9-a149-fe8f9dd3c7c9,1796238651266/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3033%2C1706%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T21:48:05+00:00"
+  },
+  {
    "id": "aeca6eb6d2518ad2",
    "title": "Federal government to end Own The Podium funding next year",
    "summary": "The program widely credited with Canada’s record-setting performance at the Vancouver 2010 Olympics and Paralympics is winding down.",
@@ -177,7 +216,7 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/03dbd757-b47a-48d1-adae-5bf9b29363f5,1796245455107/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C232%2C4464%2C2511%29%3B",
+    "url": "https://i.cbc.ca/ais/e6dfe02a-4352-474b-9679-c7b0b860dde9,1796247708111/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C69%2C2842%2C1598%29%3B",
     "credit": "",
     "caption": ""
    },
@@ -216,10 +255,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2025/05/ba7fa104a254b16ec066bd4b8fe1d22d786da0466a914c85f23d76717137d408.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2025/05/ba7fa104a254b16ec066bd4b8fe1d22d786da0466a914c85f23d76717137d408.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2025/05/ba7fa104a254b16ec066bd4b8fe1d22d786da0466a914c85f23d76717137d408.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2025/05/ba7fa104a254b16ec066bd4b8fe1d22d786da0466a914c85f23d76717137d408.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-12-02T21:38:22+00:00"
@@ -236,33 +275,13 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/a2/ea2a260a-8ce3-58e2-bdc5-d03199345465/6afe1a099bb5b.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 801,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/a2/ea2a260a-8ce3-58e2-bdc5-d03199345465/6afe1a099bb5b.image.jpg?resize=640%2C"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T21:38:22+00:00"
-  },
-  {
-   "id": "96325691b3d6ab35",
-   "title": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say",
-   "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-02T21:23:48+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/a2/ea2a260a-8ce3-58e2-bdc5-d03199345465/6afe1a099bb5b.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/a2/ea2a260a-8ce3-58e2-bdc5-d03199345465/6afe1a099bb5b.image.jpg?resize=1200%2C",
     "w": 1200
    },
    "breaking": false,
-   "addedAt": "2026-12-02T21:19:25+00:00"
+   "addedAt": "2026-12-02T21:38:22+00:00"
   },
   {
    "id": "a8790aaa861ffb66",
@@ -8158,28 +8177,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T17:32:31+00:00"
-  },
-  {
-   "id": "93ef5e0dacd236f5",
-   "title": "What is Ireland’s ‘triple lock’ on military neutrality?",
-   "summary": "Ireland’s government says reforms will support peacekeeping, but critics fear they could undermine military neutrality.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/30/what-is-irelands-triple-lock-on-military-neutrality?traffic_source=rss",
-   "date": "2026-11-30T17:19:22+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2024/10/2023-11-30T132621Z_1118385716_RC20N4A9S5AH_RTRMADP_3_ISRAEL-PALESTINIANS-LEBANON-UNIFIL-1728672724.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2024/10/2023-11-30T132621Z_1118385716_RC20N4A9S5AH_RTRMADP_3_ISRAEL-PALESTINIANS-LEBANON-UNIFIL-1728672724.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T17:41:42+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T06:04:49+00:00",
+ "generatedAt": "2026-12-02T06:14:06+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 24
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "34997914bdcd82df",
+   "title": "Fewer than half of women would be confident reporting sexual assault to police – UK poll",
+   "summary": "Poll show society needs ‘cultural reset to stamp out epidemic of violence against women and girls’, say Lib Dems Fewer than half of women would feel confident reporting a sexual assault to the police, polling for the Liberal Democrats has found.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/02/fewer-than-half-women-confident-reporting-sexual-assault-uk-poll",
+   "date": "2026-12-02T06:00:23+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/1a0b27a7c74871a9b8450cf25d610fb45e1aac7c/0_0_6513_5210/master/6513.jpg?width=700&quality=85&auto=format&fit=max&s=a7963f1fc4d7175c168e619d09884e91",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Murdo MacLeod/The Guardian"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T06:14:06+00:00"
+  },
   {
    "id": "99b7596de6f28a3a",
    "title": "Bulldozer at glacial lake: Kashmiris protest India building Himalayan road",
@@ -8197,27 +8219,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-29T16:42:31+00:00"
-  },
-  {
-   "id": "42a99a71e7bb419b",
-   "title": "Conservative, far-right parties defeat Socialist PM in Spain's election",
-   "summary": "Conservative and far-right parties defeated Spain's long-standing prime minister, Pedro Sánchez, in Sunday's election, with results that reflect a wider European demand for tighter immigration restrictions.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/spain-election-conservatives-housing-9.7441027?cmp=rss",
-   "date": "2026-11-29T16:35:25+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/88eb8f55-a8da-4427-9214-20e22ea8a024,1795994236878/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T22:16:18+00:00"
   }
  ]
 }

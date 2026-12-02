@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T13:01:01+00:00",
+ "generatedAt": "2026-12-02T13:10:11+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 15
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -199,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b85cbe0e260a977318657ea76ed29baa8af38618/238_0_6630_5304/master/6630.jpg?width=700&quality=85&auto=format&fit=max&s=8452d8d56e18f60b8b4bd94ccc867ec5",
-    "w": 700,
+    "credit": "Photograph: Amer Ghazzal/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Amer Ghazzal/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/b85cbe0e260a977318657ea76ed29baa8af38618/238_0_6630_5304/master/6630.jpg?width=700&quality=85&auto=format&fit=max&s=8452d8d56e18f60b8b4bd94ccc867ec5",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-02T13:01:01+00:00"
@@ -316,7 +316,7 @@
   {
    "id": "2bd7a2c4d222610e",
    "title": "Rubio warns of growing Russia-Ukraine war spillover threats",
-   "summary": "The US Secretary of State says at NATO meeting that any broader conflict would pose 'almost unimaginable' dangers.",
+   "summary": "The US secretary of state says at NATO meeting that any broader conflict would pose 'almost unimaginable' dangers.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss",
    "date": "2026-12-02T12:17:05+00:00",
@@ -843,9 +843,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/e197efb7-dcd3-4865-a043-ed648f5eba1e,1796174514155/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C4500%2C2531%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/e197efb7-dcd3-4865-a043-ed648f5eba1e,1796174514155/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C4500%2C2531%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-02T09:09:36+00:00"
@@ -862,9 +862,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/afe96c8f-0fa7-4302-9315-cc255861b28e,1796165371441/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C136%2C2672%2C1503%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/afe96c8f-0fa7-4302-9315-cc255861b28e,1796165371441/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C136%2C2672%2C1503%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-02T09:09:36+00:00"
@@ -1728,7 +1728,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "elections"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T15:58:10+00:00",
+ "generatedAt": "2026-12-02T16:07:19+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,46 @@
   }
  ],
  "items": [
+  {
+   "id": "e88f22cd0945fa82",
+   "title": "Supreme court hears oral arguments in key assault weapons case – US politics live",
+   "summary": "Case centers around a challenge to state and local laws banning semiautomatic weapons such as AR-15-style rifles",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+   "date": "2026-12-02T15:48:14+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/4d2dd385aad4b18b79b5359568b8530b0831be3e/576_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=9c5e3a4468d1d346c33168e6abc840aa",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Kevin Lamarque/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T11:19:28+00:00"
+  },
+  {
+   "id": "cab62582af0f8c74",
+   "title": "US supreme court hears challenge to assault weapon bans in key gun case",
+   "summary": "The dispute is one of the most prominent gun rights cases before the high court since it expanded protections in 2022 A consequential gun rights dispute reached the supreme court on Wednesday morning as activists challenge bans on semiautomatic weapons, such…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/02/gun-rights-supreme-court-semiautomatic",
+   "date": "2026-12-02T15:44:41+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Alex Wong/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/2649f31bad2b3186c1cc9f7a676b6850740f0681/347_436_4265_3412/master/4265.jpg?width=700&quality=85&auto=format&fit=max&s=b0b62b9c64b74a86dad22284f8d8037b",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T11:19:28+00:00"
+  },
   {
    "id": "fdb657f394d4ef78",
    "title": "Rubio warns Ukraine war risks spreading into other countries",
@@ -288,26 +328,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T09:00:28+00:00"
-  },
-  {
-   "id": "e88f22cd0945fa82",
-   "title": "Top Nvidia lawyer faces lawmakers as Lutnick reverses course and agrees to Senate hearing – live",
-   "summary": "Tim Teter, Nvidia general counsel, answers questions day after Jensen Huang; Trump’s commerce secretary agrees to testimony after subpoena threat",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-   "date": "2026-12-02T15:18:57+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Anna Moneymaker/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/09b5d5061e305c7b68032d2541cd9eed1513e958/503_0_3649_2921/master/3649.jpg?width=700&quality=85&auto=format&fit=max&s=4cce089546b392d9c94d88db741bc55f",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T11:19:28+00:00"
   },
   {
    "id": "44165adec2ce8ee5",
@@ -782,26 +802,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T11:09:49+00:00"
-  },
-  {
-   "id": "cab62582af0f8c74",
-   "title": "US supreme court to weigh semiautomatic weapon bans before pivotal gun rights decision",
-   "summary": "The dispute is one of the most prominent gun rights cases before the high court since it expanded protections in 2022 A consequential gun rights dispute reaches the supreme court on Wednesday morning as activists challenge bans on semiautomatic weapons, such…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/02/gun-rights-supreme-court-semiautomatic",
-   "date": "2026-12-02T11:00:29+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Alex Wong/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/2649f31bad2b3186c1cc9f7a676b6850740f0681/347_436_4265_3412/master/4265.jpg?width=700&quality=85&auto=format&fit=max&s=b0b62b9c64b74a86dad22284f8d8037b",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T11:19:28+00:00"
   },
   {
    "id": "265aadef04eab83f",

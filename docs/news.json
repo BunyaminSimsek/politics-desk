@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T09:46:46+00:00",
+ "generatedAt": "2026-12-02T09:55:57+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,96 @@
   }
  ],
  "items": [
+  {
+   "id": "87d73ebdd6c71c72",
+   "title": "House sends legislation that aims to cut red tape for energy projects to Trump's desk",
+   "summary": "The House of Representatives sent President Trump a sweeping piece of legislation Tuesday that overhauls the country's permitting process.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6060556/house-sends-legislation-that-aims-to-cut-red-tape-for-energy-projects-to-trumps-desk",
+   "date": "2026-12-02T09:43:48+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-02T09:55:57+00:00"
+  },
+  {
+   "id": "3c88aa975092545a",
+   "title": "Senate Democrats select Chuck Schumer to serve as majority leader",
+   "summary": "Chuck Schumer defeated a challenge from Chris Van Hollen and is now on track to be the next majority leader when Democrats take back the Senate in January.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6060464/senate-democrats-select-chuck-schumer-to-serve-as-majority-leader",
+   "date": "2026-12-02T09:43:34+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-02T09:55:57+00:00"
+  },
+  {
+   "id": "8a643e3311fa6e3a",
+   "title": "Lawmakers describe closed-door testimony by Nvidia's Jensen Huang",
+   "summary": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6060363/lawmakers-describe-closed-door-testimony-by-nvidias-jensen-huang",
+   "date": "2026-12-02T09:43:02+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-02T09:55:57+00:00"
+  },
+  {
+   "id": "3a343008fecd4b50",
+   "title": "AI policy analyst reacts to Nvidia's Jensen Huang testimony on Capitol Hill",
+   "summary": "NPR's Michel Martin speaks with AI policy analyst Gregory Allen of Decision Tree Research about the testimony of Jensen Huang on Capitol Hill.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6060252/ai-policy-analyst-reacts-to-nvidias-jensen-huang-testimony-on-capitol-hill",
+   "date": "2026-12-02T09:42:54+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-02T09:55:57+00:00"
+  },
+  {
+   "id": "a71018d4af99f1ce",
+   "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapon bans",
+   "summary": "The Supreme Court hears arguments Wednesday in a major gun case that also assesses states' rights.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-tackles-its-latest-gun-controversy-in-test-of-ar-15-style-weapon-bans",
+   "date": "2026-12-02T09:42:41+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-02T09:55:57+00:00"
+  },
+  {
+   "id": "4a6fa7d20b121e10",
+   "title": "CNN, MS NOW and Politico return to court over access to presidential events",
+   "summary": "Months after suing the White House to regain their press access, three major news outlets are still being kept out of official presidential events. They go before a judge Wednesday.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6060256/cnn-ms-now-and-politico-return-to-court-over-access-to-presidential-events",
+   "date": "2026-12-02T09:42:23+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-02T09:55:57+00:00"
+  },
   {
    "id": "80139babbd4d91dc",
    "title": "Badenoch suspends MP selection process over concerns the ‘wrong candidates’ are getting through – UK politics live",
@@ -223,10 +313,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0fdabb-1796201147.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0fdabb-1796201147.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0fdabb-1796201147.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0fdabb-1796201147.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-02T09:46:46+00:00"
@@ -1130,7 +1220,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "elections"
@@ -8084,133 +8174,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-29T23:49:39+00:00"
-  },
-  {
-   "id": "03712c89877d8b01",
-   "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
-   "summary": "US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
-   "date": "2026-11-29T22:59:53+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 799,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-22.56.52-1795993118.png?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-22.56.52-1795993118.png?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T23:21:27+00:00"
-  },
-  {
-   "id": "b478add78d0cf545",
-   "title": "'905 Day' calls for more funding to GTA regions",
-   "summary": "Leaders from Peel, York, Durham and Halton say a $1.4 billion provincial shortfall is leaving social services behind as their populations grow.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/news/gta/905-day-calls-for-more-funding-to-gta-regions/article_5415f932-a565-4659-8098-95fa22922695.html",
-   "date": "2026-11-29T22:51:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 1200,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/de/8de80b80-1959-5926-93a9-9f5737cb84e9/6b0c97f2b29c8.image.jpg?crop=213%2C213%2C0%2C53&order=crop%2Cresize&resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/de/8de80b80-1959-5926-93a9-9f5737cb84e9/6b0c97f2b29c8.image.jpg?crop=213%2C213%2C0%2C53&order=crop%2Cresize&resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T23:11:51+00:00"
-  },
-  {
-   "id": "357a4776939af52f",
-   "title": "Anand joins other foreign ministers in call for Palestinian elections early next year",
-   "summary": "Canada has joined seven other countries in expressing \"deep regret\" over the postponement of Palestinian elections, saying they are essential to preserve democratic principles and must take place early next year.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/anita-anand-palestinian-elections-foreign-ministers-9.7441192?cmp=rss",
-   "date": "2026-11-29T21:52:36+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/44a93add-8695-46af-9fd7-dc6109ba0287,1795987002755/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C217%2C7832%2C4405%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T21:57:38+00:00"
-  },
-  {
-   "id": "0006df8d1b04d014",
-   "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-   "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-29T21:25:49+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T21:30:04+00:00"
-  },
-  {
-   "id": "e0414a5b0650a67d",
-   "title": "Anand joins other foreign ministers in call for Palestinian elections early next year",
-   "summary": "OTTAWA - Canada has joined seven other countries in expressing \"deep regret\" over the postponement of Palestinian elections, saying they are essential to preserve democratic principles and must take place early next year.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/news/canada/anand-joins-other-foreign-ministers-in-call-for-palestinian-elections-early-next-year/article_8c7c74fd-b4d8-57d6-bae0-595767ff5c96.html",
-   "date": "2026-11-29T20:49:26+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/9a/09a8bb6b-45e8-5b68-804f-951b989ac582/6b0c91291a5e3.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/9a/09a8bb6b-45e8-5b68-804f-951b989ac582/6b0c91291a5e3.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T21:11:17+00:00"
-  },
-  {
-   "id": "43cffc01a5b57016",
-   "title": "Anand joins other foreign ministers in call for Palestinian elections early next year",
-   "summary": "Anand and her counterparts from Australia, Belgium, France, Luxembourg, Norway, Poland and the United Kingdom issued the statement the day Palestinian elections had been scheduled to take place.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/anand-joins-other-foreign-ministers-in-call-for-palestinian-elections-early-next-year/article_8c7c74fd-b4d8-57d6-bae0-595767ff5c96.html",
-   "date": "2026-11-29T20:49:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/9a/09a8bb6b-45e8-5b68-804f-951b989ac582/6b0c91291a5e3.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/9a/09a8bb6b-45e8-5b68-804f-951b989ac582/6b0c91291a5e3.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T22:44:15+00:00"
   }
  ]
 }

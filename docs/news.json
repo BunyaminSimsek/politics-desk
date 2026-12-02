@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T04:22:22+00:00",
+ "generatedAt": "2026-12-02T04:31:32+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "507d53730fecbbf2",
+   "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
+   "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips A top Republican lawmaker accused Nvidia chief Jensen Huang of “wilful blindness” to national security concerns, after the CEO of Nvidia appeared…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+   "date": "2026-12-02T04:13:24+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Finn Gomez/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/3cd51190997b33acf35f5ff4fef0e2dc2660fbb2/552_0_4723_3778/master/4723.jpg?width=700&quality=85&auto=format&fit=max&s=0e901281ba892ccd56e0ef5eb95b74a3",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-01T10:17:42+00:00"
+  },
   {
    "id": "337d739ecd005961",
    "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – as it happened",
@@ -270,28 +292,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T02:20:31+00:00"
-  },
-  {
-   "id": "507d53730fecbbf2",
-   "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
-   "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips A top Republican lawmaker accused Nvidia chief Jensen Huang of “wilful blindness” to national security concerns, after the CEO of Nvidia appeared…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
-   "date": "2026-12-02T01:35:43+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Finn Gomez/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/3cd51190997b33acf35f5ff4fef0e2dc2660fbb2/552_0_4723_3778/master/4723.jpg?width=700&quality=85&auto=format&fit=max&s=0e901281ba892ccd56e0ef5eb95b74a3",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T10:17:42+00:00"
   },
   {
    "id": "8c933ce52fc4f316",
@@ -443,9 +443,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/61b7827e-e482-4aec-b89f-7f05f039147b,1796167202011/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C60%2C6678%2C3756%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/61b7827e-e482-4aec-b89f-7f05f039147b,1796167202011/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C60%2C6678%2C3756%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-02T00:26:42+00:00"

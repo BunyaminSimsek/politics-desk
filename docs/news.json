@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T15:39:35+00:00",
+ "generatedAt": "2026-12-02T15:48:54+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "BBC News",
@@ -53,7 +53,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "BBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 22
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "fdb657f394d4ef78",
+   "title": "Rubio warns Ukraine war risks spreading into other countries",
+   "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T15:39:51+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/8744/live/e5c79fb0-ee52-11f1-99a1-253766e7ad8b.jpg",
+    "w": 1200,
+    "h": 800,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8744/live/e5c79fb0-ee52-11f1-99a1-253766e7ad8b.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T15:48:54+00:00"
+  },
+  {
+   "id": "b64b1c12f71e2779",
+   "title": "The Sánchez era is over as Spain tilts to the right – but no one knows quite how far",
+   "summary": "Alberto Nunez Feijóo of the People’s party will likely lead a government that will include a far-right party for the first time since Franco’s dictatorship • Don’t get This Is Europe delivered to your inbox?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/02/the-sanchez-era-is-over-as-spain-moves-to-the-right-but-no-one-knows-quite-how-far",
+   "date": "2026-12-02T15:27:38+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/5d176f331ae9d01da7148ec0de31a4003d5a3356/379_0_3959_3167/master/3959.jpg?width=700&quality=85&auto=format&fit=max&s=9601b3e69b73f80a707ec318cc009616",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Xinhua/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T15:48:54+00:00"
+  },
+  {
    "id": "ebe2c706dac1e864",
    "title": "What’s behind Netanyahu’s call for protests against Eisenkot’s coalition?",
    "summary": "Netanyahu calls for 'Zionist unity' as opponents warn against violence.",
@@ -177,13 +217,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b100dc7e2b5-1796214215.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b100dc7e2b5-1796214215.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b100dc7e2b5-1796214215.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b100dc7e2b5-1796214215.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-02T15:39:35+00:00"
+  },
+  {
+   "id": "80139babbd4d91dc",
+   "title": "Burnham accuses Badenoch of ranting, after she claims Labour’s education reforms ‘evil’ – UK politics live",
+   "summary": "PM accuses the Conservatives of building a system ‘for some schools and some children, not all’ Ed Miliband , the foreign secretary, has announced that Britain will be the first Nato country to sanction Russia’s answer to the Starlink satellite system.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
+   "date": "2026-12-02T15:26:06+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: House of Commons",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/c175c8f6b36b4ca4b8d116250d95d52fcf0d3a38/1032_0_6110_4891/master/6110.jpg?width=700&quality=85&auto=format&fit=max&s=5150e0605d2e9962e1c6247afb2835de",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T09:19:15+00:00"
   },
   {
    "id": "c0803f59b4511744",
@@ -226,28 +288,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T09:00:28+00:00"
-  },
-  {
-   "id": "80139babbd4d91dc",
-   "title": "Burnham accuses Badenoch of ranting, after she claims Labour’s education reforms ‘evil’ – UK politics live",
-   "summary": "PM accuses the Conservatives of building a system ‘for some schools and some children, not all’ Ed Miliband , the foreign secretary, has announced that Britain will be the first Nato country to sanction Russia’s answer to the Starlink satellite system.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
-   "date": "2026-12-02T15:19:48+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: House of Commons",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/c175c8f6b36b4ca4b8d116250d95d52fcf0d3a38/1032_0_6110_4891/master/6110.jpg?width=700&quality=85&auto=format&fit=max&s=5150e0605d2e9962e1c6247afb2835de",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T09:19:15+00:00"
   },
   {
    "id": "e88f22cd0945fa82",
@@ -1936,7 +1976,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "elections"
@@ -8136,36 +8176,6 @@
    "url": "https://www.npr.org/2026/11/30/nx-s1-6057149/fort-hood-shooter-seeks-to-delay-execution-with-last-minute-legal-challenge",
    "date": "2026-11-30T09:38:34+00:00",
    "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-11-30T09:46:58+00:00"
-  },
-  {
-   "id": "1bc35712e1fc83db",
-   "title": "Trial over Alabama prison conditions begins Monday",
-   "summary": "A trial over conditions at prisons in Alabama starts Monday in Huntsville. The federal government says the state system is violating prisoners' rights.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/11/30/nx-s1-6051550/trial-over-alabama-prison-conditions-begins-monday",
-   "date": "2026-11-30T09:37:39+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-11-30T09:46:58+00:00"
-  },
-  {
-   "id": "fa8248c09551f46e",
-   "title": "New Mexico will start to pay lawmakers, but some question if standards will also rise",
-   "summary": "Voters approved salaries for state lawmakers in New Mexico - one of the last states that pays them little or no salary. But it's raised new questions about how much they should work.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/11/30/nx-s1-6051419/new-mexico-will-start-to-pay-lawmakers-but-some-question-if-standards-will-also-rise",
-   "date": "2026-11-30T09:37:14+00:00",
-   "topic": "latam",
    "region": "world",
    "tags": [],
    "kind": "news",

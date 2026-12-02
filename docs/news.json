@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T09:37:34+00:00",
+ "generatedAt": "2026-12-02T09:46:46+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,12 +166,34 @@
  ],
  "items": [
   {
+   "id": "80139babbd4d91dc",
+   "title": "Badenoch suspends MP selection process over concerns the ‘wrong candidates’ are getting through – UK politics live",
+   "summary": "The party announced a covenant that required candidates to sign up to leaving the ECHR and staying out of the EU Good morning. On Friday last week Kemi Badenoch announced a significant change in the way the Conservative party chooses its election candidates.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
+   "date": "2026-12-02T09:38:56+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Stefan Rousseau/PA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/d09cf0dd790036c4248ca1a7a3d1d19deda2bcbb/408_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=9c9e7bdfb5137313a76497985f400ad0",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-02T09:19:15+00:00"
+  },
+  {
    "id": "ca87987f414eba3c",
    "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
-   "summary": "Nato’s Rutte opens meeting of foreign ministers by urging countries to do ‘all they can’ to help Ukraine during ‘difficult winter’ And the rest of the meeting will continue behind the closed doors.",
+   "summary": "Nato’s Rutte opens meeting of foreign ministers by urging countries to do ‘all they can’ to help Ukraine during ‘difficult winter’ Meanwhile, Romania is asking Nato allies for more counter-drone capabilities ⁠and assets that will help the country respond more…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
-   "date": "2026-12-02T09:13:03+00:00",
+   "date": "2026-12-02T09:35:58+00:00",
    "topic": "ukraine",
    "region": "world",
    "tags": [
@@ -188,26 +210,26 @@
    "addedAt": "2026-12-02T09:00:28+00:00"
   },
   {
-   "id": "80139babbd4d91dc",
-   "title": "Badenoch suspends MP selection process over concerns the ‘wrong candidates’ are getting through – UK politics live",
-   "summary": "The party announced a covenant that required candidates to sign up to leaving the ECHR and staying out of the EU Good morning. On Friday last week Kemi Badenoch announced a significant change in the way the Conservative party chooses its election candidates.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
-   "date": "2026-12-02T09:03:30+00:00",
-   "topic": "europe",
+   "id": "155b22f69c97f231",
+   "title": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
+   "summary": "At least three people died in the overnight strikes, one of Kyiv's biggest assaults in the nearly five-year war.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss",
+   "date": "2026-12-02T09:08:20+00:00",
+   "topic": "ukraine",
    "region": "world",
    "tags": [
-    "elections"
+    "defence"
    ],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Stefan Rousseau/PA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/d09cf0dd790036c4248ca1a7a3d1d19deda2bcbb/408_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=9c9e7bdfb5137313a76497985f400ad0",
-    "w": 700
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0fdabb-1796201147.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0fdabb-1796201147.jpg?resize=640%2C427"
    },
    "breaking": false,
-   "addedAt": "2026-12-02T09:19:15+00:00"
+   "addedAt": "2026-12-02T09:46:46+00:00"
   },
   {
    "id": "faa1716ac193cac7",
@@ -8189,26 +8211,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-29T22:44:15+00:00"
-  },
-  {
-   "id": "4d0be66fd8608a21",
-   "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
-   "summary": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
-   "date": "2026-11-29T20:16:24+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae3e169a30c-1793319273.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae3e169a30c-1793319273.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-29T20:34:09+00:00"
   }
  ]
 }

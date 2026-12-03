@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T03:25:37+00:00",
+ "generatedAt": "2026-12-03T03:34:46+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -65,13 +65,13 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -166,9 +166,31 @@
  ],
  "items": [
   {
+   "id": "84a96ed4620cbd6d",
+   "title": "Afghans face deportation from US despite fears for their safety",
+   "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T03:32:31+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/305c/live/1c767bd0-ee99-11f1-84ef-d165e8353ef2.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/305c/live/1c767bd0-ee99-11f1-84ef-d165e8353ef2.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T03:34:46+00:00"
+  },
+  {
    "id": "c3536ee211fff123",
    "title": "Italy’s Salvini calls ‘Islamic hatred’ the country’s ‘number one problem’",
-   "summary": "Matteo Salvini attacks Islam as he rallies young League supporters ahead of next year's elections.",
+   "summary": "The deputy prime minister attacks Islam as he rallies young League supporters ahead of next year's elections.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/3/italys-salvini-calls-islamic-hatred-the-countrys-number-one-problem?traffic_source=rss",
    "date": "2026-12-03T03:05:08+00:00",
@@ -3996,7 +4018,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "elections"
@@ -8159,26 +8181,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T20:32:21+00:00"
-  },
-  {
-   "id": "a782cd175514613a",
-   "title": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
-   "summary": "Opposition leader sets out blueprint for her country’s future after returning from exile Venezuela’s main opposition leader, María Corina Machado, called on millions of fellow citizens to return home as she launched her blueprint for the country’s future.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
-   "date": "2026-11-30T19:51:44+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Ronald Pena R/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/a362e8ff49e5db9360c164bbd9f8e63ca5992401/377_0_3767_3013/master/3767.jpg?width=700&quality=85&auto=format&fit=max&s=93253dae4e6c448c0e7d70db58b61f4c",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T19:54:45+00:00"
   }
  ]
 }

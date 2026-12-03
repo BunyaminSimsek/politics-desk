@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T03:34:46+00:00",
+ "generatedAt": "2026-12-03T03:43:57+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "BBC News",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/305c/live/1c767bd0-ee99-11f1-84ef-d165e8353ef2.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/305c/live/1c767bd0-ee99-11f1-84ef-d165e8353ef2.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/305c/live/1c767bd0-ee99-11f1-84ef-d165e8353ef2.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/305c/live/1c767bd0-ee99-11f1-84ef-d165e8353ef2.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-03T03:34:46+00:00"
@@ -286,6 +286,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T02:30:03+00:00"
+  },
+  {
+   "id": "02c6c4826afc7265",
+   "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+   "summary": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T01:39:46+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T03:43:57+00:00"
   },
   {
    "id": "7440bfe5d854928f",
@@ -8161,26 +8181,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T20:22:46+00:00"
-  },
-  {
-   "id": "255f9483e5e7a2fd",
-   "title": "Canada 'disappointed' after losing global sports events over Russian athlete restrictions",
-   "summary": "Canada still bars Russian and Belarusian athletes from competing under their national flags and anthems due to the Ukraine war.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cvn0dg9yzedro?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-30T19:52:25+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c2c6/live/c9d73630-ece0-11f1-bea7-dbdff43ac2cf.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c2c6/live/c9d73630-ece0-11f1-bea7-dbdff43ac2cf.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T20:32:21+00:00"
   }
  ]
 }

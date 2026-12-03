@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T15:32:30+00:00",
+ "generatedAt": "2026-12-03T15:42:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "246aacf45f06f8dc",
+   "title": "Nvidia CEO Jensen Huang testifies publicly about relationship with alleged Chinese spy – live",
+   "summary": "Republican senator says hearing will try to determine ‘who knew what and when’ while Democrat says ‘these lies are not accidental’ amid concerns Nvidia CEO’s affair created a national security risk for the US",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+   "date": "2026-12-03T15:33:07+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Kent Nishimura/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/26fa4249e740f8990cb5d17129a35eb045272263/1259_0_6743_5394/master/6743.jpg?width=700&quality=85&auto=format&fit=max&s=9b878446d76e8d17eeec78c8b09f3626",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T11:18:17+00:00"
+  },
+  {
+   "id": "7765aa786aa15638",
+   "title": "Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge",
+   "summary": "Experts say shuffle reflects Norwegian domestic political dynamics more than a shift within the Nobel Committee itself.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/3/amid-trump-attacks-norway-nobel-panel-shakeup-puts-israel-critic-in-charge?traffic_source=rss",
+   "date": "2026-12-03T15:23:38+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b116745-1796302661.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b116745-1796302661.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T15:42:09+00:00"
+  },
+  {
    "id": "593d597f17ec02a7",
    "title": "Russia’s Kyiv attacks ‘have potential to escalate’, Germany’s defence minister warns – Europe live",
    "summary": "Comments from Boris Pistorius come after the Kyiv embassies of both Germany and UK were damaged by Russian attacks Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last…",
@@ -208,12 +250,12 @@
    "addedAt": "2026-12-03T06:39:36+00:00"
   },
   {
-   "id": "246aacf45f06f8dc",
-   "title": "Nvidia CEO Jensen Huang testifies publicly about relationship with alleged Chinese spy – live",
-   "summary": "Top Republican on Senate committee says hearing will try to determine ‘who knew what and when’ amid concerns Nvidia CEO’s affair created a national security risk for the US",
+   "id": "2e319678e3f831c9",
+   "title": "US lawmakers grill Nvidia’s Jensen Huang over affair with alleged Chinese spy",
+   "summary": "Senate testimony comes after House lawmakers accused Huang of ‘willful blindness’ to national security concerns Jensen Huang, the CEO of Nvidia, said he was “deeply sorry” as he testified publicly for the first time since becoming embroiled in what US…",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-   "date": "2026-12-03T15:14:10+00:00",
+   "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+   "date": "2026-12-03T15:17:08+00:00",
    "topic": "asia",
    "region": "world",
    "tags": [
@@ -221,13 +263,13 @@
    ],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Kent Nishimura/AFP/Getty Images",
+    "url": "https://i.guim.co.uk/img/media/347912958f01cf8f4d5290c145b93711bf98a1b4/1054_1063_3021_2416/master/3021.jpg?width=700&quality=85&auto=format&fit=max&s=9d93a4ee0a51b92a646186c2e841ea31",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/26fa4249e740f8990cb5d17129a35eb045272263/1259_0_6743_5394/master/6743.jpg?width=700&quality=85&auto=format&fit=max&s=9b878446d76e8d17eeec78c8b09f3626",
-    "w": 700
+    "credit": "Photograph: Chip Somodevilla/Getty Images"
    },
-   "breaking": true,
-   "addedAt": "2026-12-03T11:18:17+00:00"
+   "breaking": false,
+   "addedAt": "2026-12-03T10:12:27+00:00"
   },
   {
    "id": "195cac2c7272d43f",
@@ -436,16 +478,14 @@
   },
   {
    "id": "c160be2caba19d0e",
-   "title": "Nvidia's Jensen Huang testifies publicly at U.S. Senate amid spy scandal",
+   "title": "Nvidia did not sell chips that were diverted to China, Jensen Huang tells U.S. Senate hearing",
    "summary": "",
    "source": "CBC World",
    "url": "https://www.cbc.ca/news/world/livestory/nvidia-jensen-huang-us-senate-committee-testimony-alice-spy-9.7444733?cmp=rss",
    "date": "2026-12-03T14:00:30+00:00",
    "topic": "us",
    "region": "world",
-   "tags": [
-    "defence"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
     "caption": "",
@@ -660,28 +700,6 @@
    "addedAt": "2026-12-03T13:00:54+00:00"
   },
   {
-   "id": "2e319678e3f831c9",
-   "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers over affair with alleged Chinese spy",
-   "summary": "Senate testimony comes after House lawmakers accused Huang of ‘willful blindness’ to national security concerns Jensen Huang, the CEO of Nvidia, will say he is “deeply sorry” as he testifies publicly for the first time since becoming embroiled in what US…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
-   "date": "2026-12-03T12:49:10+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Evelyn Hockstein/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/97841aa3fc2443f9ee14f0d575feee83b4943cbd/87_0_2742_2194/master/2742.jpg?width=700&quality=85&auto=format&fit=max&s=0ee658069a807d156e120d28051818d2",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T10:12:27+00:00"
-  },
-  {
    "id": "d4235d0fc1ff62cb",
    "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
    "summary": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
@@ -726,7 +744,7 @@
   {
    "id": "46cbef9948d5c30e",
    "title": "Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks",
-   "summary": "Bennett's veto leaves Eisenkot with shrinking options to unseat Netanyahu",
+   "summary": "Bennett's veto leaves Eisenkot with shrinking options to unseat Netanyahu.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss",
    "date": "2026-12-03T12:31:55+00:00",
@@ -745,7 +763,7 @@
   },
   {
    "id": "5ca1076502369edb",
-   "title": "The big Baaja permit reform is coming, speeding up all sorts of projects – for climate good or ill",
+   "title": "The Baaja permit reform: a win for Trump – and a desperate gamble for some climate Democrats",
    "summary": "The new bill could turbocharge the response to the climate crisis, or usher in fossil fuels, datacenters and other polluting projects The sweeping permitting bill passed by Congress, the largest rewrite of US environmental laws in decades, has riven green…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/environment/2026/dec/03/baaja-environment-permitting-bill-congress",
@@ -820,7 +838,7 @@
     "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1075286998-1796240680.jpg?resize=1200%2C800",
     "w": 1200
    },
-   "breaking": false,
+   "breaking": true,
    "addedAt": "2026-12-03T12:42:15+00:00"
   },
   {
@@ -1275,9 +1293,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1.4049196,1689025517000/full/max/0/default.jpg?im=Crop%2Crect%3D%2829%2C46%2C578%2C325%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1.4049196,1689025517000/full/max/0/default.jpg?im=Crop%2Crect%3D%2829%2C46%2C578%2C325%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-03T13:28:50+00:00"
@@ -8189,28 +8207,6 @@
     "h": 800,
     "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2F7c%2F0c6e12474bce85eeb0a1f2f65bfb%2Fgettyimages-2307206335.jpg",
     "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2F7c%2F0c6e12474bce85eeb0a1f2f65bfb%2Fgettyimages-2307206335.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T10:17:42+00:00"
-  },
-  {
-   "id": "61895f1f57ac49be",
-   "title": "Nvidia CEO Huang tells Congress he didn't compromise national security",
-   "summary": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-   "date": "2026-12-01T10:00:00+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4925x3283+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F46%2F56%2F066e9e304f8f863fb1998b51da19%2Fgettyimages-2307690156.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4925x3283+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F46%2F56%2F066e9e304f8f863fb1998b51da19%2Fgettyimages-2307690156.jpg",
     "w": 1200
    },
    "breaking": false,

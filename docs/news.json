@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T15:03:49+00:00",
+ "generatedAt": "2026-12-03T15:13:13+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,9 +166,49 @@
  ],
  "items": [
   {
+   "id": "61c2be847bed0694",
+   "title": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – UK politics live",
+   "summary": "Reform leader rebukes his home affairs spokesman for having previous claim that former Tories were banned from policy decisions Nigel Farage , the Reform UK leader, and Zia Yusuf , the party’s home affairs spokesperson, are holding a press conference now.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
+   "date": "2026-12-03T15:07:41+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Thomas Krych/ZUMA Press Wire/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/6b74e62c3ca7e659f014b677beeca7a167233d31/0_0_6254_5003/master/6254.jpg?width=700&quality=85&auto=format&fit=max&s=1356a8bebb869945e3ba1b21c92c104b",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T09:16:31+00:00"
+  },
+  {
+   "id": "c41e1c3165cba506",
+   "title": "China proposes ‘emotions kill switch’ for robot companions",
+   "summary": "Concerns about users becoming emotionally dependent on humanoid machines prompt new rules on human-computer interactions China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+   "date": "2026-12-03T14:59:11+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=700&quality=85&auto=format&fit=max&s=4c65bf025307ea7186b6334dffe8915a",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Xinhua/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T15:13:13+00:00"
+  },
+  {
    "id": "c07a7288af98f0a8",
    "title": "British police fly to Grenada to investigate suspicious death of UK national",
-   "summary": "Met officers to spend a week on Caribbean island after campaign by family of Andrew Frederick, whose body was found in January British police officers have flown to the Caribbean to investigate the suspicious death of a man in Grenada after an almost…",
+   "summary": "Met officers to spend a week on Caribbean island after campaign by family of Andrew Frederick, whose body was found in January Metropolitan police officers have flown to the Caribbean to investigate the suspicious death of a British man in Grenada after an…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/03/british-police-grenada-death-uk-national",
    "date": "2026-12-03T14:57:17+00:00",
@@ -177,13 +217,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/30f28601732f499ce14bb1c4fac20a7700c2b751/128_0_1280_1024/master/1280.jpg?width=700&quality=85&auto=format&fit=max&s=022a218a6e39c3ad8f958992b89ec479",
-    "w": 700,
+    "credit": "Photograph: MET",
     "h": 560,
-    "credit": "Photograph: MET"
+    "url": "https://i.guim.co.uk/img/media/30f28601732f499ce14bb1c4fac20a7700c2b751/128_0_1280_1024/master/1280.jpg?width=700&quality=85&auto=format&fit=max&s=022a218a6e39c3ad8f958992b89ec479",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-03T15:03:49+00:00"
+  },
+  {
+   "id": "195cac2c7272d43f",
+   "title": "No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – business live",
+   "summary": "Andy Burnham says ‘we all need to be concerned’ about speed of AI, but not ‘alarmed’ This week, the National Security Agency told operators of national security systems to accelerate their move to post-quantum cryptography immediately, and eight of the…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+   "date": "2026-12-03T14:56:34+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Jeenah Moon/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/b9e79a1c1cb6dd98541787bc1d832eed660d1de7/359_0_3588_2870/master/3588.jpg?width=700&quality=85&auto=format&fit=max&s=a33eb1cd0c376f717f34cc6f2ff0a4a1",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T10:02:44+00:00"
   },
   {
    "id": "52570791b869e442",
@@ -204,26 +264,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T11:18:17+00:00"
-  },
-  {
-   "id": "61c2be847bed0694",
-   "title": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – UK politics live",
-   "summary": "Reform leader rebukes his home affairs spokesman for having previous claim that former Tories were banned from policy decisions Nigel Farage , the Reform UK leader, and Zia Yusuf , the party’s home affairs spokesperson, are holding a press conference now.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
-   "date": "2026-12-03T14:48:01+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Thomas Krych/ZUMA Press Wire/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/6b74e62c3ca7e659f014b677beeca7a167233d31/0_0_6254_5003/master/6254.jpg?width=700&quality=85&auto=format&fit=max&s=1356a8bebb869945e3ba1b21c92c104b",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T09:16:31+00:00"
   },
   {
    "id": "246aacf45f06f8dc",
@@ -266,26 +306,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T14:54:35+00:00"
-  },
-  {
-   "id": "195cac2c7272d43f",
-   "title": "No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – business live",
-   "summary": "Eight tech companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ This week, the National Security Agency told operators of national security systems to accelerate…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
-   "date": "2026-12-03T14:44:15+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jeenah Moon/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b9e79a1c1cb6dd98541787bc1d832eed660d1de7/359_0_3588_2870/master/3588.jpg?width=700&quality=85&auto=format&fit=max&s=a33eb1cd0c376f717f34cc6f2ff0a4a1",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T10:02:44+00:00"
   },
   {
    "id": "593d597f17ec02a7",
@@ -365,9 +385,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/ca687f27-35ea-4c05-896f-2cce411fe501,1796310418705/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C362%2C6000%2C3375%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/78764adb-d9e7-4401-9dcc-107a9195da36,1796308718535/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3281%2C1845%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-03T14:16:15+00:00"
@@ -5457,7 +5477,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "elections"
@@ -8191,21 +8211,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T12:17:56+00:00"
-  },
-  {
-   "id": "2bc3b4c192c8400a",
-   "title": "Morning news brief",
-   "summary": "Senate Democrats to vote for their majority leader, Nvidia CEO Jensen Huang will appear before Congress, FAA head to testify before Congress for first time since nationwide ground stop.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6054037/morning-news-brief",
-   "date": "2026-12-01T09:45:17+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-01T09:58:47+00:00"
   }
  ]
 }

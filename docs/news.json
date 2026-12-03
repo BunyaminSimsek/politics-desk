@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T13:57:09+00:00",
+ "generatedAt": "2026-12-03T14:06:32+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "BBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 22
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "61c2be847bed0694",
+   "title": "Reform UK received 89% of all private political donations in last quarter, figures show – UK politics live",
+   "summary": "The £72m given to the party by just two people was more than all political donations in 2025 Nigel Farage , the Reform UK leader, and Zia Yusuf , the party’s home affairs spokesperson, are holding a press conference now.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
+   "date": "2026-12-03T13:52:00+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Phil Noble/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/745d08181198d5e382560afe1d17a73baa63d6b2/524_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=6f4125c46d2f45916124ff4f69c2aee9",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T09:16:31+00:00"
+  },
+  {
    "id": "29c6d0ea6010d7c7",
    "title": "Race to form new Israeli governing coalition hit by ultimatum",
    "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
@@ -177,26 +197,44 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/64df/live/76eea8e0-ef15-11f1-99b6-a35a62fa4264.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/64df/live/76eea8e0-ef15-11f1-99b6-a35a62fa4264.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/64df/live/76eea8e0-ef15-11f1-99b6-a35a62fa4264.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/64df/live/76eea8e0-ef15-11f1-99b6-a35a62fa4264.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-03T13:57:09+00:00"
   },
   {
+   "id": "195cac2c7272d43f",
+   "title": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
+   "summary": "Coalition of companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ This week, the National Security Agency told operators of national security systems to…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+   "date": "2026-12-03T13:49:22+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Jeenah Moon/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/b9e79a1c1cb6dd98541787bc1d832eed660d1de7/359_0_3588_2870/master/3588.jpg?width=700&quality=85&auto=format&fit=max&s=a33eb1cd0c376f717f34cc6f2ff0a4a1",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T10:02:44+00:00"
+  },
+  {
    "id": "246aacf45f06f8dc",
-   "title": "Nvidia CEO Jensen Huang to testify publicly at Senate committee over affair with alleged Chinese spy - US politics live",
+   "title": "Nvidia CEO Jensen Huang expected to repeat that he did ‘not believe’ Alice Huang was a Chinese asset public hearing – live",
    "summary": "Huang will address lawmakers after nearly 12 hours of closed-door questioning by House lawmakers on Tuesday Nvidia’s Jensen Huang to be grilled by US lawmakers",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-   "date": "2026-12-03T13:45:02+00:00",
+   "date": "2026-12-03T13:48:26+00:00",
    "topic": "asia",
    "region": "world",
-   "tags": [
-    "defence"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
     "credit": "Photograph: Win McNamee/Getty Images",
@@ -226,26 +264,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T11:18:17+00:00"
-  },
-  {
-   "id": "61c2be847bed0694",
-   "title": "Reform UK received 89% of all private political donations in last quarter, figures show – UK politics live",
-   "summary": "The £72m given to the party by just two people was more than all political donations in 2025 Nigel Farage , the Reform UK leader, and Zia Yusuf , the party’s home affairs spokesperson, are holding a press conference now.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
-   "date": "2026-12-03T13:30:03+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Phil Noble/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/745d08181198d5e382560afe1d17a73baa63d6b2/524_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=6f4125c46d2f45916124ff4f69c2aee9",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T09:16:31+00:00"
   },
   {
    "id": "c53442fdafd7a540",
@@ -286,26 +304,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T13:28:50+00:00"
-  },
-  {
-   "id": "195cac2c7272d43f",
-   "title": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
-   "summary": "Coalition of companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ This week, the National Security Agency told operators of national security systems to…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
-   "date": "2026-12-03T13:19:33+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jeenah Moon/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b9e79a1c1cb6dd98541787bc1d832eed660d1de7/359_0_3588_2870/master/3588.jpg?width=700&quality=85&auto=format&fit=max&s=a33eb1cd0c376f717f34cc6f2ff0a4a1",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T10:02:44+00:00"
   },
   {
    "id": "593d597f17ec02a7",
@@ -2001,9 +1999,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/76042953-6b7d-48ea-9a87-bbb05215ddce,1796254762459/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2200%2C1237%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/76042953-6b7d-48ea-9a87-bbb05215ddce,1796254762459/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2200%2C1237%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-03T10:02:44+00:00"

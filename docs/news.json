@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T01:15:05+00:00",
+ "generatedAt": "2026-12-03T01:24:15+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -184,6 +184,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T11:19:28+00:00"
+  },
+  {
+   "id": "dfdd74777b0d0f7c",
+   "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+   "summary": "Poland urges missile interceptions over Ukraine, as Italy warns against escalation beyond NATO's southern flank.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+   "date": "2026-12-03T00:55:43+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b10b266-1796256358.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b10b266-1796256358.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T01:24:15+00:00"
   },
   {
    "id": "2206ef5f9605209c",
@@ -8152,28 +8174,6 @@
     "small": "https://globalnews.ca/wp-content/uploads/2026/11/ef6d89a37ca1573a12b9e243f7509fffb997b4a8c5e5bc37da89667a1ebf7875.jpg?w=640&h=427&crop=1&quality=70&strip=all",
     "url": "https://globalnews.ca/wp-content/uploads/2026/11/ef6d89a37ca1573a12b9e243f7509fffb997b4a8c5e5bc37da89667a1ebf7875.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
     "w": 1024
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T19:35:48+00:00"
-  },
-  {
-   "id": "d8bee2f107db5d1e",
-   "title": "What Spain's election means for Europe",
-   "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-30T19:23:04+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-11-30T19:35:48+00:00"

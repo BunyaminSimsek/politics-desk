@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T21:37:59+00:00",
+ "generatedAt": "2026-12-03T21:47:10+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,27 @@
  ],
  "items": [
   {
+   "id": "a5e3f740aa1ad15b",
+   "title": "Breach to government military export system considered serious, says cybersecurity agency",
+   "summary": "The cyberattack that hit a government of Canada portal containing sensitive military and commercial information is considered a serious breach but appears contained to one department, according to an update from the country's cybersecurity and intelligence…",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/ai-hack-government-websites-defence-export-control-system-9.7447074?cmp=rss",
+   "date": "2026-12-03T21:36:43+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/3bb9f2c1-43da-4840-84c2-b66a9033d4b2,1796332016676/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C229%2C4370%2C2458%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T21:47:10+00:00"
+  },
+  {
    "id": "689746cd5a84e577",
    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
    "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
@@ -199,10 +220,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/89055b80e65a2da847182d435912cd19811ff21d/1068_427_4566_3653/master/4566.jpg?width=700&quality=85&auto=format&fit=max&s=58f789a522d34a2e009c76470d12e465",
-    "w": 700,
+    "credit": "Photograph: Jacquelyn Martin/AP",
     "h": 560,
-    "credit": "Photograph: Jacquelyn Martin/AP"
+    "url": "https://i.guim.co.uk/img/media/89055b80e65a2da847182d435912cd19811ff21d/1068_427_4566_3653/master/4566.jpg?width=700&quality=85&auto=format&fit=max&s=58f789a522d34a2e009c76470d12e465",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-03T21:37:59+00:00"
@@ -219,10 +240,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/764eb49ec5719edcd4441d0d0b55d269a86f0327/433_0_4318_3456/master/4318.jpg?width=700&quality=85&auto=format&fit=max&s=0e7297136dfe5a30d2e54208dd0c926b",
-    "w": 700,
+    "credit": "Photograph: Chip Somodevilla/Getty Images",
     "h": 560,
-    "credit": "Photograph: Chip Somodevilla/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/764eb49ec5719edcd4441d0d0b55d269a86f0327/433_0_4318_3456/master/4318.jpg?width=700&quality=85&auto=format&fit=max&s=0e7297136dfe5a30d2e54208dd0c926b",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-03T21:37:59+00:00"
@@ -241,10 +262,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=700&quality=85&auto=format&fit=max&s=b40228a378f70c33ad19c7fdc303c777",
-    "w": 700,
+    "credit": "Photograph: Eric Lee/Reuters",
     "h": 560,
-    "credit": "Photograph: Eric Lee/Reuters"
+    "url": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=700&quality=85&auto=format&fit=max&s=b40228a378f70c33ad19c7fdc303c777",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-03T11:18:17+00:00"
@@ -1469,9 +1490,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/006b8cc5-1711-40a9-bfae-a7e2eb52a45e,1796309964063/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C330%2C5073%2C2853%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/006b8cc5-1711-40a9-bfae-a7e2eb52a45e,1796309964063/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C330%2C5073%2C2853%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-03T17:44:15+00:00"
@@ -8196,28 +8217,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T16:31:58+00:00"
-  },
-  {
-   "id": "9589bdc27eb44b59",
-   "title": "Nvidia CEO Jensen Huang faces Congress over affair with alleged Chinese spy",
-   "summary": "Jensen Huang faces congressional scrutiny over alleged ties to Alice Huang, a suspected Chinese spy.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy?traffic_source=rss",
-   "date": "2026-12-01T16:08:25+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b0ee0e43f54-1796137188.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b0ee0e43f54-1796137188.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T17:09:58+00:00"
   }
  ]
 }

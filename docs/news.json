@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T06:48:37+00:00",
+ "generatedAt": "2026-12-03T06:57:56+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b110bb44a816-1796279220.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b110bb44a816-1796279220.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b110bb44a816-1796279220.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b110bb44a816-1796279220.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-03T06:48:37+00:00"
@@ -383,10 +383,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b2f4/live/e8fc5080-eee4-11f1-99b6-a35a62fa4264.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b2f4/live/e8fc5080-eee4-11f1-99b6-a35a62fa4264.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b2f4/live/e8fc5080-eee4-11f1-99b6-a35a62fa4264.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b2f4/live/e8fc5080-eee4-11f1-99b6-a35a62fa4264.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-03T06:39:36+00:00"
@@ -552,6 +552,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T02:30:03+00:00"
+  },
+  {
+   "id": "05b8a3cfab83dc86",
+   "title": "Fort Hood shooter Nidal Hasan asks US Supreme Court to halt execution",
+   "summary": "Hasan files emergency request after federal appeals court earlier allowed military to go ahead with execution.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution?traffic_source=rss",
+   "date": "2026-12-03T01:45:39+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/AFP__20101115__Was3545141__v1001__HighRes__FilesUsShootingCrime-1791281952.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/10/AFP__20101115__Was3545141__v1001__HighRes__FilesUsShootingCrime-1791281952.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T06:57:56+00:00"
   },
   {
    "id": "02c6c4826afc7265",
@@ -8163,26 +8183,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T21:39:00+00:00"
-  },
-  {
-   "id": "72fb411c854c3834",
-   "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
-   "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
-   "date": "2026-11-30T21:23:57+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Lukas Coch/AAP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/6367da6972439aeaad5dd5f7242e4f26d44ce970/0_768_5504_4403/master/5504.jpg?width=700&quality=85&auto=format&fit=max&s=8f99b9d9237d15ee3966786ee8d4951c",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T21:29:44+00:00"
   }
  ]
 }

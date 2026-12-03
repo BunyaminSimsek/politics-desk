@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T22:34:26+00:00",
+ "generatedAt": "2026-12-03T22:44:05+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 21
+   "kept": 22
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "246aacf45f06f8dc",
+   "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
+   "summary": "Chuck Schumer promises further investigations after Republican and Democratic senators attack Huang, who dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang accused of having ‘sold out’ US during tense…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+   "date": "2026-12-03T22:38:44+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Eric Lee/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=700&quality=85&auto=format&fit=max&s=b40228a378f70c33ad19c7fdc303c777",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T11:18:17+00:00"
+  },
+  {
    "id": "4a64fb321c40df0f",
    "title": "Toronto's bid to host defence bank includes $1-billion deal sweetener from province",
    "summary": "TORONTO - Ontario Premier Doug Ford's office says Toronto's bid to host a new global bank for defence spending includes a commitment from his government to provide up to $1 billion in founding equity.",
@@ -179,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/68/36819a02-ed17-5e2d-8187-1644b232c6e3/6b11ed7bb4d82.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/68/36819a02-ed17-5e2d-8187-1644b232c6e3/6b11ed7bb4d82.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/68/36819a02-ed17-5e2d-8187-1644b232c6e3/6b11ed7bb4d82.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/68/36819a02-ed17-5e2d-8187-1644b232c6e3/6b11ed7bb4d82.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-03T22:34:26+00:00"
@@ -241,26 +261,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T22:25:14+00:00"
-  },
-  {
-   "id": "246aacf45f06f8dc",
-   "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
-   "summary": "Chuck Schumer promises further investigations after Republican and Democratic senators attack Huang, who dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang accused of having ‘sold out’ US during tense…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-   "date": "2026-12-03T22:07:15+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Eric Lee/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=700&quality=85&auto=format&fit=max&s=b40228a378f70c33ad19c7fdc303c777",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T11:18:17+00:00"
   },
   {
    "id": "5387e49fe13e2406",
@@ -620,9 +620,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/8954b07b-65b7-4ce1-9123-1028425e1c32,1796328284565/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C314%2C3129%2C1760%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/8954b07b-65b7-4ce1-9123-1028425e1c32,1796328284565/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C314%2C3129%2C1760%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-03T20:41:17+00:00"
@@ -750,6 +750,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T20:22:53+00:00"
+  },
+  {
+   "id": "f3bcdfb1b0e1f49a",
+   "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
+   "summary": "The Kremlin’s embrace of the bizarre ‘conversation’ seems to bolster its strategy of portraying France and the UK as hostile powers Russia’s foreign ministry has summoned the British and French ambassadors to Moscow over a dubious transcript of a phone call…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
+   "date": "2026-12-03T20:00:46+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/8c167b6c196c2df45cd638ecf7fe701cfd75e480/493_0_4916_3935/master/4916.jpg?width=700&quality=85&auto=format&fit=max&s=75098decc6539a2add82223ab81be026",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Kenzo Tribouillard/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T22:44:05+00:00"
   },
   {
    "id": "f442663fbd71e1df",
@@ -1112,9 +1132,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/4daafa67-3be1-4f7c-89a0-79c29d9e1784,1796318775056/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C29%2C2000%2C1125%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/4daafa67-3be1-4f7c-89a0-79c29d9e1784,1796318775056/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C29%2C2000%2C1125%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-03T22:34:26+00:00"
@@ -8194,26 +8214,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T17:48:29+00:00"
-  },
-  {
-   "id": "93fdcf07f7a5911d",
-   "title": "UN: Israel committed war crimes in Lebanon",
-   "summary": "A UN investigation has found reasonable grounds to believe Israel committed war crimes in Lebanon.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/un-israel-committed-war-crimes-in-lebanon?traffic_source=rss",
-   "date": "2026-12-01T16:49:31+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796143738.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796143738.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T17:09:58+00:00"
   }
  ]
 }

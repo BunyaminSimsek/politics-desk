@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T01:24:15+00:00",
+ "generatedAt": "2026-12-03T01:33:30+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -65,13 +65,13 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "79f5f9f54beb0acc",
+   "title": "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties",
+   "summary": "Naftali Bennett's decision complicates Gadi Eisenkot's bid to remove Benjamin Netanyahu from power.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
+   "date": "2026-12-03T01:30:20+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b109856-1796249686.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b109856-1796249686.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T01:33:30+00:00"
+  },
+  {
    "id": "e88f22cd0945fa82",
    "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live",
    "summary": "Todd Blanche tells Fox News Nvidia not investigated for illegal sale of chips; Jensen Huang will publicly testify about his affair with an alleged Chinese spy",
@@ -199,10 +219,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b10b266-1796256358.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b10b266-1796256358.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b10b266-1796256358.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b10b266-1796256358.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-03T01:24:15+00:00"
@@ -333,14 +353,16 @@
   },
   {
    "id": "d6cbd8a2b2799ace",
-   "title": "Iran war live: Tehran threatens to hit regional energy hubs if attacked",
-   "summary": "A senior Iranian military official says Tehran will destroy regional energy hubs if its facilities face attacks.",
+   "title": "Iran war live: Downed Houthi missile debris hits Riyadh office tower",
+   "summary": "Intercepted Houthi missile debris hits an office tower in Riyadh, prompting a response from Saudi authorities.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
    "date": "2026-12-03T00:00:00+00:00",
    "topic": "mideast",
    "region": "world",
-   "tags": [],
+   "tags": [
+    "defence"
+   ],
    "kind": "news",
    "image": {
     "h": 800,
@@ -1031,7 +1053,7 @@
   },
   {
    "id": "ac1c47d683813a51",
-   "title": "Trump administration clears Syria to receive military assistance",
+   "title": "Trump declares Syria eligible to receive US military aid",
    "summary": "The move is the latest sign of improving US-Syria ties, nearly two years after the fall of Bashar al-Assad.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss",
@@ -2525,9 +2547,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/d3ab7756-d904-4ad1-bfe2-828602a83046,1796226707492/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C299%2C8640%2C4860%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/d3ab7756-d904-4ad1-bfe2-828602a83046,1796226707492/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C299%2C8640%2C4860%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-02T21:28:40+00:00"
@@ -8157,26 +8179,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T19:45:03+00:00"
-  },
-  {
-   "id": "f4b692f9c4996521",
-   "title": "Ontario reversing course on employers paying for workers’ uniforms, WSIB changes",
-   "summary": "Ontario is reversing course on a policy that would have forced employers to pay for their workers' uniforms, citing concerns from the restaurant industry over the proposed changes.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12171845/ontario-wsib-changes-uniform-changes/",
-   "date": "2026-11-30T19:29:18+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/11/ef6d89a37ca1573a12b9e243f7509fffb997b4a8c5e5bc37da89667a1ebf7875.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/11/ef6d89a37ca1573a12b9e243f7509fffb997b4a8c5e5bc37da89667a1ebf7875.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T19:35:48+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T19:36:13+00:00",
+ "generatedAt": "2026-12-03T19:45:22+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "9238e81a4dca2507",
+   "title": "US military describes plan to deploy 500 international troops to Gaza",
+   "summary": "Mission is to ‘establish security and facilitate demilitarisation’ in Israel-controlled areas, says Maj Gen Jasper Jeffers The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
+   "date": "2026-12-03T19:29:04+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/17c5e86e7a54d223e9a318ef88999ab1332a702e/0_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=60e76cd44530f3bee94919686df2f137",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Ariel Schalit/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T19:45:22+00:00"
+  },
   {
    "id": "246aacf45f06f8dc",
    "title": "Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
@@ -219,10 +241,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/653e8704f7be61fe8206598c4fe4441125a8032f/1390_0_6990_5592/master/6990.jpg?width=700&quality=85&auto=format&fit=max&s=c3b85c628cd85e810e27196074cd5e7f",
-    "w": 700,
+    "credit": "Photograph: Christopher Thomond/The Guardian",
     "h": 560,
-    "credit": "Photograph: Christopher Thomond/The Guardian"
+    "url": "https://i.guim.co.uk/img/media/653e8704f7be61fe8206598c4fe4441125a8032f/1390_0_6990_5592/master/6990.jpg?width=700&quality=85&auto=format&fit=max&s=c3b85c628cd85e810e27196074cd5e7f",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-03T19:36:13+00:00"
@@ -703,7 +725,7 @@
   {
    "id": "5c37cac4b85610b4",
    "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-   "summary": "US Senator Elizabeth Warren pressed Nvidia CEO Jensen Huang over reports chips were diverted to China, accusing him of misleading the public. Huang says he answered truthfully.",
+   "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-03T17:17:29+00:00",
@@ -712,10 +734,10 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b6c0/live/5d262880-ef50-11f1-8981-7532b4bad465.jpg",
+    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4c0a/live/f7845180-ef42-11f1-99b6-a35a62fa4264.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4c0a/live/f7845180-ef42-11f1-99b6-a35a62fa4264.jpg",
-    "w": 1200
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b6c0/live/5d262880-ef50-11f1-8981-7532b4bad465.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-03T17:24:56+00:00"
@@ -1126,9 +1148,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/006b8cc5-1711-40a9-bfae-a7e2eb52a45e,1796309964063/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C330%2C5073%2C2853%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/006b8cc5-1711-40a9-bfae-a7e2eb52a45e,1796309964063/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C330%2C5073%2C2853%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-03T17:44:15+00:00"
@@ -8205,26 +8227,6 @@
     "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/bb/ebbc6e37-3d44-5670-9b13-0335a0837aa5/6ac4dce935164.image.jpg?resize=640%2C",
     "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/bb/ebbc6e37-3d44-5670-9b13-0335a0837aa5/6ac4dce935164.image.jpg?resize=1200%2C",
     "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T15:26:14+00:00"
-  },
-  {
-   "id": "5952b1cd9b8d4d77",
-   "title": "Democrats, our votes were a loan, not a gift. Here’s what we want in return | Anthony Flaccavento",
-   "summary": "Rural voters helped deliver a stunning midterm victory – but their support comes with expectations.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/01/democrat-midterms-voter-wishes",
-   "date": "2026-12-01T15:00:04+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Shannon Stapleton/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/7659aac6bac03a97b9a48e51a12928278e934dfd/181_0_4913_3933/master/4913.jpg?width=700&quality=85&auto=format&fit=max&s=29c40952ba82d2a491da3e72c20b370b",
-    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-01T15:26:14+00:00"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T14:06:32+00:00",
+ "generatedAt": "2026-12-03T14:16:15+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,9 +166,154 @@
  ],
  "items": [
   {
+   "id": "593d597f17ec02a7",
+   "title": "Russia’s Kyiv attacks ‘have potential to escalate’, Germany’s defence minister warns – Europe live",
+   "summary": "Comments from Boris Pistorius come after the Kyiv embassies of both Germany and UK were damaged by Russian attacks Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
+   "date": "2026-12-03T14:08:19+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Gleb Garanich/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/0bcd5cd548bea22ef3c185b422e461113ccde41c/867_0_5001_4000/master/5001.jpg?width=700&quality=85&auto=format&fit=max&s=47a40e863a1bebfb2e8c6da79a8d9271",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T08:48:23+00:00"
+  },
+  {
+   "id": "195cac2c7272d43f",
+   "title": "No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – business live",
+   "summary": "Eight tech companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ This week, the National Security Agency told operators of national security systems to accelerate…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+   "date": "2026-12-03T14:03:51+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Jeenah Moon/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/b9e79a1c1cb6dd98541787bc1d832eed660d1de7/359_0_3588_2870/master/3588.jpg?width=700&quality=85&auto=format&fit=max&s=a33eb1cd0c376f717f34cc6f2ff0a4a1",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T10:02:44+00:00"
+  },
+  {
+   "id": "c160be2caba19d0e",
+   "title": "Nvidia's Jensen Huang to testify publicly at U.S. Senate amid spy scandal",
+   "summary": "",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/livestory/nvidia-jensen-huang-us-senate-committee-testimony-alice-spy-9.7444733?cmp=rss",
+   "date": "2026-12-03T14:00:30+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/2aa5645d-fe70-4075-969c-e1e995e107e2,1796257192409/full/max/0/default.jpg?im=Crop%2Crect%3D%28925%2C0%2C2728%2C1534%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T14:16:15+00:00"
+  },
+  {
+   "id": "8a9397745beca779",
+   "title": "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise",
+   "summary": "Australia declines to make statement at first review conference of Treaty on the Prohibition of Nuclear Weapons at United Nations in New York Get our daily political email , free app or daily news podcast The Australian government is continuing to stall on a…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/04/albanese-government-continues-to-stall-on-global-treaty-to-outlaw-nuclear-weapons-despite-2018-promise",
+   "date": "2026-12-03T14:00:19+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/257c5acc50b231d34ff7ae03353eb99d9aa972a5/617_0_4486_3591/master/4486.jpg?width=700&quality=85&auto=format&fit=max&s=40e7b53aea6bf60b4d03b2096b343fce",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Lukas Coch/AAP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T14:16:15+00:00"
+  },
+  {
+   "id": "5d473ef9de72c480",
+   "title": "Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’",
+   "summary": "Labor government expected to release draft laws covering datacentres, copyright, privacy and security in 2027 Get our daily political email , free app or daily news podcast The Coalition has declared big AI “hasn’t made a convincing case” to change Australian…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
+   "date": "2026-12-03T14:00:18+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/3f8a96b300626b709c624088c646a6bb4534d880/497_0_4956_3967/master/4956.jpg?width=700&quality=85&auto=format&fit=max&s=efcc509453bf6747417090955190e60c",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Mick Tsikas/AAP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T14:16:15+00:00"
+  },
+  {
+   "id": "c16909f591f89028",
+   "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+   "summary": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+   "date": "2026-12-03T13:55:56+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Amsi Rio Pongliku/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/5b83cf26366c503661556da4aa6a4182258c3fe8/281_0_2810_2248/master/2810.jpg?width=700&quality=85&auto=format&fit=max&s=d175a7fb8c675293e23f80287b33d0c1",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T03:07:17+00:00"
+  },
+  {
+   "id": "68ff3ec11c0a27cb",
+   "title": "Several Syrian soldiers killed in ‘military exercise’ in Saudi Arabia",
+   "summary": "Saudi Defence Ministry spokesperson says the officers were killed during a 'joint naval exercise'.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/3/several-syrian-soldiers-killed-in-military-exercise-in-saudi-arabia?traffic_source=rss",
+   "date": "2026-12-03T13:53:02+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2022-03-01T000000Z_975148032_RC2NTS9UINQH_RTRMADP_3_US-GULF-SECURITY-1796306393.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2022-03-01T000000Z_975148032_RC2NTS9UINQH_RTRMADP_3_US-GULF-SECURITY-1796306393.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T14:16:15+00:00"
+  },
+  {
    "id": "61c2be847bed0694",
-   "title": "Reform UK received 89% of all private political donations in last quarter, figures show – UK politics live",
-   "summary": "The £72m given to the party by just two people was more than all political donations in 2025 Nigel Farage , the Reform UK leader, and Zia Yusuf , the party’s home affairs spokesperson, are holding a press conference now.",
+   "title": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – UK politics live",
+   "summary": "Reform UK leader rebukes his home affairs spokesman for having previously said that former Tories were banned from policy decisions Nigel Farage , the Reform UK leader, and Zia Yusuf , the party’s home affairs spokesperson, are holding a press conference now.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
    "date": "2026-12-03T13:52:00+00:00",
@@ -177,10 +322,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Phil Noble/Reuters",
+    "url": "https://i.guim.co.uk/img/media/6b74e62c3ca7e659f014b677beeca7a167233d31/0_0_6254_5003/master/6254.jpg?width=700&quality=85&auto=format&fit=max&s=1356a8bebb869945e3ba1b21c92c104b",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/745d08181198d5e382560afe1d17a73baa63d6b2/524_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=6f4125c46d2f45916124ff4f69c2aee9",
-    "w": 700
+    "credit": "Photograph: Thomas Krych/ZUMA Press Wire/Shutterstock"
    },
    "breaking": false,
    "addedAt": "2026-12-03T09:16:31+00:00"
@@ -204,26 +349,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T13:57:09+00:00"
-  },
-  {
-   "id": "195cac2c7272d43f",
-   "title": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
-   "summary": "Coalition of companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ This week, the National Security Agency told operators of national security systems to…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
-   "date": "2026-12-03T13:49:22+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jeenah Moon/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b9e79a1c1cb6dd98541787bc1d832eed660d1de7/359_0_3588_2870/master/3588.jpg?width=700&quality=85&auto=format&fit=max&s=a33eb1cd0c376f717f34cc6f2ff0a4a1",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T10:02:44+00:00"
   },
   {
    "id": "246aacf45f06f8dc",
@@ -304,28 +429,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T13:28:50+00:00"
-  },
-  {
-   "id": "593d597f17ec02a7",
-   "title": "Russia’s Kyiv attacks ‘have potential to escalate’, Germany’s defence minister warns – Europe live",
-   "summary": "Comments from Boris Pistorius come after the Kyiv embassies of both Germany and UK were damaged by Russian attacks Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-   "date": "2026-12-03T13:18:29+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Gleb Garanich/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/0bcd5cd548bea22ef3c185b422e461113ccde41c/867_0_5001_4000/master/5001.jpg?width=700&quality=85&auto=format&fit=max&s=47a40e863a1bebfb2e8c6da79a8d9271",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T08:48:23+00:00"
   },
   {
    "id": "3c64f73f2ebd8a69",
@@ -1567,26 +1670,6 @@
    "addedAt": "2026-12-03T03:16:28+00:00"
   },
   {
-   "id": "c16909f591f89028",
-   "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-   "summary": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence Violence swept across Indonesia’s Papua region on Wednesday, with angry mobs burning homes, shops and vehicles and killing at least 17 people amid heightened…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-   "date": "2026-12-03T02:48:06+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Amsi Rio Pongliku/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/5b83cf26366c503661556da4aa6a4182258c3fe8/281_0_2810_2248/master/2810.jpg?width=700&quality=85&auto=format&fit=max&s=d175a7fb8c675293e23f80287b33d0c1",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T03:07:17+00:00"
-  },
-  {
    "id": "a25866a83e365789",
    "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
    "summary": "A major Second Amendment case could determine how far states can go in banning the firearms owned by millions.",
@@ -1999,9 +2082,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/76042953-6b7d-48ea-9a87-bbb05215ddce,1796254762459/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2200%2C1237%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/76042953-6b7d-48ea-9a87-bbb05215ddce,1796254762459/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2200%2C1237%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-03T10:02:44+00:00"
@@ -5312,7 +5395,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "elections"
@@ -8106,71 +8189,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-01T09:58:47+00:00"
-  },
-  {
-   "id": "c203b71de64e2ab2",
-   "title": "Schumer wins leadership vote. Does he 'see the writing on the wall'? Sanders aide asks",
-   "summary": "As Chuck Schumer secures another term as Senate Democratic leader, progressive strategist Faiz Shakir questions whether he will embrace an agenda that reflects voters' demands for change.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6058092/senate-democrats-leadership-schumer-van-hollen-faiz-shakir",
-   "date": "2026-12-01T09:44:15+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-01T15:53:59+00:00"
-  },
-  {
-   "id": "760d07765f6e474a",
-   "title": "3 new forecasts raise alarms about the federal government's financial future",
-   "summary": "Three new forecasts paint a grim picture of the federal government's finances over the next decade. The details vary but all of the outlooks show higher interest costs and bigger deficits.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6058230/3-new-forecasts-raise-alarms-about-the-federal-governments-financial-future",
-   "date": "2026-12-01T09:43:32+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-01T09:49:27+00:00"
-  },
-  {
-   "id": "2a15d16ebe83a9f5",
-   "title": "Israeli settlers target churches in attacks on Palestinian villages",
-   "summary": "US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
-   "date": "2026-12-01T09:43:10+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0e7ff86e631-1796112376.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0e7ff86e631-1796112376.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T09:58:47+00:00"
-  },
-  {
-   "id": "9536b62193ae8ef7",
-   "title": "FAA head to testify before Congress for first time since nationwide ground stop",
-   "summary": "The FAA administrator and the Transportation Secretary will testify before lawmakers this week about the state of the nation's air traffic control system following last month's ground stop.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6058051/faa-head-to-testify-before-congress-for-first-time-since-nationwide-ground-stop",
-   "date": "2026-12-01T09:42:56+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-01T15:16:47+00:00"
   }
  ]
 }

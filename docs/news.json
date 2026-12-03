@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T09:43:58+00:00",
+ "generatedAt": "2026-12-03T09:53:14+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,12 +166,87 @@
  ],
  "items": [
   {
+   "id": "e441055b5c52b2bc",
+   "title": "Survey of foreign service officers reveals strain within State Department",
+   "summary": "The State Department's union is out with a new survey that shows a department in turmoil, under strain after the Trump administration dismantled USAID and left Ambassadorial jobs unfilled.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/03/nx-s1-6060260/survey-of-foreign-service-officers-reveals-strain-within-state-department",
+   "date": "2026-12-03T09:43:25+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-03T09:53:14+00:00"
+  },
+  {
+   "id": "6c25b33b50eeecff",
+   "title": "Bill to force the release of more files related to Jeffrey Epstein goes to Trump",
+   "summary": "Congress passed a second bill meant to force the release of documents related to Jeffrey Epstein. The bill awaits action by the president.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/03/nx-s1-6062451/bill-to-force-the-release-of-more-files-related-to-jeffrey-epstein-goes-to-trump",
+   "date": "2026-12-03T09:42:47+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-03T09:53:14+00:00"
+  },
+  {
+   "id": "5457db5dcb118258",
+   "title": "Execution of Fort Hood shooter set to take place Saturday, authorities say",
+   "summary": "The execution of Fort Hood, Texas, shooter Nidal Hasan is back on after a federal appeals court overturned a lower court's decision to put it on hold.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/03/nx-s1-6062533/execution-of-fort-hood-shooter-set-to-take-place-saturday-authorities-say",
+   "date": "2026-12-03T09:42:38+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-03T09:53:14+00:00"
+  },
+  {
+   "id": "837e5c2a3c1e5b89",
+   "title": "Lawmakers say testimony from Nvidia's general council contradicted what CEO said",
+   "summary": "Nvidia General Council Tim Teter testified before the House Foreign Affairs and China Select committees. Lawmakers say he contradicted some of what CEO Jensen Huang told them.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/03/nx-s1-6062407/lawmakers-say-testimony-from-nvidias-general-council-contradicted-what-ceo-said",
+   "date": "2026-12-03T09:42:25+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-03T09:53:14+00:00"
+  },
+  {
+   "id": "5ac7e8fb49c991ce",
+   "title": "Rep. Jim Himes, D-Conn., on Nvidia CEO Jensen Huang's testimony to Congress",
+   "summary": "Ranking Democrat on the House Intelligence Committee Rep. Jim Himes speaks with NPR's Leila Fadel about Nvidia CEO Jensen Huang's answers to Congress.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/03/nx-s1-6061920/rep-jim-himes-d-conn-on-nvidia-ceo-jensen-huangs-testimony-to-congress",
+   "date": "2026-12-03T09:42:18+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-03T09:53:14+00:00"
+  },
+  {
    "id": "61c2be847bed0694",
    "title": "PM criticised over ‘Netflix poll tax’ plan, as report claims BBC licence fee cost could fall if streaming services included – UK politics live",
-   "summary": "Report claims Andy Burnham could cut the TV licence fee by £30 but widen the scope of people who pay it In interviews this morning, Kemi Badenoch has been arguing for the Rosebank oilfield to go ahead.",
+   "summary": "Report claims Andy Burnham could cut the TV licence fee by £30 but widen the scope of people who pay it The Green party wants the BBC to be funded out of general taxation as an alternative to what it calls the “Netflix poll tax”. (See 9.03am .)",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
-   "date": "2026-12-03T09:23:49+00:00",
+   "date": "2026-12-03T09:31:57+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [
@@ -8102,107 +8177,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T00:58:03+00:00"
-  },
-  {
-   "id": "aacbd9920a2c81e0",
-   "title": "Questions swirl around arrests of 84 at Toronto conference of newly listed terror group. Here’s what police are saying",
-   "summary": "The event was allegedly held by Masar Badil. The detainees have been released with no immediate charges.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/questions-swirl-around-arrests-of-84-at-toronto-conference-of-newly-listed-terror-group-here-s-what-police-are-saying/article_f3df9544-210f-4994-829c-6e651d1bf033.html",
-   "date": "2026-12-01T00:17:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 785,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/97/c972592c-cbba-5260-bcbd-99c433e00364/6b0e0e02de84b.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/97/c972592c-cbba-5260-bcbd-99c433e00364/6b0e0e02de84b.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T00:30:04+00:00"
-  },
-  {
-   "id": "b92e380781e91a1d",
-   "title": "Iran war live: IRGC Navy says 2 tankers struck by naval mines off Oman",
-   "summary": "IRGC Navy says vessels were 'relying on support and air cover of the aggressor US military... via unauthorised route'.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
-   "date": "2026-12-01T00:00:00+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261130__D93J3KF__v1__HighRes__YemenSaudiIranUsIsraelWarDemo-1796076742.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261130__D93J3KF__v1__HighRes__YemenSaudiIranUsIsraelWarDemo-1796076742.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T00:30:04+00:00"
-  },
-  {
-   "id": "f2d2b089658fda4d",
-   "title": "Bill C-39 is 'solid' and will 'stand the test of time': Liberal caucus chair",
-   "summary": "Several senators have signalled they may push for amendments to the federal government's Bill C-39, the Carney government's latest major projects legislation, ahead of the holiday break.",
-   "source": "CBC Toronto",
-   "url": "https://www.cbc.ca/player/play/9.7442506?cmp=rss",
-   "date": "2026-11-30T23:42:13+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/12696af0-6e98-482a-8e10-8e3e149cc082,1796082100089/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T01:26:41+00:00"
-  },
-  {
-   "id": "48b38410e32eea0a",
-   "title": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
-   "summary": "Trump officials move to appeal ruling in case of Nidal Hasan, convicted of killing 13 people in 2009 attack A federal judge in Kansas has ordered a halt in the pending execution of Nidal Hasan, the former US army major sentenced to death for murdering 13…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
-   "date": "2026-11-30T23:34:17+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Callaghan O’Hare/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/0b0a76dc3e9c33ec1515d17919493f347b688209/458_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=c35004a08663abf4896b5b0e618dd779",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T22:26:49+00:00"
-  },
-  {
-   "id": "a0db6fcfd4647d34",
-   "title": "Municipal group, nurses push back on Ford local health board takeover bill",
-   "summary": "Ontario has proposed amendments to the Health Protection and Promotion Act (HPPA), which would make it easier for the province to assume control of a local health board.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12172352/municipal-group-nurses-push-back-on-ford-local-health-board-takeover-bill/",
-   "date": "2026-11-30T23:24:27+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/08/3fd13f72756f16a20576510dba608dfaae2cf904ca8b1d452267407c736820a2.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/08/3fd13f72756f16a20576510dba608dfaae2cf904ca8b1d452267407c736820a2.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T23:33:41+00:00"
   }
  ]
 }

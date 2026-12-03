@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T20:32:06+00:00",
+ "generatedAt": "2026-12-03T20:41:17+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "BBC News",
@@ -65,7 +65,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "Al Jazeera",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 22
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,84 @@
  ],
  "items": [
   {
+   "id": "7385aa073a3f900a",
+   "title": "Carney's key major projects bill passes House despite heavy criticism",
+   "summary": "The federal government's latest major projects legislation passed in the House of Commons despite pushback from opposition parties, environmental groups and labour unions — and concerns from some Liberal MPs.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/final-vote-major-projects-bill-house-9.7446931?cmp=rss",
+   "date": "2026-12-03T20:37:20+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/fec0b130-23b6-4815-9650-8496627f6601,1796327174049/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C123%2C3720%2C2092%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T20:41:17+00:00"
+  },
+  {
+   "id": "aa228b9f15b8756d",
+   "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
+   "summary": "The law would fast-track US datacenter and fracking projects, undermining tribal sovereignty, critics say Donald Trump has signed into law a sweeping bill that rewrites federal permitting rules, aimed at speeding up the process for building federal…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law",
+   "date": "2026-12-03T20:33:32+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/fcb57584f831f661b053972f69372368846f94b7/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=7b43c9cf764004e9278bc77d39a6670b",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Saul Loeb/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T20:41:17+00:00"
+  },
+  {
+   "id": "3bde5434b32c876a",
+   "title": "Meta agrees to communicate better with Canadians locked out of Facebook, Instagram accounts",
+   "summary": "The federal privacy commissioner says Meta has signed a compliance letter committing to communicate better with Canadians after 60 complaints from people who were locked out of accounts.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/business/meta-facebook-instagram-locked-accounts-privacy-commissioner-9.7446917?cmp=rss",
+   "date": "2026-12-03T20:32:49+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/8954b07b-65b7-4ce1-9123-1028425e1c32,1796328284565/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C314%2C3129%2C1760%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T20:41:17+00:00"
+  },
+  {
+   "id": "391253de37bcd32b",
+   "title": "Eisenkot’s push to form Israel government leaves Bennett isolated",
+   "summary": "Israel's Prime Minister-designate Gadi Eisenkot faces a Sunday deadline to form the next governing coalition, but his e",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated?traffic_source=rss",
+   "date": "2026-12-03T20:30:29+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/WD-TN-1796329818.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/WD-TN-1796329818.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T20:41:17+00:00"
+  },
+  {
    "id": "2e70a78a48a85d36",
    "title": "AI minister says Canada urgently needs global safety board",
    "summary": "Prime Minister Mark Carney and Artificial Intelligence Minister Evan Solomon have both been pushing the idea of a 'global technology stability board' internationally.",
@@ -177,13 +255,57 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/canada-ai-minister_d9908f.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/canada-ai-minister_d9908f.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/canada-ai-minister_d9908f.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/canada-ai-minister_d9908f.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-03T20:32:06+00:00"
+  },
+  {
+   "id": "246aacf45f06f8dc",
+   "title": "Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
+   "summary": "Both Republican and Democratic senators attacked Nvidia CEO while he dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+   "date": "2026-12-03T20:23:45+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Bonnie Cash/UPI/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/40875d0d753d3e73a99f8b4a89eacc0a56d3257c/183_0_3446_2759/master/3446.jpg?width=700&quality=85&auto=format&fit=max&s=886e9e4e99b2eaedd758c1555fce9c49",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T11:18:17+00:00"
+  },
+  {
+   "id": "689746cd5a84e577",
+   "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
+   "summary": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T20:11:57+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T20:41:17+00:00"
   },
   {
    "id": "9238e81a4dca2507",
@@ -206,28 +328,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T19:45:22+00:00"
-  },
-  {
-   "id": "246aacf45f06f8dc",
-   "title": "Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
-   "summary": "Both Republican and Democratic senators attacked Nvidia CEO while he dodged questions about security risks, his affairs, and his relationship with Donald Trump US lawmakers accuse Huang of lying about affair with alleged spy",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-   "date": "2026-12-03T20:05:45+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Bonnie Cash/UPI/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/40875d0d753d3e73a99f8b4a89eacc0a56d3257c/183_0_3446_2759/master/3446.jpg?width=700&quality=85&auto=format&fit=max&s=886e9e4e99b2eaedd758c1555fce9c49",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T11:18:17+00:00"
   },
   {
    "id": "060805b4ee6eb277",
@@ -314,7 +414,7 @@
   {
    "id": "2e319678e3f831c9",
    "title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
-   "summary": "Lawmakers argue that Nvidia CEO lied and endangered US national security in affair with alleged Chinese spy Jensen Huang testimony – live The Nvidia CEO Jensen Huang was accused of having “sold out” his country as he testified before the US Senate after…",
+   "summary": "Lawmakers argue that Nvidia CEO lied and endangered US national security in affair with alleged Chinese spy Jensen Huang testimony – live The Nvidia CEO Jensen Huang was accused of having “sold out” his country as he testified before the Senate after becoming…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
    "date": "2026-12-03T19:17:30+00:00",
@@ -6402,7 +6502,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "elections"
@@ -8125,108 +8225,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T16:13:10+00:00"
-  },
-  {
-   "id": "78e160f9f8e7b68d",
-   "title": "Montreal's mayor backtracks on proposed 9.8 per cent property tax hike",
-   "summary": "MONTREAL - Montreal Mayor Soraya Martinez Ferrada is backing down from a plan to hike property taxes by nearly 10 per cent after it sparked outrage on multiple fronts.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/news/canada/quebec/montreal-s-mayor-backtracks-on-proposed-9-8-per-cent-property-tax-hike/article_2664c6e6-f974-5e37-aa89-8a6fb068eb69.html",
-   "date": "2026-12-01T15:52:09+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/da/6dacf4be-f459-5125-8a63-76e28b197d27/6b05cc0405f89.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/da/6dacf4be-f459-5125-8a63-76e28b197d27/6b05cc0405f89.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T16:03:24+00:00"
-  },
-  {
-   "id": "b498be46442b693d",
-   "title": "Mark Carney warns of AI-based cyberattacks after government networks hacked",
-   "summary": "Cyberattacks linked to AI will become a growing security threat to Canadians, Carney warned as Ottawa probes a \"malicious\" breach of government networks.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/mark-carney-warns-of-ai-based-cyberattacks-after-government-networks-hacked/article_b61787b8-4466-4724-9b8e-76ae2f8afecc.html",
-   "date": "2026-12-01T15:45:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 791,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/65/965d76da-1285-5e71-9181-3e017e6b3b6d/6b0eeb4282b7a.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/65/965d76da-1285-5e71-9181-3e017e6b3b6d/6b0eeb4282b7a.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T16:03:24+00:00"
-  },
-  {
-   "id": "30dd367faf201b50",
-   "title": "Canada wants 50% tariffs lifted in any trade deal with U.S., Carney says",
-   "summary": "In July the U.S. announced an additional 50 per cent tariff on Canadian imports due to retaliatory and 'discriminatory' measures Canada took in response to Trump’s tariffs.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12173347/carney-338-tariffs/",
-   "date": "2026-12-01T15:44:20+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "trade"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Carney-338-tariffs.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Carney-338-tariffs.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T15:44:51+00:00"
-  },
-  {
-   "id": "3d6fc5218f7d8103",
-   "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
-   "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-01T15:36:57+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e5ac/live/a76eb870-ed94-11f1-ab94-57f965707d21.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e5ac/live/a76eb870-ed94-11f1-ab94-57f965707d21.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T15:53:59+00:00"
-  },
-  {
-   "id": "f8101bfa92c29489",
-   "title": "Qatar says it’s trying to revive US-Iran talks",
-   "summary": "Qatar’s Ministry of Foreign Affairs has said that it is working to revive talks between the US and Iran.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss",
-   "date": "2026-12-01T15:27:17+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/MOFA-BRIEFING.mp4.00_00_00_00.Still001-1796139008.png?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/MOFA-BRIEFING.mp4.00_00_00_00.Still001-1796139008.png?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T15:44:51+00:00"
   }
  ]
 }

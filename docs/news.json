@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T07:25:32+00:00",
+ "generatedAt": "2026-12-03T07:34:45+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "e0dd88056c2e1b7e",
+   "title": "What does the UAE’s Quad withdrawal mean for Sudan’s peace process?",
+   "summary": "Disagreements over the approach to ending Sudan's war raise questions about the future of international mediation.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/3/what-does-the-uaes-quad-withdrawal-mean-for-sudans-peace-process?traffic_source=rss",
+   "date": "2026-12-03T07:11:32+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6afefdd4c6d5-1795096020.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6afefdd4c6d5-1795096020.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T07:34:45+00:00"
+  },
   {
    "id": "f611560c5dbaa57c",
    "title": "Hakeem Jeffries is already failing Democratic voters on Israel",
@@ -383,10 +403,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/14fa/live/671f4810-eee9-11f1-99a1-253766e7ad8b.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/14fa/live/671f4810-eee9-11f1-99a1-253766e7ad8b.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/14fa/live/671f4810-eee9-11f1-99a1-253766e7ad8b.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/14fa/live/671f4810-eee9-11f1-99a1-253766e7ad8b.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-03T06:39:36+00:00"
@@ -8164,25 +8184,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T21:48:35+00:00"
-  },
-  {
-   "id": "98ea49f28999bc5c",
-   "title": "Ontario career college lays off a third of workforce, citing OSAP pause",
-   "summary": "An Ontario career college has had to lay off one-third of its workforce and has reached a critical point in its future viability, as a government freeze on financial assistance has left many of its students unable to pay tuition, its CEO said Monday.",
-   "source": "CBC Toronto",
-   "url": "https://www.cbc.ca/news/canada/toronto/osap-carreer-college-layoffs-9.7442390?cmp=rss",
-   "date": "2026-11-30T21:27:02+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/78919fc3-61a1-4949-91f3-48bd05512519,1796073241821/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C323%2C6190%2C3481%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T21:39:00+00:00"
   }
  ]
 }

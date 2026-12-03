@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T17:15:41+00:00",
+ "generatedAt": "2026-12-03T17:24:56+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "BBC News",
@@ -166,6 +166,68 @@
  ],
  "items": [
   {
+   "id": "5c37cac4b85610b4",
+   "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+   "summary": "US Senator Elizabeth Warren pressed Nvidia CEO Jensen Huang over reports chips were diverted to China, accusing him of misleading the public. Huang says he answered truthfully.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T17:17:29+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/dadc/live/09f11720-ef3b-11f1-a094-5fdc692f3e33.jpg",
+    "w": 1200,
+    "h": 800,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/dadc/live/09f11720-ef3b-11f1-a094-5fdc692f3e33.jpg"
+   },
+   "breaking": true,
+   "addedAt": "2026-12-03T17:24:56+00:00"
+  },
+  {
+   "id": "83aad38f9ac50cbe",
+   "title": "AI minister says need for global tech stability board is urgent",
+   "summary": "OTTAWA - Artificial Intelligence Minister Evan Solomon says there is a need to move soon to establish a global AI safety board.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/news/canada/ai-minister-says-need-for-global-tech-stability-board-is-urgent/article_bd879c64-f184-5ddc-a0fd-2cd5eafd67a4.html",
+   "date": "2026-12-03T17:13:34+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/fc/4fc0c614-fa0f-569f-a9e5-369552f8a098/6b11a3999d7d4.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 772,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/fc/4fc0c614-fa0f-569f-a9e5-369552f8a098/6b11a3999d7d4.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T17:24:56+00:00"
+  },
+  {
+   "id": "246aacf45f06f8dc",
+   "title": "Senators attack Jensen Huang over affair with alleged Chinese spy and national security risks – live",
+   "summary": "Both Republican and Democratic senators on banking committee lambaste Nvidia CEO as he dodges questions about security risks, his affairs and his relationship to Donald Trump",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+   "date": "2026-12-03T17:11:15+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Bonnie Cash/UPI/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/cbc5149f8007796647af20f089c7fbe8a34aad9c/312_0_3345_2677/master/3345.jpg?width=700&quality=85&auto=format&fit=max&s=560586570a066fc03cbfcd4f61751084",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T11:18:17+00:00"
+  },
+  {
    "id": "37406ff78fb7d7cf",
    "title": "ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’",
    "summary": "ISF commander says troops are 'ready' to 'demilitarise' Gaza more than three years after Israel’s genocidal war began.",
@@ -179,10 +241,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796317342.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796317342.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796317342.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796317342.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-03T17:15:41+00:00"
@@ -206,28 +268,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T08:48:23+00:00"
-  },
-  {
-   "id": "246aacf45f06f8dc",
-   "title": "Jensen Huang says he believes Nvidia chips are smuggled as lawmakers grill CEO on national security issues – live",
-   "summary": "Huang didn’t say which entities might be responsible for chip smuggling, but says it’s ‘important’ for Nvidia to work with US government to protect ‘national security across the entire supply chain’",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-   "date": "2026-12-03T16:53:42+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Bonnie Cash/UPI/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/cbc5149f8007796647af20f089c7fbe8a34aad9c/312_0_3345_2677/master/3345.jpg?width=700&quality=85&auto=format&fit=max&s=560586570a066fc03cbfcd4f61751084",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T11:18:17+00:00"
   },
   {
    "id": "359c6ff766bad806",
@@ -378,7 +418,7 @@
   {
    "id": "3d4a23e70ad6abd3",
    "title": "Trump denies ‘false’ report he wants to replace Hegseth as US defense secretary",
-   "summary": "Trump insists he’s ‘very happy’ with Hegseth after reports the president was seeking a new Pentagon head Donald Trump has insisted he is “VERY HAPPY” with his defense secretary, Pete Hegseth , vehemently denying a report that he was considering possible…",
+   "summary": "Trump insists he’s ‘very happy’ with Hegseth after reports the president was seeking a new Pentagon head Donald Trump has insisted he is “very happy” with his defense secretary, Pete Hegseth , vehemently denying a report that he was considering possible…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-pete-hegseth-replacement-rumors",
    "date": "2026-12-03T16:07:41+00:00",
@@ -695,9 +735,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/2a65c21e-3360-4cf9-809e-760a75042a9f,1796308577576/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C239%2C8126%2C4570%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/2a65c21e-3360-4cf9-809e-760a75042a9f,1796308577576/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C239%2C8126%2C4570%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-03T15:22:49+00:00"
@@ -2720,7 +2760,7 @@
   {
    "id": "9773529febf10837",
    "title": "Let me be clear: AI is a national emergency | Bernie Sanders",
-   "summary": "We should take the warnings of scientists and experts extremely seriously and act now to prevent a catastrophe Let me be clear: the extraordinarily rapid growth of artificial intelligence poses an unprecedented threat to our economy and the possible loss of…",
+   "summary": "On the Senate floor, Sanders urged lawmakers to take the warnings of scientists and experts seriously, and to act now to prevent a catastrophe for humanity Let me be clear: the extraordinarily rapid growth of artificial intelligence poses an unprecedented…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency",
    "date": "2026-12-02T21:29:49+00:00",
@@ -5786,7 +5826,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "elections"
@@ -8177,46 +8217,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T12:17:56+00:00"
-  },
-  {
-   "id": "cd003a5d70b47bbd",
-   "title": "It’s time for Democrats to fight dirty | Mehdi Hasan",
-   "summary": "Democrats need to prepare an ambitious plan to dismantle the Republicans’ entrenched minority rule Welcome back to How We Win , a Guardian opinion series with bold ideas for America’s political future.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/global/2026/nov/30/its-time-to-fight-dirty",
-   "date": "2026-12-01T12:00:52+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Reginald Mathalone/NurPhoto/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/174a5a7dcac0cacbb4dfba1c0102d84e9b07d9be/0_133_6493_5197/master/6493.jpg?width=700&quality=85&auto=format&fit=max&s=1641f47b11fd6ea1babab800789d6e93",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T12:17:56+00:00"
-  },
-  {
-   "id": "aaa9b9f4a918e09b",
-   "title": "Anthropic delays AI development for six weeks after encryption breakthrough | First Thing",
-   "summary": "Company says it has developed algorithm that can crack encryption designed to be secure against future quantum computers. Plus, a first look at Ryan Gosling in the Star Wars universe Don’t already get First Thing in your inbox? Sign up here Good morning.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/01/first-thing-anthropic-delays-ai-development-for-six-weeks-after-encryption-breakthrough",
-   "date": "2026-12-01T11:54:33+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Phil Noble/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/c8d250cd561ebdaf6c344195748c25ec86a89e46/333_229_2620_2095/master/2620.jpg?width=700&quality=85&auto=format&fit=max&s=8aacc57453c74966913d4ef9eff783a7",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T11:59:00+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T19:45:22+00:00",
+ "generatedAt": "2026-12-03T19:54:58+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,34 +166,12 @@
  ],
  "items": [
   {
-   "id": "9238e81a4dca2507",
-   "title": "US military describes plan to deploy 500 international troops to Gaza",
-   "summary": "Mission is to ‘establish security and facilitate demilitarisation’ in Israel-controlled areas, says Maj Gen Jasper Jeffers The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
-   "date": "2026-12-03T19:29:04+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "url": "https://i.guim.co.uk/img/media/17c5e86e7a54d223e9a318ef88999ab1332a702e/0_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=60e76cd44530f3bee94919686df2f137",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: Ariel Schalit/Reuters"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T19:45:22+00:00"
-  },
-  {
    "id": "246aacf45f06f8dc",
    "title": "Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
    "summary": "Both Republican and Democratic senators attacked Nvidia CEO while he dodged questions about security risks, his affairs, and his relationship with Donald Trump US lawmakers accuse Huang of lying about affair with alleged spy",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-   "date": "2026-12-03T19:25:44+00:00",
+   "date": "2026-12-03T19:43:20+00:00",
    "topic": "asia",
    "region": "world",
    "tags": [
@@ -208,6 +186,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T11:18:17+00:00"
+  },
+  {
+   "id": "9238e81a4dca2507",
+   "title": "US military describes plan to deploy 500 international troops to Gaza",
+   "summary": "Mission is to ‘establish security and facilitate demilitarisation’ in Israel-controlled areas, says Maj Gen Jasper Jeffers The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
+   "date": "2026-12-03T19:29:04+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Ariel Schalit/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/17c5e86e7a54d223e9a318ef88999ab1332a702e/0_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=60e76cd44530f3bee94919686df2f137",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T19:45:22+00:00"
   },
   {
    "id": "099e5a858c05e993",
@@ -734,10 +734,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b6c0/live/5d262880-ef50-11f1-8981-7532b4bad465.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b6c0/live/5d262880-ef50-11f1-8981-7532b4bad465.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b6c0/live/5d262880-ef50-11f1-8981-7532b4bad465.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b6c0/live/5d262880-ef50-11f1-8981-7532b4bad465.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-03T17:24:56+00:00"
@@ -1148,9 +1148,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/006b8cc5-1711-40a9-bfae-a7e2eb52a45e,1796309964063/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C330%2C5073%2C2853%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/006b8cc5-1711-40a9-bfae-a7e2eb52a45e,1796309964063/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C330%2C5073%2C2853%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-03T17:44:15+00:00"

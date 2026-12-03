@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T06:39:36+00:00",
+ "generatedAt": "2026-12-03T06:48:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "f611560c5dbaa57c",
+   "title": "Hakeem Jeffries is already failing Democratic voters on Israel",
+   "summary": "Democrats want a fundamental change in US policy towards Israel, not a return to Biden’s failed policies.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/3/hakeem-jeffries-is-already-failing-democratic-voters-on-israel?traffic_source=rss",
+   "date": "2026-12-03T06:28:13+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b110bb44a816-1796279220.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b110bb44a816-1796279220.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T06:48:37+00:00"
+  },
   {
    "id": "7c2169fa0d64378b",
    "title": "‘Here I work like a slave’: football star’s letter to Brazilian president from Russian penal colony",
@@ -361,10 +383,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f8fe/live/a7702510-eeb2-11f1-b6db-b10e6944dbb6.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b2f4/live/e8fc5080-eee4-11f1-99b6-a35a62fa4264.jpg",
     "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f8fe/live/a7702510-eeb2-11f1-b6db-b10e6944dbb6.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b2f4/live/e8fc5080-eee4-11f1-99b6-a35a62fa4264.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-03T06:39:36+00:00"
@@ -8161,25 +8183,6 @@
    },
    "breaking": false,
    "addedAt": "2026-11-30T21:29:44+00:00"
-  },
-  {
-   "id": "820e476d298e5f99",
-   "title": "Energy minister pitches Trump administration on Canada's abundance of resources",
-   "summary": "Canada's energy minister is in Washington to renew his pitch to key Trump administration officials that the U.S. benefits from his country's abundant supply of oil, potash, uranium and other natural resources.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/trump-energy-canada-hodgson-9.7442142?cmp=rss",
-   "date": "2026-11-30T20:57:22+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/4ac99096-5a49-43e0-8622-1edc025a540f,1796072203665/full/max/0/default.jpg?im=Crop%2Crect%3D%28100%2C10%2C1711%2C962%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-11-30T21:10:31+00:00"
   }
  ]
 }

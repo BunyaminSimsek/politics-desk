@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T18:40:39+00:00",
+ "generatedAt": "2026-12-03T18:49:56+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -29,7 +29,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/toronto/feed/",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "source": "CTV News",
@@ -166,6 +166,50 @@
  ],
  "items": [
   {
+   "id": "e4f90b74f2d89f43",
+   "title": "Canada ‘on track’ to cut emissions but won’t reach climate goals: Carney",
+   "summary": "Prime Minister Mark Carney says Canada won't meet the 2030 emissions targets submitted under the UN climate agreement five years ago.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12177408/canada-climate-target/",
+   "date": "2026-12-03T18:45:28+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "climate"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/mark-carney-dec3.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/mark-carney-dec3.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T18:49:56+00:00"
+  },
+  {
+   "id": "246aacf45f06f8dc",
+   "title": "Bipartisan fury emerges as lawmakers grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
+   "summary": "Both Republican and Democratic senators lambaste Nvidia CEO as he dodges questions about security risks, his affairs and his relationship with Donald Trump US lawmakers accuse Huang of lying about affair with alleged spy",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+   "date": "2026-12-03T18:43:10+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Bonnie Cash/UPI/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/40875d0d753d3e73a99f8b4a89eacc0a56d3257c/183_0_3446_2759/master/3446.jpg?width=700&quality=85&auto=format&fit=max&s=886e9e4e99b2eaedd758c1555fce9c49",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T11:18:17+00:00"
+  },
+  {
    "id": "a8c7be57dd13755e",
    "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
    "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
@@ -184,28 +228,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T18:31:12+00:00"
-  },
-  {
-   "id": "246aacf45f06f8dc",
-   "title": "Bipartisan fury emerges as lawmakers grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
-   "summary": "Both Republican and Democratic senators lambaste Nvidia CEO as he dodges questions about security risks, his affairs and his relationship with Donald Trump US lawmakers accuse Huang of lying about affair with alleged spy",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-   "date": "2026-12-03T18:22:21+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Bonnie Cash/UPI/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/40875d0d753d3e73a99f8b4a89eacc0a56d3257c/183_0_3446_2759/master/3446.jpg?width=700&quality=85&auto=format&fit=max&s=886e9e4e99b2eaedd758c1555fce9c49",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T11:18:17+00:00"
   },
   {
    "id": "c67bebb58a0e6560",
@@ -239,10 +261,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796319687.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796319687.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796319687.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796319687.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-03T18:40:39+00:00"
@@ -1621,7 +1643,7 @@
   },
   {
    "id": "69264ea461fce294",
-   "title": "WATCH LIVE: Nvidia CEO Jensen Huang testifies to Senate committee",
+   "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
    "summary": "The CEO is facing questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.",
    "source": "NPR",
    "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
@@ -6136,7 +6158,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "elections"
@@ -8208,26 +8230,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T16:31:58+00:00"
-  },
-  {
-   "id": "8b82b192b79578e7",
-   "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-   "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-01T13:46:27+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7a97/live/6a8e8c40-ed8b-11f1-97fd-45a1fb62e199.png",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7a97/live/6a8e8c40-ed8b-11f1-97fd-45a1fb62e199.png",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T11:40:19+00:00"
   }
  ]
 }

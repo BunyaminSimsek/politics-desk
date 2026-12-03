@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T03:16:28+00:00",
+ "generatedAt": "2026-12-03T03:25:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b10cd49-1796263241.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b10cd49-1796263241.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b10cd49-1796263241.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b10cd49-1796263241.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-03T03:16:28+00:00"
@@ -217,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/5f3e390185f9ddefdd0fc5784b5f874cf6711e00/302_0_3873_3100/master/3873.jpg?width=700&quality=85&auto=format&fit=max&s=310a7a8f42aec503578bec6ce77764b2",
-    "w": 700,
+    "credit": "Photograph: Bettmann/Bettmann Archive",
     "h": 560,
-    "credit": "Photograph: Bettmann/Bettmann Archive"
+    "url": "https://i.guim.co.uk/img/media/5f3e390185f9ddefdd0fc5784b5f874cf6711e00/302_0_3873_3100/master/3873.jpg?width=700&quality=85&auto=format&fit=max&s=310a7a8f42aec503578bec6ce77764b2",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-03T03:16:28+00:00"
@@ -3996,7 +3996,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "elections"

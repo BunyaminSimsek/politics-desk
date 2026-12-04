@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T14:15:11+00:00",
+ "generatedAt": "2026-12-04T14:24:19+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "4d718b7a36196e9b",
+   "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+   "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+   "date": "2026-12-04T14:14:50+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Federico Parra/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/0b338470eff279d20abe4d5ce47c2a38769747c1/559_0_5160_4128/master/5160.jpg?width=700&quality=85&auto=format&fit=max&s=293e47e7f7c9755ba66b384859d6ad00",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T03:47:43+00:00"
+  },
+  {
+   "id": "796e04829e50daf4",
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T14:12:33+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T14:24:19+00:00"
+  },
+  {
    "id": "fca314e24eb5e81d",
    "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
    "summary": "Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’ Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the…",
@@ -199,10 +239,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/f52b5a92db36b93f6c387ecca4ae8a3c6ee5dc71/357_0_4899_3921/master/4899.jpg?width=700&quality=85&auto=format&fit=max&s=585f2b116dd3b7761f8b654615d1c6c0",
-    "w": 700,
+    "credit": "Photograph: Kayla Bartkowski/Los Angeles Times/Getty Images",
     "h": 560,
-    "credit": "Photograph: Kayla Bartkowski/Los Angeles Times/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/f52b5a92db36b93f6c387ecca4ae8a3c6ee5dc71/357_0_4899_3921/master/4899.jpg?width=700&quality=85&auto=format&fit=max&s=585f2b116dd3b7761f8b654615d1c6c0",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-04T14:15:11+00:00"
@@ -328,26 +368,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-04T13:19:28+00:00"
-  },
-  {
-   "id": "4d718b7a36196e9b",
-   "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-   "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-   "date": "2026-12-04T12:43:24+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Federico Parra/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/0b338470eff279d20abe4d5ce47c2a38769747c1/559_0_5160_4128/master/5160.jpg?width=700&quality=85&auto=format&fit=max&s=293e47e7f7c9755ba66b384859d6ad00",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-04T03:47:43+00:00"
   },
   {
    "id": "689746cd5a84e577",
@@ -949,7 +969,7 @@
   },
   {
    "id": "57c237589115f60e",
-   "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
+   "title": "Riots linked to Papua independence movement kill at least 64 in Indonesia",
    "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Clashes linked to the independence ambitions of Indonesia’s easternmost Papua island killed at least 62 people over two days this week, national…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
@@ -1573,10 +1593,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/a6/fa6b0c92-209b-53e8-8b88-f6ab443f9b34/6b11ef870b94e.image.jpg?crop=860%2C645%2C190%2C21&order=crop%2Cresize&resize=1200%2C",
-    "w": 1200,
     "h": 900,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/a6/fa6b0c92-209b-53e8-8b88-f6ab443f9b34/6b11ef870b94e.image.jpg?crop=860%2C645%2C190%2C21&order=crop%2Cresize&resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/a6/fa6b0c92-209b-53e8-8b88-f6ab443f9b34/6b11ef870b94e.image.jpg?crop=860%2C645%2C190%2C21&order=crop%2Cresize&resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/a6/fa6b0c92-209b-53e8-8b88-f6ab443f9b34/6b11ef870b94e.image.jpg?crop=860%2C645%2C190%2C21&order=crop%2Cresize&resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-03T23:21:43+00:00"
@@ -8213,26 +8233,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T01:23:51+00:00"
-  },
-  {
-   "id": "7136d1e4d00c492f",
-   "title": "Vancouver police officer breaks down during testimony about Myles Gray's death",
-   "summary": "Myles Gray Gray, 33, died in 2015 after being handcuffed and hobbled by the group of officers during a violent struggle.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/news/canada/vancouver-police-officer-breaks-down-during-testimony-about-myles-gray-s-death/article_fb7c6021-e828-56fe-9cda-9c6adb7a3cae.html",
-   "date": "2026-12-02T00:12:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 820,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/cb/fcb78234-e63e-4365-9212-bccb628874dc/6b1018ff7798c.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/cb/fcb78234-e63e-4365-9212-bccb628874dc/6b1018ff7798c.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T00:26:42+00:00"
   }
  ]
 }

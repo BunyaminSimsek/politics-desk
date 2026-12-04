@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T20:55:13+00:00",
+ "generatedAt": "2026-12-04T21:05:21+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 11
   },
   {
    "source": "BBC News",
@@ -118,14 +118,14 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "BBC News",
@@ -166,23 +166,61 @@
  ],
  "items": [
   {
+   "id": "c0dcd4ffc0295a51",
+   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+   "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T21:00:52+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/92d8/live/e32709f0-eeaf-11f1-a094-5fdc692f3e33.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/92d8/live/e32709f0-eeaf-11f1-a094-5fdc692f3e33.jpg",
+    "w": 1200
+   },
+   "breaking": true,
+   "addedAt": "2026-12-04T19:40:26+00:00"
+  },
+  {
+   "id": "8e1e4fe436d72500",
+   "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+   "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T20:54:46+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T21:05:21+00:00"
+  },
+  {
    "id": "99227cb11c8173c3",
-   "title": "Federal, provincial governments reach internal trade agreement on services",
+   "title": "Another of Canada’s internal trade barriers set to fall with expanded deal",
    "summary": "The federal government and the provinces and territories have agreed to sign the agreement at the committee’s next meeting in early 2027, Dominic LeBlanc said.",
    "source": "Global News",
    "url": "https://globalnews.ca/news/12179563/internal-trade-agreement-services/",
    "date": "2026-12-04T20:49:22+00:00",
    "topic": "federal",
    "region": "local",
-   "tags": [
-    "trade"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/internal-trade-services-LeBlanc.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/internal-trade-services-LeBlanc.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/internal-trade-services-LeBlanc.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/internal-trade-services-LeBlanc.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-04T20:55:13+00:00"
@@ -228,26 +266,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-04T12:05:38+00:00"
-  },
-  {
-   "id": "c0dcd4ffc0295a51",
-   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-   "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-04T20:23:59+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/92d8/live/e32709f0-eeaf-11f1-a094-5fdc692f3e33.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/92d8/live/e32709f0-eeaf-11f1-a094-5fdc692f3e33.jpg",
-    "w": 1200
-   },
-   "breaking": true,
-   "addedAt": "2026-12-04T19:40:26+00:00"
   },
   {
    "id": "2fbb8ff2d3702f53",
@@ -584,9 +602,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/cc8e20eb-911b-49f2-aa9e-193c5243f5c1,1796397424743/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6254%2C3517%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/cc8e20eb-911b-49f2-aa9e-193c5243f5c1,1796397424743/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6254%2C3517%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-04T18:53:06+00:00"
@@ -1016,9 +1034,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/d9e95dab-a16e-45a9-a3a5-5c972e8f5532,1796400507491/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C5675%2C3192%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/d9e95dab-a16e-45a9-a3a5-5c972e8f5532,1796400507491/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C5675%2C3192%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-04T16:51:59+00:00"
@@ -8227,27 +8245,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T12:14:52+00:00"
-  },
-  {
-   "id": "97b5e80fe096ff70",
-   "title": "Brazen daytime missile and drone strikes across Ukraine leave 21 dead, damage German Embassy and opera house",
-   "summary": "The German Embassy and Kyiv's historic national opera house were damaged in a wave of attacks in Ukraine on Wednesday that killed at least 21 people and that Ukrainian President Volodymyr Zelenskyy called a \"despicable act ‌of Russian terror.\"",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/russia-attack-kharkiv-bus-station-9.7444459?cmp=rss",
-   "date": "2026-12-02T11:57:51+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/d3ab7756-d904-4ad1-bfe2-828602a83046,1796226707492/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C299%2C8640%2C4860%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T21:28:40+00:00"
   }
  ]
 }

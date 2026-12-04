@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T03:10:42+00:00",
+ "generatedAt": "2026-12-04T03:19:52+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,46 @@
   }
  ],
  "items": [
+  {
+   "id": "35120d5dcb79742f",
+   "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
+   "summary": "Venezuelan opposition leader Edmundo Gonzalez has returned home after two years in exile.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
+   "date": "2026-12-04T03:07:38+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796353607.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796353607.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T03:19:52+00:00"
+  },
+  {
+   "id": "cebb1307f8cb3391",
+   "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
+   "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
+   "date": "2026-12-04T03:04:00+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Quinn Rooney/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/fe8e90921e63cd5b1b1a0c56014f33b0aebdf808/100_0_2801_2242/master/2801.jpg?width=700&quality=85&auto=format&fit=max&s=8e398d20d8ba6482ce2877c5a519b769",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T23:49:47+00:00"
+  },
   {
    "id": "0ce1ef9b4fe12826",
    "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
@@ -310,26 +350,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-04T01:01:34+00:00"
-  },
-  {
-   "id": "cebb1307f8cb3391",
-   "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
-   "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
-   "date": "2026-12-04T00:38:12+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Quinn Rooney/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/fe8e90921e63cd5b1b1a0c56014f33b0aebdf808/100_0_2801_2242/master/2801.jpg?width=700&quality=85&auto=format&fit=max&s=8e398d20d8ba6482ce2877c5a519b769",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T23:49:47+00:00"
   },
   {
    "id": "354b77ced9dc4c19",
@@ -591,9 +611,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/7b2dbb0b-40ae-4c0f-8d87-99e3399a708b,1796338120556/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C213%2C6783%2C3815%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/7b2dbb0b-40ae-4c0f-8d87-99e3399a708b,1796338120556/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C213%2C6783%2C3815%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-03T23:02:57+00:00"
@@ -7334,7 +7354,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "elections"
@@ -8191,28 +8211,6 @@
     "h": 800,
     "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/Clean-1796148012.png?quality=80&resize=640%2C427",
     "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Clean-1796148012.png?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T18:17:43+00:00"
-  },
-  {
-   "id": "5c9d3212256e924b",
-   "title": "Iran prepares for regional economic summit as it defies US siege",
-   "summary": "Tehran's top diplomat says holding summit despite pressure shows neighbours consider Iran to be a major partner.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/1/iran-prepares-for-regional-economic-summit-as-it-defies-us-siege?traffic_source=rss",
-   "date": "2026-12-01T17:54:55+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0c68e8a414-1795975400.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0c68e8a414-1795975400.jpg?resize=1200%2C800",
     "w": 1200
    },
    "breaking": false,

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T15:28:43+00:00",
+ "generatedAt": "2026-12-04T15:38:02+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "8f4ae86da728f5fe",
+   "title": "Trump continues to defend Jensen Huang after senators accuse Nvidia CEO of lying to Congress – US politics live",
+   "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues Huang Senate hearing exposes Republicans’ growing rift with Trump",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+   "date": "2026-12-04T15:28:10+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Kent Nishimura/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/257842bce227436374f326ab4e2d3a0e8229a6ac/449_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=852b82d8f9fd00e63d3214c256a029bc",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T12:05:38+00:00"
+  },
+  {
    "id": "06fceda4db269173",
    "title": "Nationalist protesters in Myanmar rally against UN court’s genocide ruling",
    "summary": "Buddhist monks among nationalist activists leading marches in Yangon and Mandalay against the ICJ's Rohingya decision.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12d16bd8464-1796395371.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12d16bd8464-1796395371.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12d16bd8464-1796395371.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12d16bd8464-1796395371.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-04T15:28:43+00:00"
@@ -224,26 +244,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-04T09:09:21+00:00"
-  },
-  {
-   "id": "8f4ae86da728f5fe",
-   "title": "Trump continues to defend Jensen Huang after senators accuse Nvidia CEO of lying to Congress – US politics live",
-   "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues Huang Senate hearing exposes Republicans’ growing rift with Trump",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-   "date": "2026-12-04T15:04:56+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kent Nishimura/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/257842bce227436374f326ab4e2d3a0e8229a6ac/449_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=852b82d8f9fd00e63d3214c256a029bc",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-04T12:05:38+00:00"
   },
   {
    "id": "cc221b860b0e9cb6",

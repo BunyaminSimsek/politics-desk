@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T13:28:42+00:00",
+ "generatedAt": "2026-12-04T13:37:50+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "90f18f72524dfad0",
+   "title": "Democrats will reach highest House number since 1990 after flipping Minnesota seat",
+   "summary": "Victory declared for Jake Johnson in recount means Democrats will have at least 260 members in House US politics live – latest updates Democrats will have at least 260 members in the House of Representatives after Jake Johnson flipped a Republican-held seat…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/democrats-midterms-house-seats-flipping-minnesota",
+   "date": "2026-12-04T13:25:50+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/3553c41786d6537f610a18fe77b1687f4e00fe55/0_0_3547_2838/master/3547.jpg?width=700&quality=85&auto=format&fit=max&s=51a674a14a8cfd9fcbdebbe3aa4b5b1b",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Carlos Gonzalez/Minnesota Star Tribune/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T13:37:50+00:00"
+  },
+  {
    "id": "16be707787b9f9a2",
    "title": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
    "summary": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled Nvidia CEO Jensen Huang for more than…",
@@ -179,13 +199,33 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/c50b1b4b0ecc6d088c1c7722e562781006b665aa/350_0_3540_2832/master/3540.jpg?width=700&quality=85&auto=format&fit=max&s=f8b91a0a9fc42521cfb21597fedb5220",
-    "w": 700,
+    "credit": "Photograph: Douglas Christian/ZUMA Press Wire/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Douglas Christian/ZUMA Press Wire/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/c50b1b4b0ecc6d088c1c7722e562781006b665aa/350_0_3540_2832/master/3540.jpg?width=700&quality=85&auto=format&fit=max&s=f8b91a0a9fc42521cfb21597fedb5220",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-04T13:28:42+00:00"
+  },
+  {
+   "id": "8f4ae86da728f5fe",
+   "title": "Nvidia’s Huang warned ‘further investigation is warranted’ at Senate grilling – US politics live",
+   "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+   "date": "2026-12-04T13:14:44+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Kent Nishimura/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/257842bce227436374f326ab4e2d3a0e8229a6ac/449_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=852b82d8f9fd00e63d3214c256a029bc",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T12:05:38+00:00"
   },
   {
    "id": "46c796f098363dee",
@@ -226,26 +266,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-04T09:09:21+00:00"
-  },
-  {
-   "id": "8f4ae86da728f5fe",
-   "title": "Nvidia’s Huang warned ‘further investigation is warranted’ at Senate grilling – US politics live",
-   "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-   "date": "2026-12-04T12:50:07+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kent Nishimura/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/257842bce227436374f326ab4e2d3a0e8229a6ac/449_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=852b82d8f9fd00e63d3214c256a029bc",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-04T12:05:38+00:00"
   },
   {
    "id": "4d718b7a36196e9b",
@@ -1948,7 +1968,7 @@
    "id": "7385aa073a3f900a",
    "title": "Carney's key major projects bill passes House despite heavy criticism",
    "summary": "The federal government's latest major projects legislation passed in the House of Commons despite pushback from opposition parties, environmental groups and labour unions — and concerns from some Liberal MPs.",
-   "source": "CBC News",
+   "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/politics/final-vote-major-projects-bill-house-9.7446931?cmp=rss",
    "date": "2026-12-03T20:37:20+00:00",
    "topic": "federal",
@@ -8210,25 +8230,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-01T23:58:48+00:00"
-  },
-  {
-   "id": "3d844249ae9adc9b",
-   "title": "Jensen Huang to U.S. Congress: 'I am a proud American' | About That",
-   "summary": "Reinstated Nvidia CEO Jensen Huang just testified behind closed doors on Capitol Hill following revelations of an affair with an alleged Chinese spy. Andrew Chang breaks down Huang’s opening remarks and the case for why Nvidia is critical to the global AI race.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/player/play/9.7444138?cmp=rss",
-   "date": "2026-12-01T23:40:23+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/63447b20-9ec7-4526-972e-0c6b9894237f,1796167948109/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C100%2C1920%2C1080%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T23:49:11+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T16:24:02+00:00",
+ "generatedAt": "2026-12-04T16:33:46+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 19
+   "kept": 20
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "dedf446f6a173e4f",
+   "title": "Joshua Kerry pleads not guilty to murder of former minister Ann Widdecombe",
+   "summary": "Kerry, 28, denies killing Reform UK spokesperson who was found dead at her home in Devon in July A man has pleaded not guilty to murdering the Reform UK spokesperson and former Conservative government minister Ann Widdecombe.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/04/joshua-kerry-pleads-not-guilty-to-murder-of-former-minister-ann-widdecombe",
+   "date": "2026-12-04T16:17:45+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/619e53a6a3893fb8d3ce2b1adab4ebc8e119807c/373_31_2845_2275/master/2845.jpg?width=700&quality=85&auto=format&fit=max&s=b4a76f25846409ed25c0cff4f4bfb616",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Henry Nicholls/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T16:33:46+00:00"
+  },
+  {
+   "id": "7e8352d62a49667e",
+   "title": "‘Nobody cared about him’: Trump hedges on signing new Epstein files bill",
+   "summary": "The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss",
+   "date": "2026-12-04T16:13:27+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12df64-1796398948.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12df64-1796398948.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T16:33:46+00:00"
+  },
+  {
    "id": "fdfe2eaeb3a245e5",
    "title": "Feds keep $5,000 EV and $2,500 plug-in hybrid rebates for another year",
    "summary": "The federal rebate program that gives Canadians up to $5,000 when they buy a new electric vehicle or up to $2,500 when they buy a new plug-in hybrid vehicle has been extended for another year.",
@@ -177,9 +217,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/10435e23-f7c6-493c-88dc-86bf16878c83,1796399341160/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C390%2C8325%2C4682%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/10435e23-f7c6-493c-88dc-86bf16878c83,1796399341160/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C390%2C8325%2C4682%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-04T16:24:02+00:00"
@@ -207,13 +247,15 @@
   {
    "id": "8f4ae86da728f5fe",
    "title": "Trump continues to defend Jensen Huang after senators accuse Nvidia CEO of lying to Congress – US politics live",
-   "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues Huang Senate hearing exposes Republicans’ growing rift with Trump",
+   "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues Huang Senate hearing exposes Republicans’ growing rift with Trump Democratic voters on Schumer’s…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
    "date": "2026-12-04T16:02:35+00:00",
    "topic": "us",
    "region": "world",
-   "tags": [],
+   "tags": [
+    "elections"
+   ],
    "kind": "news",
    "image": {
     "credit": "Photograph: Kent Nishimura/AFP/Getty Images",
@@ -326,7 +368,7 @@
   },
   {
    "id": "06fceda4db269173",
-   "title": "Nationalist protesters in Myanmar rally against UN court’s genocide ruling",
+   "title": "Myanmar nationalists protest against ICJ’s Rohingya genocide ruling",
    "summary": "Buddhist monks among nationalist activists leading marches in Yangon and Mandalay against the ICJ's Rohingya decision.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling?traffic_source=rss",
@@ -1032,16 +1074,14 @@
   },
   {
    "id": "ef3cef98aac59ee1",
-   "title": "Number of new unemployment applications falls to lowest level since the 1960s",
+   "title": "U.S. employers cut more jobs in November than they added",
    "summary": "New applications for unemployment benefits have fallen to their lowest level in decades. The Labor Department will report on hiring for the month of November on Friday.",
    "source": "NPR",
    "url": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
    "date": "2026-12-04T09:43:48+00:00",
    "topic": "us",
    "region": "world",
-   "tags": [
-    "economy"
-   ],
+   "tags": [],
    "kind": "news",
    "image": null,
    "breaking": false,
@@ -1094,9 +1134,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/3af39540-b395-45be-b02c-9e9e35a090c2,1796399251585/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C4240%2C2385%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/3af39540-b395-45be-b02c-9e9e35a090c2,1796399251585/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C4240%2C2385%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-04T16:24:02+00:00"
@@ -8183,50 +8223,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T04:50:14+00:00"
-  },
-  {
-   "id": "337d739ecd005961",
-   "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – as it happened",
-   "summary": "This live blog is now closed. US House votes to pass sweeping reforms of federal permitting rules",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-   "date": "2026-12-02T03:02:43+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Nathan Posner/Anadolu/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/774a91fed52aa1de851222329de0bcf965f37052/1198_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=3b29f772f3c8c7b2234dc5fe7ef303e0",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T11:31:07+00:00"
-  },
-  {
-   "id": "b80157b9e5bf54fb",
-   "title": "The hospital bombed in a ceasefire – podcast",
-   "summary": "General director Ahmed al-Fara and volunteer surgeon Goher Rahbour talk about the devastating impact of an Israeli airstrike on Nasser hospital in southern Gaza It was the early hours of 12 November, and Goher Rahbour couldn’t sleep.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/news/audio/2026/dec/02/the-hospital-bombed-in-a-ceasefire-podcast",
-   "date": "2026-12-02T03:00:18+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Ramadan Abed/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/c924677bc259e2b3ecbd2e0047d9e7857c23070b/144_0_5027_4021/master/5027.jpg?width=700&quality=85&auto=format&fit=max&s=7fd2dace9f771e0b0b36ffa013acef15",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T03:16:31+00:00"
   }
  ]
 }

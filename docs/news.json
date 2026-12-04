@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T12:33:17+00:00",
+ "generatedAt": "2026-12-04T12:42:25+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 19
+   "kept": 20
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,92 @@
  ],
  "items": [
   {
+   "id": "689746cd5a84e577",
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T12:41:08+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-03T20:41:17+00:00"
+  },
+  {
+   "id": "948cca4be595eba3",
+   "title": "Republicans attack climate program teaching judges about ties to fossil fuels",
+   "summary": "Critics say congressional hearing designed to negate accountability for oil and gas companies Republicans this week stepped up attacks on the use in US courts of climate attribution science, a powerful, well-established field that is being used to connect…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/republicans-attack-climate-science-us-courts-fossil-fuels",
+   "date": "2026-12-04T12:30:52+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "climate"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/51bbff01c0d0050c27043680bd3a95d23f234538/92_0_5085_4069/master/5085.jpg?width=700&quality=85&auto=format&fit=max&s=d1fa2b4b0b505f3e8b167b1ada61e100",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Apu Gomes/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T12:42:25+00:00"
+  },
+  {
+   "id": "92b5195436ecbbc5",
+   "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
+   "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Back to our main story and the “fake” transcript from Macron/Burnham call, it looks like we’re going to hear from Britain’s Miliband and…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+   "date": "2026-12-04T12:28:42+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Sean Gallup/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/7b9b501d9e626b963f7cc9b205c92269cfdad0e8/608_0_6361_5087/master/6361.jpg?width=700&quality=85&auto=format&fit=max&s=0564448fdcab74180d5c8aa02e107b60",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T09:09:21+00:00"
+  },
+  {
+   "id": "fabf6f3dae75eabe",
+   "title": "First Thing: Leading Democrats threaten more action over Nvidia after contentious Huang hearing",
+   "summary": "Jensen Huang told: ‘You obviously don’t care about protecting the safety and security of the American people’ during heated exchanges. Plus a selection of delightful seasonal tipples Good morning.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/first-thing-leading-democrats-threaten-more-action-over-nvidia-after-contentious-huang-hearing",
+   "date": "2026-12-04T12:28:27+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/1635e7e5efa51b753c35c3dabcb168f40797be58/862_0_6565_5252/master/6565.jpg?width=700&quality=85&auto=format&fit=max&s=07b7e1ce69c434cbf465d09954619cad",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Kenny Holston/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T12:42:25+00:00"
+  },
+  {
    "id": "97a001f01387885e",
    "title": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
    "summary": "The bodies of four Syrian military officers, including the commander of the naval forces, have returned to Syria.",
@@ -177,13 +263,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796387174.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796387174.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796387174.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796387174.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-04T12:33:17+00:00"
+  },
+  {
+   "id": "8f4ae86da728f5fe",
+   "title": "Nvidia’s Huang warned ‘further investigation is warranted’ at Senate grilling – US politics live",
+   "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+   "date": "2026-12-04T12:17:40+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Kent Nishimura/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/257842bce227436374f326ab4e2d3a0e8229a6ac/449_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=852b82d8f9fd00e63d3214c256a029bc",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T12:05:38+00:00"
   },
   {
    "id": "f1dc61a35a996931",
@@ -264,46 +370,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-04T12:24:05+00:00"
-  },
-  {
-   "id": "92b5195436ecbbc5",
-   "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
-   "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Back to our main story and the “fake” transcript from Macron/Burnham call, it looks like we’re going to hear from Britain’s Miliband and…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
-   "date": "2026-12-04T11:59:49+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Sean Gallup/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/7b9b501d9e626b963f7cc9b205c92269cfdad0e8/608_0_6361_5087/master/6361.jpg?width=700&quality=85&auto=format&fit=max&s=0564448fdcab74180d5c8aa02e107b60",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-04T09:09:21+00:00"
-  },
-  {
-   "id": "8f4ae86da728f5fe",
-   "title": "Nvidia’s Huang warned ‘further investigation is warranted’ at Senate grilling – US politics live",
-   "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-   "date": "2026-12-04T11:46:25+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kent Nishimura/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/257842bce227436374f326ab4e2d3a0e8229a6ac/449_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=852b82d8f9fd00e63d3214c256a029bc",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-04T12:05:38+00:00"
   },
   {
    "id": "3f6a07f552fc6b0d",
@@ -736,28 +802,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-04T07:55:58+00:00"
-  },
-  {
-   "id": "689746cd5a84e577",
-   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-04T07:16:32+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T20:41:17+00:00"
   },
   {
    "id": "997052347d7f35dc",
@@ -2066,8 +2110,8 @@
   },
   {
    "id": "f442663fbd71e1df",
-   "title": "How a single checkpoint stop has returned Lebanon to the brink of civil war",
-   "summary": "Seizure of explosives destined for Hezbollah militants is first real test of government’s vow to restore monopoly on violence In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and Mount Lebanon.",
+   "title": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
+   "summary": "Fallout from seizure of explosives destined for Hezbollah militants is first real test of government’s vow to restore monopoly on violence In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
    "date": "2026-12-03T19:22:03+00:00",
@@ -8180,48 +8224,6 @@
     "h": 800,
     "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2F2e%2F7e23ba8649e3a4b59a73f733dfa1%2Fgettyimages-2278036448.jpg",
     "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2F2e%2F7e23ba8649e3a4b59a73f733dfa1%2Fgettyimages-2278036448.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T23:20:19+00:00"
-  },
-  {
-   "id": "efa39badbeb09d2b",
-   "title": "About 58,400 people voted in advance polls ahead of byelections",
-   "summary": "OTTAWA - About 58,400 people in Quebec, Saskatchewan and Ontario voted in advance polls ahead of next week's byelections, says Elections Canada.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
-   "date": "2026-12-01T23:12:18+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/c8/5c81221b-e830-59af-87ef-a6ab8e70477c/6b0f54f9aabb0.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/c8/5c81221b-e830-59af-87ef-a6ab8e70477c/6b0f54f9aabb0.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T23:30:01+00:00"
-  },
-  {
-   "id": "33c3186f372ac14e",
-   "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
-   "summary": "The bill sets out to cut red tape to help speed construction of both clean energy and fossil fuel projects. To do so, it weakens several bedrock environmental and historic preservation laws.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
-   "date": "2026-12-01T23:06:41+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4096x2731+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F86%2F19%2Fed3bceda4a54a5a251573b0a139e%2Fap26317837496308.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4096x2731+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F86%2F19%2Fed3bceda4a54a5a251573b0a139e%2Fap26317837496308.jpg",
     "w": 1200
    },
    "breaking": false,

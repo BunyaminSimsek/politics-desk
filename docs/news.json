@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T04:33:56+00:00",
+ "generatedAt": "2026-12-04T04:43:04+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -143,7 +143,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/americas/rss",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "e1d0ad4d6c855399",
+   "title": "Venezuela opposition figure Edmundo González returns from exile - video",
+   "summary": "Footage shows Edmundo González, widely recognised as the winner of Venezuela’s last presidential election, leaving Madrid airport on Thursday bound for Caracas.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/video/2026/dec/04/venezuela-opposition-figure-edmundo-gonzalez-returns-from-exile-video",
+   "date": "2026-12-04T04:36:30+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/08ce8cc3177d7bb2a85f421cbae77fdec8fe9c30/458_0_4583_3668/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=6bd4608e372d9f69b17d6f8367023f73",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T04:43:04+00:00"
+  },
+  {
    "id": "c6a4c315e99e0950",
    "title": "Exiled opposition leader Edmundo González returns to Venezuela",
    "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a8ec/live/e77bad40-ef8f-11f1-8a42-af75a4c04751.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg",
     "w": 1200,
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a8ec/live/e77bad40-ef8f-11f1-8a42-af75a4c04751.jpg"
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-04T04:33:56+00:00"
@@ -455,14 +475,16 @@
   },
   {
    "id": "4b88076bd1cd8421",
-   "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
-   "summary": "Iran’s IRGC says an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine during a covert exit.",
+   "title": "Iran war live: Saudi air defences intercept Houthi missile over Riyadh",
+   "summary": "Saudi coalition says its air defences intercept another Houthi missile targeting Riyadh for the second consecutive day.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
    "date": "2026-12-04T00:00:00+00:00",
    "topic": "mideast",
    "region": "world",
-   "tags": [],
+   "tags": [
+    "defence"
+   ],
    "kind": "news",
    "image": {
     "h": 800,
@@ -7416,7 +7438,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "elections"
@@ -8200,21 +8222,6 @@
    "source": "NPR",
    "url": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
    "date": "2026-12-01T18:10:24+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-01T18:17:43+00:00"
-  },
-  {
-   "id": "09a7d43ac36e026c",
-   "title": "Chuck Schumer elected Senate majority leader",
-   "summary": "New York's Chuck Schumer was elected Senate majority leader by his fellow Democrats on Tuesday, beating back a challenge from Chris Van Hollen of Maryland.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6060276/chuck-schumer-elected-senate-majority-leader",
-   "date": "2026-12-01T18:10:07+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],

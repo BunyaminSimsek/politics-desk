@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T21:05:21+00:00",
+ "generatedAt": "2026-12-04T21:14:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "796e04829e50daf4",
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T21:13:36+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T14:24:19+00:00"
+  },
+  {
    "id": "c0dcd4ffc0295a51",
    "title": "US Supreme Court will not stop Fort Hood attacker's execution",
    "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
@@ -197,13 +217,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-04T21:05:21+00:00"
+  },
+  {
+   "id": "8f4ae86da728f5fe",
+   "title": "Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live",
+   "summary": "President says renovations will only begin once administration and others involved ‘are given recognition’ but judge upheld earlier injunction blocking adding Trump’s name Huang Senate hearing exposes Republicans’ growing rift with Trump Democratic voters on…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+   "date": "2026-12-04T20:54:36+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Mark Schiefelbein/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/3da7b5df81965e5d2d2c1450d360acdb62418cda/651_0_6983_5587/master/6983.jpg?width=700&quality=85&auto=format&fit=max&s=e0a5fa437428e0f7815c30bfc64d593c",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T12:05:38+00:00"
   },
   {
    "id": "99227cb11c8173c3",
@@ -244,28 +286,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-04T20:46:02+00:00"
-  },
-  {
-   "id": "8f4ae86da728f5fe",
-   "title": "Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live",
-   "summary": "President says renovations will only begin once administration and others involved ‘are given recognition’ but judge upheld earlier injunction blocking adding Trump’s name Huang Senate hearing exposes Republicans’ growing rift with Trump Democratic voters on…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-   "date": "2026-12-04T20:25:55+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mark Schiefelbein/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/3da7b5df81965e5d2d2c1450d360acdb62418cda/651_0_6983_5587/master/6983.jpg?width=700&quality=85&auto=format&fit=max&s=e0a5fa437428e0f7815c30bfc64d593c",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-04T12:05:38+00:00"
   },
   {
    "id": "2fbb8ff2d3702f53",
@@ -691,26 +711,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-04T18:43:31+00:00"
-  },
-  {
-   "id": "796e04829e50daf4",
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-04T18:24:10+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-04T14:24:19+00:00"
   },
   {
    "id": "beed264fe18fddef",

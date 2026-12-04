@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T09:28:18+00:00",
+ "generatedAt": "2026-12-04T09:37:33+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -137,7 +137,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/turkey/rss",
    "ok": true,
-   "kept": 19
+   "kept": 18
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "04bf45dac483e999",
+   "title": "From Adidas to the UN: Why a tile is fuelling a row between Morocco and Algeria",
+   "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T09:35:40+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ee7a/live/ef82a0e0-efc4-11f1-a716-1bf9cf1a0445.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ee7a/live/ef82a0e0-efc4-11f1-a716-1bf9cf1a0445.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T08:41:58+00:00"
+  },
+  {
    "id": "50b4deaeb82694df",
    "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
    "summary": "UN says Israeli restrictions hampering relief efforts. Board of Peace reports allegations against Hamas.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1266a391fe1-1796368035.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1266a391fe1-1796368035.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1266a391fe1-1796368035.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1266a391fe1-1796368035.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-04T09:28:18+00:00"
@@ -265,26 +285,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-04T09:09:21+00:00"
-  },
-  {
-   "id": "04bf45dac483e999",
-   "title": "From Adidas to the UN: Why a tile is fuelling a row between Morocco and Algeria",
-   "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-04T08:34:20+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0ce2/live/bc924e60-efb5-11f1-a716-1bf9cf1a0445.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/0ce2/live/bc924e60-efb5-11f1-a716-1bf9cf1a0445.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-04T08:41:58+00:00"
   },
   {
    "id": "57c237589115f60e",
@@ -7761,7 +7761,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "elections"

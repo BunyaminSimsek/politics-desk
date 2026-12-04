@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T16:14:53+00:00",
+ "generatedAt": "2026-12-04T16:24:02+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,25 @@
  ],
  "items": [
   {
+   "id": "fdfe2eaeb3a245e5",
+   "title": "Feds keep $5,000 EV and $2,500 plug-in hybrid rebates for another year",
+   "summary": "The federal rebate program that gives Canadians up to $5,000 when they buy a new electric vehicle or up to $2,500 when they buy a new plug-in hybrid vehicle has been extended for another year.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/rebate-electric-vehicle-rebates-preserved-9.7448113?cmp=rss",
+   "date": "2026-12-04T16:13:05+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/10435e23-f7c6-493c-88dc-86bf16878c83,1796399341160/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C390%2C8325%2C4682%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T16:24:02+00:00"
+  },
+  {
    "id": "796e04829e50daf4",
    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
    "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
@@ -186,6 +205,26 @@
    "addedAt": "2026-12-04T14:24:19+00:00"
   },
   {
+   "id": "8f4ae86da728f5fe",
+   "title": "Trump continues to defend Jensen Huang after senators accuse Nvidia CEO of lying to Congress – US politics live",
+   "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues Huang Senate hearing exposes Republicans’ growing rift with Trump",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+   "date": "2026-12-04T16:02:35+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Kent Nishimura/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/257842bce227436374f326ab4e2d3a0e8229a6ac/449_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=852b82d8f9fd00e63d3214c256a029bc",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T12:05:38+00:00"
+  },
+  {
    "id": "0a2335b95496a9ea",
    "title": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
    "summary": "Yashar leader Gadi Eisenkot hints he's close to forming a gov't without Netanyahu, says he'll have 'good news' in days.",
@@ -197,10 +236,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b12d26409-1796395620.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b12d26409-1796395620.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b12d26409-1796395620.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b12d26409-1796395620.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-04T16:14:53+00:00"
@@ -217,10 +256,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12dfc5-1796399045.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12dfc5-1796399045.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12dfc5-1796399045.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12dfc5-1796399045.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-04T16:14:53+00:00"
@@ -237,10 +276,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/52375a9c61dd57f9691bf21b7a6ca618e1db8472/0_0_6740_5392/master/6740.jpg?width=700&quality=85&auto=format&fit=max&s=b2082bd9489503b32ab8f70b2745fe06",
-    "w": 700,
+    "credit": "Photograph: John Thys/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: John Thys/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/52375a9c61dd57f9691bf21b7a6ca618e1db8472/0_0_6740_5392/master/6740.jpg?width=700&quality=85&auto=format&fit=max&s=b2082bd9489503b32ab8f70b2745fe06",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-04T16:14:53+00:00"
@@ -284,26 +323,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-04T15:47:09+00:00"
-  },
-  {
-   "id": "8f4ae86da728f5fe",
-   "title": "Trump continues to defend Jensen Huang after senators accuse Nvidia CEO of lying to Congress – US politics live",
-   "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues Huang Senate hearing exposes Republicans’ growing rift with Trump",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-   "date": "2026-12-04T15:28:10+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kent Nishimura/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/257842bce227436374f326ab4e2d3a0e8229a6ac/449_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=852b82d8f9fd00e63d3214c256a029bc",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-04T12:05:38+00:00"
   },
   {
    "id": "06fceda4db269173",
@@ -491,7 +510,7 @@
   },
   {
    "id": "90f18f72524dfad0",
-   "title": "Democrats will reach largest House majority since 1990 after flipping Minnesota seat",
+   "title": "Democrats flip Minnesota seat to win largest House majority since 1990",
    "summary": "Victory declared for Jake Johnson in recount means Democrats will have at least 260 members in House US politics live – latest updates Democrats will have at least 260 members in the House of Representatives after Jake Johnson flipped a Republican-held seat…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/04/democrats-midterms-house-seats-flipping-minnesota",
@@ -1062,6 +1081,25 @@
    },
    "breaking": false,
    "addedAt": "2026-12-04T08:41:58+00:00"
+  },
+  {
+   "id": "2325b44330ce5966",
+   "title": "Innu inquiry report has 56 recommendations — and calls on N.L., Canadian governments to apologize",
+   "summary": "“The inquiry may have come to an end, but our work has not. The truth has been told, it is time for accountability, action and the restoration of Innu authority over care of our children,” Innu Grand Chief Jodie Ashini said.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/innu-child-protection-inquiry-final-report-9.7447126?cmp=rss",
+   "date": "2026-12-04T09:30:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/3af39540-b395-45be-b02c-9e9e35a090c2,1796399251585/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C4240%2C2385%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T16:24:02+00:00"
   },
   {
    "id": "797defb05168112e",
@@ -8189,48 +8227,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T03:16:31+00:00"
-  },
-  {
-   "id": "48b5020eef434381",
-   "title": "Saudi Arabia, Qatar sign defence cooperation agreement",
-   "summary": "Pact will contribute to the Qatari-Saudi 'defence partnership and enhanced joint coordination', minister says.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement?traffic_source=rss",
-   "date": "2026-12-02T02:52:13+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-05-30T094434Z_1557796761_RC2GJLAGQ38I_RTRMADP_3_ASIA-SECURITY-1796178771.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-05-30T094434Z_1557796761_RC2GJLAGQ38I_RTRMADP_3_ASIA-SECURITY-1796178771.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T03:16:31+00:00"
-  },
-  {
-   "id": "072ba1a375afed03",
-   "title": "Lebanese soldier killed during Hezbollah protests",
-   "summary": "A Lebanese soldier was killed amid protests against the government’s decision to prosecute 13 people.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss",
-   "date": "2026-12-02T01:53:44+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796176338.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796176338.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T02:20:31+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T15:19:34+00:00",
+ "generatedAt": "2026-12-04T15:28:43+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 21
+   "kept": 20
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "06fceda4db269173",
+   "title": "Nationalist protesters in Myanmar rally against UN court’s genocide ruling",
+   "summary": "Buddhist monks among nationalist activists leading marches in Yangon and Mandalay against the ICJ's Rohingya decision.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling?traffic_source=rss",
+   "date": "2026-12-04T15:11:15+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12d16bd8464-1796395371.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12d16bd8464-1796395371.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T15:28:43+00:00"
+  },
+  {
    "id": "796e04829e50daf4",
    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
    "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
@@ -206,6 +226,26 @@
    "addedAt": "2026-12-04T09:09:21+00:00"
   },
   {
+   "id": "8f4ae86da728f5fe",
+   "title": "Trump continues to defend Jensen Huang after senators accuse Nvidia CEO of lying to Congress – US politics live",
+   "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues Huang Senate hearing exposes Republicans’ growing rift with Trump",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+   "date": "2026-12-04T15:04:56+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Kent Nishimura/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/257842bce227436374f326ab4e2d3a0e8229a6ac/449_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=852b82d8f9fd00e63d3214c256a029bc",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T12:05:38+00:00"
+  },
+  {
    "id": "cc221b860b0e9cb6",
    "title": "Israel’s Eisenkot races to form government before Sunday deadline",
    "summary": "Yashar leader has made deals with Arab and ultra-Orthodox parties in unlikely coalition needed to unseat Netanyahu Israel’s prime ministerial hopeful Gadi Eisenkot met Israel’s president as he raced to shore up political alliances before a Sunday deadline to…",
@@ -217,10 +257,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b410a15cb09f873253035017f6dce9efa7ba9dec/0_1079_2490_1992/master/2490.jpg?width=700&quality=85&auto=format&fit=max&s=518d21d8545f09f6aa6455b2d63ec598",
-    "w": 700,
+    "credit": "Photograph: Ronen Zvulun/Reuters",
     "h": 560,
-    "credit": "Photograph: Ronen Zvulun/Reuters"
+    "url": "https://i.guim.co.uk/img/media/b410a15cb09f873253035017f6dce9efa7ba9dec/0_1079_2490_1992/master/2490.jpg?width=700&quality=85&auto=format&fit=max&s=518d21d8545f09f6aa6455b2d63ec598",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-04T15:19:34+00:00"
@@ -246,26 +286,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-04T15:10:08+00:00"
-  },
-  {
-   "id": "8f4ae86da728f5fe",
-   "title": "Trump continues to defend Jensen Huang after senators accuse Nvidia CEO of lying to Congress – US politics live",
-   "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues Huang Senate hearing exposes Republicans’ growing rift with Trump",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-   "date": "2026-12-04T14:46:19+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kent Nishimura/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/257842bce227436374f326ab4e2d3a0e8229a6ac/449_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=852b82d8f9fd00e63d3214c256a029bc",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-04T12:05:38+00:00"
   },
   {
    "id": "0504aadd889c0cdd",
@@ -413,7 +433,7 @@
   },
   {
    "id": "46c796f098363dee",
-   "title": "As Trump fails to regulate AI, states are jumping in to lead the fight",
+   "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
    "summary": "Americans are calling for oversight as AI-empowered safety threats, hacking incidents and scamming accelerate.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
@@ -631,6 +651,21 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-04T15:10:08+00:00"
+  },
+  {
+   "id": "d6f4689c7df7b1aa",
+   "title": "Sen. Chris Van Hollen on Jensen Huang's Senate testimony and the lingering questions",
+   "summary": "NPR's A Martinez asks Democratic Senator Chris Van Hollen of Maryland what questions remain after Nvidia CEO Jensen Huang appeared before lawmakers.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+   "date": "2026-12-04T11:42:37+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-04T15:28:43+00:00"
   },
   {
    "id": "3f6a07f552fc6b0d",
@@ -8188,45 +8223,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T01:04:26+00:00"
-  },
-  {
-   "id": "e02b4ab1032aa665",
-   "title": "Former Speaker Rota reflects on resignation, adapting to pandemic Parliament at portrait unveiling",
-   "summary": "Anthony Rota faced unprecedented challenges during his tenure as Speaker of the House of Commons and it was those moments he reflected on during his portrait unveiling in Ottawa on Tuesday.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/anthony-rota-portrait-reflections-9.7444209?cmp=rss",
-   "date": "2026-12-02T00:56:45+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/20d81046-b7b2-4c7e-8527-975bcd33a618,1796169634485/full/max/0/default.jpg?im=Crop%2Crect%3D%281154%2C0%2C3768%2C2119%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T01:04:26+00:00"
-  },
-  {
-   "id": "a0f9298bd99acc18",
-   "title": "Venezuela’s interim president announces pardons for jailed protesters",
-   "summary": "President Delcy Rodriguez hopes to promote 'democratic coexistence' with pardons for an unspecified number of prisoners.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters?traffic_source=rss",
-   "date": "2026-12-02T00:42:53+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0f4d92-1796165010.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0f4d92-1796165010.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T01:14:06+00:00"
   }
  ]
 }

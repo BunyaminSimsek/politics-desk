@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T05:29:24+00:00",
+ "generatedAt": "2026-12-04T05:38:31+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -179,13 +179,33 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/4c88d1add099c6c3b3ded55639b8edc0d08fe00e/488_0_5807_4648/master/5807.jpg?width=700&quality=85&auto=format&fit=max&s=100de8942be6dfbf6b4680698f692fbe",
-    "w": 700,
+    "credit": "Photograph: Canadian Press/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Canadian Press/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/4c88d1add099c6c3b3ded55639b8edc0d08fe00e/488_0_5807_4648/master/5807.jpg?width=700&quality=85&auto=format&fit=max&s=100de8942be6dfbf6b4680698f692fbe",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-04T05:29:24+00:00"
+  },
+  {
+   "id": "392723229a736862",
+   "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
+   "summary": "Venezuelan opposition leader Edmundo Gonzalez received a hero’s welcome after two years in exile.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
+   "date": "2026-12-04T05:12:21+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796361059.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796361059.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T05:38:31+00:00"
   },
   {
    "id": "96c1bacc177f63e0",
@@ -7520,7 +7540,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/about-58-400-people-voted-in-advance-polls-ahead-of-byelections/article_401d6b35-8957-5645-b120-e3f3aecf85d5.html",
    "date": "2026-12-01T23:12:18+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "elections"
@@ -8214,28 +8234,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T19:33:17+00:00"
-  },
-  {
-   "id": "35ec65f845816f1e",
-   "title": "Climate protesters block Hakeem Jeffries’ office over fossil fuel bill: ‘No New Data Centers’",
-   "summary": "Bill would roll back environmental protections and make greenlighting datacenters easier, protesters say Dozens of protesters blockaded the office of the House minority leader, Hakeem Jeffries , in Brooklyn on Monday in an effort to kill a bill they say would…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/01/hakeem-jeffries-baaja-climate-protest",
-   "date": "2026-12-01T18:36:25+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "climate"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Selcuk Acar/Anadolu/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/2c99ac04d1bcada8a65c255dc808c46df49007eb/70_0_2786_2229/master/2786.jpg?width=700&quality=85&auto=format&fit=max&s=988567962eb36707a5b0501270ef7819",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-01T18:45:48+00:00"
   }
  ]
 }

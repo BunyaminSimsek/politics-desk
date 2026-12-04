@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T13:37:50+00:00",
+ "generatedAt": "2026-12-04T13:47:17+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/3553c41786d6537f610a18fe77b1687f4e00fe55/0_0_3547_2838/master/3547.jpg?width=700&quality=85&auto=format&fit=max&s=51a674a14a8cfd9fcbdebbe3aa4b5b1b",
-    "w": 700,
+    "credit": "Photograph: Carlos Gonzalez/Minnesota Star Tribune/AP",
     "h": 560,
-    "credit": "Photograph: Carlos Gonzalez/Minnesota Star Tribune/AP"
+    "url": "https://i.guim.co.uk/img/media/3553c41786d6537f610a18fe77b1687f4e00fe55/0_0_3547_2838/master/3547.jpg?width=700&quality=85&auto=format&fit=max&s=51a674a14a8cfd9fcbdebbe3aa4b5b1b",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-04T13:37:50+00:00"
@@ -1968,7 +1968,7 @@
    "id": "7385aa073a3f900a",
    "title": "Carney's key major projects bill passes House despite heavy criticism",
    "summary": "The federal government's latest major projects legislation passed in the House of Commons despite pushback from opposition parties, environmental groups and labour unions — and concerns from some Liberal MPs.",
-   "source": "CBC Toronto",
+   "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/final-vote-major-projects-bill-house-9.7446931?cmp=rss",
    "date": "2026-12-03T20:37:20+00:00",
    "topic": "federal",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T16:33:46+00:00",
+ "generatedAt": "2026-12-04T16:42:57+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,50 @@
  ],
  "items": [
   {
+   "id": "ced00301f8fb56de",
+   "title": "Ottawa chooses Canadian firm for $17M contract to develop marine drone",
+   "summary": "OTTAWA - The federal government has tapped Canadian firm Dominion Dynamics for a $17 million contract to develop a new marine drone for the navy.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/news/canada/ottawa-chooses-canadian-firm-for-17m-contract-to-develop-marine-drone/article_8142f968-d473-5c56-9137-932044b39757.html",
+   "date": "2026-12-04T16:28:47+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/6f/36ff9fed-cfc4-5339-b06d-81f4fe5cda77/6b12ea8b754a9.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 828,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/6f/36ff9fed-cfc4-5339-b06d-81f4fe5cda77/6b12ea8b754a9.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T16:42:57+00:00"
+  },
+  {
+   "id": "8f4ae86da728f5fe",
+   "title": "Trump continues to defend Jensen Huang after senators accuse Nvidia CEO of lying to Congress – US politics live",
+   "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues Huang Senate hearing exposes Republicans’ growing rift with Trump Democratic voters on Schumer’s…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+   "date": "2026-12-04T16:23:38+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Kent Nishimura/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/257842bce227436374f326ab4e2d3a0e8229a6ac/449_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=852b82d8f9fd00e63d3214c256a029bc",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T12:05:38+00:00"
+  },
+  {
    "id": "dedf446f6a173e4f",
    "title": "Joshua Kerry pleads not guilty to murder of former minister Ann Widdecombe",
    "summary": "Kerry, 28, denies killing Reform UK spokesperson who was found dead at her home in Devon in July A man has pleaded not guilty to murdering the Reform UK spokesperson and former Conservative government minister Ann Widdecombe.",
@@ -177,10 +221,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/619e53a6a3893fb8d3ce2b1adab4ebc8e119807c/373_31_2845_2275/master/2845.jpg?width=700&quality=85&auto=format&fit=max&s=b4a76f25846409ed25c0cff4f4bfb616",
-    "w": 700,
+    "credit": "Photograph: Henry Nicholls/Reuters",
     "h": 560,
-    "credit": "Photograph: Henry Nicholls/Reuters"
+    "url": "https://i.guim.co.uk/img/media/619e53a6a3893fb8d3ce2b1adab4ebc8e119807c/373_31_2845_2275/master/2845.jpg?width=700&quality=85&auto=format&fit=max&s=b4a76f25846409ed25c0cff4f4bfb616",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-04T16:33:46+00:00"
@@ -197,10 +241,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12df64-1796398948.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12df64-1796398948.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12df64-1796398948.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12df64-1796398948.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-04T16:33:46+00:00"
@@ -243,28 +287,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-04T14:24:19+00:00"
-  },
-  {
-   "id": "8f4ae86da728f5fe",
-   "title": "Trump continues to defend Jensen Huang after senators accuse Nvidia CEO of lying to Congress – US politics live",
-   "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues Huang Senate hearing exposes Republicans’ growing rift with Trump Democratic voters on Schumer’s…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-   "date": "2026-12-04T16:02:35+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kent Nishimura/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/257842bce227436374f326ab4e2d3a0e8229a6ac/449_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=852b82d8f9fd00e63d3214c256a029bc",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-04T12:05:38+00:00"
   },
   {
    "id": "0a2335b95496a9ea",
@@ -8201,28 +8223,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-01T10:17:42+00:00"
-  },
-  {
-   "id": "e62517463112839b",
-   "title": "Jim Chalmers concedes federal Labor is on notice, but rejects calls for policy reset and gas tax",
-   "summary": "Treasurer defends government reforms as national accounts figures show a slowing economy through the three months to September Get our daily political email , free app or daily news podcast The federal treasurer, Jim Chalmers, says the government has heard…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
-   "date": "2026-12-02T03:42:01+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mick Tsikas/AAP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ca52a16b37ff88c6e072902a00ee9f5b487d4d96/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=5df4be7b2e3dde17ae05ed45dbe72fbd",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T04:50:14+00:00"
   }
  ]
 }

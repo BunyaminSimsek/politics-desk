@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T20:15:25+00:00",
+ "generatedAt": "2026-12-05T20:24:31+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "BBC News",
@@ -53,7 +53,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "63c7b83e86f7ab0f",
+   "title": "Greece tax site temporarily taken offline over cyber-attack",
+   "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-05T20:16:36+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-05T20:24:31+00:00"
+  },
   {
    "id": "88bf38bf22ac98fe",
    "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
@@ -8195,21 +8215,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T10:02:44+00:00"
-  },
-  {
-   "id": "f9abc523ee9d3ff3",
-   "title": "Sen. Elizabeth Warren speaks on Nvidia and Jensen Huang ahead of hearing",
-   "summary": "NPR's Sacha Pfeiffer talks with Sen. Elizabeth Warren, D-Mass., about the Senate Banking Committee's hearing with CEO Jensen Huang.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing",
-   "date": "2026-12-02T22:19:02+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-02T22:26:09+00:00"
   }
  ]
 }

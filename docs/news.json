@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T17:38:08+00:00",
+ "generatedAt": "2026-12-05T17:47:42+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,48 @@
   }
  ],
  "items": [
+  {
+   "id": "e3dbe8f75d4dfa2c",
+   "title": "Quebec governement launches emergency task force to prevent femicides",
+   "summary": "QUÉBEC - The Quebec government is creating an emergency task force to combat femicide as the province grapples with violence against women, with more than 20 suspected femicides recorded since the beginning of the year.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/news/canada/quebec/quebec-governement-launches-emergency-task-force-to-prevent-femicides/article_d0c09e39-623d-531b-9362-8fe48898cc70.html",
+   "date": "2026-12-05T17:29:03+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/97/797ed72c-99f5-51dd-b054-193c706e7205/6b144a1d387d6.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 807,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/97/797ed72c-99f5-51dd-b054-193c706e7205/6b144a1d387d6.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-05T17:47:42+00:00"
+  },
+  {
+   "id": "107c409d9b45779b",
+   "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+   "summary": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+   "date": "2026-12-05T17:15:37+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b144073dfd7b-1796489331.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b144073dfd7b-1796489331.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-05T17:47:42+00:00"
+  },
   {
    "id": "5eee640bd48cabb7",
    "title": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement",
@@ -274,7 +316,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -339,9 +381,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/dc657ac9-847c-44b1-8489-62eee29c2a4b,1796481471890/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C5978%2C3362%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/dc657ac9-847c-44b1-8489-62eee29c2a4b,1796481471890/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C5978%2C3362%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-05T15:36:59+00:00"
@@ -954,9 +996,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/caff8ebb-42f8-444a-b6f3-60e9c431f58e,1796447218431/full/max/0/default.jpg?im=Crop%2Crect%3D%28221%2C245%2C5275%2C2967%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/caff8ebb-42f8-444a-b6f3-60e9c431f58e,1796447218431/full/max/0/default.jpg?im=Crop%2Crect%3D%28221%2C245%2C5275%2C2967%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-05T13:45:44+00:00"
@@ -8171,46 +8213,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T20:12:27+00:00"
-  },
-  {
-   "id": "596af26605a7fa96",
-   "title": "‘Oil on the fire’: Blanchet urges Kinew to back off Bill 21 criticism",
-   "summary": "The controversial law bans public servants from wearing religious symbols like hijabs, turbans, yarmulkes, crucifixes, and kirpans while on the job.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12176068/bill-21-yves-francois-blanchet-wab-kinew/",
-   "date": "2026-12-02T21:30:36+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2025/05/ba7fa104a254b16ec066bd4b8fe1d22d786da0466a914c85f23d76717137d408.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2025/05/ba7fa104a254b16ec066bd4b8fe1d22d786da0466a914c85f23d76717137d408.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T21:38:22+00:00"
-  },
-  {
-   "id": "9773529febf10837",
-   "title": "Let me be clear: AI is a national emergency | Bernie Sanders",
-   "summary": "On the Senate floor, Sanders urged lawmakers to take the warnings of scientists and experts seriously, and to act now to prevent a catastrophe for humanity Let me be clear: the extraordinarily rapid growth of artificial intelligence poses an unprecedented…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency",
-   "date": "2026-12-02T21:29:49+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Elijah Nouvelage/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ed7ba5a919258b5718c4ac7def60dd5fe424cc49/458_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=d86bfb87ec8aa09d97406a6345ba3a93",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T23:50:27+00:00"
   }
  ]
 }

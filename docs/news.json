@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T06:24:00+00:00",
+ "generatedAt": "2026-12-05T06:33:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,13 +41,13 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b12c983f2-1796393348.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b12c983f2-1796393348.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b12c983f2-1796393348.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b12c983f2-1796393348.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-05T06:24:00+00:00"
@@ -204,6 +204,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-05T05:00:50+00:00"
+  },
+  {
+   "id": "d8cbfbbd7b271726",
+   "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+   "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-05T05:25:10+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-05T06:33:09+00:00"
   },
   {
    "id": "b465aee451afe18d",
@@ -248,7 +268,7 @@
   {
    "id": "4bab67a34ad7f988",
    "title": "At least two Australians among miners taken hostage in Pakistan",
-   "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals At least two Australians are among 30 hostages reportedly taken by separatist militants in an attack on a mining camp in…",
+   "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email , free app or daily news podcast At least two Australians are among 30 hostages reportedly…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
    "date": "2026-12-05T04:46:18+00:00",
@@ -8203,26 +8223,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T20:31:58+00:00"
-  },
-  {
-   "id": "8e3f67db473a0fd1",
-   "title": "Canada gets a D+ on global report card for physical activity among kids and teens",
-   "summary": "TORONTO - A new global report card says children and teens in Canada aren't physically active enough, scoring a grade of D+.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/news/ontario/canada-gets-a-d-on-global-report-card-for-physical-activity-among-kids-and-teens/article_611977ca-48c8-543c-9429-81ce4022f88b.html",
-   "date": "2026-12-02T17:57:11+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 829,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/0d/a0db31fc-e7b8-529b-8f67-4f0bd2b6f28d/6b105ca55d143.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/0d/a0db31fc-e7b8-529b-8f67-4f0bd2b6f28d/6b105ca55d143.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T18:08:52+00:00"
   }
  ]
 }

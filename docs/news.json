@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T09:08:25+00:00",
+ "generatedAt": "2026-12-05T09:18:03+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,9 +177,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/c59c4534-96c0-4f8e-aff4-92c51ed73e4b,1796421846495/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C7843%2C4411%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/c59c4534-96c0-4f8e-aff4-92c51ed73e4b,1796421846495/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C7843%2C4411%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-05T09:08:25+00:00"
@@ -196,12 +196,32 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/5e35c7f4-dd5c-415a-b53a-0debab0ae009,1796428597867/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C403%2C7732%2C4349%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/5e35c7f4-dd5c-415a-b53a-0debab0ae009,1796428597867/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C403%2C7732%2C4349%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-05T09:08:25+00:00"
+  },
+  {
+   "id": "11295921d45876f2",
+   "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
+   "summary": "More than half a million students face disruption to their education as war forces schools in Taiz to close.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
+   "date": "2026-12-05T08:57:59+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/%D8%A3%D8%AE%D9%88%D8%A7%D9%86-%D8%A7%D8%AB%D9%86%D8%A7%D8%A1-%D8%B9%D9%88%D8%AF%D8%AA%D9%87%D9%85%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%B5%D9%88%D8%B1%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%84%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-1796441421.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/%D8%A3%D8%AE%D9%88%D8%A7%D9%86-%D8%A7%D8%AB%D9%86%D8%A7%D8%A1-%D8%B9%D9%88%D8%AF%D8%AA%D9%87%D9%85%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%B5%D9%88%D8%B1%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%84%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-1796441421.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-05T09:18:03+00:00"
   },
   {
    "id": "85c67923d89e6177",
@@ -8201,26 +8221,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T18:46:33+00:00"
-  },
-  {
-   "id": "2023a409b59b0d6e",
-   "title": "Conservative house leader says B.C. legislature will return to full in-person debates",
-   "summary": "VICTORIA - Government employees in British Columbia will be working on-site within a little more than a year, but legislators will beat them to the punch as the newly elected Conservative government is ending remote proceedings.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/news/canada/british-columbia/all-b-c-government-staff-due-to-work-on-site-five-days-a-week-by-early-2028-memo/article_5607ba88-c1d6-5950-89af-a736539557e8.html",
-   "date": "2026-12-02T18:12:22+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/92/692b1a2d-f3d3-52b2-872d-0298141cf52f/6b1060299e8cb.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/92/692b1a2d-f3d3-52b2-872d-0298141cf52f/6b1060299e8cb.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T18:28:01+00:00"
   }
  ]
 }

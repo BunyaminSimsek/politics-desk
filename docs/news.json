@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T12:03:02+00:00",
+ "generatedAt": "2026-12-05T12:12:08+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "c0dcd4ffc0295a51",
+   "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+   "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-05T12:07:15+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-04T19:40:26+00:00"
+  },
+  {
    "id": "3bafc88e7988bc94",
    "title": "Why Canada is mulling new limits as sports betting ads ‘out of control’",
    "summary": "Sports betting is the 'Wild Wild West' in Canada, experts say as calls grow to crack down on the surge of advertisements over recent years.",
@@ -177,13 +197,53 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/patty-hajdu-sports-betting-ads.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/patty-hajdu-sports-betting-ads.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/patty-hajdu-sports-betting-ads.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/patty-hajdu-sports-betting-ads.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-05T12:03:02+00:00"
+  },
+  {
+   "id": "4dd05fe07df2d58e",
+   "title": "Doug Ford's Captain Canada cape won't settle these stormy waters",
+   "summary": "When Canada’s first ministers huddle here next week, they will leave the bonhomie behind, Martin Regg Cohn writes.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/political-opinion/doug-ford-s-captain-canada-cape-won-t-settle-these-stormy-waters/article_64cd1a6f-a28c-45e1-90cf-8b416ec6984c.html",
+   "date": "2026-12-05T12:00:00+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/07/b07a5076-8d22-50d3-a9cd-2507dd2289ca/6b13372e82580.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/07/b07a5076-8d22-50d3-a9cd-2507dd2289ca/6b13372e82580.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-05T12:12:08+00:00"
+  },
+  {
+   "id": "e4c8cbfd2f5fe569",
+   "title": "Home invasions are reigniting a difficult question: How far can Canadians go to defend themselves?",
+   "summary": "Recent home invasions have catapulted Canada into a debate over how far victims are allowed to go to protect themselves and loved ones.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/home-invasions-renew-debate-over-self-defence/article_180335bd-38c7-4097-9705-52e4e8d1393a.html",
+   "date": "2026-12-05T12:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/aa/2aa81e04-b88b-551b-9b64-93d4e77c928e/6b0f1fc4a3e1f.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 948,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/aa/2aa81e04-b88b-551b-9b64-93d4e77c928e/6b0f1fc4a3e1f.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-05T12:12:08+00:00"
   },
   {
    "id": "4d17df94b6fe0396",
@@ -197,10 +257,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Mohammed Salem/Reuters",
+    "url": "https://i.guim.co.uk/img/media/cf0defc6e3597ab73c9962a23f2e951709ff625b/729_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=ce4a49c4a6eaf4d7e1f41b3f55bf7eec",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/275c3ba3b81e8a17b208b4a4881ace4244ae50d3/394_331_1283_1026/master/1283.jpg?width=700&quality=85&auto=format&fit=max&s=d15710dc098ae7911d23818a44cbf55d",
-    "w": 700
+    "credit": "Photograph: Razieh Poudat/ISNA/Reuters"
    },
    "breaking": false,
    "addedAt": "2026-12-05T11:44:53+00:00"
@@ -932,26 +992,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-05T02:13:31+00:00"
-  },
-  {
-   "id": "c0dcd4ffc0295a51",
-   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-   "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-05T02:00:24+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-04T19:40:26+00:00"
   },
   {
    "id": "de638784b68a0297",
@@ -8185,47 +8225,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-02T20:51:02+00:00"
-  },
-  {
-   "id": "3268ce91ac1cfa6a",
-   "title": "The coffee culture bringing people together in eastern Sudan",
-   "summary": "In eastern Sudan, ‘jabana’ coffee is a tradition that brings people together, including those displaced by war.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/the-coffee-culture-bringing-people-together-in-eastern-sudan?traffic_source=rss",
-   "date": "2026-12-02T20:01:47+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-Sudan-coffee-1796241804.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-Sudan-coffee-1796241804.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T20:31:58+00:00"
-  },
-  {
-   "id": "14bfc12d6af6aa51",
-   "title": "Interim trade deal with U.S. could be announced at G20, but nothing finalized yet: sources",
-   "summary": "Canada and the U.S. could announce an interim trade agreement on the sidelines of the G20 later this month but nothing has been finalized yet, according to sources familiar with talks between the two countries.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/trump-tariff-deal-canada-progress-9.7445269?cmp=rss",
-   "date": "2026-12-02T20:01:13+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "trade"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/5fdd1697-9f72-4460-91a9-b89a36eb170e,1796262381606/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C56%2C2279%2C1281%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-02T20:12:27+00:00"
   }
  ]
 }

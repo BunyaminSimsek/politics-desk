@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T22:42:49+00:00",
+ "generatedAt": "2026-12-05T22:52:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "e446e6227364c1e4",
+   "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+   "summary": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attack New York City politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jie Cai, a…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+   "date": "2026-12-05T22:36:01+00:00",
+   "topic": "toronto",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/9ff711bffed6893325dfc58caa66c9f6af48ff93/193_0_3469_2777/master/3469.jpg?width=700&quality=85&auto=format&fit=max&s=0f2f4018733d6b6b3dc2bc17759a5553",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Bebeto Matthews/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-05T22:52:27+00:00"
+  },
   {
    "id": "22fca70e3f241dff",
    "title": "Fort Hood shooter executed by Army firing squad",
@@ -861,9 +881,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/b953b062-bd4f-46ff-a6aa-203619f12861,1796481180085/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C18%2C3000%2C1687%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/b953b062-bd4f-46ff-a6aa-203619f12861,1796481180085/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C18%2C3000%2C1687%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-05T18:34:04+00:00"
@@ -8200,26 +8220,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T00:18:51+00:00"
-  },
-  {
-   "id": "403f496f4b4bcd9f",
-   "title": "Emails reveal CSIS scramble to issue statement after FBI chief condemned CBC's 9/11 guidance",
-   "summary": "CSIS staff went back and forth on issuing their own 9/11 statement, even after the public safety minister weighed in.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/emails-show-csis-debated-silence-on-9-11-as-fbi-director-kash-patel-issued-warning-over-cbc-s-language/article_9a9723ea-dd68-46e4-852c-bd66dc48eccd.html",
-   "date": "2026-12-03T00:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/d4/4d4cfe1b-758b-5a30-9e0d-cc3ea8f71f3f/6b10a05d949df.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/d4/4d4cfe1b-758b-5a30-9e0d-cc3ea8f71f3f/6b10a05d949df.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T00:09:31+00:00"
   }
  ]
 }

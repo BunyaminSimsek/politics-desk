@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T21:21:11+00:00",
+ "generatedAt": "2026-12-06T21:30:20+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "Global News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "ae8e84c209e4e6b7",
+   "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
+   "summary": "Qatar’s Prime Minister praised US President Donald Trump’s willingness to engage with adversaries.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
+   "date": "2026-12-06T21:14:16+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796591551.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796591551.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-06T21:30:20+00:00"
+  },
+  {
    "id": "c2d5b072e7523d0d",
    "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
    "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister Israeli president Isaac Herzog confirmed that he spoke to Gadi Eisenkot earlier today and wished him success in a statement posted to…",
@@ -184,6 +204,46 @@
    },
    "breaking": false,
    "addedAt": "2026-12-06T19:58:27+00:00"
+  },
+  {
+   "id": "d8db6b0fd1ba3533",
+   "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+   "summary": "The Dosimetry Law could reduce add-on sentences for crimes against Brazil's democracy, despite Lula's opposition.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
+   "date": "2026-12-06T21:07:38+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15adefd855-1796582895.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15adefd855-1796582895.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-06T21:30:20+00:00"
+  },
+  {
+   "id": "0b7157e186f0c61a",
+   "title": "Eisenkot announces new government in Israel",
+   "summary": "Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
+   "date": "2026-12-06T21:05:56+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/clean-wide-1796590919.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/clean-wide-1796590919.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-06T21:30:20+00:00"
   },
   {
    "id": "56ceaca1d9ac213a",
@@ -2271,7 +2331,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6803,26 +6863,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T21:47:10+00:00"
-  },
-  {
-   "id": "aec2c2c7f015d850",
-   "title": "The six biggest moments from Jensen Huang’s grilling in Congress",
-   "summary": "The Nvidia CEO endured brutal questioning from Republicans and Democrats during a three-hour public hearing US politics blog – follow live Jensen Huang faced tough questioning during a three-hour public hearing on Thursday, as members of the Senate banking…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments",
-   "date": "2026-12-03T21:28:46+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Chip Somodevilla/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/764eb49ec5719edcd4441d0d0b55d269a86f0327/433_0_4318_3456/master/4318.jpg?width=700&quality=85&auto=format&fit=max&s=0e7297136dfe5a30d2e54208dd0c926b",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T21:37:59+00:00"
   }
  ]
 }

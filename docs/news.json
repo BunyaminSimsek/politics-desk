@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T20:44:39+00:00",
+ "generatedAt": "2026-12-06T20:53:47+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -166,34 +166,12 @@
  ],
  "items": [
   {
-   "id": "56ceaca1d9ac213a",
-   "title": "Houthi drone strikes iconic Riyadh tower",
-   "summary": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
-   "date": "2026-12-06T20:24:16+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP23005560694589-1796573537_328499-1796582875.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP23005560694589-1796573537_328499-1796582875.jpg?quality=80&resize=640%2C427"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-06T20:44:39+00:00"
-  },
-  {
    "id": "c2d5b072e7523d0d",
    "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
-   "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister Benjamin Netanyahu ’s party claimed on Sunday that rival Gadi Eisenkot , who announced he will form a minority government, is relying on…",
+   "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister Speaking shortly after announcing that he had told president Isaac Herzog of his success in forming a government, Gadi Eisenkot addressed…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-   "date": "2026-12-06T20:23:37+00:00",
+   "date": "2026-12-06T20:45:53+00:00",
    "topic": "mideast",
    "region": "world",
    "tags": [],
@@ -208,6 +186,28 @@
    "addedAt": "2026-12-06T19:58:27+00:00"
   },
   {
+   "id": "56ceaca1d9ac213a",
+   "title": "Houthi drone strikes iconic Riyadh tower",
+   "summary": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+   "date": "2026-12-06T20:24:16+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP23005560694589-1796573537_328499-1796582875.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP23005560694589-1796573537_328499-1796582875.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-06T20:44:39+00:00"
+  },
+  {
    "id": "5cfd1510494004aa",
    "title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
    "summary": "Likely new Israeli PM will try to distance himself from Netanyahu’s toxic legacy but there is a ‘lot of scepticism’ in Washington The Israeli opposition leader, Gadi Eisenkot, looks likely to have ousted Benjamin Netanyahu, the prime minister who has both…",
@@ -219,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/58f178096c15048ab474cf002052e279ea085633/87_0_2896_2317/master/2896.jpg?width=700&quality=85&auto=format&fit=max&s=1e1f1fb9e173d589b2c99868e49cc875",
-    "w": 700,
+    "credit": "Photograph: Shir Torem/Reuters",
     "h": 560,
-    "credit": "Photograph: Shir Torem/Reuters"
+    "url": "https://i.guim.co.uk/img/media/58f178096c15048ab474cf002052e279ea085633/87_0_2896_2317/master/2896.jpg?width=700&quality=85&auto=format&fit=max&s=1e1f1fb9e173d589b2c99868e49cc875",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-06T20:44:39+00:00"
@@ -2271,7 +2271,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6845,65 +6845,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T14:54:35+00:00"
-  },
-  {
-   "id": "66c46b32fee6b41f",
-   "title": "Why community groups say they're being priced out by TDSB's new permit fees",
-   "summary": "An Ontario NDP MPP and community organizers are calling on the provincially appointed supervisor of the Toronto District School Board to reduce permit fees for use of school spaces because they say the fees are pricing out local groups.",
-   "source": "CBC Toronto",
-   "url": "https://www.cbc.ca/news/canada/toronto/ndp-mpp-community-use-of-schools-permit-fees-increase-9.7445579?cmp=rss",
-   "date": "2026-12-03T20:53:12+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/244990f8-cd85-4f30-bd0f-69d308412efc,1796249975485/full/max/0/default.jpg?im=Crop%2Crect%3D%28204%2C0%2C1715%2C964%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T21:00:01+00:00"
-  },
-  {
-   "id": "6d6af78f86ae13e7",
-   "title": "UK court finds eight activists guilty over break-in at Israel-linked firm",
-   "summary": "Prosecutor alleged the group targeted the factory because of its links to Elbit Systems.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/3/uk-court-finds-eight-activists-guilty-over-break-in-at-israel-linked-firm?traffic_source=rss",
-   "date": "2026-12-03T20:49:33+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b11bc4f6d55-1796324431.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b11bc4f6d55-1796324431.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T21:18:49+00:00"
-  },
-  {
-   "id": "d3cf19639ffc8532",
-   "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
-   "summary": "Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump’s intervention.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
-   "date": "2026-12-03T20:45:35+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2307466324-1796326065.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2307466324-1796326065.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T21:18:49+00:00"
   }
  ]
 }

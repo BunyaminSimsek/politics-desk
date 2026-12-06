@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T23:21:02+00:00",
+ "generatedAt": "2026-12-06T23:30:12+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "b895975dc34494e5",
+   "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+   "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+   "date": "2026-12-06T23:12:36+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/4305777e2a9e34c2cc8dccfc5781b2f38369618d/41_0_2412_1931/master/2412.jpg?width=700&quality=85&auto=format&fit=max&s=92e3a020f833816c83b4421b0b413a79",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Senior Airman Leighton Lucero/US AIR FORCE/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-06T23:30:12+00:00"
+  },
   {
    "id": "c2d5b072e7523d0d",
    "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
@@ -405,7 +427,7 @@
   {
    "id": "2c5c374b1735cb7c",
    "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
-   "summary": "Gadi Eisenkot had been tasked by Israel's president to form a new government after the election in October.",
+   "summary": "Eisenkot invites Netanyahu's Likud party to join his proposed coalition ahead of a Knesset confidence vote.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
    "date": "2026-12-06T19:28:45+00:00",
@@ -2406,7 +2428,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",

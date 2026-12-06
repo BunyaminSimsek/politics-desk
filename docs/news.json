@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T16:17:25+00:00",
+ "generatedAt": "2026-12-06T16:26:33+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -199,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796573125.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796573125.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796573125.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796573125.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-06T16:17:25+00:00"
@@ -219,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796572140.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796572140.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796572140.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796572140.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-06T16:17:25+00:00"
@@ -7486,28 +7486,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T17:06:24+00:00"
-  },
-  {
-   "id": "0fb8d67a0c972793",
-   "title": "US Democrat flips Ohio house seat after 2,567 missing ballots discovered",
-   "summary": "David Fournier overtakes Edward Schimmel by 312 votes after wife spots ballots absent from certified totals A Democrat has flipped an Ohio state house seat that had initially been declared won by his Republican opponent after a local county revealed there had…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/03/ohio-democrat-fournier-schimmel-midterms",
-   "date": "2026-12-03T16:26:31+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Maddie McGarvey for The Washington Post via Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/a64b72e4a9a22f9a85403866eb2884261ee5800b/567_0_3941_3152/master/3941.jpg?width=700&quality=85&auto=format&fit=max&s=9984775fb5f131142a8a5953c9d341d9",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T16:38:01+00:00"
   }
  ]
 }

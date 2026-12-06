@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T13:31:54+00:00",
+ "generatedAt": "2026-12-06T13:41:25+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 5
+   "kept": 7
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 24
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "fe60b21cb3aec147",
+   "title": "Extending BBC licence fee to streamers not comparable to poll tax, minister says",
+   "summary": "Jonathan Reynolds dismisses Tory and Reform claims, as he says more people need to pay to secure broadcaster’s future A senior minister has rejected accusations that extending the BBC licence fee to streaming services would be akin to the poll tax, as he…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
+   "date": "2026-12-06T13:26:02+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/e488ce6e13ecae218d0b7f76ea85261a54eabaf9/793_136_4516_3613/master/4516.jpg?width=700&quality=85&auto=format&fit=max&s=308e3b83229b9510b6dfcdecc989c762",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Yui Mok/PA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-06T13:41:25+00:00"
+  },
+  {
    "id": "4fcefded614307ed",
    "title": "Israeli military kills chief of Hamas's armed wing in Gaza strike",
    "summary": "Israel's military said on Sunday it had killed the head of Hamas's armed wing in an overnight strike on Gaza that local residents and medics said had ‌killed six people in total, including two children.",
@@ -179,9 +201,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/2a22e97f-f606-4b52-85ae-cd86af38bb07,1796553821061/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C132%2C5500%2C3093%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/2a22e97f-f606-4b52-85ae-cd86af38bb07,1796553821061/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C132%2C5500%2C3093%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-06T13:31:54+00:00"
@@ -220,9 +242,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/2d15113e-4b54-4253-95c3-fd96dc089dbb,1796555609435/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C184%2C7114%2C4001%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/2d15113e-4b54-4253-95c3-fd96dc089dbb,1796555609435/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C184%2C7114%2C4001%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-06T13:31:54+00:00"
@@ -241,6 +263,68 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-06T13:22:16+00:00"
+  },
+  {
+   "id": "f450bb0bf3ec3dda",
+   "title": "‘Existential’ protests continue in Beirut over Hezbollah explosives case",
+   "summary": "Analysts say Hezbollah views the protests as existential but the security situation is not out of control.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+   "date": "2026-12-06T13:08:52+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b144073dfd7b-1796489331.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b144073dfd7b-1796489331.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-06T13:41:25+00:00"
+  },
+  {
+   "id": "c072e29c5f815823",
+   "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+   "summary": "Nafez Sabih's assassination exposes how Israel uses Gaza 'truce' to hunt Hamas leaders and sway domestic politics.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+   "date": "2026-12-06T13:05:38+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15463283b3-1796556338.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15463283b3-1796556338.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-06T13:41:25+00:00"
+  },
+  {
+   "id": "ae00058f0c8d020d",
+   "title": "Greek PM: ‘Trump was right’ to tell Europe to pay for own security",
+   "summary": "Greek Prime Minister Mitsotakis said ‘Trump was right’ to push Europeans to take responsibility for their own security.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/greek-pm-trump-was-right-to-tell-europe-to-pay-for-own-security?traffic_source=rss",
+   "date": "2026-12-06T13:05:09+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796562302.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796562302.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-06T13:41:25+00:00"
   },
   {
    "id": "de0e1b97d6f24993",
@@ -1659,7 +1743,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

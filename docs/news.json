@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T18:08:00+00:00",
+ "generatedAt": "2026-12-06T18:17:20+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9b22/live/c8db5ef0-f19f-11f1-99b6-a35a62fa4264.jpg",
+    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4233/live/053047a0-f194-11f1-a094-5fdc692f3e33.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4233/live/053047a0-f194-11f1-a094-5fdc692f3e33.jpg",
-    "w": 1200
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9b22/live/c8db5ef0-f19f-11f1-99b6-a35a62fa4264.jpg"
    },
    "breaking": true,
    "addedAt": "2026-12-06T14:18:02+00:00"
@@ -199,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/fc0b52ea078b6311182a4a0779c64600d2276af9/250_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=c67c6e8ef9de95fcd7bed7333a22eacd",
-    "w": 700,
+    "credit": "Photograph: Angelina Katsanis/Reuters",
     "h": 560,
-    "credit": "Photograph: Angelina Katsanis/Reuters"
+    "url": "https://i.guim.co.uk/img/media/fc0b52ea078b6311182a4a0779c64600d2276af9/250_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=c67c6e8ef9de95fcd7bed7333a22eacd",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-06T18:08:00+00:00"
@@ -373,7 +373,7 @@
   },
   {
    "id": "a3407f5ee2adad21",
-   "title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate leader",
+   "title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader",
    "summary": "New York senator confirms he will not seek re-election amid calls for change in Democratic party after midterms success New York senator Chuck Schumer , after fending off a bid to oust him as the Democratic leader, will not seek re-election in 2028, making…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
@@ -2071,7 +2071,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -7166,48 +7166,6 @@
     "h": 800,
     "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/d9/6d9d763e-b10e-5aab-b5d7-9a7f8b5bcec7/6b11b2e3acdc6.image.jpg?resize=640%2C",
     "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/d9/6d9d763e-b10e-5aab-b5d7-9a7f8b5bcec7/6b11b2e3acdc6.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T18:31:12+00:00"
-  },
-  {
-   "id": "2c4f55f71bc1c6a3",
-   "title": "Is Lebanon descending into instability?",
-   "summary": "Hezbollah supporters protest against referral of smuggling case to Judicial Council.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/3/is-lebanon-descending-into-instability?traffic_source=rss",
-   "date": "2026-12-03T18:16:17+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796319687.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796319687.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T18:40:39+00:00"
-  },
-  {
-   "id": "a76d6bdfb609f490",
-   "title": "Canadians value democracy — but they’re divided over limits on political power",
-   "summary": "Democratic backsliding is a growing concern around the world. Democracy depends on more than elections; it also requires institutions and a balance of power between them.",
-   "source": "The Conversation",
-   "url": "https://theconversation.com/canadians-value-democracy-but-theyre-divided-over-limits-on-political-power-297126",
-   "date": "2026-12-03T18:10:36+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections"
-   ],
-   "kind": "analysis",
-   "image": {
-    "h": 600,
-    "small": "https://images.theconversation.com/files/775681/original/file-20261202-62-wgl97p.jpg?ixlib=rb-4.1.1&rect=0%2C14%2C2967%2C1483&q=45&auto=format&h=668&w=640&fit=clip",
-    "url": "https://images.theconversation.com/files/775681/original/file-20261202-62-wgl97p.jpg?ixlib=rb-4.1.1&rect=0%2C14%2C2967%2C1483&q=45&auto=format&h=668&w=1200&fit=clip",
     "w": 1200
    },
    "breaking": false,

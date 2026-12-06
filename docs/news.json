@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T15:40:35+00:00",
+ "generatedAt": "2026-12-06T15:50:08+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 24
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,48 @@
   }
  ],
  "items": [
+  {
+   "id": "f0c0c0080a30dd79",
+   "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+   "summary": "Ukrainian President Volodymyr Zelenskyy attended Ukraine’s Army Day parade in Kyiv.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
+   "date": "2026-12-06T15:39:18+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/thumb-wide-clean-1796571512.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/thumb-wide-clean-1796571512.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-06T15:50:08+00:00"
+  },
+  {
+   "id": "a3407f5ee2adad21",
+   "title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate leader",
+   "summary": "New York senator confirms he will not seek re-election amid calls for change in Democratic party after midterms success New York senator Chuck Schumer , after fending off a bid to oust him as the Democratic leader, will not seek re-election in 2028, making…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
+   "date": "2026-12-06T15:34:04+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Nathan Posner/Anadolu/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/fdab25df47041be0d17a659f0ebc8656a1c74ab6/84_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=589c314efd452cc170176dabbee9cb42",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-06T11:23:10+00:00"
+  },
   {
    "id": "baeea8289bad4f68",
    "title": "Chuck Schumer won’t seek reelection in 2028: ‘Time to pass the torch’",
@@ -325,9 +367,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/2a22e97f-f606-4b52-85ae-cd86af38bb07,1796553821061/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C132%2C5500%2C3093%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/2a22e97f-f606-4b52-85ae-cd86af38bb07,1796553821061/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C132%2C5500%2C3093%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-06T13:31:54+00:00"
@@ -344,10 +386,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Léo Corrêa/AP",
+    "url": "https://i.guim.co.uk/img/media/ca5506190b26b8b020f36f0466cbd513e5a349a3/880_995_4126_3302/master/4126.jpg?width=700&quality=85&auto=format&fit=max&s=4a9648638d2e52218d3350dd3e610916",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/347c6163ba8f3ace875d3f205db9138ec3eb237a/0_803_5487_4392/master/5487.jpg?width=700&quality=85&auto=format&fit=max&s=0154970c88c073f08660e94636542a33",
-    "w": 700
+    "credit": "Photograph: Ohad Zwigenberg/AP"
    },
    "breaking": false,
    "addedAt": "2026-12-06T11:04:26+00:00"
@@ -366,9 +408,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/2d15113e-4b54-4253-95c3-fd96dc089dbb,1796555609435/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C184%2C7114%2C4001%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/2d15113e-4b54-4253-95c3-fd96dc089dbb,1796555609435/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C184%2C7114%2C4001%29%3B"
    },
    "breaking": true,
    "addedAt": "2026-12-06T13:31:54+00:00"
@@ -534,26 +576,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-06T12:45:50+00:00"
-  },
-  {
-   "id": "a3407f5ee2adad21",
-   "title": "Chuck Schumer to step aside in 2028 after bid to oust him as Senate Democratic leader",
-   "summary": "New York senator confirms he will not seek re-election amid calls for change in the party after midterms success The New York senator Chuck Schumer, after fending off a bid to oust him as the Senate Democratic leader, plans to announce that he will not seek…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
-   "date": "2026-12-06T12:37:51+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Nathan Posner/Anadolu/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/fdab25df47041be0d17a659f0ebc8656a1c74ab6/84_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=589c314efd452cc170176dabbee9cb42",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-06T11:23:10+00:00"
   },
   {
    "id": "4280d6574a9aa7d6",
@@ -1889,7 +1911,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -7548,28 +7570,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T16:19:07+00:00"
-  },
-  {
-   "id": "60f2faac7846135d",
-   "title": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth",
-   "summary": "US president says report is ‘false and completely without merit’ as Pentagon chief faces mounting scrutiny.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth?traffic_source=rss",
-   "date": "2026-12-03T15:42:21+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-01T173212Z_1231910089_RC24ZOA9780N_RTRMADP_3_USA-TRUMP-1796308207.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-01T173212Z_1231910089_RC24ZOA9780N_RTRMADP_3_USA-TRUMP-1796308207.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T15:51:19+00:00"
   }
  ]
 }

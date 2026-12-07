@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T08:21:39+00:00",
+ "generatedAt": "2026-12-07T08:30:47+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 15
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -199,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/faf1fef92db6c1a603933155272640d41c889540/464_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=21cda3ffc71ea75c110189e9a5d51b56",
-    "w": 700,
+    "credit": "Photograph: Douglas Cliff/Getty Images",
     "h": 560,
-    "credit": "Photograph: Douglas Cliff/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/faf1fef92db6c1a603933155272640d41c889540/464_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=21cda3ffc71ea75c110189e9a5d51b56",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-07T08:21:39+00:00"
@@ -435,7 +435,7 @@
   },
   {
    "id": "473bb51f4b3adb75",
-   "title": "‘Hugely troubling’ decline in England’s health sadly comes as no surprise",
+   "title": "‘Hugely troubling’ decline in England’s health comes as no surprise",
    "summary": "Years of evidence offer ample incentive to use Marmot review’s recommendations to inform national policy Growing health inequalities in England cost £100bn a year, Marmot review finds To many public health experts, the findings of Prof Michael Marmot’s latest…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/2026/dec/07/decline-england-health-marmot-report-analysis",
@@ -3090,7 +3090,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",

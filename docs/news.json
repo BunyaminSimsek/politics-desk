@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T09:26:16+00:00",
+ "generatedAt": "2026-12-07T09:35:25+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 15
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "c59296b5e11aac2c",
+   "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+   "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T09:34:52+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-07T00:07:25+00:00"
+  },
+  {
    "id": "951d1feccd4e5348",
    "title": "Russia wants to ‘destroy’ Britain’s financial markets, Ukrainian president warns ahead of meeting with Burnham – UK politics live",
    "summary": "Volodymyr Zelenskyy in London for International Crimea Platform’s annual parliamentary summit – follow updates Good morning. That Russia is a threat to the UK hardly counts as news.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/7b7a01ae117175244821a521125832332a944c66/887_79_4388_3511/master/4388.jpg?width=700&quality=85&auto=format&fit=max&s=4b6ee2ed737ca32788a41858c15e6093",
-    "w": 700,
+    "credit": "Photograph: Hannah McKay/Pool Reuters/AP",
     "h": 560,
-    "credit": "Photograph: Hannah McKay/Pool Reuters/AP"
+    "url": "https://i.guim.co.uk/img/media/7b7a01ae117175244821a521125832332a944c66/887_79_4388_3511/master/4388.jpg?width=700&quality=85&auto=format&fit=max&s=4b6ee2ed737ca32788a41858c15e6093",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-07T09:26:16+00:00"
@@ -326,26 +346,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-07T08:58:23+00:00"
-  },
-  {
-   "id": "c59296b5e11aac2c",
-   "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-   "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T08:36:25+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T00:07:25+00:00"
   },
   {
    "id": "dc9926f7c8433e15",
@@ -3252,7 +3252,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6686,25 +6686,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-04T09:56:04+00:00"
-  },
-  {
-   "id": "2325b44330ce5966",
-   "title": "‘It has to mean something’: Grief and calls for action as Innu child welfare inquiry delivers final report",
-   "summary": "The final report into a public inquiry examining the overrepresentation of Innu in the child protection system has laid blame with the provincial and federal governments, and called on both to apologize.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/innu-child-protection-inquiry-final-report-9.7447126?cmp=rss",
-   "date": "2026-12-04T09:30:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/5ae0f7a1-16e5-4986-8543-73efec128e84,1796415061908/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C890%2C3312%2C1863%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-04T16:24:02+00:00"
   }
  ]
 }

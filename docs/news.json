@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T01:39:25+00:00",
+ "generatedAt": "2026-12-07T01:48:38+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -65,13 +65,13 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -186,6 +186,66 @@
    "addedAt": "2026-12-07T00:07:25+00:00"
   },
   {
+   "id": "a1dd21284c8a6b8e",
+   "title": "Eisenkot wants to be different from Netanyahu",
+   "summary": "Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss",
+   "date": "2026-12-07T01:24:56+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796606659.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796606659.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-07T01:48:38+00:00"
+  },
+  {
+   "id": "34d31e5493958699",
+   "title": "Context as Eisenkot says he has formed a new government in Israel",
+   "summary": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu's rule.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+   "date": "2026-12-07T01:22:26+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796606452.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796606452.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-07T01:48:38+00:00"
+  },
+  {
+   "id": "d99692c2bfb084c2",
+   "title": "Israeli opposition leader Eisenkot forms a government. What’s next?",
+   "summary": "The Knesset meets this week to vote on Eisenkot's government, which could mark the end of Netanyahu's political career.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
+   "date": "2026-12-07T01:14:39+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b15db44-1796594500.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b15db44-1796594500.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-07T01:48:38+00:00"
+  },
+  {
    "id": "7d4038d40e2e1386",
    "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
    "summary": "Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the…",
@@ -228,7 +288,7 @@
   {
    "id": "d9ff9c7138f9dc18",
    "title": "US military launches another boat strike in Caribbean Sea, killing two",
-   "summary": "The death toll from Donald Trump's boat-strike campaign has risen to nearly 250 since its launch in September 2025.",
+   "summary": "The death toll from Donald Trump's boat-strike campaign has risen to more than 250 since its launch in September 2025.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
    "date": "2026-12-07T00:40:11+00:00",
@@ -2596,7 +2656,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6556,28 +6616,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-04T02:33:12+00:00"
-  },
-  {
-   "id": "5387e49fe13e2406",
-   "title": "Carney abandons 2030 climate target as his major projects bill advances",
-   "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-04T01:41:18+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "climate"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-03T22:15:34+00:00"
   }
  ]
 }

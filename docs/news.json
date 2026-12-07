@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T00:16:40+00:00",
+ "generatedAt": "2026-12-07T00:26:20+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "8d1412934b86184e",
+   "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+   "summary": "US military says the fighter jet was shot down due to 'incorrect targeting' by another US aircraft.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+   "date": "2026-12-07T00:00:00+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b146fd648-1796501462.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b146fd648-1796501462.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-07T00:26:20+00:00"
+  },
   {
    "id": "06171232dba294e1",
    "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
@@ -520,9 +540,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/d9eb247b-cbcc-4c85-ad58-5085436e9925,1796585108098/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C332%2C6370%2C3583%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/d9eb247b-cbcc-4c85-ad58-5085436e9925,1796585108098/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C332%2C6370%2C3583%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-06T19:58:27+00:00"
@@ -2514,7 +2534,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",

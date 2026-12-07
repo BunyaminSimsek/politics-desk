@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T23:11:42+00:00",
+ "generatedAt": "2026-12-07T23:20:53+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,25 @@
  ],
  "items": [
   {
+   "id": "bcd9d7951cbf27a2",
+   "title": "Ottawa knows drivers are mad about bright headlights. Will they will change the law?",
+   "summary": "Transport Canada’s survey on headlights led to hundreds of thousands of responses from Canadians, who described their concerns around glare on the roads and their desire for federal rules to be updated.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/player/play/9.7451680?cmp=rss",
+   "date": "2026-12-07T23:08:58+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/de6f9919-a81f-482b-aac6-a3edbd102ca8,1796684909582/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C176%2C715%2C402%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-07T23:20:53+00:00"
+  },
+  {
    "id": "f845fdb8b77e1599",
    "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
    "summary": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.",
@@ -180,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b171071542b-1796673649.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b171071542b-1796673649.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b171071542b-1796673649.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b171071542b-1796673649.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-07T23:11:42+00:00"

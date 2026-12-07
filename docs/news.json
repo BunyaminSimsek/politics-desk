@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T01:21:07+00:00",
+ "generatedAt": "2026-12-07T01:30:13+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,9 +166,29 @@
  ],
  "items": [
   {
+   "id": "7d4038d40e2e1386",
+   "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+   "summary": "Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+   "date": "2026-12-07T01:05:11+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/35336e97408c6e87f64ff838bb72421173a161b5/2638_0_6933_5545/master/6933.jpg?width=700&quality=85&auto=format&fit=max&s=17a5904de00a2602012d5662e0524acc",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Valentyn Hrystych/Alamy"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-07T01:30:13+00:00"
+  },
+  {
    "id": "dc9926f7c8433e15",
    "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
-   "summary": "Liberal senator defamed Central Land Council chief executive Les Turner in a media release emailed to almost 2,000 journalists Get our daily political email , free app or daily news podcast Liberal senator Jacinta Nampijinpa Price has been ordered to pay the…",
+   "summary": "Liberal senator defamed Central Land Council chief executive Les Turner in a media release Get our daily political email , free app or daily news podcast The Liberal senator Jacinta Nampijinpa Price has been ordered to pay the head of a large Aboriginal land…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
    "date": "2026-12-07T00:47:03+00:00",
@@ -625,7 +645,7 @@
     "url": "https://i.guim.co.uk/img/media/a15be6238ef56fd54818567236892c0c6c2b08ee/261_0_2855_2284/master/2855.jpg?width=700&quality=85&auto=format&fit=max&s=ede5583e565f48c0beb570a6fde838e0",
     "w": 700
    },
-   "breaking": true,
+   "breaking": false,
    "addedAt": "2026-12-06T19:30:41+00:00"
   },
   {
@@ -2576,7 +2596,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6558,26 +6578,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-03T22:15:34+00:00"
-  },
-  {
-   "id": "5780a7f9f899898e",
-   "title": "Trump issues 63 pardons and commutations, White House says",
-   "summary": "The Republican leader has issued the highest number of pardons since President Bill Clinton during his second term.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss",
-   "date": "2026-12-04T01:22:39+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b11f3a05e4c6-1796338592.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b11f3a05e4c6-1796338592.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-04T01:36:51+00:00"
   }
  ]
 }

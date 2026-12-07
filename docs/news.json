@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T09:35:25+00:00",
+ "generatedAt": "2026-12-07T09:44:31+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -191,7 +191,7 @@
    "summary": "Volodymyr Zelenskyy in London for International Crimea Platform’s annual parliamentary summit – follow updates Good morning. That Russia is a threat to the UK hardly counts as news.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-   "date": "2026-12-07T09:14:46+00:00",
+   "date": "2026-12-07T09:27:53+00:00",
    "topic": "ukraine",
    "region": "world",
    "tags": [],
@@ -873,10 +873,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "h": 673,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
-    "w": 1200
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e351/live/c86a5390-f221-11f1-99a1-253766e7ad8b.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e351/live/c86a5390-f221-11f1-99a1-253766e7ad8b.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-07T03:38:32+00:00"
@@ -3252,7 +3252,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6656,36 +6656,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-04T10:05:25+00:00"
-  },
-  {
-   "id": "ef3cef98aac59ee1",
-   "title": "U.S. employers cut more jobs in November than they added",
-   "summary": "New applications for unemployment benefits have fallen to their lowest level in decades. The Labor Department will report on hiring for the month of November on Friday.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
-   "date": "2026-12-04T09:43:48+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-04T09:56:04+00:00"
-  },
-  {
-   "id": "e586ba781bd9794f",
-   "title": "Judge halts Washington law banning transgender girls from girls' school sports",
-   "summary": "In Washington, a voter-approved initiative banning trans girls from girls' school sports briefly went into effect Thursday before being temporarily blocked by a judge.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/04/nx-s1-6064084/judge-halts-washington-law-banning-transgender-girls-from-girls-school-sports",
-   "date": "2026-12-04T09:42:25+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-04T09:56:04+00:00"
   }
  ]
 }

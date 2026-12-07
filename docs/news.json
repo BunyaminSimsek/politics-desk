@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T13:16:30+00:00",
+ "generatedAt": "2026-12-07T13:25:34+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "CBC World",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b3a3e80b40d08271203ecf978f60885e6b4cca82/1178_193_2959_2367/master/2959.jpg?width=700&quality=85&auto=format&fit=max&s=8e7dc7fa975c582ebb9c59a2fa86a313",
-    "w": 700,
+    "credit": "Photograph: Cpl Tomas Barnard/RAF/AP",
     "h": 560,
-    "credit": "Photograph: Cpl Tomas Barnard/RAF/AP"
+    "url": "https://i.guim.co.uk/img/media/b3a3e80b40d08271203ecf978f60885e6b4cca82/1178_193_2959_2367/master/2959.jpg?width=700&quality=85&auto=format&fit=max&s=8e7dc7fa975c582ebb9c59a2fa86a313",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-07T09:26:16+00:00"
@@ -199,13 +199,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/0262/live/bc554ac0-f239-11f1-a094-5fdc692f3e33.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0262/live/bc554ac0-f239-11f1-a094-5fdc692f3e33.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0262/live/bc554ac0-f239-11f1-a094-5fdc692f3e33.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/0262/live/bc554ac0-f239-11f1-a094-5fdc692f3e33.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-07T13:16:30+00:00"
+  },
+  {
+   "id": "4ace80c82056cc2c",
+   "title": "Study shows US population may take a dive for only second time since 1970",
+   "summary": "Researchers attribute the potential drop largely to Donald Trump’s policies toward legal and illegal immigration Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/07/us-population-decline",
+   "date": "2026-12-07T13:00:25+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/4036dfac2ffbe170d70f850ab61f09c65333198c/906_0_4528_3623/master/4528.jpg?width=700&quality=85&auto=format&fit=max&s=19ee1313d186cf698be3c42c40aade9a",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: The Washington Post/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-07T13:25:34+00:00"
   },
   {
    "id": "6661153acc617f89",
@@ -850,9 +872,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/671866a7-a4ca-4f35-9c75-b3501d525658,1796584485048/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C293%2C5070%2C2851%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/671866a7-a4ca-4f35-9c75-b3501d525658,1796584485048/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C293%2C5070%2C2851%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-07T09:07:32+00:00"
@@ -869,9 +891,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/4baa072c-757a-4da4-b7e6-4a7c41f3c599,1796598553395/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C396%2C7601%2C4275%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/4baa072c-757a-4da4-b7e6-4a7c41f3c599,1796598553395/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C396%2C7601%2C4275%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-07T09:07:32+00:00"
@@ -888,9 +910,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/8f41921c-1eb3-44dd-bccf-7cf4e1f4d888,1796333165007/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/8f41921c-1eb3-44dd-bccf-7cf4e1f4d888,1796333165007/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-07T09:07:32+00:00"
@@ -909,9 +931,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/2ebd0e04-56b7-4352-94e3-19bead0385a4,1796328682869/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/2ebd0e04-56b7-4352-94e3-19bead0385a4,1796328682869/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-07T09:07:32+00:00"
@@ -6262,7 +6284,7 @@
    "id": "40ec9e0d972fff01",
    "title": "India's Modi to visit Canada Dec. 11-12 as countries look to ink free trade deal",
    "summary": "Indian Prime Minister Narendra Modi will visit Canada later this month as he and Prime Minister Mark Carney look to land a comprehensive trade deal with the goal of increasing two-way trade by $70 billion by 2030.",
-   "source": "CBC News",
+   "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/politics/india-s-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-free-trade-deal-9.7448191?cmp=rss",
    "date": "2026-12-04T16:33:28+00:00",
    "topic": "federal",

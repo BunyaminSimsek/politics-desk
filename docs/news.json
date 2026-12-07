@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T23:20:53+00:00",
+ "generatedAt": "2026-12-07T23:30:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,12 +177,34 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/de6f9919-a81f-482b-aac6-a3edbd102ca8,1796684909582/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C176%2C715%2C402%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/de6f9919-a81f-482b-aac6-a3edbd102ca8,1796684909582/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C176%2C715%2C402%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-07T23:20:53+00:00"
+  },
+  {
+   "id": "75a762aebc884a44",
+   "title": "Federal byelection 2026 live: Liberals look to widen majority across key ridings in 6 federal byelections",
+   "summary": "Live coverage and results of the six federal byelections in three provinces.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/saskatchewan-ontario-quebec-election-live/article_5e1d82fd-02ea-4427-a2d7-2f2d8e46e188.html",
+   "date": "2026-12-07T23:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/63/76356b5f-ac9b-58ea-ba6a-885ed2fef6b9/6b1735c452b34.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/63/76356b5f-ac9b-58ea-ba6a-885ed2fef6b9/6b1735c452b34.image.jpg?resize=1200%2C",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-07T10:12:09+00:00"
   },
   {
    "id": "f845fdb8b77e1599",
@@ -350,28 +372,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-07T01:30:13+00:00"
-  },
-  {
-   "id": "75a762aebc884a44",
-   "title": "Federal byelection 2026 live: Liberals look to widen majority across key ridings in 6 federal byelections",
-   "summary": "Live coverage and results of the six federal byelections in three provinces.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/saskatchewan-ontario-quebec-election-live/article_5e1d82fd-02ea-4427-a2d7-2f2d8e46e188.html",
-   "date": "2026-12-07T22:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/63/76356b5f-ac9b-58ea-ba6a-885ed2fef6b9/6b1735c452b34.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/63/76356b5f-ac9b-58ea-ba6a-885ed2fef6b9/6b1735c452b34.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T10:12:09+00:00"
   },
   {
    "id": "5ff4c51253252349",
@@ -708,10 +708,10 @@
   {
    "id": "828deb7cc1b33f34",
    "title": "Senators grill ministers on environmental, labour concerns in major projects bill",
-   "summary": "OTTAWA - Allowing work to begin on a major project before it gets a formal green light does not guarantee the project's final approval will come through, Environment Minister Julie Dabrusin told Senators on Monday.",
+   "summary": "Through C-39, Ottawa is looking to cut review times for major projects and create zones of national interest where certain types of projects can be pre-approved.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/senators-grill-ministers-on-environmental-labour-concerns-in-major-projects-bill/article_e20ea447-c746-5598-bb63-7f2ecbc0388d.html",
-   "date": "2026-12-07T19:38:47+00:00",
+   "date": "2026-12-07T19:38:00+00:00",
    "topic": "federal",
    "region": "local",
    "tags": [],
@@ -911,10 +911,10 @@
   {
    "id": "c0f4143f9edc1db7",
    "title": "Youth to lead day of action against C-39 during Assembly of First Nations gathering",
-   "summary": "OTTAWA - Ramon Kataquapit was eight years old when his mother was organizing protests and rallies at the height of the Idle No More movement in 2012.",
+   "summary": "Many First Nations leaders say the legislation poses a direct threat to their rights and Tuesday's protest is expected to draw a large crowd of supporters.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/youth-lead-day-of-action-against-bill-c-39-during-assembly-of-first-nations-gathering/article_fb338367-7b7a-51af-a184-8e4961302bf7.html",
-   "date": "2026-12-07T17:08:40+00:00",
+   "date": "2026-12-07T17:08:00+00:00",
    "topic": "federal",
    "region": "local",
    "tags": [],
@@ -6202,41 +6202,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-05T00:03:31+00:00"
-  },
-  {
-   "id": "ad1bacb833d2e40d",
-   "title": "10 years on, how 'Pizzagate' changed political discourse in the U.S.",
-   "summary": "Ten years ago, a man walked into a neighborhood pizza shop in Washington, D.C., and started firing a gun. \"Pizzagate\" — as it's now known — has left a lasting mark on American politics.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/04/nx-s1-6060531/10-years-on-how-pizzagate-changed-political-discourse-in-the-u-s",
-   "date": "2026-12-04T23:28:59+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-04T23:35:23+00:00"
-  },
-  {
-   "id": "16ad5a495cbe9b2e",
-   "title": "Government workers in Yukon vote against tentative collective agreement",
-   "summary": "WHITEHORSE - Unionized employees with the Yukon government have rejected a tentative collective agreement.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/news/canada/yukon/government-workers-in-yukon-vote-against-tentative-collective-agreement/article_bffd7bde-5cb8-5371-8cfd-f48bb21a2fd7.html",
-   "date": "2026-12-04T23:24:24+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 761,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/1e/01e207f9-e45f-54b3-be98-05320639329f/6b134cfd16107.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/1e/01e207f9-e45f-54b3-be98-05320639329f/6b134cfd16107.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-04T23:44:43+00:00"
   }
  ]
 }

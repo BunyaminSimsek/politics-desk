@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T23:49:04+00:00",
+ "generatedAt": "2026-12-07T23:58:12+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,24 +166,43 @@
  ],
  "items": [
   {
+   "id": "5e151e82419abde2",
+   "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
+   "summary": "Democrats have argued the diversion of funds is illegal, and warned that ‘January is coming’ The Trump administration is planning to use the funds from a $300m settlement with TikTok to build Donald Trump’s 250ft triumphal arch construction project in…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
+   "date": "2026-12-07T23:46:04+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Kylie Cooper/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/fd4e003dd5d076d288128700539483a9510813c9/441_0_4421_3536/master/4421.jpg?width=700&quality=85&auto=format&fit=max&s=1858d27ae7653b4e32332022c2621459",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-07T22:23:43+00:00"
+  },
+  {
    "id": "6661153acc617f89",
-   "title": "Trump threatens to withdraw troops and halt foreign aid if government funding lapses – US politics live",
-   "summary": "President claims US would ‘not be in a position’ to provide aid to Ukraine if the government shuts down this weekend",
+   "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live",
+   "summary": "Connecticut senator Richard Blumenthal said on Monday that records show Nvidia boosted its donation just weeks before the president agreed to let the company sell advanced AI chips to China",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
    "date": "2026-12-07T23:43:34+00:00",
    "topic": "us",
    "region": "world",
    "tags": [
-    "immigration",
-    "defence"
+    "immigration"
    ],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Alex Wong/Getty Images",
+    "url": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/509_0_3290_2633/master/3290.jpg?width=700&quality=85&auto=format&fit=max&s=026620eed4a6244371cb1390ec7683f6",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/aea52169f8e2fc491cc3e6ab440618affd39878c/0_0_3928_3144/master/3928.jpg?width=700&quality=85&auto=format&fit=max&s=57304ae7d6b44b4e356865df24f58963",
-    "w": 700
+    "credit": "Photograph: Kevin Dietsch/Getty Images"
    },
    "breaking": false,
    "addedAt": "2026-12-07T11:26:16+00:00"
@@ -202,10 +221,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/55f4173d2eac487826672c5d9ad5db065ecede9d/397_0_3972_3179/master/3972.jpg?width=700&quality=85&auto=format&fit=max&s=b94500357d069558cbfdb6eb13560ff9",
-    "w": 700,
+    "credit": "Photograph: Ryan Murphy/Getty Images",
     "h": 560,
-    "credit": "Photograph: Ryan Murphy/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/55f4173d2eac487826672c5d9ad5db065ecede9d/397_0_3972_3179/master/3972.jpg?width=700&quality=85&auto=format&fit=max&s=b94500357d069558cbfdb6eb13560ff9",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-07T23:49:04+00:00"
@@ -222,10 +241,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b172ccd-1796680909.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b172ccd-1796680909.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b172ccd-1796680909.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b172ccd-1796680909.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-07T23:49:04+00:00"
@@ -763,26 +782,6 @@
     "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/7e/b7e4df8b-91b4-574d-9a2b-7919a0665d35/6b170b9794b0c.image.jpg?resize=640%2C",
     "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/7e/b7e4df8b-91b4-574d-9a2b-7919a0665d35/6b170b9794b0c.image.jpg?resize=1200%2C",
     "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T22:23:43+00:00"
-  },
-  {
-   "id": "5e151e82419abde2",
-   "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
-   "summary": "Administration seeks to use TikTok settlement money to advance Trump’s 250ft triumphal arch construction project The Trump administration is planning to use the funds from a $300m settlement with TikTok to build Donald Trump’s 250ft triumphal arch…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
-   "date": "2026-12-07T19:18:09+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kylie Cooper/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/fd4e003dd5d076d288128700539483a9510813c9/441_0_4421_3536/master/4421.jpg?width=700&quality=85&auto=format&fit=max&s=1858d27ae7653b4e32332022c2621459",
-    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-07T22:23:43+00:00"
@@ -6164,46 +6163,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-05T00:40:49+00:00"
-  },
-  {
-   "id": "8909ced631365b56",
-   "title": "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling",
-   "summary": "US president makes remarks on ‘greatest legends’ at groundbreaking ceremony for Arizona semiconductor plant Donald Trump on Friday praised tech CEOs as “visionaries” at a groundbreaking ceremony for a semiconductor factory in Arizona just one day after…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos",
-   "date": "2026-12-04T23:51:28+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Alex Wong/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/4fb570a6829f6b48784e3aacf942d26a178cc5bc/556_0_4735_3789/master/4735.jpg?width=700&quality=85&auto=format&fit=max&s=ebfc9fd7377a114bf7b1b8b5f3805e06",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T00:12:44+00:00"
-  },
-  {
-   "id": "a479aaef52a46753",
-   "title": "Federal charges against anti-ICE protesters in Minnesota dismissed",
-   "summary": "Prosecutors forced to dismiss all 16 cases that then attorney general Pam Bondi had promoted on X The US Department of Justice has now dismissed charges against 16 protesters and residents in Minnesota who were accused of interfering with the Trump…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/03/minneapolis-ice-protesters-charges-dismissed",
-   "date": "2026-12-04T23:49:49+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jérôme Gilles/NurPhoto/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/7c580e4855a8197243c259a6143b070dc1c75463/485_0_4853_3882/master/4853.jpg?width=700&quality=85&auto=format&fit=max&s=962a48cba0ab71b350f0030cc3226b31",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-04T01:01:34+00:00"
   }
  ]
 }

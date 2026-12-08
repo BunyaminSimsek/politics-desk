@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T01:03:29+00:00",
+ "generatedAt": "2026-12-08T01:12:45+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,26 +166,23 @@
  ],
  "items": [
   {
-   "id": "6661153acc617f89",
-   "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live",
-   "summary": "Connecticut senator Richard Blumenthal said on Monday that records show Nvidia boosted its donation just weeks before the president agreed to let the company sell advanced AI chips to China",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-   "date": "2026-12-08T00:17:18+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
+   "id": "59289dbb0280f471",
+   "title": "Senators grill ministers on environmental, labour concerns in major projects bill",
+   "summary": "Allowing work to begin on a major project before it gets a formal green light does not guarantee the project's final approval will come through, Environment Minister Julie Dabrusin told senators on Monday.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/billc-39-senate-committee-9.7451911?cmp=rss",
+   "date": "2026-12-08T01:02:35+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Kevin Dietsch/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/509_0_3290_2633/master/3290.jpg?width=700&quality=85&auto=format&fit=max&s=026620eed4a6244371cb1390ec7683f6",
-    "w": 700
+    "url": "https://i.cbc.ca/ais/9eb07d20-9da5-4b12-9d36-28d6a1e77b8a,1796690077535/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C116%2C3608%2C2029%29%3B",
+    "credit": "",
+    "caption": ""
    },
    "breaking": false,
-   "addedAt": "2026-12-07T11:26:16+00:00"
+   "addedAt": "2026-12-08T01:12:45+00:00"
   },
   {
    "id": "75a762aebc884a44",
@@ -193,7 +190,7 @@
    "summary": "Live coverage and results of the six federal byelections in three provinces.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/saskatchewan-ontario-quebec-election-live/article_5e1d82fd-02ea-4427-a2d7-2f2d8e46e188.html",
-   "date": "2026-12-08T00:15:00+00:00",
+   "date": "2026-12-08T01:00:00+00:00",
    "topic": "federal",
    "region": "local",
    "tags": [
@@ -208,6 +205,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-07T10:12:09+00:00"
+  },
+  {
+   "id": "6661153acc617f89",
+   "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live",
+   "summary": "Connecticut senator Richard Blumenthal said on Monday that records show Nvidia boosted its donation just weeks before the president agreed to let the company sell advanced AI chips to China",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+   "date": "2026-12-08T00:58:44+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Kevin Dietsch/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/509_0_3290_2633/master/3290.jpg?width=700&quality=85&auto=format&fit=max&s=026620eed4a6244371cb1390ec7683f6",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-07T11:26:16+00:00"
   },
   {
    "id": "f41545cea8014613",
@@ -439,7 +458,7 @@
   {
    "id": "7d4038d40e2e1386",
    "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-   "summary": "Iran-backed militia also killed nine people in a later series of attacks, shattering Gulf kingdom’s image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red…",
+   "summary": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
    "date": "2026-12-07T22:06:31+00:00",
@@ -4951,7 +4970,7 @@
    "source": "Global News",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",

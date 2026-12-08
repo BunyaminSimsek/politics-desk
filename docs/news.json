@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T18:17:43+00:00",
+ "generatedAt": "2026-12-08T18:27:18+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -217,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7f7f/live/c69c4770-f32b-11f1-be71-e7f20e05de79.jpg",
-    "w": 1200,
     "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7f7f/live/c69c4770-f32b-11f1-be71-e7f20e05de79.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7f7f/live/c69c4770-f32b-11f1-be71-e7f20e05de79.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7f7f/live/c69c4770-f32b-11f1-be71-e7f20e05de79.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T18:17:43+00:00"
@@ -302,10 +302,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/8b842798f72af4adf49e41ae136f790513f55acc/635_71_3508_2807/master/3508.jpg?width=700&quality=85&auto=format&fit=max&s=967406e7beeb85586b92d43edb565978",
-    "w": 700,
+    "credit": "Photograph: Abir Sultan/EPA",
     "h": 560,
-    "credit": "Photograph: Abir Sultan/EPA"
+    "url": "https://i.guim.co.uk/img/media/8b842798f72af4adf49e41ae136f790513f55acc/635_71_3508_2807/master/3508.jpg?width=700&quality=85&auto=format&fit=max&s=967406e7beeb85586b92d43edb565978",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-08T18:17:43+00:00"
@@ -322,10 +322,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/9d932cd00ab31d906a697442c24d8e348c8ec5af/584_0_3760_3008/master/3760.jpg?width=700&quality=85&auto=format&fit=max&s=59deda61f28a40b740bfd276eaef898d",
-    "w": 700,
+    "credit": "Photograph: Ben Whitley/PA",
     "h": 560,
-    "credit": "Photograph: Ben Whitley/PA"
+    "url": "https://i.guim.co.uk/img/media/9d932cd00ab31d906a697442c24d8e348c8ec5af/584_0_3760_3008/master/3760.jpg?width=700&quality=85&auto=format&fit=max&s=59deda61f28a40b740bfd276eaef898d",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-08T18:17:43+00:00"
@@ -727,7 +727,7 @@
   },
   {
    "id": "f7a72a70740c2f9d",
-   "title": "U.S. defence ties ‘business as usual’ amid reported war games freeze: minister",
+   "title": "‘Business as usual’ amid Canada military exercise exclusion report: minister",
    "summary": "The New York Times reported on Monday evening that the U.S. Department of Defense has firmed up plans to oust the Canadian Armed Forces from U.S.-led war games.",
    "source": "Global News",
    "url": "https://globalnews.ca/news/12183629/canada-us-military-cooperation-continues-amid-icing-out-report/",
@@ -1176,9 +1176,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/9ee0698c-fa55-4200-818e-60f2811e6adb,1796737289426/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C113%2C5000%2C2812%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/9ee0698c-fa55-4200-818e-60f2811e6adb,1796737289426/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C113%2C5000%2C2812%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-08T14:11:51+00:00"
@@ -7479,26 +7479,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-05T19:38:35+00:00"
-  },
-  {
-   "id": "3dde4e600bdc8cf8",
-   "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-   "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-   "date": "2026-12-05T18:25:34+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 900,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2412x1809+0+597/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2F8f%2F165548294af6a5e89a65519c3775%2Fgettyimages-50994149.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2412x1809+0+597/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2F8f%2F165548294af6a5e89a65519c3775%2Fgettyimages-50994149.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T18:34:04+00:00"
   }
  ]
 }

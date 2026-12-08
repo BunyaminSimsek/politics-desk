@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T05:14:59+00:00",
+ "generatedAt": "2026-12-08T05:24:33+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -217,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/228bdca5e8d26670e6fb8e5d695b383af5a240d7/836_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=2aae324fd1af0c3504e066b61a3ab4fa",
-    "w": 700,
+    "credit": "Photograph: Benoit Pavan/Hans Lucas/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Benoit Pavan/Hans Lucas/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/228bdca5e8d26670e6fb8e5d695b383af5a240d7/836_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=2aae324fd1af0c3504e066b61a3ab4fa",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-08T05:14:59+00:00"
@@ -244,6 +244,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-07T10:12:09+00:00"
+  },
+  {
+   "id": "ef1c4bbe147f786a",
+   "title": "Byelections test all three leaders: Liberals take Tory stronghold, NDP holds in Montreal",
+   "summary": "Ballots were still being counted late Monday across Ontario, Quebec and Saskatchewan as Conservatives lost Brantford—Brant South and Rosemont—La Petite-Patrie stayed orange.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/poilievre-s-leadership-carney-s-reach-and-lewis-s-last-foothold-ride-on-six-byelections/article_6b2e2041-aa8a-4263-b124-f41e9d745000.html",
+   "date": "2026-12-08T05:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/76/f7688996-8a0e-5d01-ae34-75c3cb41cc43/6b17701e6f666.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/76/f7688996-8a0e-5d01-ae34-75c3cb41cc43/6b17701e6f666.image.jpg?resize=1200%2C",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T03:33:05+00:00"
   },
   {
    "id": "4a6c80a48e5ea3ec",
@@ -277,10 +297,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T04:29:14+00:00"
@@ -577,7 +597,7 @@
   },
   {
    "id": "39e26ee87a2d3bc4",
-   "title": "Major upset in Brantford, Ont., as Conservative concedes, Liberals projected to win",
+   "title": "Liberals projected to win major upset in Ontario as they trail in Montreal",
    "summary": "",
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/livestory/federal-byelection-results-december-7-2026-9.7445608?cmp=rss",
@@ -650,9 +670,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/9eb07d20-9da5-4b12-9d36-28d6a1e77b8a,1796690077535/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C116%2C3608%2C2029%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/9eb07d20-9da5-4b12-9d36-28d6a1e77b8a,1796690077535/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C116%2C3608%2C2029%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-08T01:12:45+00:00"
@@ -738,26 +758,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-07T23:49:04+00:00"
-  },
-  {
-   "id": "ef1c4bbe147f786a",
-   "title": "Poilievre's leadership, Carney's reach and Lewis's last foothold ride on six byelections",
-   "summary": "Ballots were still being tallied late Monday across three provinces after a five-week campaign triggered by MP resignations.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/poilievre-s-leadership-carney-s-reach-and-lewis-s-last-foothold-ride-on-six-byelections/article_6b2e2041-aa8a-4263-b124-f41e9d745000.html",
-   "date": "2026-12-07T23:13:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/76/f7688996-8a0e-5d01-ae34-75c3cb41cc43/6b17701e6f666.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/76/f7688996-8a0e-5d01-ae34-75c3cb41cc43/6b17701e6f666.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T03:33:05+00:00"
   },
   {
    "id": "bcd9d7951cbf27a2",
@@ -5395,7 +5395,7 @@
    "source": "Global News",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",

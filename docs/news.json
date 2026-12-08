@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T00:16:34+00:00",
+ "generatedAt": "2026-12-08T00:25:47+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "6661153acc617f89",
+   "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live",
+   "summary": "Connecticut senator Richard Blumenthal said on Monday that records show Nvidia boosted its donation just weeks before the president agreed to let the company sell advanced AI chips to China",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+   "date": "2026-12-08T00:14:49+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Kevin Dietsch/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/509_0_3290_2633/master/3290.jpg?width=700&quality=85&auto=format&fit=max&s=026620eed4a6244371cb1390ec7683f6",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-07T11:26:16+00:00"
+  },
+  {
    "id": "5e151e82419abde2",
    "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
    "summary": "Democrats have argued the diversion of funds is illegal, and warned that ‘January is coming’ The Trump administration is planning to use the funds from a $300m settlement with TikTok to build Donald Trump’s 250ft triumphal arch construction project in…",
@@ -184,28 +206,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-07T22:23:43+00:00"
-  },
-  {
-   "id": "6661153acc617f89",
-   "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live",
-   "summary": "Connecticut senator Richard Blumenthal said on Monday that records show Nvidia boosted its donation just weeks before the president agreed to let the company sell advanced AI chips to China",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-   "date": "2026-12-07T23:43:34+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kevin Dietsch/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/509_0_3290_2633/master/3290.jpg?width=700&quality=85&auto=format&fit=max&s=026620eed4a6244371cb1390ec7683f6",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T11:26:16+00:00"
   },
   {
    "id": "b4d2e71bddf7cde3",
@@ -446,9 +446,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/7eb1d7db-4e9c-4df0-ba82-f12ab36ead6d,1796676368040/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/7eb1d7db-4e9c-4df0-ba82-f12ab36ead6d,1796676368040/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-07T22:23:43+00:00"
@@ -557,9 +557,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/109a6138-57da-4b5d-b3c1-49d72a29be73,1796677348654/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C129%2C4760%2C2677%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/109a6138-57da-4b5d-b3c1-49d72a29be73,1796677348654/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C129%2C4760%2C2677%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-07T22:23:43+00:00"
@@ -616,9 +616,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/67ce63fe-3829-4bea-bb89-df93cdc853f5,1796675640105/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6009%2C3380%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/67ce63fe-3829-4bea-bb89-df93cdc853f5,1796675640105/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6009%2C3380%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-07T22:23:43+00:00"
@@ -697,9 +697,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/12102564-2d35-40c6-a020-6c921a961039,1796673287421/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C154%2C2864%2C1611%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/12102564-2d35-40c6-a020-6c921a961039,1796673287421/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C154%2C2864%2C1611%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-07T22:23:43+00:00"
@@ -840,9 +840,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/8f9cb3fa-2db0-40a3-9320-532f5f8137e9,1796662467680/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C428%2C8192%2C4608%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/8f9cb3fa-2db0-40a3-9320-532f5f8137e9,1796662467680/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C428%2C8192%2C4608%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-07T22:23:43+00:00"

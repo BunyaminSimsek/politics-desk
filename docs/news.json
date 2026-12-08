@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T17:02:36+00:00",
+ "generatedAt": "2026-12-08T17:12:17+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,25 @@
   }
  ],
  "items": [
+  {
+   "id": "bf055fb16d3cb207",
+   "title": "RCMP watchdog condemns 'likely unlawful' operations by B.C. unit",
+   "summary": "An RCMP unit formed to police protests against resource extraction in British Columbia operated with inadequate policies and little accountability while making arbitrary unlawful arrests and conducting inappropriate surveillance of activists, the RCMP's…",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/indigenous/crcc-cirg-systemic-investigation-9.7443224?cmp=rss",
+   "date": "2026-12-08T17:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/1.4981127,1699145117000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C259%2C6000%2C3375%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T17:12:17+00:00"
+  },
   {
    "id": "aebc36787344f83a",
    "title": "Far right takes power in German state for first time since World War Two",
@@ -231,6 +250,26 @@
    "addedAt": "2026-12-08T10:29:09+00:00"
   },
   {
+   "id": "d4a2e859f3609db8",
+   "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
+   "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+   "date": "2026-12-08T16:50:47+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Alishia Abodunde/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/3c566cdd7b880eb65434f6c8c5ca13a13835d5b3/220_0_2565_2052/master/2565.jpg?width=700&quality=85&auto=format&fit=max&s=59fdacaf3e11468976e1d15117667aca",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T10:01:36+00:00"
+  },
+  {
    "id": "b48c70cb2ca1bf72",
    "title": "Alexandria Ocasio-Cortez Senate run welcomed by Mamdani and El-Sayed – US politics live",
    "summary": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next election Alexandria Ocasio-Cortez announces run for US Senate in 2028",
@@ -253,24 +292,26 @@
    "addedAt": "2026-12-08T11:24:20+00:00"
   },
   {
-   "id": "d4a2e859f3609db8",
-   "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
-   "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-   "date": "2026-12-08T16:39:42+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
+   "id": "34cf2e1d741e75d7",
+   "title": "Pierre Poilievre says he'll stay as Conservative leader despite byelection defeat",
+   "summary": "Poilievre acknowledged that his party's byelection loss was the result of “negative reaction” to his decision to hand-pick a candidate.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/pierre-poilievre-says-he-ll-stay-as-conservative-leader-despite-byelection-defeat/article_988ff3a7-7424-468e-9879-282f094f75a5.html",
+   "date": "2026-12-08T16:45:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "elections"
+   ],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Alishia Abodunde/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/3c566cdd7b880eb65434f6c8c5ca13a13835d5b3/220_0_2565_2052/master/2565.jpg?width=700&quality=85&auto=format&fit=max&s=59fdacaf3e11468976e1d15117667aca",
-    "w": 700
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/b3/fb3fceaa-5a02-5737-a447-49cf2de1302b/6b1835ee1d2bd.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/b3/fb3fceaa-5a02-5737-a447-49cf2de1302b/6b1835ee1d2bd.image.jpg?resize=640%2C"
    },
    "breaking": false,
-   "addedAt": "2026-12-08T10:01:36+00:00"
+   "addedAt": "2026-12-08T17:12:17+00:00"
   },
   {
    "id": "e3681ba9a9abd3cb",
@@ -286,9 +327,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/2d408dd8-3b4e-4295-8727-8472428b543f,1796749089455/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C249%2C7210%2C4055%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/2d408dd8-3b4e-4295-8727-8472428b543f,1796749089455/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C249%2C7210%2C4055%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-08T16:43:00+00:00"
@@ -438,7 +479,7 @@
     "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg",
     "w": 1200
    },
-   "breaking": false,
+   "breaking": true,
    "addedAt": "2026-12-08T13:35:14+00:00"
   },
   {
@@ -810,7 +851,7 @@
     "credit": "",
     "url": "https://i.cbc.ca/ais/9ee0698c-fa55-4200-818e-60f2811e6adb,1796737289426/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C113%2C5000%2C2812%29%3B"
    },
-   "breaking": true,
+   "breaking": false,
    "addedAt": "2026-12-08T14:11:51+00:00"
   },
   {
@@ -877,7 +918,7 @@
   },
   {
    "id": "e197afb5db003e4b",
-   "title": "AOC announces 2028 Senate bid following Schumer retirement news",
+   "title": "Ocasio-Cortez announces 2028 US Senate bid after Schumer’s retirement",
    "summary": "The New York congresswoman enters the race for the seat Schumer will vacate.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news?traffic_source=rss",
@@ -1033,9 +1074,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/b3b40458-d36d-4a46-bc87-6ae7998bd12b,1796731258453/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4812%2C2706%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/b3b40458-d36d-4a46-bc87-6ae7998bd12b,1796731258453/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4812%2C2706%29%3B"
    },
    "breaking": true,
    "addedAt": "2026-12-08T12:57:12+00:00"

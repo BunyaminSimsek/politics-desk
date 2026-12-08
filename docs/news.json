@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T09:05:33+00:00",
+ "generatedAt": "2026-12-08T09:15:35+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,9 +177,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/12ef1170-0418-49de-bed8-1bf25d7693d4,1796663183682/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C2100%2C1181%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/12ef1170-0418-49de-bed8-1bf25d7693d4,1796663183682/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C2100%2C1181%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-08T09:05:33+00:00"
@@ -196,10 +196,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/1957c51d1589629b276759c9f78cb3f08d87e247/410_0_3340_2672/master/3340.jpg?width=700&quality=85&auto=format&fit=max&s=a25d53592c70e6f26da48e28962e447e",
-    "w": 700,
+    "credit": "Photograph: Lisi Niesner/Reuters",
     "h": 560,
-    "credit": "Photograph: Lisi Niesner/Reuters"
+    "url": "https://i.guim.co.uk/img/media/1957c51d1589629b276759c9f78cb3f08d87e247/410_0_3340_2672/master/3340.jpg?width=700&quality=85&auto=format&fit=max&s=a25d53592c70e6f26da48e28962e447e",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-08T08:56:25+00:00"
@@ -216,10 +216,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b17c16a29e0-1796718954.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b17c16a29e0-1796718954.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b17c16a29e0-1796718954.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b17c16a29e0-1796718954.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T09:05:33+00:00"
@@ -5739,7 +5739,7 @@
    "source": "Global News",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

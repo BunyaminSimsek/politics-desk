@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T19:05:08+00:00",
+ "generatedAt": "2026-12-08T19:14:49+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,32 +166,12 @@
  ],
  "items": [
   {
-   "id": "d4a2e859f3609db8",
-   "title": "Tories say Palace of Westminster restoration should focus on ‘essential works’ ahead of vote – UK politics live",
-   "summary": "No 10 earlier said ‘indecision’ over restoring parliament is ‘costing money’ ahead of a Commons debate Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-   "date": "2026-12-08T18:48:51+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Alishia Abodunde/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/3c566cdd7b880eb65434f6c8c5ca13a13835d5b3/220_0_2565_2052/master/2565.jpg?width=700&quality=85&auto=format&fit=max&s=59fdacaf3e11468976e1d15117667aca",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T10:01:36+00:00"
-  },
-  {
    "id": "b48c70cb2ca1bf72",
    "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
    "summary": "Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-   "date": "2026-12-08T18:48:20+00:00",
+   "date": "2026-12-08T19:04:37+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -204,6 +184,48 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T11:24:20+00:00"
+  },
+  {
+   "id": "1e2fd6bca59c84de",
+   "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+   "summary": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out US politics live – latest updates The Ukrainian president, Volodymyr Zelenskyy, has urged the US not to withdraw its troops from…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
+   "date": "2026-12-08T18:54:32+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/5a4b2d0f0e7d03684c29ef937622ede3552f0474/0_0_3729_2984/master/3729.jpg?width=700&quality=85&auto=format&fit=max&s=034c07d88be3319eeeb42262a9152b17",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Markku Ulander/Lehtikuva/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T19:14:49+00:00"
+  },
+  {
+   "id": "d4a2e859f3609db8",
+   "title": "Tories say Palace of Westminster restoration should focus on ‘essential works’ ahead of vote – UK politics live",
+   "summary": "No 10 earlier said ‘indecision’ over restoring parliament is ‘costing money’ ahead of a Commons debate Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+   "date": "2026-12-08T18:54:30+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Alishia Abodunde/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/3c566cdd7b880eb65434f6c8c5ca13a13835d5b3/220_0_2565_2052/master/2565.jpg?width=700&quality=85&auto=format&fit=max&s=59fdacaf3e11468976e1d15117667aca",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T10:01:36+00:00"
   },
   {
    "id": "a7ab1925fde42d26",
@@ -239,10 +261,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b184d372a3c-1796754743.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b184d372a3c-1796754743.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b184d372a3c-1796754743.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b184d372a3c-1796754743.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T19:05:08+00:00"
@@ -692,9 +714,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/1.4981127,1699145117000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C259%2C6000%2C3375%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/1.4981127,1699145117000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C259%2C6000%2C3375%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-08T17:12:17+00:00"
@@ -778,9 +800,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/2d408dd8-3b4e-4295-8727-8472428b543f,1796749089455/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C249%2C7210%2C4055%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/2d408dd8-3b4e-4295-8727-8472428b543f,1796749089455/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C249%2C7210%2C4055%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-08T16:43:00+00:00"

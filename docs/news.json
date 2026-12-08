@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T18:46:22+00:00",
+ "generatedAt": "2026-12-08T18:55:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -219,13 +219,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2846x2445+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8a%2Fe0%2F8236f59249c4bd30007ab091249a%2Fap24110463113401.jpg",
-    "w": 1200,
     "h": 1031,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2846x2445+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8a%2Fe0%2F8236f59249c4bd30007ab091249a%2Fap24110463113401.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2846x2445+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8a%2Fe0%2F8236f59249c4bd30007ab091249a%2Fap24110463113401.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2846x2445+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8a%2Fe0%2F8236f59249c4bd30007ab091249a%2Fap24110463113401.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T18:46:22+00:00"
+  },
+  {
+   "id": "757f07cda962af39",
+   "title": "The American stiff-arm strategy behind the snubs of Canada's military",
+   "summary": "The developments in the cooling bilateral relationship have come in a string of reports and announcements over the last few months.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/news/canada/the-american-stiff-arm-strategy-behind-the-snubs-of-canada-s-military/article_ff06d2a6-7630-40ea-8e39-dd382edefe77.html",
+   "date": "2026-12-08T18:30:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 736,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/ee/5ee2915d-9541-4007-bf7d-21e3aa5bec35/6b17ee681377f.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/ee/5ee2915d-9541-4007-bf7d-21e3aa5bec35/6b17ee681377f.image.jpg?resize=1200%2C",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T12:01:28+00:00"
   },
   {
    "id": "b48c70cb2ca1bf72",
@@ -279,10 +301,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796754106.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796754106.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796754106.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796754106.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": true,
    "addedAt": "2026-12-08T18:46:22+00:00"
@@ -299,10 +321,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b18450080-1796752640.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b18450080-1796752640.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b18450080-1796752640.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b18450080-1796752640.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T18:46:22+00:00"
@@ -422,10 +444,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/54771ca72dfba09d32535c72c90ff667400f9d2e/405_0_3242_2593/master/3242.jpg?width=700&quality=85&auto=format&fit=max&s=c0db58a9a8be05134e2c126ebc1861e0",
-    "w": 700,
+    "credit": "Photograph: Jeenah Moon/Reuters",
     "h": 560,
-    "credit": "Photograph: Jeenah Moon/Reuters"
+    "url": "https://i.guim.co.uk/img/media/54771ca72dfba09d32535c72c90ff667400f9d2e/405_0_3242_2593/master/3242.jpg?width=700&quality=85&auto=format&fit=max&s=c0db58a9a8be05134e2c126ebc1861e0",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-08T18:17:43+00:00"
@@ -473,7 +495,7 @@
   {
    "id": "2c12267733d39ab3",
    "title": "Lewis says the NDP comeback starts now after pair of byelection wins in Montreal",
-   "summary": "OTTAWA - NDP Leader Avi Lewis says his party's comeback has begun with a pair of byelection wins in Montreal, but there is still a long road ahead for the progressive party.",
+   "summary": "OTTAWA - NDP Leader Avi Lewis says his party's comeback is underway after a pair of byelection wins in Montreal — but there's still a long road ahead for the progressive party.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/lewis-says-the-ndp-comeback-starts-now-after-pair-of-byelection-wins-in-montreal/article_723bb969-6cf2-5a3f-b02f-d16f41cf390c.html",
    "date": "2026-12-08T17:32:10+00:00",
@@ -1552,28 +1574,6 @@
    "addedAt": "2026-12-08T12:20:04+00:00"
   },
   {
-   "id": "757f07cda962af39",
-   "title": "The American stiff-arm strategy behind the snubs of Canada's military",
-   "summary": "The developments in the cooling bilateral relationship have come in a string of reports and announcements over the last few months.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/news/canada/the-american-stiff-arm-strategy-behind-the-snubs-of-canada-s-military/article_ff06d2a6-7630-40ea-8e39-dd382edefe77.html",
-   "date": "2026-12-08T12:15:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 736,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/ee/5ee2915d-9541-4007-bf7d-21e3aa5bec35/6b17ee681377f.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/ee/5ee2915d-9541-4007-bf7d-21e3aa5bec35/6b17ee681377f.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T12:01:28+00:00"
-  },
-  {
    "id": "6e02f25f66383617",
    "title": "First Thing: ICE agent captured feigning outrage over Alex Pretti death to spy on activists",
    "summary": "Newly released audio sheds light on tactics used by Trump administration to infiltrate protests. Plus, stunning images of our universe from Nasa’s latest telescope Don’t already get First Thing in your inbox? Sign up here Good morning.",
@@ -2185,9 +2185,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/b71e2443-5372-4049-8a1b-a3c9548dcdc7,1796678206545/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C165%2C3334%2C1875%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/b71e2443-5372-4049-8a1b-a3c9548dcdc7,1796678206545/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C165%2C3334%2C1875%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-08T14:49:48+00:00"
@@ -7494,28 +7494,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-05T19:11:04+00:00"
-  },
-  {
-   "id": "eabc2d3830d8dea5",
-   "title": "Hezbollah says it is launching political campaign to defend its existence",
-   "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-05T18:55:01+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T19:01:54+00:00"
   }
  ]
 }

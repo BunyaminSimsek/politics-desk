@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T12:48:01+00:00",
+ "generatedAt": "2026-12-08T12:57:12+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,25 @@
  ],
  "items": [
   {
+   "id": "045d0e51e5b6ea09",
+   "title": "Germany's far-right AfD party to govern a state for the 1st time since WW II",
+   "summary": "Regional lawmakers voted Tuesday for Ulrich Siegmund, the Alternative for Germany party's candidate, to be the governor of Saxony-Anhalt, which will make him the first far-right leader of a German state since the Second World War.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/germany-saxony-anhalt-afd-siegmund-9.7452177?cmp=rss",
+   "date": "2026-12-08T12:50:13+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/b3b40458-d36d-4a46-bc87-6ae7998bd12b,1796731258453/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4812%2C2706%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": true,
+   "addedAt": "2026-12-08T12:57:12+00:00"
+  },
+  {
    "id": "aebc36787344f83a",
    "title": "Far right takes power in German state for first time since World War Two",
    "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
@@ -186,6 +205,68 @@
    "addedAt": "2026-12-08T07:33:46+00:00"
   },
   {
+   "id": "b48c70cb2ca1bf72",
+   "title": "Supreme court to weigh Republican-backed Arizona voter restrictions – US politics live",
+   "summary": "If the court backs the Arizona measure, states could purge voters considered to be non-citizens even close to elections, advocates warn US supreme court to weigh last-minute voter purges of suspected non-citizens",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+   "date": "2026-12-08T12:45:10+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Rebecca Noble/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/6611cb7560c34914b3c0d99e42cb71b2b2942956/226_0_4511_3609/master/4511.jpg?width=700&quality=85&auto=format&fit=max&s=12e32e141e536f24367d3d142146fabc",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T11:24:20+00:00"
+  },
+  {
+   "id": "d4a2e859f3609db8",
+   "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a women says no’ consent joke about Labour MPs – UK politics live",
+   "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+   "date": "2026-12-08T12:44:42+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Alishia Abodunde/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/3c566cdd7b880eb65434f6c8c5ca13a13835d5b3/220_0_2565_2052/master/2565.jpg?width=700&quality=85&auto=format&fit=max&s=59fdacaf3e11468976e1d15117667aca",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T10:01:36+00:00"
+  },
+  {
+   "id": "12d304ce0b67ec1c",
+   "title": "Black New Orleans students 50 times more likely to face public school closures, lawsuit claims",
+   "summary": "Plaintiff argued that closing schools with Black and Hispanic students violates Brown v Board of Education, which banned racial segregation in public schools Black children studying in New Orleans ’ public education system are 50 times more likely to grapple…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/education/2026/dec/08/black-new-orleans-public-school-students-likely-face-closures",
+   "date": "2026-12-08T12:41:00+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/501d040bb08fb7bcc9a5e8a9e999cd6dcdd9e5e9/250_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=ac43ba9bd53dda77fbad26d3343664d5",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: The Washington Post/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T12:57:12+00:00"
+  },
+  {
    "id": "280a231202b56276",
    "title": "Interprovincial trade top of mind as premiers set to meet in Toronto",
    "summary": "Other hot button issues expected to be discussed during the meeting include immigration, economic development, affordability and public safety.",
@@ -197,13 +278,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/carney-premiers-meeting.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/carney-premiers-meeting.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/carney-premiers-meeting.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/carney-premiers-meeting.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T12:48:01+00:00"
+  },
+  {
+   "id": "2c6fe732c23521a4",
+   "title": "AfD to lead Germany’s first far-right state government since second world war – Europe live",
+   "summary": "Ulrich Siegmund elected state premier in Saxony-Anhalt after winning support from members of other parties in secret ballot Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+   "date": "2026-12-08T12:36:20+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Sean Gallup/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/b46491def341c03fdb170c998d02b4c6989e39dc/522_0_5648_4520/master/5648.jpg?width=700&quality=85&auto=format&fit=max&s=d508a377d2be9ec4afa14300ff936bcc",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T08:56:25+00:00"
   },
   {
    "id": "71560591ca623f9e",
@@ -225,26 +326,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T12:38:22+00:00"
-  },
-  {
-   "id": "2c6fe732c23521a4",
-   "title": "AfD to lead Germany’s first far-right state government since second world war – Europe live",
-   "summary": "Ulrich Siegmund elected state premier in Saxony-Anhalt after winning support from members of other parties in secret ballot Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-   "date": "2026-12-08T12:26:28+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Sean Gallup/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b46491def341c03fdb170c998d02b4c6989e39dc/522_0_5648_4520/master/5648.jpg?width=700&quality=85&auto=format&fit=max&s=d508a377d2be9ec4afa14300ff936bcc",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T08:56:25+00:00"
   },
   {
    "id": "aaf7eebdd83a2a80",
@@ -269,26 +350,6 @@
    "addedAt": "2026-12-08T03:33:05+00:00"
   },
   {
-   "id": "d4a2e859f3609db8",
-   "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a women says no’ consent joke about Labour MPs – UK politics live",
-   "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night At her press conference this morning, Kemi Badenoch claimed that the Restoration and Renewal plans for parliament being put to a vote tonight (see 9.40am ) would turn…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-   "date": "2026-12-08T12:17:49+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Alishia Abodunde/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/3c566cdd7b880eb65434f6c8c5ca13a13835d5b3/220_0_2565_2052/master/2565.jpg?width=700&quality=85&auto=format&fit=max&s=59fdacaf3e11468976e1d15117667aca",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T10:01:36+00:00"
-  },
-  {
    "id": "227111b4aa4e8421",
    "title": "Qatar condemns Iran’s attacks on gas carrier ‘Umm Slal’",
    "summary": "Attacks on tankers in the Gulf have escalated as efforts to end the war continue.",
@@ -307,28 +368,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T12:20:04+00:00"
-  },
-  {
-   "id": "b48c70cb2ca1bf72",
-   "title": "Supreme court to weigh Republican-backed Arizona voter restrictions – US politics live",
-   "summary": "If the court backs the Arizona measure, states could purge voters considered to be non-citizens even close to elections, advocates warn US supreme court to weigh last-minute voter purges of suspected non-citizens",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-   "date": "2026-12-08T12:15:06+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Rebecca Noble/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/6611cb7560c34914b3c0d99e42cb71b2b2942956/226_0_4511_3609/master/4511.jpg?width=700&quality=85&auto=format&fit=max&s=12e32e141e536f24367d3d142146fabc",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T11:24:20+00:00"
   },
   {
    "id": "757f07cda962af39",
@@ -355,7 +394,7 @@
   {
    "id": "6e02f25f66383617",
    "title": "First Thing: ICE agent captured feigning outrage over Alex Pretti death to spy on activists",
-   "summary": "Newly released audio sheds light on tactics used by Trump administration to infiltrate protests. Plus, stunning images of our universe from Nasa’s latest telescope Good morning.",
+   "summary": "Newly released audio sheds light on tactics used by Trump administration to infiltrate protests. Plus, stunning images of our universe from Nasa’s latest telescope Don’t already get First Thing in your inbox? Sign up here Good morning.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/08/first-thing-ice-agent-captured-feigning-outrage-over-alex-pretti-death-to-spy-on-activists",
    "date": "2026-12-08T12:13:45+00:00",
@@ -627,7 +666,7 @@
   },
   {
    "id": "646a140862726a38",
-   "title": "Americans want new Congress to lower prices but half fear nothing will change, poll finds",
+   "title": "Americans split on whether their quality of life will improve under new Congress, poll finds",
    "summary": "Exclusive: People also want healthcare access, affordability and corruption addressed by new Congress, poll conducted for Guardian found The majority of Americans, across party lines, are united in their hope that the new Congress will address affordability…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/business/2026/dec/08/americans-congress-poll-quality-of-life",
@@ -6709,45 +6748,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-05T13:07:56+00:00"
-  },
-  {
-   "id": "a934ddaf565b3461",
-   "title": "Trump picks UN Ambassador Mike Waltz as press secretary",
-   "summary": "U.S. President Donald Trump said United Nations Ambassador Mike Waltz, who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press…",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/mike-waltz-press-secretary-9.7449386?cmp=rss",
-   "date": "2026-12-05T12:53:45+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/4479938e-131c-4be3-89b8-13207013ff9f,1796475194120/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C289%2C5422%2C3049%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T12:58:24+00:00"
-  },
-  {
-   "id": "c3348c17da5d6709",
-   "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
-   "summary": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coast where it has been anchored for the…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
-   "date": "2026-12-05T12:52:49+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Finnbarr Webster/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/2e683f8addecb061fdb8d27672c59de4613eec71/623_0_6228_4983/master/6228.jpg?width=700&quality=85&auto=format&fit=max&s=479b5fcc9b1cf832a1aa8748b01124ae",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T11:26:38+00:00"
   }
  ]
 }

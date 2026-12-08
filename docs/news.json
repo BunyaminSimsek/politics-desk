@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T17:12:17+00:00",
+ "generatedAt": "2026-12-08T17:21:47+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "Global News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "b48c70cb2ca1bf72",
+   "title": "Alexandria Ocasio-Cortez Senate run welcomed by Mamdani and El-Sayed – US politics live",
+   "summary": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next election Alexandria Ocasio-Cortez announces run for US Senate in 2028",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+   "date": "2026-12-08T17:04:41+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Aaron Schwartz/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=700&quality=85&auto=format&fit=max&s=f13f52f48ae2087fcc30880468435d14",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T11:24:20+00:00"
+  },
+  {
    "id": "bf055fb16d3cb207",
    "title": "RCMP watchdog condemns 'likely unlawful' operations by B.C. unit",
    "summary": "An RCMP unit formed to police protests against resource extraction in British Columbia operated with inadequate policies and little accountability while making arbitrary unlawful arrests and conducting inappropriate surveillance of activists, the RCMP's…",
@@ -177,9 +199,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1.4981127,1699145117000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C259%2C6000%2C3375%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1.4981127,1699145117000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C259%2C6000%2C3375%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-08T17:12:17+00:00"
@@ -270,28 +292,6 @@
    "addedAt": "2026-12-08T10:01:36+00:00"
   },
   {
-   "id": "b48c70cb2ca1bf72",
-   "title": "Alexandria Ocasio-Cortez Senate run welcomed by Mamdani and El-Sayed – US politics live",
-   "summary": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next election Alexandria Ocasio-Cortez announces run for US Senate in 2028",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-   "date": "2026-12-08T16:48:15+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Aaron Schwartz/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=700&quality=85&auto=format&fit=max&s=f13f52f48ae2087fcc30880468435d14",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T11:24:20+00:00"
-  },
-  {
    "id": "34cf2e1d741e75d7",
    "title": "Pierre Poilievre says he'll stay as Conservative leader despite byelection defeat",
    "summary": "Poilievre acknowledged that his party's byelection loss was the result of “negative reaction” to his decision to hand-pick a candidate.",
@@ -305,10 +305,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/b3/fb3fceaa-5a02-5737-a447-49cf2de1302b/6b1835ee1d2bd.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/b3/fb3fceaa-5a02-5737-a447-49cf2de1302b/6b1835ee1d2bd.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/b3/fb3fceaa-5a02-5737-a447-49cf2de1302b/6b1835ee1d2bd.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/b3/fb3fceaa-5a02-5737-a447-49cf2de1302b/6b1835ee1d2bd.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T17:12:17+00:00"
@@ -754,8 +754,8 @@
   },
   {
    "id": "ec7337a47d4b7b36",
-   "title": "Liberals accept byelection results 'with gratitude and humility,' Carney says",
-   "summary": "OTTAWA - Prime Minister Mark Carney said he and his Liberal party accepts the results of Monday's byelections \"with gratitude and humility.\"",
+   "title": "Liberals accept byelection results with gratitude and humility Carney says",
+   "summary": "OTTAWA - Prime Minister Mark Carney said he and his Liberal party accepts the results of Monday's byelections with \"gratitude\" and \"humility.\"",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/liberals-accept-byelection-results-with-gratitude-and-humility-carney-says/article_8aff1d0b-0b97-5c8f-94dc-a241c23ae2ae.html",
    "date": "2026-12-08T14:38:28+00:00",
@@ -7226,28 +7226,6 @@
     "h": 807,
     "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/97/797ed72c-99f5-51dd-b054-193c706e7205/6b144a1d387d6.image.jpg?resize=640%2C",
     "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/97/797ed72c-99f5-51dd-b054-193c706e7205/6b144a1d387d6.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T17:47:42+00:00"
-  },
-  {
-   "id": "107c409d9b45779b",
-   "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-   "summary": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-   "date": "2026-12-05T17:15:37+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b144073dfd7b-1796489331.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b144073dfd7b-1796489331.jpg?resize=1200%2C800",
     "w": 1200
    },
    "breaking": false,

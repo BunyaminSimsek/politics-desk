@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T17:49:44+00:00",
+ "generatedAt": "2026-12-08T17:58:56+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,90 @@
  ],
  "items": [
   {
+   "id": "a7ab1925fde42d26",
+   "title": "Supreme court justices appear split over Trump-backed push for voters to prove citizenship – live",
+   "summary": "Court weighs arguments over case which could require people to produce documents proving citizenship when they register to vote US supreme court to weigh last-minute GOP voter purges of suspected non-citizens Justice Amy Coney Barrett also earlier pointed out…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
+   "date": "2026-12-08T17:54:20+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Eric Lee/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/5d4b55eeb5e9a165bec4bbb2714cb5f8eb558fba/917_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=dcfcc25e73c8cd3fde1841e6addf1cba",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T15:27:33+00:00"
+  },
+  {
+   "id": "b48c70cb2ca1bf72",
+   "title": "Alexandria Ocasio-Cortez Senate run welcomed by Mamdani and El-Sayed – US politics live",
+   "summary": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next election Alexandria Ocasio-Cortez announces run for US Senate in 2028",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+   "date": "2026-12-08T17:48:19+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Aaron Schwartz/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=700&quality=85&auto=format&fit=max&s=f13f52f48ae2087fcc30880468435d14",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T11:24:20+00:00"
+  },
+  {
+   "id": "d4a2e859f3609db8",
+   "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
+   "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+   "date": "2026-12-08T17:46:50+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Alishia Abodunde/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/3c566cdd7b880eb65434f6c8c5ca13a13835d5b3/220_0_2565_2052/master/2565.jpg?width=700&quality=85&auto=format&fit=max&s=59fdacaf3e11468976e1d15117667aca",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T10:01:36+00:00"
+  },
+  {
+   "id": "3cd030e54743794c",
+   "title": "Reform UK and Restore Britain make ‘hostile environment’ pact in Norfolk",
+   "summary": "First pact of its kind on council where Reform is in power will unite the right, says local authority’s newly elected leader Reform UK and Restore Britain councillors have struck a deal to create a “hostile environment” for “illegal or burdensome foreign…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/08/reform-uk-and-restore-britain-make-hostile-environment-pact-in-norfolk",
+   "date": "2026-12-08T17:45:27+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/0374a0d7c29850a423581ca3b120182f0e3a5fa7/316_0_2497_1998/master/2497.jpg?width=700&quality=85&auto=format&fit=max&s=9ba9db7a3fd9aa88e720cf55b446610e",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Leon Neal/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T17:58:56+00:00"
+  },
+  {
    "id": "5cc0dbab8f765304",
    "title": "Lawyer says there’s no evidence New York chef’s subway killing was a hate crime",
    "summary": "‘I don’t think we could ever truly know what was in the minds’ of teens charged in fatal beating, says lawyer for family of Jacky Jie Cai Liang A lawyer for the family of Jacky Jie Cai Liang , the Chinese-American chef who died on Friday after being beaten by…",
@@ -186,26 +270,26 @@
    "addedAt": "2026-12-08T17:40:32+00:00"
   },
   {
-   "id": "a7ab1925fde42d26",
-   "title": "Supreme court weighs Trump-backed push for voters to prove citizenship – live",
-   "summary": "Case could make it easier for states to kick people it suspects of being non-citizens off the voter rolls Justice Amy Coney Barrett also earlier pointed out that federal law still allows the removal of non-citizens close to elections, as long as it’s done…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
-   "date": "2026-12-08T17:26:35+00:00",
-   "topic": "us",
-   "region": "world",
+   "id": "2c12267733d39ab3",
+   "title": "Lewis says the NDP comeback starts now after pair of byelection wins in Montreal",
+   "summary": "OTTAWA - NDP Leader Avi Lewis says his party's comeback has begun with a pair of byelection wins in Montreal, but there is still a long road ahead for the progressive party.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/lewis-says-the-ndp-comeback-starts-now-after-pair-of-byelection-wins-in-montreal/article_723bb969-6cf2-5a3f-b02f-d16f41cf390c.html",
+   "date": "2026-12-08T17:32:10+00:00",
+   "topic": "federal",
+   "region": "local",
    "tags": [
     "elections"
    ],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Eric Lee/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/5d4b55eeb5e9a165bec4bbb2714cb5f8eb558fba/917_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=dcfcc25e73c8cd3fde1841e6addf1cba",
-    "w": 700
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/96/4967b657-3c08-59ed-acff-8c6f67c4173b/6b183fc5ac2ce.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 790,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/96/4967b657-3c08-59ed-acff-8c6f67c4173b/6b183fc5ac2ce.image.jpg?resize=640%2C"
    },
    "breaking": false,
-   "addedAt": "2026-12-08T15:27:33+00:00"
+   "addedAt": "2026-12-08T17:58:56+00:00"
   },
   {
    "id": "20783552a599ab25",
@@ -228,26 +312,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T17:40:32+00:00"
-  },
-  {
-   "id": "d4a2e859f3609db8",
-   "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
-   "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-   "date": "2026-12-08T17:20:22+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Alishia Abodunde/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/3c566cdd7b880eb65434f6c8c5ca13a13835d5b3/220_0_2565_2052/master/2565.jpg?width=700&quality=85&auto=format&fit=max&s=59fdacaf3e11468976e1d15117667aca",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T10:01:36+00:00"
   },
   {
    "id": "ada9dfb479598505",
@@ -312,28 +376,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T17:31:00+00:00"
-  },
-  {
-   "id": "b48c70cb2ca1bf72",
-   "title": "Alexandria Ocasio-Cortez Senate run welcomed by Mamdani and El-Sayed – US politics live",
-   "summary": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next election Alexandria Ocasio-Cortez announces run for US Senate in 2028",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-   "date": "2026-12-08T17:14:36+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Aaron Schwartz/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=700&quality=85&auto=format&fit=max&s=f13f52f48ae2087fcc30880468435d14",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T11:24:20+00:00"
   },
   {
    "id": "12d304ce0b67ec1c",
@@ -523,7 +565,7 @@
   {
    "id": "964b1e811f386a7a",
    "title": "German migrant organisations call for protection as far-right premier elected",
-   "summary": "AfD, which has taken leadership in Saxony-Anhalt, promised to educate refugees separately in schools and wants funds for integration to be redirected to ‘remigration’ Europe live – latest updates Migrant organisations in Germany have called on federal and…",
+   "summary": "AfD, which has taken power in Saxony-Anhalt, promised to educate refugees separately in schools and wants funds for integration to be redirected to ‘remigration’ Migrant organisations in Germany have called on federal and state governments to do more to…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
    "date": "2026-12-08T16:25:30+00:00",
@@ -693,7 +735,7 @@
   {
    "id": "c0ec77401105f9ed",
    "title": "Far-right politician elected as German state premier for first time since 1945",
-   "summary": "Chancellor Friedrich Merz calls election of AfD’s Ulrich Siegmund in Saxony-Anhalt a ‘profound turning point’ Europe live – latest updates The far right is to head a German state for the first time since the second world war, after MPs in the eastern state of…",
+   "summary": "Chancellor Friedrich Merz calls election of AfD’s Ulrich Siegmund in Saxony-Anhalt a ‘profound turning point’ The far right is to head a German state for the first time since the second world war, after MPs in the eastern state of Saxony-Anhalt voted for the…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
    "date": "2026-12-08T15:45:55+00:00",

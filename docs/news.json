@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T20:11:27+00:00",
+ "generatedAt": "2026-12-08T20:21:06+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -199,9 +199,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/ea6d493d-fb81-4962-a53a-9668ac5792c2,1787068622460/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/ea6d493d-fb81-4962-a53a-9668ac5792c2,1787068622460/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-08T20:11:27+00:00"
@@ -218,10 +218,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b2c2e7e2441656c1b1a122b6700fc90d699e13af/613_0_5001_4000/master/5001.jpg?width=700&quality=85&auto=format&fit=max&s=a9bf336c31b0d9871bd137a4c1778a2a",
-    "w": 700,
+    "credit": "Photograph: Roberto Schmidt/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Roberto Schmidt/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/b2c2e7e2441656c1b1a122b6700fc90d699e13af/613_0_5001_4000/master/5001.jpg?width=700&quality=85&auto=format&fit=max&s=a9bf336c31b0d9871bd137a4c1778a2a",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-08T20:11:27+00:00"
@@ -238,10 +238,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/70/77093239-d967-5b62-aeb7-d1aa1bf923c1/6b185e3fa0cf9.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 740,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/70/77093239-d967-5b62-aeb7-d1aa1bf923c1/6b185e3fa0cf9.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/70/77093239-d967-5b62-aeb7-d1aa1bf923c1/6b185e3fa0cf9.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/70/77093239-d967-5b62-aeb7-d1aa1bf923c1/6b185e3fa0cf9.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T20:11:27+00:00"
@@ -711,9 +711,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/87d4f224-1a1c-45ee-88f7-819334f89e1b,1796752161872/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C8640%2C4860%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/87d4f224-1a1c-45ee-88f7-819334f89e1b,1796752161872/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C8640%2C4860%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-08T18:08:17+00:00"
@@ -7619,26 +7619,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-05T20:52:27+00:00"
-  },
-  {
-   "id": "63c7b83e86f7ab0f",
-   "title": "Greece tax site temporarily taken offline over cyber-attack",
-   "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-05T20:16:36+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T20:24:31+00:00"
   }
  ]
 }

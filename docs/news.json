@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T20:58:16+00:00",
+ "generatedAt": "2026-12-08T21:07:54+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,36 @@
  ],
  "items": [
   {
+   "id": "633f2c396cb820aa",
+   "title": "How AOC 'exploded the possibility' of who can be in politics",
+   "summary": "NPR's Sacha Pfeiffer talks with journalist Rebecca Traister, who has covered Alexandria Ocasio-Cortez in Congress, about the announcement that she will run for Senate in 2028.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics",
+   "date": "2026-12-08T20:58:32+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-08T21:07:54+00:00"
+  },
+  {
+   "id": "6607fe6687732ef4",
+   "title": "Alexandria Ocasio-Cortez announces plans for 2028 Senate bid",
+   "summary": "Alexandria Ocasio Cortez put an end to speculation about her political future on Tuesday, announcing her plans to run for U.S. Senate in 2028.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid",
+   "date": "2026-12-08T20:58:31+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": true,
+   "addedAt": "2026-12-08T21:07:54+00:00"
+  },
+  {
    "id": "b48c70cb2ca1bf72",
    "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
    "summary": "Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028",
@@ -197,9 +227,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1.7484453,1741989130000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C209%2C2815%2C1583%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1.7484453,1741989130000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C209%2C2815%2C1583%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-08T20:58:16+00:00"
@@ -216,10 +246,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/d1/6d1bfdaf-80d6-5d56-a0f9-c1beac806a1b/6b186d79331a8.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 693,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/d1/6d1bfdaf-80d6-5d56-a0f9-c1beac806a1b/6b186d79331a8.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/d1/6d1bfdaf-80d6-5d56-a0f9-c1beac806a1b/6b186d79331a8.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/d1/6d1bfdaf-80d6-5d56-a0f9-c1beac806a1b/6b186d79331a8.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T20:58:16+00:00"
@@ -7780,28 +7810,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-05T21:28:49+00:00"
-  },
-  {
-   "id": "42b1be9abe423336",
-   "title": "US executes Fort Hood shooter by military firing squad",
-   "summary": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, put to death after bid for stay rejected by courts Nidal Hasan, the Fort Hood shooter who was convicted of killing 13 people and wounding 32 others, has been executed in a hail of bullets in…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
-   "date": "2026-12-05T21:03:56+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Joe Raedle/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/6235349fe3894b1504088a3c498c11ad9388f465/394_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=d26ff95dd70e88b26ca89f2d2a4160ec",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T11:26:38+00:00"
   }
  ]
 }

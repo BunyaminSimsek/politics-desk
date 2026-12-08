@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T09:43:18+00:00",
+ "generatedAt": "2026-12-08T09:52:28+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,53 @@
  ],
  "items": [
   {
+   "id": "f0eb5f794bc26ce6",
+   "title": "Juvenile justice expert discusses fatal New York subway beating case",
+   "summary": "NPR's Michel Martin asks juvenile justice expert Vincent Schiraldi what justice should look like in the case of three minors who allegedly beat a man to death on the New York subway.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6068117/juvenile-justice-expert-discusses-fatal-new-york-subway-beating-case",
+   "date": "2026-12-08T09:45:46+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-08T09:52:28+00:00"
+  },
+  {
+   "id": "7bd3294ebaa30899",
+   "title": "SCOTUS to hear case that tests the limits of a state's power over voter registration",
+   "summary": "A case concerning voter registration lists and when voters can be removed from those lists heads to the U.S. Supreme Court.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6064064/scotus-to-hear-case-that-tests-the-limits-of-a-states-power-over-voter-registration",
+   "date": "2026-12-08T09:44:30+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-08T09:52:28+00:00"
+  },
+  {
+   "id": "08c85f8892a9bee4",
+   "title": "Election law expert discusses SCOTUS voter registration case",
+   "summary": "NPR's Leila Fadel speaks with election law expert David Becker about a Supreme Court case that asks if states can require proof of citizenship to register voters.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6068101/election-law-expert-discusses-scotus-voter-registration-case",
+   "date": "2026-12-08T09:44:16+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-08T09:52:28+00:00"
+  },
+  {
    "id": "aebc36787344f83a",
    "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
    "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
@@ -187,11 +234,11 @@
   },
   {
    "id": "2c6fe732c23521a4",
-   "title": "Germany’s AfD bids for first far-right state government since second world war – Europe live",
-   "summary": "Saxony-Anhalt votes for a new state premier following record victory for party in September Far-right AfD on verge of governing first German state as vote for premier looms Berlin correspondent As well as the protests taking place outside the parliament…",
+   "title": "No decision in first round of voting in Saxony-Anhalt as Germany’s AfD bids for state government – Europe live",
+   "summary": "AfD’s Ulrich Siegmund narrowly misses required majority in first vote for new state premier Far-right AfD on verge of governing first German state as vote for premier looms Berlin correspondent As well as the protests taking place outside the parliament…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-   "date": "2026-12-08T09:27:19+00:00",
+   "date": "2026-12-08T09:33:02+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],

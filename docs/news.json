@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T23:58:12+00:00",
+ "generatedAt": "2026-12-08T00:07:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -199,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/509_0_3290_2633/master/3290.jpg?width=700&quality=85&auto=format&fit=max&s=026620eed4a6244371cb1390ec7683f6",
-    "w": 700,
+    "credit": "Photograph: Kevin Dietsch/Getty Images",
     "h": 560,
-    "credit": "Photograph: Kevin Dietsch/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/509_0_3290_2633/master/3290.jpg?width=700&quality=85&auto=format&fit=max&s=026620eed4a6244371cb1390ec7683f6",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-07T11:26:16+00:00"
@@ -6141,28 +6141,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-05T00:31:39+00:00"
-  },
-  {
-   "id": "bc6c1be920f03493",
-   "title": "Iran war live: Tehran claims another US F-16 downed US jet near Hormuz",
-   "summary": "Iran's military command says data from its air defence systems shows another US F-16 shot down US jet near Hormuz.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-   "date": "2026-12-05T00:00:00+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/09/2017-03-15T120000Z_1736129723_RC1F38C60020_RTRMADP_3_IRAQ-SYRIA-ISIS-1790758272.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/09/2017-03-15T120000Z_1736129723_RC1F38C60020_RTRMADP_3_IRAQ-SYRIA-ISIS-1790758272.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T00:40:49+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T07:43:15+00:00",
+ "generatedAt": "2026-12-08T07:52:25+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,13 +177,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/36476d2ae326d0f04138fd4238996699586cbbe8/2289_0_6351_5080/master/6351.jpg?width=700&quality=85&auto=format&fit=max&s=114f511ef1d20efce3d23f8811fb65c7",
-    "w": 700,
+    "credit": "Photograph: Rafiq Maqbool/AP",
     "h": 560,
-    "credit": "Photograph: Rafiq Maqbool/AP"
+    "url": "https://i.guim.co.uk/img/media/36476d2ae326d0f04138fd4238996699586cbbe8/2289_0_6351_5080/master/6351.jpg?width=700&quality=85&auto=format&fit=max&s=114f511ef1d20efce3d23f8811fb65c7",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-08T07:43:15+00:00"
+  },
+  {
+   "id": "d8edd63a7bf42c0f",
+   "title": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
+   "summary": "Gadi Eisenkot's move towards forming a government has raised more questions than answers about Israel's future.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
+   "date": "2026-12-08T07:28:35+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b179f7298-1796710258.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b179f7298-1796710258.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T07:52:25+00:00"
   },
   {
    "id": "b6308173c95e8819",

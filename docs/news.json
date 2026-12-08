@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T00:25:47+00:00",
+ "generatedAt": "2026-12-08T00:35:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "CBC World",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -171,7 +171,7 @@
    "summary": "Connecticut senator Richard Blumenthal said on Monday that records show Nvidia boosted its donation just weeks before the president agreed to let the company sell advanced AI chips to China",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-   "date": "2026-12-08T00:14:49+00:00",
+   "date": "2026-12-08T00:17:18+00:00",
    "topic": "us",
    "region": "world",
    "tags": [
@@ -186,6 +186,50 @@
    },
    "breaking": false,
    "addedAt": "2026-12-07T11:26:16+00:00"
+  },
+  {
+   "id": "75a762aebc884a44",
+   "title": "Federal byelection 2026 live: Liberals look to widen majority across key ridings in 6 federal byelections",
+   "summary": "Live coverage and results of the six federal byelections in three provinces.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/saskatchewan-ontario-quebec-election-live/article_5e1d82fd-02ea-4427-a2d7-2f2d8e46e188.html",
+   "date": "2026-12-08T00:15:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/63/76356b5f-ac9b-58ea-ba6a-885ed2fef6b9/6b1735c452b34.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/63/76356b5f-ac9b-58ea-ba6a-885ed2fef6b9/6b1735c452b34.image.jpg?resize=1200%2C",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-07T10:12:09+00:00"
+  },
+  {
+   "id": "f41545cea8014613",
+   "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
+   "summary": "Iran's top diplomat calls for a deal that ensures 'real peace' and warns the country is prepared to fight back hard.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
+   "date": "2026-12-08T00:00:00+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-07T092036Z_1799267026_RC2W2PAMTE65_RTRMADP_3_IRAN-CRISIS-1796687250.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-07T092036Z_1799267026_RC2W2PAMTE65_RTRMADP_3_IRAN-CRISIS-1796687250.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T00:35:27+00:00"
   },
   {
    "id": "5e151e82419abde2",
@@ -269,28 +313,6 @@
    "addedAt": "2026-12-07T23:20:53+00:00"
   },
   {
-   "id": "75a762aebc884a44",
-   "title": "Federal byelection 2026 live: Liberals look to widen majority across key ridings in 6 federal byelections",
-   "summary": "Live coverage and results of the six federal byelections in three provinces.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/saskatchewan-ontario-quebec-election-live/article_5e1d82fd-02ea-4427-a2d7-2f2d8e46e188.html",
-   "date": "2026-12-07T23:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/63/76356b5f-ac9b-58ea-ba6a-885ed2fef6b9/6b1735c452b34.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/63/76356b5f-ac9b-58ea-ba6a-885ed2fef6b9/6b1735c452b34.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T10:12:09+00:00"
-  },
-  {
    "id": "f845fdb8b77e1599",
    "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
    "summary": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.",
@@ -315,8 +337,8 @@
   },
   {
    "id": "df02f227f01ddc85",
-   "title": "B.C. children receiving government services face \"escalation\" of violence: youth rep",
-   "summary": "VICTORIA - The latest report from British Columbia's representative for children and youth shows a record-setting \"escalation\" of violence against minors and young adults who are receiving government services.",
+   "title": "B.C. children receiving government services face 'escalation' of harm: youth rep",
+   "summary": "VICTORIA - The latest report from British Columbia's representative for children and youth shows a record-setting \"escalation\" of serious injuries and harms against minors and young adults who are receiving government services.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/news/canada/british-columbia/b-c-children-receiving-government-services-face-escalation-of-violence-youth-rep/article_8b47ad5e-bdf3-5b97-b36b-f2dd6f3c0f96.html",
    "date": "2026-12-07T22:53:14+00:00",
@@ -387,9 +409,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/8fe71466-01f2-438e-8834-36c245a56496,1796681610144/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C222%2C3102%2C1744%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/8fe71466-01f2-438e-8834-36c245a56496,1796681610144/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C222%2C3102%2C1744%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-07T22:33:42+00:00"
@@ -446,9 +468,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/7eb1d7db-4e9c-4df0-ba82-f12ab36ead6d,1796676368040/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/7eb1d7db-4e9c-4df0-ba82-f12ab36ead6d,1796676368040/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-07T22:23:43+00:00"
@@ -557,9 +579,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/109a6138-57da-4b5d-b3c1-49d72a29be73,1796677348654/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C129%2C4760%2C2677%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/109a6138-57da-4b5d-b3c1-49d72a29be73,1796677348654/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C129%2C4760%2C2677%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-07T22:23:43+00:00"
@@ -616,9 +638,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/67ce63fe-3829-4bea-bb89-df93cdc853f5,1796675640105/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6009%2C3380%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/67ce63fe-3829-4bea-bb89-df93cdc853f5,1796675640105/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6009%2C3380%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-07T22:23:43+00:00"
@@ -697,9 +719,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/12102564-2d35-40c6-a020-6c921a961039,1796673287421/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C154%2C2864%2C1611%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/12102564-2d35-40c6-a020-6c921a961039,1796673287421/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C154%2C2864%2C1611%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-07T22:23:43+00:00"
@@ -840,9 +862,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/8f9cb3fa-2db0-40a3-9320-532f5f8137e9,1796662467680/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C428%2C8192%2C4608%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/8f9cb3fa-2db0-40a3-9320-532f5f8137e9,1796662467680/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C428%2C8192%2C4608%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-07T22:23:43+00:00"
@@ -4929,7 +4951,7 @@
    "source": "Global News",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",

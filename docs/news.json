@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T11:05:47+00:00",
+ "generatedAt": "2026-12-08T11:15:14+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "aebc36787344f83a",
+   "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+   "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T11:06:42+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T07:33:46+00:00"
+  },
+  {
+   "id": "2c6fe732c23521a4",
+   "title": "No decision in first round of voting in Saxony-Anhalt as Germany’s far-right AfD bids for state government – Europe live",
+   "summary": "Ulrich Siegmund narrowly misses required majority in first vote for new state premier but AfD confident for second vote Far-right AfD on verge of governing first German state as vote for premier looms Berlin correspondent As well as the protests taking place…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+   "date": "2026-12-08T11:04:48+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Lisi Niesner/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/1957c51d1589629b276759c9f78cb3f08d87e247/410_0_3340_2672/master/3340.jpg?width=700&quality=85&auto=format&fit=max&s=a25d53592c70e6f26da48e28962e447e",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T08:56:25+00:00"
+  },
+  {
    "id": "883dbdae7f2a4621",
    "title": "Harsh Ontario jail conditions resulted in lighter sentences for 18 gun offenders",
    "summary": "An analysis of cases in 2026 shows at least 18 offenders facing gun-related convictions were given lighter sentences due to harsh jail conditions.",
@@ -177,13 +217,58 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/CP173277068.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/CP173277068.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/CP173277068.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/CP173277068.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T11:05:47+00:00"
+  },
+  {
+   "id": "646a140862726a38",
+   "title": "Americans across party lines hope new Congress will address affordability – poll",
+   "summary": "Exclusive: People also want healthcare access, affordability and corruption addressed by new Congress, poll conducted for Guardian found The majority of Americans, across party lines, are united in their hope that the new Congress will address affordability…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/08/americans-congress-poll-quality-of-life",
+   "date": "2026-12-08T11:00:48+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections",
+    "housing"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/fcb09a179f54c2f987f36d45f4211349cde01863/600_0_6000_4800/master/6000.jpg?width=700&quality=85&auto=format&fit=max&s=349f08013ed903f4c4d70b4241777553",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Robert Nickelsberg/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T11:15:14+00:00"
+  },
+  {
+   "id": "ef704f36781845b2",
+   "title": "US supreme court to weigh last-minute voter purges of suspected non-citizens",
+   "summary": "If court allows Arizona law to go into effect, it would pave way for states to conduct error-prone purges of voters The US supreme court will hear a case on Tuesday that could make it easier for states to kick people it suspects of being non-citizens off of…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges",
+   "date": "2026-12-08T11:00:47+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/9813d107806c60185a53a0dcd2677b618d3212c3/333_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=95800a73ee6e2cec51010cb51fb96849",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Bloomberg/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T11:15:14+00:00"
   },
   {
    "id": "0fbcc4d05c58c25b",
@@ -197,33 +282,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/donation-only-1-819x1024-1-e1796690804501.png?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 819,
     "h": 604,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/donation-only-1-819x1024-1-e1796690804501.png?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/donation-only-1-819x1024-1-e1796690804501.png?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/donation-only-1-819x1024-1-e1796690804501.png?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 819
    },
    "breaking": false,
    "addedAt": "2026-12-08T11:05:47+00:00"
   },
   {
-   "id": "2c6fe732c23521a4",
-   "title": "No decision in first round of voting in Saxony-Anhalt as Germany’s far-right AfD bids for state government – Europe live",
-   "summary": "Ulrich Siegmund narrowly misses required majority in first vote for new state premier but AfD confident for second vote Far-right AfD on verge of governing first German state as vote for premier looms Berlin correspondent As well as the protests taking place…",
+   "id": "d4a2e859f3609db8",
+   "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a women says no’ consent joke about Labour MPs – UK politics live",
+   "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night In the Commons last night, Kemi Badenoch infuriated Labour MPs when she said they “struggle to understand when a woman says no”.",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-   "date": "2026-12-08T10:39:08+00:00",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+   "date": "2026-12-08T10:53:37+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Lisi Niesner/Reuters",
+    "url": "https://i.guim.co.uk/img/media/3c566cdd7b880eb65434f6c8c5ca13a13835d5b3/220_0_2565_2052/master/2565.jpg?width=700&quality=85&auto=format&fit=max&s=59fdacaf3e11468976e1d15117667aca",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/1957c51d1589629b276759c9f78cb3f08d87e247/410_0_3340_2672/master/3340.jpg?width=700&quality=85&auto=format&fit=max&s=a25d53592c70e6f26da48e28962e447e",
-    "w": 700
+    "credit": "Photograph: Alishia Abodunde/Getty Images"
    },
    "breaking": false,
-   "addedAt": "2026-12-08T08:56:25+00:00"
+   "addedAt": "2026-12-08T10:01:36+00:00"
   },
   {
    "id": "488aa2f4dc397c48",
@@ -269,28 +354,6 @@
    "addedAt": "2026-12-08T10:29:09+00:00"
   },
   {
-   "id": "d4a2e859f3609db8",
-   "title": "MPs to vote on spending £3bn as first step towards multi-billion Palace of Westminster repair project – UK politics live",
-   "summary": "Free vote on renewal project will take place later this evening A new tax on every household to fund the BBC is being considered, Lisa Nandy , the culture secretary, has confirmed.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-   "date": "2026-12-08T10:22:17+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Vuk Valcic/SOPA Images/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b192a7433628278c5387c4c6b811e6b87e924fbd/1150_0_4619_3695/master/4619.jpg?width=700&quality=85&auto=format&fit=max&s=ba6727ebd846caa58f99cca87821872a",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T10:01:36+00:00"
-  },
-  {
    "id": "aaf7eebdd83a2a80",
    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
    "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
@@ -314,7 +377,7 @@
   },
   {
    "id": "d3ffce54da1b704e",
-   "title": "Nvidia agreed to 'non-public' deal with China, firm's lawyer told Congress",
+   "title": "Nvidia agreed to 'non-public' agreement with China, top lawyer tells Congress",
    "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
@@ -331,26 +394,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T07:15:20+00:00"
-  },
-  {
-   "id": "aebc36787344f83a",
-   "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
-   "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-08T10:06:54+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T07:33:46+00:00"
   },
   {
    "id": "91a875e44a68a5d3",
@@ -513,9 +556,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/12ef1170-0418-49de-bed8-1bf25d7693d4,1796663183682/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C2100%2C1181%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/12ef1170-0418-49de-bed8-1bf25d7693d4,1796663183682/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C2100%2C1181%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-08T09:05:33+00:00"
@@ -6016,7 +6059,7 @@
    "source": "Global News",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6420,26 +6463,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-05T12:12:08+00:00"
-  },
-  {
-   "id": "9d2b0553e49497d5",
-   "title": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
-   "summary": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
-   "date": "2026-12-05T11:11:23+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13de43d1fa-1796464195.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13de43d1fa-1796464195.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T11:35:44+00:00"
   }
  ]
 }

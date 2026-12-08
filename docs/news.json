@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T17:40:32+00:00",
+ "generatedAt": "2026-12-08T17:49:44+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,13 +177,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/63545c645a930602ea10ce5459886b2de5baf6d9/515_0_5222_4177/master/5222.jpg?width=700&quality=85&auto=format&fit=max&s=fe36d947b789feb3f5be9a5b2fe27040",
-    "w": 700,
+    "credit": "Photograph: Ryan Murphy/Reuters",
     "h": 560,
-    "credit": "Photograph: Ryan Murphy/Reuters"
+    "url": "https://i.guim.co.uk/img/media/63545c645a930602ea10ce5459886b2de5baf6d9/515_0_5222_4177/master/5222.jpg?width=700&quality=85&auto=format&fit=max&s=fe36d947b789feb3f5be9a5b2fe27040",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-08T17:40:32+00:00"
+  },
+  {
+   "id": "a7ab1925fde42d26",
+   "title": "Supreme court weighs Trump-backed push for voters to prove citizenship – live",
+   "summary": "Case could make it easier for states to kick people it suspects of being non-citizens off the voter rolls Justice Amy Coney Barrett also earlier pointed out that federal law still allows the removal of non-citizens close to elections, as long as it’s done…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
+   "date": "2026-12-08T17:26:35+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Eric Lee/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/5d4b55eeb5e9a165bec4bbb2714cb5f8eb558fba/917_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=dcfcc25e73c8cd3fde1841e6addf1cba",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T15:27:33+00:00"
   },
   {
    "id": "20783552a599ab25",
@@ -199,10 +221,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b8dc74e880b8b6b3b616c2797fa44a4be68eede0/66_0_4035_3228/master/4035.jpg?width=700&quality=85&auto=format&fit=max&s=ac9f96e7bd63dab6fa09b3291781adc7",
-    "w": 700,
+    "credit": "Photograph: Lindsey Wasson/AP",
     "h": 560,
-    "credit": "Photograph: Lindsey Wasson/AP"
+    "url": "https://i.guim.co.uk/img/media/b8dc74e880b8b6b3b616c2797fa44a4be68eede0/66_0_4035_3228/master/4035.jpg?width=700&quality=85&auto=format&fit=max&s=ac9f96e7bd63dab6fa09b3291781adc7",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-08T17:40:32+00:00"
@@ -241,10 +263,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796750288.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796750288.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796750288.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796750288.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T17:40:32+00:00"
@@ -290,28 +312,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T17:31:00+00:00"
-  },
-  {
-   "id": "a7ab1925fde42d26",
-   "title": "Supreme court weighs Trump-backed push for voters to prove citizenship – live",
-   "summary": "Case could make it easier for states to kick people it suspects of being non-citizens off the voter rolls Justice Amy Coney Barrett also earlier pointed out that federal law still allows the removal of non-citizens close to elections, as long as it’s done…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
-   "date": "2026-12-08T17:16:09+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Eric Lee/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/5d4b55eeb5e9a165bec4bbb2714cb5f8eb558fba/917_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=dcfcc25e73c8cd3fde1841e6addf1cba",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T15:27:33+00:00"
   },
   {
    "id": "b48c70cb2ca1bf72",
@@ -387,10 +387,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-19T112012Z_1935127796_RC2ZQOA8NT79_RTRMADP_3_APEC-SUMMIT-1796747809.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-19T112012Z_1935127796_RC2ZQOA8NT79_RTRMADP_3_APEC-SUMMIT-1796747809.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-19T112012Z_1935127796_RC2ZQOA8NT79_RTRMADP_3_APEC-SUMMIT-1796747809.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-19T112012Z_1935127796_RC2ZQOA8NT79_RTRMADP_3_APEC-SUMMIT-1796747809.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T17:40:32+00:00"
@@ -431,7 +431,7 @@
     "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
     "w": 1200
    },
-   "breaking": false,
+   "breaking": true,
    "addedAt": "2026-12-08T07:33:46+00:00"
   },
   {
@@ -1244,7 +1244,7 @@
     "credit": "",
     "url": "https://i.cbc.ca/ais/b3b40458-d36d-4a46-bc87-6ae7998bd12b,1796731258453/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4812%2C2706%29%3B"
    },
-   "breaking": true,
+   "breaking": false,
    "addedAt": "2026-12-08T12:57:12+00:00"
   },
   {

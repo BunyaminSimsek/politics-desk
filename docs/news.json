@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T12:29:09+00:00",
+ "generatedAt": "2026-12-08T12:38:22+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,67 @@
  ],
  "items": [
   {
+   "id": "71560591ca623f9e",
+   "title": "Trump administration ready to halt Ukraine intelligence support, move troops from Europe if shutdown occurs",
+   "summary": "U.S. Defence Secretary Pete Hegseth has prepared a draft memo that would halt all support to Ukraine and withdraw U.S. troops from Europe if Congress cannot reach a government ‌spending deal, according to a copy of the document seen by Reuters on Monday.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167?cmp=rss",
+   "date": "2026-12-08T12:30:11+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/864d100a-0eac-414a-82a1-448232828194,1796728586183/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C61%2C2144%2C1206%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T12:38:22+00:00"
+  },
+  {
+   "id": "aebc36787344f83a",
+   "title": "Far right takes power in German state for first time since World War Two",
+   "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T12:29:47+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3861/live/7ca805b0-f2fd-11f1-b77b-4144a083dc41.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3861/live/7ca805b0-f2fd-11f1-b77b-4144a083dc41.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T07:33:46+00:00"
+  },
+  {
+   "id": "2c6fe732c23521a4",
+   "title": "AfD to lead Germany’s first far-right state government since second world war – Europe live",
+   "summary": "Ulrich Siegmund elected state premier in Saxony-Anhalt after winning support from members of other parties in secret ballot Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+   "date": "2026-12-08T12:26:28+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Sean Gallup/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/b46491def341c03fdb170c998d02b4c6989e39dc/522_0_5648_4520/master/5648.jpg?width=700&quality=85&auto=format&fit=max&s=d508a377d2be9ec4afa14300ff936bcc",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T08:56:25+00:00"
+  },
+  {
    "id": "aaf7eebdd83a2a80",
    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
    "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
@@ -188,8 +249,28 @@
    "addedAt": "2026-12-08T03:33:05+00:00"
   },
   {
+   "id": "d4a2e859f3609db8",
+   "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a women says no’ consent joke about Labour MPs – UK politics live",
+   "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night At her press conference this morning, Kemi Badenoch claimed that the Restoration and Renewal plans for parliament being put to a vote tonight (see 9.40am ) would turn…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+   "date": "2026-12-08T12:17:49+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Alishia Abodunde/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/3c566cdd7b880eb65434f6c8c5ca13a13835d5b3/220_0_2565_2052/master/2565.jpg?width=700&quality=85&auto=format&fit=max&s=59fdacaf3e11468976e1d15117667aca",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T10:01:36+00:00"
+  },
+  {
    "id": "227111b4aa4e8421",
-   "title": "Qatar strongly condemns Iran’s attacks on gas carrier ‘Umm Slal’",
+   "title": "Qatar condemns Iran’s attacks on gas carrier ‘Umm Slal’",
    "summary": "Attacks on tankers in the Gulf have escalated as efforts to end the war continue.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm?traffic_source=rss",
@@ -274,26 +355,6 @@
    "addedAt": "2026-12-08T12:20:04+00:00"
   },
   {
-   "id": "2c6fe732c23521a4",
-   "title": "AfD to lead Germany’s first far-right state government since second world war – Europe live",
-   "summary": "Ulrich Siegmund elected state premier in Saxony-Anhalt after winning support from members of other parties in secret ballot Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-   "date": "2026-12-08T12:10:29+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Sean Gallup/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b46491def341c03fdb170c998d02b4c6989e39dc/522_0_5648_4520/master/5648.jpg?width=700&quality=85&auto=format&fit=max&s=d508a377d2be9ec4afa14300ff936bcc",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T08:56:25+00:00"
-  },
-  {
    "id": "6d385cc582e965b0",
    "title": "Democrats, don’t overplay your hand | Charles M Blow",
    "summary": "What America gave the party was an objective, not a mandate Welcome back to How We Win , a Guardian opinion series with bold ideas for America’s political future.",
@@ -334,46 +395,6 @@
    "addedAt": "2026-12-08T12:10:56+00:00"
   },
   {
-   "id": "aebc36787344f83a",
-   "title": "Far right takes power in German state for first time since World War Two",
-   "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-08T12:00:20+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3861/live/7ca805b0-f2fd-11f1-b77b-4144a083dc41.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3861/live/7ca805b0-f2fd-11f1-b77b-4144a083dc41.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T07:33:46+00:00"
-  },
-  {
-   "id": "d4a2e859f3609db8",
-   "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a women says no’ consent joke about Labour MPs – UK politics live",
-   "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night At her press conference this morning, Kemi Badenoch announced plans to make investing in British businesses easier.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-   "date": "2026-12-08T11:58:59+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Alishia Abodunde/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/3c566cdd7b880eb65434f6c8c5ca13a13835d5b3/220_0_2565_2052/master/2565.jpg?width=700&quality=85&auto=format&fit=max&s=59fdacaf3e11468976e1d15117667aca",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T10:01:36+00:00"
-  },
-  {
    "id": "c0ec77401105f9ed",
    "title": "Far-right politician elected as German state premier for first time since 1945",
    "summary": "AfD’s Ulrich Siegmund wins 44 votes in second round in Saxony-Anhalt, meaning several MPs from other parties backed him Europe live – latest updates A far-right politician has been elected premier of a German state for the first time since the second world war.",
@@ -385,10 +406,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Lisi Niesner/Reuters",
+    "url": "https://i.guim.co.uk/img/media/4560ad61ecb1a66ad572770c3cc3bf5fad1d0677/405_0_4048_3238/master/4048.jpg?width=700&quality=85&auto=format&fit=max&s=b69401ff01bfbfa3737af49188bf58a8",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/bb56f1f75b174585456ba4d0e112373aeaa892aa/488_2_2986_2389/master/2986.jpg?width=700&quality=85&auto=format&fit=max&s=3b6c0d53da5f03565062a246d68e9a3c",
-    "w": 700
+    "credit": "Photograph: Markus Schreiber/Reuters"
    },
    "breaking": false,
    "addedAt": "2026-12-08T12:10:56+00:00"
@@ -586,7 +607,7 @@
   },
   {
    "id": "646a140862726a38",
-   "title": "Americans across party lines hope new Congress will address affordability – poll",
+   "title": "Americans want new Congress to lower prices but half fear nothing will change, poll finds",
    "summary": "Exclusive: People also want healthcare access, affordability and corruption addressed by new Congress, poll conducted for Guardian found The majority of Americans, across party lines, are united in their hope that the new Congress will address affordability…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/business/2026/dec/08/americans-congress-poll-quality-of-life",
@@ -594,8 +615,7 @@
    "topic": "us",
    "region": "world",
    "tags": [
-    "elections",
-    "housing"
+    "elections"
    ],
    "kind": "news",
    "image": {
@@ -923,13 +943,13 @@
   },
   {
    "id": "0d89d1f1ed415b7a",
-   "title": "She once prosecuted war crimes. Now, Louise Arbour is speaking out on Gaza",
+   "title": "She once prosecuted war crimes. Now, Canada's Governor General is speaking out on Gaza",
    "summary": "Gov. Gen. Louise Arbour told CBC News that allegations of war crimes and crimes against humanity in Gaza are \"very credible, very plausible\" and that the conflict reflects the international community's failure to uphold the rules of war.",
    "source": "CBC World",
    "url": "https://www.cbc.ca/news/world/louise-arbour-mideast-gaza-9.7451008?cmp=rss",
    "date": "2026-12-08T09:00:00+00:00",
-   "topic": "mideast",
-   "region": "world",
+   "topic": "federal",
+   "region": "local",
    "tags": [],
    "kind": "news",
    "image": {
@@ -1315,10 +1335,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/by-elections.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/by-elections.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/by-elections.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/by-elections.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T04:47:38+00:00"
@@ -6456,7 +6476,7 @@
    "source": "Global News",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6758,26 +6778,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-05T12:49:03+00:00"
-  },
-  {
-   "id": "8e233f17d8a45655",
-   "title": "Saudi-led coalition launches response as Houthis threaten Riyadh",
-   "summary": "Houthis warn airlines over Saudi airspace as coalition air raids hit the Yemeni capital, Sanaa.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-   "date": "2026-12-05T12:31:31+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13fcf1c4ad-1796472049.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13fcf1c4ad-1796472049.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T12:58:24+00:00"
   }
  ]
 }

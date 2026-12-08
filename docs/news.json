@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T06:01:11+00:00",
+ "generatedAt": "2026-12-08T06:10:48+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "BBC News",
@@ -59,7 +59,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
    "ok": true,
-   "kept": 21
+   "kept": 19
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -249,15 +249,15 @@
   },
   {
    "id": "75a762aebc884a44",
-   "title": "Liberals flip multiple seats and NDP make surprising surge in federal byelections: live updates and results",
-   "summary": "Live coverage and results of the six federal byelections in three provinces.",
+   "title": "Federal byelections 2026 recap, analysis: Liberals flip multiple seats, NDP makes surprising surge and Conservatives lose ground",
+   "summary": "The Star's live coverage and results of the six federal byelections in three provinces.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/saskatchewan-ontario-quebec-election-live/article_5e1d82fd-02ea-4427-a2d7-2f2d8e46e188.html",
    "date": "2026-12-08T05:00:00+00:00",
    "topic": "federal",
    "region": "local",
    "tags": [],
-   "kind": "news",
+   "kind": "analysis",
    "image": {
     "h": 800,
     "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/0b/90b90e1b-9024-5f48-b44c-071b6a0de97d/6b178c3ed93d5.image.jpg?resize=640%2C",
@@ -559,7 +559,7 @@
   },
   {
    "id": "751661f84cd6355a",
-   "title": "Liberals take seats from Tories, Bloc Québécois in byelections",
+   "title": "Liberals take seats from Tories, Bloc, but lose one to NDP in byelections",
    "summary": "Questions swirling around the future of leader Pierre Poilievre at the party's helm may intensify or ease depending on how the Conservatives perform in the Ontario riding they've held since 2008.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/voters-head-to-polls-in-six-byelections-with-tests-for-all-leaders-on-the-ballot/article_fb3499df-f43c-51a2-b6aa-a7fc38e9c9ae.html",
@@ -629,9 +629,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/a3583a69-f892-4399-bdb4-98a2777584c9,1796708916205/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C816%2C5712%2C3213%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/a3583a69-f892-4399-bdb4-98a2777584c9,1796708916205/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C816%2C5712%2C3213%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-08T01:31:55+00:00"
@@ -5417,7 +5417,7 @@
    "source": "Global News",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6182,26 +6182,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-05T06:42:16+00:00"
-  },
-  {
-   "id": "c55e88a69cbc66f0",
-   "title": "Why Europe is struggling to contain the rise of the far right",
-   "summary": "Spain’s election exposes the dangers of mainstream parties accommodating the far right and adopting its positions.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss",
-   "date": "2026-12-05T06:08:25+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b12c983f2-1796393348.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b12c983f2-1796393348.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T06:24:00+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T15:27:33+00:00",
+ "generatedAt": "2026-12-08T15:37:12+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,68 @@
  ],
  "items": [
   {
+   "id": "ae3d1c9631e106ab",
+   "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+   "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T15:28:08+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99b6-a35a62fa4264.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99b6-a35a62fa4264.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T13:35:14+00:00"
+  },
+  {
+   "id": "b11fc6a4651dd7a8",
+   "title": "Could China hold the key to ending the Russia-Ukraine war?",
+   "summary": "Could China hold the key to ending the Russia-Ukraine war?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss",
+   "date": "2026-12-08T15:25:05+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/katrina-horizontal-thumb-1796743415.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/katrina-horizontal-thumb-1796743415.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T15:37:12+00:00"
+  },
+  {
+   "id": "a7ab1925fde42d26",
+   "title": "Supreme court weighs Trump-backed push for voters to prove citizenship – live",
+   "summary": "Case could make it easier for states to kick people it suspects of being non-citizens off the voter rolls In his opening remarks, attorney Gilbert Dickey , arguing for the Republican National Committee in favor of proof of citizenship requirements as well as…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
+   "date": "2026-12-08T15:20:11+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Eric Lee/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/5d4b55eeb5e9a165bec4bbb2714cb5f8eb558fba/917_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=dcfcc25e73c8cd3fde1841e6addf1cba",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T15:27:33+00:00"
+  },
+  {
    "id": "d4a2e859f3609db8",
    "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
    "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales.",
@@ -197,10 +259,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/cf13/live/c06ea4b0-f317-11f1-88b9-059a8c8889e3.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cf13/live/c06ea4b0-f317-11f1-88b9-059a8c8889e3.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cf13/live/c06ea4b0-f317-11f1-88b9-059a8c8889e3.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/cf13/live/c06ea4b0-f317-11f1-88b9-059a8c8889e3.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T15:27:33+00:00"
@@ -237,32 +299,10 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "credit": "Photograph: Carlos Duarte/Getty Images",
+    "h": 560,
     "url": "https://i.guim.co.uk/img/media/0746aa4dcd744b1cd3cbc3e6fcd5aac864f231da/520_0_5200_4160/master/5200.jpg?width=700&quality=85&auto=format&fit=max&s=0df679d19a568d772bbbe337f40f4976",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: Carlos Duarte/Getty Images"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T15:27:33+00:00"
-  },
-  {
-   "id": "a7ab1925fde42d26",
-   "title": "Supreme court weighs Trump-backed push for voters to prove citizenship – live",
-   "summary": "Case could make it easier for states to kick people it suspects of being non-citizens off the voter rolls This case could make it easier for states to kick people it suspects of being non-citizens off of the voter rolls on the eve of an election.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
-   "date": "2026-12-08T15:10:43+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "url": "https://i.guim.co.uk/img/media/5d4b55eeb5e9a165bec4bbb2714cb5f8eb558fba/917_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=dcfcc25e73c8cd3fde1841e6addf1cba",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: Eric Lee/Reuters"
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-08T15:27:33+00:00"
@@ -288,6 +328,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T11:24:20+00:00"
+  },
+  {
+   "id": "8ed02f8448174fc0",
+   "title": "Indonesia’s military evacuates thousands from Papua after riots",
+   "summary": "Thousands were evacuated from the Papuan city of Wamena after at least 60 people died in riots last week.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
+   "date": "2026-12-08T15:04:42+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796742273.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796742273.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T15:37:12+00:00"
   },
   {
    "id": "4539e474d976a4b9",
@@ -389,26 +451,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T14:30:36+00:00"
-  },
-  {
-   "id": "ae3d1c9631e106ab",
-   "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-   "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-08T14:10:15+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99b6-a35a62fa4264.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99b6-a35a62fa4264.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T13:35:14+00:00"
   },
   {
    "id": "ab5a9c197c0c4dc7",
@@ -1250,9 +1292,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/42e24d37-e573-43b8-a455-b2ba5c27f4fe,1796673175719/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C288%2C5500%2C3093%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/42e24d37-e573-43b8-a455-b2ba5c27f4fe,1796673175719/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C288%2C5500%2C3093%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-08T13:25:38+00:00"
@@ -7076,45 +7118,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-04T21:05:21+00:00"
-  },
-  {
-   "id": "26f68600c2c42562",
-   "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-   "summary": "Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-   "date": "2026-12-05T15:33:49+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-araghchi-0512-1796484773.png?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-araghchi-0512-1796484773.png?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T15:56:12+00:00"
-  },
-  {
-   "id": "58c6a9fac3e0f5c0",
-   "title": "Carney to be awarded prestigious European prize for advancing continental unity",
-   "summary": "Prime Minister Mark Carney has been announced as the 2027 Charlemagne Prize winner — a prestigious award meant to honour people who have made significant contributions to European unity — as he pushes for deeper Canada-EU ties.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/carney-charlemagne-prize-europe-eu-canada-unity-9.7449508?cmp=rss",
-   "date": "2026-12-05T15:30:43+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/dc657ac9-847c-44b1-8489-62eee29c2a4b,1796481471890/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C5978%2C3362%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T15:36:59+00:00"
   }
  ]
 }

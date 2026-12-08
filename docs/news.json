@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T22:24:08+00:00",
+ "generatedAt": "2026-12-08T22:33:55+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -29,7 +29,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/toronto/feed/",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "CTV News",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "BBC News",
@@ -166,6 +166,105 @@
  ],
  "items": [
   {
+   "id": "edb292faf15b66e3",
+   "title": "Premiers shake hands to ease Bill 21 tensions, urge Ottawa for health funding",
+   "summary": "While responding to media questions about strains between the provinces, Manitoba Premier Wab Kinew stood up to shake hands with his Quebec and Albert counterparts.",
+   "source": "Global News Toronto",
+   "url": "https://globalnews.ca/news/12184687/premiers-shake-hands-to-ease-bill-21-tensions-urge-ottawa-for-health-funding/",
+   "date": "2026-12-08T22:29:40+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/CP177411573.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/CP177411573.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T22:33:55+00:00"
+  },
+  {
+   "id": "d12486d1ef72d5ad",
+   "title": "Ex-head of USAID responds to Trump administration posting agency's internal documents",
+   "summary": "NPR's Sacha Pfeiffer talks with Samantha Power, who led USAID during the Biden administration, about the Trump administration's sharing of internal USAID documents.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents",
+   "date": "2026-12-08T22:25:29+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-08T22:33:55+00:00"
+  },
+  {
+   "id": "b48c70cb2ca1bf72",
+   "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+   "summary": "Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+   "date": "2026-12-08T22:24:26+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Aaron Schwartz/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=700&quality=85&auto=format&fit=max&s=f13f52f48ae2087fcc30880468435d14",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T11:24:20+00:00"
+  },
+  {
+   "id": "c7c404101456c9ac",
+   "title": "Two more soldier injured in fire at CFB Wainwright released from hospital: military",
+   "summary": "OTTAWA - Two soldiers injured in a deadly fire at an Alberta military base have been discharged from hospital.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/news/canada/two-more-soldier-injured-in-fire-at-cfb-wainwright-released-from-hospital-military/article_8272c8d7-d955-569f-a87c-32f6aba7b146.html",
+   "date": "2026-12-08T22:22:20+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/93/f93bbd3a-ac74-5b49-b841-653dacf5dd1d/6b1883bdccd6b.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/93/f93bbd3a-ac74-5b49-b841-653dacf5dd1d/6b1883bdccd6b.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T22:33:55+00:00"
+  },
+  {
+   "id": "888f50ca258cdccb",
+   "title": "Ontario Liberals shrug off plunge in polls under new leader",
+   "summary": "After regularly placing second to Premier Doug Ford's Progressive Conservatives in most public opinion polls for three years, Ontario Liberals are downplaying a sudden 11-point drop under their new leader Navdeep Bains.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/provincial/ontario-liberals-shrug-off-plunge-in-polls-under-new-leader/article_98eaa373-259b-4785-a080-658cbc104676.html",
+   "date": "2026-12-08T22:15:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/48/0485c16a-46bf-5f61-af05-e968071d8155/6b1881a17f6dd.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/48/0485c16a-46bf-5f61-af05-e968071d8155/6b1881a17f6dd.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T22:33:55+00:00"
+  },
+  {
    "id": "977c0102523f0275",
    "title": "Manitoba and Quebec premiers keep it cordial, shake hands despite dispute over constitutional issues",
    "summary": "Manitoba Premier Wab Kinew and his Quebec counterpart, Paul St-Pierre Plamondon, have agreed to set aside their differences and focus on what can help the country.",
@@ -177,12 +276,32 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/6b73896a-d1a2-43da-92e9-ebcdaed8ee4f,1796767691295/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C147%2C4576%2C2574%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/6b73896a-d1a2-43da-92e9-ebcdaed8ee4f,1796767691295/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C147%2C4576%2C2574%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-08T22:24:08+00:00"
+  },
+  {
+   "id": "3ff8ffa82ea0194c",
+   "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+   "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T22:09:55+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/933d/live/fe438360-f31b-11f1-99a1-253766e7ad8b.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/933d/live/fe438360-f31b-11f1-99a1-253766e7ad8b.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T22:33:55+00:00"
   },
   {
    "id": "dd6e3a455398d136",
@@ -205,26 +324,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T16:24:09+00:00"
-  },
-  {
-   "id": "b48c70cb2ca1bf72",
-   "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
-   "summary": "Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-   "date": "2026-12-08T21:53:22+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Aaron Schwartz/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=700&quality=85&auto=format&fit=max&s=f13f52f48ae2087fcc30880468435d14",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T11:24:20+00:00"
   },
   {
    "id": "506895a8faa33436",
@@ -7752,23 +7851,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-05T22:52:27+00:00"
-  },
-  {
-   "id": "22fca70e3f241dff",
-   "title": "Fort Hood shooter executed by Army firing squad",
-   "summary": "The U.S. Military has executed the Fort Hood shooter Nidal Hassan by firing squad. He killed 13 people and injured more than 30 others in a mass shooting in Fort Hood Texas in 2009.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6065766/fort-hood-shooter-executed-by-army-firing-squad",
-   "date": "2026-12-05T22:30:54+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-05T22:33:19+00:00"
   }
  ]
 }

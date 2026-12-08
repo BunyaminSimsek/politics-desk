@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T09:33:47+00:00",
+ "generatedAt": "2026-12-08T09:43:18+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T07:33:46+00:00"
@@ -440,9 +440,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/36cfc13f-2c93-42d9-bfab-7496f1ba69d6,1796708212266/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C170%2C3248%2C1827%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/36cfc13f-2c93-42d9-bfab-7496f1ba69d6,1796708212266/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C170%2C3248%2C1827%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-08T07:33:46+00:00"

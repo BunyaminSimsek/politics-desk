@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T21:45:59+00:00",
+ "generatedAt": "2026-12-08T21:55:17+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "9c4a86b326143ca9",
+   "title": "Fourteen sailors took their lives during Iran war, raising questions about war management",
+   "summary": "Another 124 sailors assigned to carrier groups have attempted suicide in the same period Fourteen sailors took their lives while deployed during the months of the Iran conflict this year, raising questions about whether the strain of increased operational…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
+   "date": "2026-12-08T21:41:20+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/dafb032915fb96312424078df8a64a2241309d41/318_0_3165_2533/master/3165.jpg?width=700&quality=85&auto=format&fit=max&s=5e1931adc278a804c87b5d747ac2bbdd",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Anthony Wallace/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T21:55:17+00:00"
+  },
   {
    "id": "b48c70cb2ca1bf72",
    "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
@@ -615,9 +635,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/8b35bd27-6257-4612-9ab0-9f10cfe6f4fd,1796758445099/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C359%2C6000%2C3375%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/8b35bd27-6257-4612-9ab0-9f10cfe6f4fd,1796758445099/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C359%2C6000%2C3375%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-08T19:52:10+00:00"
@@ -2712,8 +2732,8 @@
   },
   {
    "id": "df9a518f61c16cd3",
-   "title": "First Nations youth to protest Bill C-39 as Assembly of First Nations chiefs gather in Ottawa",
-   "summary": "First Nations youth organizers are urging the Assembly of First Nations, the Senate and Indigenous federal lawmakers to \"find their backbone\" and oppose the Carney government's omnibus bill to streamline major project approvals, the Building Canada Strong…",
+   "title": "Hundreds protest Bill C-39 as Assembly of First Nations chiefs gather in Ottawa",
+   "summary": "First Nations people filled the streets of Ottawa on Tuesday in a youth-led protest against the Carney government's omnibus bill to streamline major project approvals, the Building Canada Strong Act, or Bill C-39.",
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/indigenous/bill-c39-first-nations-youth-9.7451287?cmp=rss",
    "date": "2026-12-08T09:00:00+00:00",
@@ -2722,9 +2742,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/1ee5684e-72b2-4d02-a449-181d725513ee,1796762009209/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/b71e2443-5372-4049-8a1b-a3c9548dcdc7,1796678206545/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C165%2C3334%2C1875%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-08T14:49:48+00:00"
@@ -7744,26 +7764,6 @@
     "h": 800,
     "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7279x4853+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe1%2F3f%2Ff20130ce4744bafe07642e4ef8ac%2Fap26339322517276.jpg",
     "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7279x4853+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe1%2F3f%2Ff20130ce4744bafe07642e4ef8ac%2Fap26339322517276.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T22:05:50+00:00"
-  },
-  {
-   "id": "fd7037d3decfbc90",
-   "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
-   "summary": "The US ambassador to the UN takes on a new role as the public face of the Trump administration.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
-   "date": "2026-12-05T21:46:35+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1448ab5630-1796491435.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1448ab5630-1796491435.jpg?resize=1200%2C800",
     "w": 1200
    },
    "breaking": false,

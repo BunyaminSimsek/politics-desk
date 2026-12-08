@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T12:38:22+00:00",
+ "generatedAt": "2026-12-08T12:48:01+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -29,7 +29,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/toronto/feed/",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "source": "CTV News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "aebc36787344f83a",
+   "title": "Far right takes power in German state for first time since World War Two",
+   "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T12:47:17+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3861/live/7ca805b0-f2fd-11f1-b77b-4144a083dc41.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3861/live/7ca805b0-f2fd-11f1-b77b-4144a083dc41.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T07:33:46+00:00"
+  },
+  {
+   "id": "280a231202b56276",
+   "title": "Interprovincial trade top of mind as premiers set to meet in Toronto",
+   "summary": "Other hot button issues expected to be discussed during the meeting include immigration, economic development, affordability and public safety.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12183485/premiers-meeting-dec-2026/",
+   "date": "2026-12-08T12:39:19+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/carney-premiers-meeting.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/carney-premiers-meeting.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T12:48:01+00:00"
+  },
+  {
    "id": "71560591ca623f9e",
    "title": "Trump administration ready to halt Ukraine intelligence support, move troops from Europe if shutdown occurs",
    "summary": "U.S. Defence Secretary Pete Hegseth has prepared a draft memo that would halt all support to Ukraine and withdraw U.S. troops from Europe if Congress cannot reach a government ‌spending deal, according to a copy of the document seen by Reuters on Monday.",
@@ -179,32 +219,12 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/864d100a-0eac-414a-82a1-448232828194,1796728586183/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C61%2C2144%2C1206%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/864d100a-0eac-414a-82a1-448232828194,1796728586183/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C61%2C2144%2C1206%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-08T12:38:22+00:00"
-  },
-  {
-   "id": "aebc36787344f83a",
-   "title": "Far right takes power in German state for first time since World War Two",
-   "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-08T12:29:47+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3861/live/7ca805b0-f2fd-11f1-b77b-4144a083dc41.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3861/live/7ca805b0-f2fd-11f1-b77b-4144a083dc41.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T07:33:46+00:00"
   },
   {
    "id": "2c6fe732c23521a4",
@@ -335,7 +355,7 @@
   {
    "id": "6e02f25f66383617",
    "title": "First Thing: ICE agent captured feigning outrage over Alex Pretti death to spy on activists",
-   "summary": "Newly released audio sheds light on tactics used by Trump administration to infiltrate protests. Plus, stunning images of our universe from Nasa latest telescope Good morning.",
+   "summary": "Newly released audio sheds light on tactics used by Trump administration to infiltrate protests. Plus, stunning images of our universe from Nasa’s latest telescope Good morning.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/08/first-thing-ice-agent-captured-feigning-outrage-over-alex-pretti-death-to-spy-on-activists",
    "date": "2026-12-08T12:13:45+00:00",
@@ -406,10 +426,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/4560ad61ecb1a66ad572770c3cc3bf5fad1d0677/405_0_4048_3238/master/4048.jpg?width=700&quality=85&auto=format&fit=max&s=b69401ff01bfbfa3737af49188bf58a8",
-    "w": 700,
+    "credit": "Photograph: Markus Schreiber/Reuters",
     "h": 560,
-    "credit": "Photograph: Markus Schreiber/Reuters"
+    "url": "https://i.guim.co.uk/img/media/4560ad61ecb1a66ad572770c3cc3bf5fad1d0677/405_0_4048_3238/master/4048.jpg?width=700&quality=85&auto=format&fit=max&s=b69401ff01bfbfa3737af49188bf58a8",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-08T12:10:56+00:00"
@@ -2073,7 +2093,7 @@
    "id": "2ac8e9f137f6b911",
    "title": "Canada’s ‘re-engagement’ with India has ‘made progress’ on security: Carney",
    "summary": "Canada’s intelligence community has named the Indian government as the second most prolific foreign interference actor targeting Canadian politics.",
-   "source": "Global News Toronto",
+   "source": "Global News",
    "url": "https://globalnews.ca/news/12182689/mark-carney-narendra-modi-meeting/",
    "date": "2026-12-07T21:27:19+00:00",
    "topic": "federal",
@@ -6476,7 +6496,7 @@
    "source": "Global News",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6728,56 +6748,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-05T11:26:38+00:00"
-  },
-  {
-   "id": "9fc8afd7114a2629",
-   "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
-   "summary": "Qatar’s prime minister has defended diplomacy as an act of courage, urging continued dialogue to resolve conflicts.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
-   "date": "2026-12-05T12:44:30+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796474662.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796474662.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T12:58:24+00:00"
-  },
-  {
-   "id": "949d425e1783651c",
-   "title": "Historian Alexander Aviña examines Trump administration policies in Latin America",
-   "summary": "NPR's Eyder Peralta talks to Alexander Aviña, associate professor of Latin American history at Arizona State University, about the Trump Administrations policies in the region.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6062156/historian-alexander-avina-examines-trump-administration-policies-in-latin-america",
-   "date": "2026-12-05T12:39:50+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-05T12:49:03+00:00"
-  },
-  {
-   "id": "bb964dd6d017d45d",
-   "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points on funding bill",
-   "summary": "We look at Nvidia Jensen Huang's remarkable hearing before the Senate Banking Committee as well as the sticking points in Congress on passing an urgently needed government funding bill.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6060150/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on-funding-bill",
-   "date": "2026-12-05T12:39:45+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-05T12:49:03+00:00"
   }
  ]
 }

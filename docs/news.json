@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T01:31:55+00:00",
+ "generatedAt": "2026-12-08T01:41:31+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "CBC World",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 19
+   "kept": 20
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,10 +166,30 @@
  ],
  "items": [
   {
+   "id": "1116e329272ecbf9",
+   "title": "Sydney man suspected of spying for China allegedly compiled dossier on Australian leaders",
+   "summary": "Man, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney man accused of spying for China’s Ministry of State Security allegedly…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+   "date": "2026-12-08T01:28:56+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/e901e030b553d33888fd9cca85d0af8ca50611e5/6_0_2012_1609/master/2012.jpg?width=700&quality=85&auto=format&fit=max&s=f9e2e2ee76d0480cb9f1486ae7ae388e",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Scott Barbour/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T01:41:31+00:00"
+  },
+  {
    "id": "39e26ee87a2d3bc4",
    "title": "Voters head to the polls for 6 federal byelections in Ontario, Quebec and Saskatchewan",
    "summary": "",
-   "source": "CBC News",
+   "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/politics/livestory/federal-byelection-results-december-7-2026-9.7445608?cmp=rss",
    "date": "2026-12-08T01:28:40+00:00",
    "topic": "ontario",
@@ -179,9 +199,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/68354084-c341-4b8a-bc7e-305218323f3c,1796685945307/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3872%2C2178%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/68354084-c341-4b8a-bc7e-305218323f3c,1796685945307/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3872%2C2178%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-08T01:31:55+00:00"
@@ -200,10 +220,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/207473417d6d31e17acb61090ab7c19bab0bdbe1/502_0_4933_3946/master/4933.jpg?width=700&quality=85&auto=format&fit=max&s=8402a2bdb2b951295b665021c4d197a0",
-    "w": 700,
+    "credit": "Photograph: Athit Perawongmetha/Reuters",
     "h": 560,
-    "credit": "Photograph: Athit Perawongmetha/Reuters"
+    "url": "https://i.guim.co.uk/img/media/207473417d6d31e17acb61090ab7c19bab0bdbe1/502_0_4933_3946/master/4933.jpg?width=700&quality=85&auto=format&fit=max&s=8402a2bdb2b951295b665021c4d197a0",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-08T01:31:55+00:00"
@@ -606,10 +626,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7960x5307+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2Fbe%2Fda6d34584554b4b8f3778382c84f%2Fgettyimages-2300894767.jpg",
-    "w": 1200,
     "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7960x5307+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2Fbe%2Fda6d34584554b4b8f3778382c84f%2Fgettyimages-2300894767.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7960x5307+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2Fbe%2Fda6d34584554b4b8f3778382c84f%2Fgettyimages-2300894767.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7960x5307+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2Fbe%2Fda6d34584554b4b8f3778382c84f%2Fgettyimages-2300894767.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T01:31:55+00:00"
@@ -5033,7 +5053,7 @@
    "source": "Global News",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6122,48 +6142,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-05T02:13:31+00:00"
-  },
-  {
-   "id": "de638784b68a0297",
-   "title": "Trump signs order to rename national forest for John Wayne after airport dispute",
-   "summary": "President calls actor ‘amazing man’ days after airport in southern California voted to drop name over racist remarks Donald Trump signed an executive order renaming a national forest and a mountain peak in California after John Wayne after Orange county…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
-   "date": "2026-12-05T01:37:51+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Chris Torres/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/d1ad0d305b29909f962f215f67f994ce8d895468/250_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=84f4e1099bf187bb56c55e70a17d7553",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-04T23:25:41+00:00"
-  },
-  {
-   "id": "e4d49192f8a28f10",
-   "title": "Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows",
-   "summary": "Lawmakers release transcript of their questioning CEO on Nvidia’s business dealings and his affair with a woman suspected of being a Chinese spy Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during a lengthy…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
-   "date": "2026-12-05T01:35:10+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jonathan Ernst/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/186f61dd87e42e247e37bc9b394eb23fb9bbd663/339_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=ea163e30b4393dcf601a39758f424aca",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T01:46:17+00:00"
   }
  ]
 }

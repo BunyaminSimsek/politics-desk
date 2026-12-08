@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T16:14:27+00:00",
+ "generatedAt": "2026-12-08T16:24:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 22
   },
   {
    "source": "The Guardian",
@@ -166,34 +166,56 @@
  ],
  "items": [
   {
-   "id": "55ca047f4f7276fb",
-   "title": "Poilievre vows to ‘continue to fight’ after losing key Brantford byelection",
-   "summary": "The Conservative leader acknowledges there was a ‘negative reaction’ to his handpicked candidate among the party’s grassroots in Brantford-Brant South.",
+   "id": "f7a72a70740c2f9d",
+   "title": "U.S. defence ties ‘business as usual’ amid reported war games freeze: minister",
+   "summary": "The New York Times reported on Monday evening that the U.S. Department of Defense has firmed up plans to oust the Canadian Armed Forces from U.S.-led war games.",
    "source": "Global News",
-   "url": "https://globalnews.ca/news/12183750/pierre-poilievre-brantford-byelection/",
-   "date": "2026-12-08T16:05:35+00:00",
+   "url": "https://globalnews.ca/news/12183629/canada-us-military-cooperation-continues-amid-icing-out-report/",
+   "date": "2026-12-08T16:14:59+00:00",
    "topic": "federal",
    "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Canada-U.S-war-games.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Canada-U.S-war-games.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T16:24:09+00:00"
+  },
+  {
+   "id": "b48c70cb2ca1bf72",
+   "title": "Alexandria Ocasio-Cortez Senate run welcomed by fellow progressive Abdul El-Sayed: ‘cannot wait’ – US politics live",
+   "summary": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next election Alexandria Ocasio-Cortez announces run for US Senate in 2028",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+   "date": "2026-12-08T16:14:28+00:00",
+   "topic": "us",
+   "region": "world",
    "tags": [
     "elections"
    ],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/70d453ac8c2bf9285f570e6484adff1680bdc1b33776c269d59822b15bb59800_b57198.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
-    "h": 749,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/70d453ac8c2bf9285f570e6484adff1680bdc1b33776c269d59822b15bb59800_b57198.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "credit": "Photograph: Aaron Schwartz/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=700&quality=85&auto=format&fit=max&s=f13f52f48ae2087fcc30880468435d14",
+    "w": 700
    },
    "breaking": false,
-   "addedAt": "2026-12-08T16:14:27+00:00"
+   "addedAt": "2026-12-08T11:24:20+00:00"
   },
   {
    "id": "a7ab1925fde42d26",
    "title": "Supreme court weighs Trump-backed push for voters to prove citizenship – live",
-   "summary": "Case could make it easier for states to kick people it suspects of being non-citizens off the voter rolls Justice Sonia Sotomayor also made a point that Arizona’s law requires election officials to use the federal Systematic Alien Verification for Eligibility…",
+   "summary": "Case could make it easier for states to kick people it suspects of being non-citizens off the voter rolls Justice Amy Coney Barrett also earlier pointed out that federal law still allows the removal of non-citizens close to elections, as long as it’s done…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
-   "date": "2026-12-08T15:59:59+00:00",
+   "date": "2026-12-08T16:13:26+00:00",
    "topic": "us",
    "region": "world",
    "tags": [
@@ -210,12 +232,34 @@
    "addedAt": "2026-12-08T15:27:33+00:00"
   },
   {
+   "id": "55ca047f4f7276fb",
+   "title": "Poilievre vows to ‘continue to fight’ after losing key Brantford byelection",
+   "summary": "The Conservative leader acknowledges there was a ‘negative reaction’ to his handpicked candidate among the party’s grassroots in Brantford-Brant South.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12183750/pierre-poilievre-brantford-byelection/",
+   "date": "2026-12-08T16:05:35+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 749,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/70d453ac8c2bf9285f570e6484adff1680bdc1b33776c269d59822b15bb59800_b57198.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/70d453ac8c2bf9285f570e6484adff1680bdc1b33776c269d59822b15bb59800_b57198.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T16:14:27+00:00"
+  },
+  {
    "id": "d4a2e859f3609db8",
    "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
    "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-   "date": "2026-12-08T15:59:39+00:00",
+   "date": "2026-12-08T16:01:18+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
@@ -228,6 +272,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T10:01:36+00:00"
+  },
+  {
+   "id": "dd6e3a455398d136",
+   "title": "Mark Carney says he accepts byelection results with 'a degree of humility'",
+   "summary": "Fresh off the loss of a former Liberal stronghold, Carney stood by his agenda but admitted \"there are lessons\" to be learned for his government.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/mark-carney-says-he-accepts-byelection-results-with-a-degree-of-humility/article_9852190b-4681-492c-87ac-272e5cfe9f1c.html",
+   "date": "2026-12-08T16:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/52/252e4873-9c5b-5172-a834-46e9bdd994a8/6b18285667944.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 711,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/52/252e4873-9c5b-5172-a834-46e9bdd994a8/6b18285667944.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T16:24:09+00:00"
   },
   {
    "id": "ae3d1c9631e106ab",
@@ -283,10 +349,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-24T114809Z_325563367_RC2L3LAZPF22_RTRMADP_3_IRAN-CRISIS-TANKERS-CMBTECH-1795731128.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-24T114809Z_325563367_RC2L3LAZPF22_RTRMADP_3_IRAN-CRISIS-TANKERS-CMBTECH-1795731128.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-24T114809Z_325563367_RC2L3LAZPF22_RTRMADP_3_IRAN-CRISIS-TANKERS-CMBTECH-1795731128.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-24T114809Z_325563367_RC2L3LAZPF22_RTRMADP_3_IRAN-CRISIS-TANKERS-CMBTECH-1795731128.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T16:14:27+00:00"
@@ -365,35 +431,13 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b18168bb2e79-1796740747.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b18168bb2e79-1796740747.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b18168bb2e79-1796740747.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b18168bb2e79-1796740747.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T16:14:27+00:00"
-  },
-  {
-   "id": "b48c70cb2ca1bf72",
-   "title": "Alexandria Ocasio-Cortez Senate run welcomed by fellow progressive Abdul El-Sayed: ‘cannot wait’ – US politics live",
-   "summary": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next election Alexandria Ocasio-Cortez announces run for US Senate in 2028",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-   "date": "2026-12-08T15:38:49+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Aaron Schwartz/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=700&quality=85&auto=format&fit=max&s=f13f52f48ae2087fcc30880468435d14",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T11:24:20+00:00"
   },
   {
    "id": "4593ad2cdbda2dc6",
@@ -491,10 +535,10 @@
    ],
    "kind": "analysis",
    "image": {
-    "url": "https://images.theconversation.com/files/776718/original/file-20261207-62-6sxzvq.jpg?ixlib=rb-4.1.1&rect=0%2C531%2C7742%2C3871&q=45&auto=format&h=668&w=1200&fit=clip",
-    "w": 1200,
     "h": 600,
-    "small": "https://images.theconversation.com/files/776718/original/file-20261207-62-6sxzvq.jpg?ixlib=rb-4.1.1&rect=0%2C531%2C7742%2C3871&q=45&auto=format&h=668&w=640&fit=clip"
+    "small": "https://images.theconversation.com/files/776718/original/file-20261207-62-6sxzvq.jpg?ixlib=rb-4.1.1&rect=0%2C531%2C7742%2C3871&q=45&auto=format&h=668&w=640&fit=clip",
+    "url": "https://images.theconversation.com/files/776718/original/file-20261207-62-6sxzvq.jpg?ixlib=rb-4.1.1&rect=0%2C531%2C7742%2C3871&q=45&auto=format&h=668&w=1200&fit=clip",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T16:14:27+00:00"
@@ -676,9 +720,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/9ee0698c-fa55-4200-818e-60f2811e6adb,1796737289426/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C113%2C5000%2C2812%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/9ee0698c-fa55-4200-818e-60f2811e6adb,1796737289426/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C113%2C5000%2C2812%29%3B"
    },
    "breaking": true,
    "addedAt": "2026-12-08T14:11:51+00:00"
@@ -1601,7 +1645,7 @@
   },
   {
    "id": "35f5dd194b271c2a",
-   "title": "Chiefs set to gather in Ottawa as youth lead protest against major projects bill",
+   "title": "First Nations chiefs gather in Ottawa as Indigenous youth protest major projects bill",
    "summary": "First Nations youth will be rallying on Parliament Hill today and calling on the federal government to abandon Bill C-39.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/news/canada/chiefs-set-to-gather-in-ottawa-as-youth-lead-protest-against-major-projects-bill/article_285934bd-bda3-549e-83eb-f2915714c840.html",
@@ -7166,46 +7210,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-05T17:01:07+00:00"
-  },
-  {
-   "id": "4d17df94b6fe0396",
-   "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-   "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-   "date": "2026-12-05T16:23:16+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Razieh Poudat/ISNA/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/cf0defc6e3597ab73c9962a23f2e951709ff625b/729_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=ce4a49c4a6eaf4d7e1f41b3f55bf7eec",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T11:44:53+00:00"
-  },
-  {
-   "id": "8862de47fa239a9d",
-   "title": "Texas Democrat elected to state house declared ineligible to serve over financial felonies",
-   "summary": "Secretary of state issued decision day after a ruling affirmed he could determine Ericka Lomick’s eligibility A Texas Democrat elected to the state’s house of representatives has been declared ineligible to serve by the top state elections official due to…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/texas-democrat-declared-ineligible-state-house",
-   "date": "2026-12-05T16:22:27+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Eric Gay/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/316178d02966ecf4053788e63d60f95f374bd1d8/850_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=019f2e3d90f90e63058359a5571af316",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T16:33:39+00:00"
   }
  ]
 }

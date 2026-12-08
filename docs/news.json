@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T00:35:27+00:00",
+ "generatedAt": "2026-12-08T00:44:59+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -223,10 +223,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-07T092036Z_1799267026_RC2W2PAMTE65_RTRMADP_3_IRAN-CRISIS-1796687250.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-07T092036Z_1799267026_RC2W2PAMTE65_RTRMADP_3_IRAN-CRISIS-1796687250.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-07T092036Z_1799267026_RC2W2PAMTE65_RTRMADP_3_IRAN-CRISIS-1796687250.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-07T092036Z_1799267026_RC2W2PAMTE65_RTRMADP_3_IRAN-CRISIS-1796687250.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T00:35:27+00:00"
@@ -253,8 +253,8 @@
   },
   {
    "id": "b4d2e71bddf7cde3",
-   "title": "From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress",
-   "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include undoing healthcare cuts, ending Iran war and regulating AI The incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats…",
+   "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+   "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AI The incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
    "date": "2026-12-07T23:36:26+00:00",
@@ -409,9 +409,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/8fe71466-01f2-438e-8834-36c245a56496,1796681610144/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C222%2C3102%2C1744%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/8fe71466-01f2-438e-8834-36c245a56496,1796681610144/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C222%2C3102%2C1744%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-07T22:33:42+00:00"
@@ -4951,7 +4951,7 @@
    "source": "Global News",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

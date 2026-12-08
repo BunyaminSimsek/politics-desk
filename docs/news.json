@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T07:15:20+00:00",
+ "generatedAt": "2026-12-08T07:24:35+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -59,7 +59,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
    "ok": true,
-   "kept": 19
+   "kept": 20
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/168554af382e233388f56a6be52bf6b7d01879d2/274_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=f06baf2b3625d8482debb5d29fe09337",
-    "w": 700,
+    "credit": "Photograph: Niklas Hallen / Home Office",
     "h": 560,
-    "credit": "Photograph: Niklas Hallen / Home Office"
+    "url": "https://i.guim.co.uk/img/media/168554af382e233388f56a6be52bf6b7d01879d2/274_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=f06baf2b3625d8482debb5d29fe09337",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-08T07:15:20+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/3592e5b509063ec9b41e1521dc29eb25f09b98ce/395_0_3195_2557/master/3195.jpg?width=700&quality=85&auto=format&fit=max&s=bcbb3adb96353929bc6d296afb9bc121",
-    "w": 700,
+    "credit": "Photograph: Anna Rose Layden/Reuters",
     "h": 560,
-    "credit": "Photograph: Anna Rose Layden/Reuters"
+    "url": "https://i.guim.co.uk/img/media/3592e5b509063ec9b41e1521dc29eb25f09b98ce/395_0_3195_2557/master/3195.jpg?width=700&quality=85&auto=format&fit=max&s=bcbb3adb96353929bc6d296afb9bc121",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-08T07:15:20+00:00"
@@ -754,10 +754,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
-    "w": 1200,
     "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T07:15:20+00:00"
@@ -1357,6 +1357,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-07T10:21:15+00:00"
+  },
+  {
+   "id": "0b66a84821073d04",
+   "title": "Israel is on the verge of a new government. What next?",
+   "summary": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T19:41:02+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f751/live/f4e601e0-f261-11f1-96a0-edd3735fea89.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f751/live/f4e601e0-f261-11f1-96a0-edd3735fea89.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T07:24:35+00:00"
   },
   {
    "id": "828deb7cc1b33f34",
@@ -6204,26 +6224,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-05T09:18:03+00:00"
-  },
-  {
-   "id": "85c67923d89e6177",
-   "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
-   "summary": "Cause of crash unknown, with pilot rescued by US drone boat after flying near the waterway and ejecting near the coast of Oman A US F-16 fighter jet pilot has been rescued after ejecting from the craft near the strait of Hormuz on Friday.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
-   "date": "2026-12-05T07:24:13+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kevin Gruenwald/US AIR FORCE/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/666e7dcd1a6fb50eaa1c41d249f340d6af5b0854/411_0_2388_1912/master/2388.jpg?width=700&quality=85&auto=format&fit=max&s=0523b1129eec62fb9d81f5962a8531f4",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-05T00:31:39+00:00"
   }
  ]
 }

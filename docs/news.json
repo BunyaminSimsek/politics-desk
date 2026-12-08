@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T07:06:18+00:00",
+ "generatedAt": "2026-12-08T07:15:20+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 8
   },
   {
    "source": "BBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 17
+   "kept": 19
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,46 @@
   }
  ],
  "items": [
+  {
+   "id": "d31610b6bb1d4ada",
+   "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+   "summary": "The planned National Police Service will oversee counter-terrorism policing and the use of AI to identify suspects A planned national police body with sweeping powers over counter-terrorism and policing algorithms may be shielded from freedom of information…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+   "date": "2026-12-08T07:00:53+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/168554af382e233388f56a6be52bf6b7d01879d2/274_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=f06baf2b3625d8482debb5d29fe09337",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Niklas Hallen / Home Office"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T07:15:20+00:00"
+  },
+  {
+   "id": "47ff4a5877b0badc",
+   "title": "A presidential serenade in a sports arena: Trump appears at a Kennedy Center Honors like no other",
+   "summary": "Paul Anka, David Foster, Andy Garcia, David Mamet and Barbara Mandrell receive their congratulations while the Kennedy Center itself lies empty and fenced off On his first tour of the John F Kennedy Center for the Performing Arts in Washington last year…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/culture/2026/dec/08/a-presidential-serenade-in-a-sports-arena-trump-appears-at-a-kennedy-center-honors-like-no-other",
+   "date": "2026-12-08T06:51:54+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/3592e5b509063ec9b41e1521dc29eb25f09b98ce/395_0_3195_2557/master/3195.jpg?width=700&quality=85&auto=format&fit=max&s=bcbb3adb96353929bc6d296afb9bc121",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Anna Rose Layden/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T07:15:20+00:00"
+  },
   {
    "id": "75a762aebc884a44",
    "title": "Federal byelections 2026 recap, analysis: Liberals flip multiple seats, NDP makes surprising surge and Conservatives lose ground",
@@ -699,6 +739,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T01:31:55+00:00"
+  },
+  {
+   "id": "d3ffce54da1b704e",
+   "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+   "summary": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T01:09:29+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T07:15:20+00:00"
   },
   {
    "id": "59289dbb0280f471",
@@ -5437,7 +5499,7 @@
    "source": "Global News",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T08:29:07+00:00",
+ "generatedAt": "2026-12-08T08:38:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "aebc36787344f83a",
+   "title": "Germany facing watershed as far-right AfD nears real power for first time",
+   "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T08:30:45+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c3c8/live/831acff0-f2de-11f1-99a1-253766e7ad8b.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c3c8/live/831acff0-f2de-11f1-99a1-253766e7ad8b.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T07:33:46+00:00"
+  },
+  {
    "id": "81e5d12bcdf5540f",
    "title": "Trump celebrates Kennedy Center Honors that was moved across town",
    "summary": "President Donald Trump was in the audience Monday to help celebrate five recipients of the 49th annual Kennedy Center Honors, held at Capital One Arena in Washington.",
@@ -206,26 +226,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T03:33:05+00:00"
-  },
-  {
-   "id": "aebc36787344f83a",
-   "title": "Germany facing watershed as far-right AfD nears real power for first time",
-   "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-08T07:59:38+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c3c8/live/831acff0-f2de-11f1-99a1-253766e7ad8b.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c3c8/live/831acff0-f2de-11f1-99a1-253766e7ad8b.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T07:33:46+00:00"
   },
   {
    "id": "45f0b41da3baa9d8",
@@ -5660,7 +5660,7 @@
    "source": "Global News",
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "date": "2026-12-05T15:59:25+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T19:05:01+00:00",
+ "generatedAt": "2026-12-09T19:14:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "CBC World",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 25
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -166,8 +166,27 @@
  ],
  "items": [
   {
+   "id": "dbf833782c6779d9",
+   "title": "Carney won't attend Modi's Toronto stadium rally on Friday: source",
+   "summary": "Prime Minister Mark Carney will not attend a rally Indian Prime Minister Narendra Modi is planning to hold in Toronto this week, says a senior official in the Prime Minister's Office.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/news/politics/carney-modi-rally-9.7454568?cmp=rss",
+   "date": "2026-12-09T19:09:42+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/c514ca40-19dd-4870-bd9e-2d69b71dd45b,1796843059871/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C491%2C5675%2C3192%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T19:14:09+00:00"
+  },
+  {
    "id": "1317b41048cd3770",
-   "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on the US",
+   "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
    "summary": "First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and India Canada says it will no longer be “overly reliant on any one partner” in its first new foreign policy plan in two decades…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
@@ -177,13 +196,53 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/00ec2c231c1ff9196462a7ad6c4f931209db2815/458_0_4583_3668/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=7072dd170a0861e8c9dc0161a9fbca93",
-    "w": 700,
+    "credit": "Photograph: Evelyn Hockstein/Reuters",
     "h": 560,
-    "credit": "Photograph: Evelyn Hockstein/Reuters"
+    "url": "https://i.guim.co.uk/img/media/00ec2c231c1ff9196462a7ad6c4f931209db2815/458_0_4583_3668/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=7072dd170a0861e8c9dc0161a9fbca93",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-09T19:05:01+00:00"
+  },
+  {
+   "id": "f3cc19273116e692",
+   "title": "US House approves stopgap funding measure to avoid government shutdown",
+   "summary": "Measure passes in House of Representatives by a bipartisan 344-74 vote but its fate in the Senate remains unclear The US House of Representatives on Wednesday approved a stopgap funding measure that will prevent the government from shutting down in two days…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
+   "date": "2026-12-09T19:02:49+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/928f0df7308c1d9f158c8dab67109fae92bd5d31/0_54_4517_3613/master/4517.jpg?width=700&quality=85&auto=format&fit=max&s=660014d1b73b75b8048b6e0077aad6ac",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Kent Nishimura/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T19:14:09+00:00"
+  },
+  {
+   "id": "3ab4a7c783fec5b0",
+   "title": "Mark Carney won't attend Toronto rally for Indian Prime Minister Narendra Modi",
+   "summary": "Prime Minister Mark Carney will not attend a rally in Toronto for Indian Prime Minister Narendra Modi, a source has confirmed to the Star.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/mark-carney-won-t-attend-toronto-rally-for-indian-prime-minister-narendra-modi/article_7f6be4df-ae97-4643-a68e-2965732a1d90.html",
+   "date": "2026-12-09T19:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/e8/2e8d5511-a7ec-55ae-9dbf-675da1893b90/6b1997222c146.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/e8/2e8d5511-a7ec-55ae-9dbf-675da1893b90/6b1997222c146.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T19:14:09+00:00"
   },
   {
    "id": "4d9cc511036b3df5",
@@ -217,13 +276,36 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b199c912093-1796840593.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b199c912093-1796840593.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b199c912093-1796840593.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b199c912093-1796840593.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-09T19:05:01+00:00"
+  },
+  {
+   "id": "a485790689e62d9d",
+   "title": "House passes stopgap spending bill to avoid government shutdown, setting up fight with Senate – US politics live",
+   "summary": "Senate is hoping to pass a wider package which includes several legislative priorities, like the Pentagon’s annual policy bill",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+   "date": "2026-12-09T18:50:31+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration",
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/ffdc8c167ec9670edf3c6b75e41378d3d6876afa/1029_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=518ed4c7d029a93a98e4dd3bdea156ba",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Aaron Schwartz/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T11:25:29+00:00"
   },
   {
    "id": "9702480e3d66d1b5",
@@ -264,29 +346,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T18:08:49+00:00"
-  },
-  {
-   "id": "a485790689e62d9d",
-   "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
-   "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-   "date": "2026-12-09T18:43:20+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration",
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Evelyn Hockstein/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e31e77cf1534fd85c1ce5df27310666e42f43006/1075_259_3806_3046/master/3806.jpg?width=700&quality=85&auto=format&fit=max&s=c3fd5dff54b34026a50b850c1f82a2b8",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T11:25:29+00:00"
   },
   {
    "id": "ca26d0b0c2f8e0ea",
@@ -8171,56 +8230,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-07T09:53:45+00:00"
-  },
-  {
-   "id": "3dbd9b9d314d7b02",
-   "title": "Alaska's first Democratic governor in two decades to be sworn in",
-   "summary": "Jonathan Kreiss-Tomkins will be sworn in Monday as Alaska's first Democratic governor in a generation. He also will be its youngest.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/07/nx-s1-6067331/alaskas-first-democratic-governor-in-two-decades-to-be-sworn-in",
-   "date": "2026-12-07T09:44:34+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-07T09:53:45+00:00"
-  },
-  {
-   "id": "0e4166f3a6266404",
-   "title": "Nvidia CEO faces hearing with House Intelligence Committee",
-   "summary": "President Trump is confronting political realities in response to his role in reinstating Jensen Huang, as the Nvidia CEO prepares for a hearing with the House Intelligence Committee.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/07/nx-s1-6065244/nvidia-ceo-faces-hearing-with-house-intelligence-committee",
-   "date": "2026-12-07T09:43:57+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-07T09:53:45+00:00"
-  },
-  {
-   "id": "c59296b5e11aac2c",
-   "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-   "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T09:34:52+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T00:07:25+00:00"
   }
  ]
 }

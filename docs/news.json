@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T07:16:34+00:00",
+ "generatedAt": "2026-12-09T07:25:44+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796800524.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796800524.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796800524.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796800524.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-09T07:16:34+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/67f8c4bad03d472cdb599deda14027575eb6e90f/0_238_4000_3196/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=581a13c3836c28a13184009c4a76bfc8",
-    "w": 700,
+    "credit": "Photograph: Max Mumby/Indigo/Getty Images",
     "h": 559,
-    "credit": "Photograph: Max Mumby/Indigo/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/67f8c4bad03d472cdb599deda14027575eb6e90f/0_238_4000_3196/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=581a13c3836c28a13184009c4a76bfc8",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-09T07:16:34+00:00"
@@ -248,7 +248,7 @@
   {
    "id": "7e4341a2494fb2ec",
    "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
-   "summary": "Cybersecurity minister Tony Burke warns hackers can now find and exploit online vulnerabilities in just 31 minutes Get our breaking news email , free app or daily news podcast Supermarket giant Woolworths is unable to say when its online shopping services…",
+   "summary": "Cybersecurity minister Tony Burke warns hackers can now find and exploit online vulnerabilities in just 31 minutes Get our breaking news email , free app or daily news podcast Woolworths is unable to say when its online shopping services will return following…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
    "date": "2026-12-09T06:27:21+00:00",
@@ -443,9 +443,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/3fa5f850-a47f-4f92-9ef3-830c8969a063,1796786007365/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C60%2C6000%2C3375%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/3fa5f850-a47f-4f92-9ef3-830c8969a063,1796786007365/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C60%2C6000%2C3375%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-09T03:24:39+00:00"

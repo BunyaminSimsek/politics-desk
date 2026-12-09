@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T17:02:44+00:00",
+ "generatedAt": "2026-12-09T17:12:20+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "f5afb628f20a0667",
+   "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
+   "summary": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’ Italy has struck a deal with the US to build the first home for humans on the moon – a move the Italian prime minister, Giorgia Meloni, hailed as a…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
+   "date": "2026-12-09T16:59:52+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Aubrey Gemignani/NASA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/37965adb53ea81fd6bca74da8d3a3d7b3ecf72ec/82_0_1640_1312/master/1640.jpg?width=700&quality=85&auto=format&fit=max&s=631f5076e829d419242b89e2f0f9e985",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T14:22:30+00:00"
+  },
+  {
+   "id": "7fb2c6b91b924c6a",
+   "title": "Ed Davey says cross-party talks left him thinking leaders could find solution to social care crisis – UK politics live",
+   "summary": "Lib Dem leader says solution could be possible if everyone could ‘put egos aside’ At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
+   "date": "2026-12-09T16:57:54+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: House of Commons",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/4b97bbd228c6b776b4bd3e18e01af9f5203f2f01/1007_442_5044_4036/master/5044.jpg?width=700&quality=85&auto=format&fit=max&s=de94dd999e64c0bfe2056d25205647ef",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T08:57:41+00:00"
+  },
+  {
    "id": "d6e16e0c39d15ad9",
    "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
    "summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
@@ -188,6 +228,28 @@
    "addedAt": "2026-12-07T07:17:48+00:00"
   },
   {
+   "id": "3515745adc22410b",
+   "title": "CAF officer pleads guilty to leaking information to a foreign agent",
+   "summary": "Matthew Robar, who served in the Canadian Armed Forces' counter-intelligence unit, pleaded guilty to three charges under the National Defence Act.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/caf-officer-pleads-guilty-to-leaking-information-to-a-foreign-agent/article_df36e5c8-340e-423a-9090-e9eabc3310aa.html",
+   "date": "2026-12-09T16:45:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/0c/80c795c1-088e-563c-8975-8d6ac8ce3b07/6b1983aebca7b.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 804,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/0c/80c795c1-088e-563c-8975-8d6ac8ce3b07/6b1983aebca7b.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T17:12:20+00:00"
+  },
+  {
    "id": "b1592003ec0dfe48",
    "title": "Carney government releases new foreign policy document focused on economy",
    "summary": "The document reiterates Prime Minister Mark Carney's approach to international relations by stressing the need for new partnerships.",
@@ -208,26 +270,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T16:44:14+00:00"
-  },
-  {
-   "id": "7fb2c6b91b924c6a",
-   "title": "Ed Davey says cross-party talks left him thinking leaders could find solution to social care crisis – UK politics live",
-   "summary": "Lib Dem leader says solution could be possible if everyone could ‘put egos aside’ At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
-   "date": "2026-12-09T16:39:48+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://i.guim.co.uk/img/media/4b97bbd228c6b776b4bd3e18e01af9f5203f2f01/1007_442_5044_4036/master/5044.jpg?width=700&quality=85&auto=format&fit=max&s=de94dd999e64c0bfe2056d25205647ef",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: House of Commons"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T08:57:41+00:00"
   },
   {
    "id": "a485790689e62d9d",
@@ -635,26 +677,6 @@
     "credit": "Photograph: Stefan Rousseau/PA",
     "h": 561,
     "url": "https://i.guim.co.uk/img/media/82626722ad3a2a82813d1ff8863a274571a8d8dc/1125_111_2466_1975/master/2466.jpg?width=700&quality=85&auto=format&fit=max&s=dfd88145b7e72f78775c94833954bf95",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T14:22:30+00:00"
-  },
-  {
-   "id": "f5afb628f20a0667",
-   "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
-   "summary": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’ Italy has struck a deal with the US to build the first home for humans on the moon – a move the Italian prime minister, Giorgia Meloni, hailed as a…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
-   "date": "2026-12-09T13:56:16+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Aubrey Gemignani/NASA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/37965adb53ea81fd6bca74da8d3a3d7b3ecf72ec/82_0_1640_1312/master/1640.jpg?width=700&quality=85&auto=format&fit=max&s=631f5076e829d419242b89e2f0f9e985",
     "w": 700
    },
    "breaking": false,
@@ -8202,28 +8224,6 @@
     "credit": "Photograph: Leon Neal/Getty Images",
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/43fc3059149ef98c110e90e5e16be288b9c9435e/0_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=9ab934b1a5dd464d3231a87ec8eb5e26",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T05:18:51+00:00"
-  },
-  {
-   "id": "b910ff7777860ea8",
-   "title": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
-   "summary": "Temporary recruitment fell at steepest rate in over a year last month, alongside a modest drop in permanent hiring Britain’s largest employers are warning of a slowdown in the jobs market amid growing concerns over the economy.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
-   "date": "2026-12-07T05:00:16+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Christopher Furlong/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/eb571e383876b53e363c61d32126c18ee01617f1/1046_0_7212_5773/master/7212.jpg?width=700&quality=85&auto=format&fit=max&s=57642ef219a8d293e09379a2c4c777f4",
     "w": 700
    },
    "breaking": false,

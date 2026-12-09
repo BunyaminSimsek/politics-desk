@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T07:35:16+00:00",
+ "generatedAt": "2026-12-09T07:44:24+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,66 @@
   }
  ],
  "items": [
+  {
+   "id": "f97d4aee519e1208",
+   "title": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
+   "summary": "Roads in Beirut paralysed as the group protests against judicial scrutiny, prompting fears of wider unrest in Lebanon.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
+   "date": "2026-12-09T07:37:51+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26343234769280-1796798645.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26343234769280-1796798645.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T07:44:24+00:00"
+  },
+  {
+   "id": "e972e5cd1e151bb9",
+   "title": "Eisenkot vows to establish October 7 inquiry commission",
+   "summary": "Gadi Eisenkot, Israel’s likely next prime minister, says he will establish an inquiry into the October 7 attacks next we",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/eisenkot-vows-to-establish-october-7-inquiry-commission?traffic_source=rss",
+   "date": "2026-12-09T07:24:14+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261208__D9WB7CQ__v1__MP41920x1080i60__IsraelSEisenkotSaysWillFormOct7Commissi.mp4.00_00_07_28.Still001-1796801041.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261208__D9WB7CQ__v1__MP41920x1080i60__IsraelSEisenkotSaysWillFormOct7Commissi.mp4.00_00_07_28.Still001-1796801041.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T07:44:24+00:00"
+  },
+  {
+   "id": "c8026d4233a9901e",
+   "title": "Syrians mark second anniversary of revolution, but huge challenges remain",
+   "summary": "People celebrated two years since former President Bashar al-Assad fled Syria, but major hurdles remain.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain?traffic_source=rss",
+   "date": "2026-12-09T07:21:34+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18ebab6735-1796795307.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18ebab6735-1796795307.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T07:44:24+00:00"
+  },
   {
    "id": "ddf435ef42f5b07b",
    "title": "Hezbollah calls for nationwide strike as Lebanon protests escalate",

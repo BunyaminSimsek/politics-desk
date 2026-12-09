@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T10:39:18+00:00",
+ "generatedAt": "2026-12-09T10:48:29+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "6f206875d32358c1",
+   "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+   "summary": "Comments from Ukrainian president are latest sign of hardening language towards Trump administration Zelenskyy urges US to keep troops in Europe after Trump threat in Ukrainka In the thermal imaging footage, the Russian strike on the Trypillia power plant…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+   "date": "2026-12-09T10:38:22+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Joey Sussman/ZUMA Press Wire/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/40c27ca29bf2cc04a8e15fad97365a6f66285a67/620_0_6201_4961/master/6201.jpg?width=700&quality=85&auto=format&fit=max&s=947030a2234cfcc8f9e3df063da94201",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T09:25:40+00:00"
+  },
+  {
+   "id": "7fb2c6b91b924c6a",
+   "title": "‘Highly likely’ Iran behind summer cyberattack on UK firm, says security minister – politics live",
+   "summary": "Dan Jarvis details moves to ‘confront the UK’s adversaries’ as part of more than 40 measures in government’s cyber plan At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
+   "date": "2026-12-09T10:37:58+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Alishia Abodunde/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/782dc31cdc1b27bd2f36e54d29315aa85b452723/701_0_4949_3961/master/4949.jpg?width=700&quality=85&auto=format&fit=max&s=315b90eb66eb4ece916eff6c456a90d9",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T08:57:41+00:00"
+  },
+  {
    "id": "03ea8b2758f7c3b8",
    "title": "Thousands protest AfD’s historic rise to power in German state",
    "summary": "Thousands took to the streets across Germany to protest the far-right AfD’s rise to power in Saxony-Anhalt.",
@@ -184,48 +224,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T10:30:07+00:00"
-  },
-  {
-   "id": "7fb2c6b91b924c6a",
-   "title": "‘Highly likely’ Iran behind summer cyberattack on UK firm, says security minister – politics live",
-   "summary": "Dan Jarvis details moves to ‘confront the UK’s adversaries’ as part of more than 40 measures in government’s cyber plan Nigel Farage , the Reform UK leader, is speaking at a press conference now.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
-   "date": "2026-12-09T10:09:15+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Alishia Abodunde/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/782dc31cdc1b27bd2f36e54d29315aa85b452723/701_0_4949_3961/master/4949.jpg?width=700&quality=85&auto=format&fit=max&s=315b90eb66eb4ece916eff6c456a90d9",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T08:57:41+00:00"
-  },
-  {
-   "id": "6f206875d32358c1",
-   "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
-   "summary": "Comments from Ukrainian president are latest sign of hardening language towards Trump administration Zelenskyy urges US to keep troops in Europe after Trump threat Jennifer Rankin in Brussels and Chris Stein in Washington Back to Ukraine, president Zelenskyy…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-   "date": "2026-12-09T10:08:26+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Joey Sussman/ZUMA Press Wire/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/40c27ca29bf2cc04a8e15fad97365a6f66285a67/620_0_6201_4961/master/6201.jpg?width=700&quality=85&auto=format&fit=max&s=947030a2234cfcc8f9e3df063da94201",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T09:25:40+00:00"
   },
   {
    "id": "5d6dccaf211d4153",
@@ -1569,11 +1567,11 @@
   {
    "id": "c7c404101456c9ac",
    "title": "Two more soldiers injured in fire at CFB Wainwright released from hospital: military",
-   "summary": "OTTAWA - Two soldiers injured in a deadly fire at an Alberta military base have been discharged from hospital.",
+   "summary": "The Canadian Armed Forces say 19 soldiers remain in hospital in Alberta and Ontario.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/news/canada/two-more-soldier-injured-in-fire-at-cfb-wainwright-released-from-hospital-military/article_8272c8d7-d955-569f-a87c-32f6aba7b146.html",
    "date": "2026-12-08T22:22:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "defence"

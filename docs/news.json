@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T16:25:19+00:00",
+ "generatedAt": "2026-12-09T16:35:00+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -189,6 +189,28 @@
    "addedAt": "2026-12-09T11:25:29+00:00"
   },
   {
+   "id": "7fb2c6b91b924c6a",
+   "title": "PM says he wants ‘affordable’ licence fee as Badenoch accuses him of planning ‘BBC poll tax’ – UK politics live",
+   "summary": "Andy Burnham says plans for funding of public broadcaster will be announced next week At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
+   "date": "2026-12-09T16:15:12+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Parliament Live",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/74a327f72b55dc21a3296992c5ef9cb598ee0ee5/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=5a53641c8789e7a91f85856a9e16e081",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T08:57:41+00:00"
+  },
+  {
    "id": "6f206875d32358c1",
    "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – Europe live",
    "summary": "Chancellor says there is ‘no evidence’ that CDU members supported Ulrich Siegmund in vote that will see far-right party lead Saxony-Anhalt We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which…",
@@ -207,28 +229,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T09:25:40+00:00"
-  },
-  {
-   "id": "7fb2c6b91b924c6a",
-   "title": "PM says he wants ‘affordable’ licence fee as Badenoch accuses him of planning ‘BBC poll tax’ – UK politics live",
-   "summary": "Andy Burnham says plans for funding of public broadcaster will be announced next week At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
-   "date": "2026-12-09T16:12:19+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Parliament Live",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/74a327f72b55dc21a3296992c5ef9cb598ee0ee5/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=5a53641c8789e7a91f85856a9e16e081",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T08:57:41+00:00"
   },
   {
    "id": "3b26bdcc7e292089",
@@ -865,7 +865,7 @@
   },
   {
    "id": "0c125702598099fd",
-   "title": "U.K. blames Iran for July cyberattack, charges dual national with spying from inside Foreign Office",
+   "title": "U.K. blames Iran for July cyberattack, charges dual national with spying on Foreign Office staff",
    "summary": "The U.K. government said Wednesday that Iran likely carried out an international cyberattack in July that disrupted a British company. Separately, a British-Iranian dual national was charged with conducting surveillance on workers at Britain's Foreign Office.",
    "source": "CBC World",
    "url": "https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788?cmp=rss",
@@ -875,9 +875,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/97a382b4-e763-4dff-9d24-18ff5fa32796,1796813413740/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6048%2C3402%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/97a382b4-e763-4dff-9d24-18ff5fa32796,1796813413740/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6048%2C3402%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-09T16:25:19+00:00"

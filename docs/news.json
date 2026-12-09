@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T16:15:38+00:00",
+ "generatedAt": "2026-12-09T16:25:19+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,71 @@
  ],
  "items": [
   {
+   "id": "a485790689e62d9d",
+   "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
+   "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+   "date": "2026-12-09T16:17:44+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration",
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Evelyn Hockstein/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/e31e77cf1534fd85c1ce5df27310666e42f43006/1075_259_3806_3046/master/3806.jpg?width=700&quality=85&auto=format&fit=max&s=c3fd5dff54b34026a50b850c1f82a2b8",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T11:25:29+00:00"
+  },
+  {
+   "id": "6f206875d32358c1",
+   "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – Europe live",
+   "summary": "Chancellor says there is ‘no evidence’ that CDU members supported Ulrich Siegmund in vote that will see far-right party lead Saxony-Anhalt We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+   "date": "2026-12-09T16:13:56+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: dts News Agency Germany/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/982cc3e1d935bad2fbe85de60b5f87c43870614c/451_0_3568_2855/master/3568.jpg?width=700&quality=85&auto=format&fit=max&s=43f1cc577affd50e141928702cf92bfb",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T09:25:40+00:00"
+  },
+  {
+   "id": "7fb2c6b91b924c6a",
+   "title": "PM says he wants ‘affordable’ licence fee as Badenoch accuses him of planning ‘BBC poll tax’ – UK politics live",
+   "summary": "Andy Burnham says plans for funding of public broadcaster will be announced next week At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
+   "date": "2026-12-09T16:12:19+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Parliament Live",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/74a327f72b55dc21a3296992c5ef9cb598ee0ee5/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=5a53641c8789e7a91f85856a9e16e081",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T08:57:41+00:00"
+  },
+  {
    "id": "3b26bdcc7e292089",
    "title": "Chow urges Ford to renew funding deal with Toronto, as council looks for revenue tools to balance city budget",
    "summary": "Mayor Olivia Chow is urging Premier Doug Ford \"to keep his commitment\" and negotiate a new funding deal with the city.",
@@ -179,9 +244,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/002f94c6-e73c-469d-a662-71a3f1c98cb3,1790621186232/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C309%2C5931%2C3336%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/002f94c6-e73c-469d-a662-71a3f1c98cb3,1790621186232/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C309%2C5931%2C3336%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-09T16:15:38+00:00"
@@ -209,48 +274,6 @@
    "addedAt": "2026-12-09T10:20:51+00:00"
   },
   {
-   "id": "7fb2c6b91b924c6a",
-   "title": "PM says he wants ‘affordable’ licence fee as Badenoch accuses him of planning ‘BBC poll tax’ – UK politics live",
-   "summary": "Andy Burnham says plans for funding of public broadcaster will be announced next week At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
-   "date": "2026-12-09T15:58:00+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Parliament Live",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/74a327f72b55dc21a3296992c5ef9cb598ee0ee5/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=5a53641c8789e7a91f85856a9e16e081",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T08:57:41+00:00"
-  },
-  {
-   "id": "6f206875d32358c1",
-   "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – Europe live",
-   "summary": "Chancellor says there is ‘no evidence’ that CDU members supported Ulrich Siegmund in vote that will see far-right party lead Saxony-Anhalt We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-   "date": "2026-12-09T15:53:57+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: dts News Agency Germany/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/982cc3e1d935bad2fbe85de60b5f87c43870614c/451_0_3568_2855/master/3568.jpg?width=700&quality=85&auto=format&fit=max&s=43f1cc577affd50e141928702cf92bfb",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T09:25:40+00:00"
-  },
-  {
    "id": "8692e23114014a01",
    "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
    "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
@@ -269,29 +292,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T15:56:22+00:00"
-  },
-  {
-   "id": "a485790689e62d9d",
-   "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
-   "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-   "date": "2026-12-09T15:43:31+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration",
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Evelyn Hockstein/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e31e77cf1534fd85c1ce5df27310666e42f43006/1075_259_3806_3046/master/3806.jpg?width=700&quality=85&auto=format&fit=max&s=c3fd5dff54b34026a50b850c1f82a2b8",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T11:25:29+00:00"
   },
   {
    "id": "4d9cc511036b3df5",
@@ -651,9 +651,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/e8124d7d-21a2-4ae3-8ce9-a45006f5ee60,1796831414720/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C484%2C7377%2C4149%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/e8124d7d-21a2-4ae3-8ce9-a45006f5ee60,1796831414720/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C484%2C7377%2C4149%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-09T13:44:56+00:00"
@@ -862,6 +862,25 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T12:48:49+00:00"
+  },
+  {
+   "id": "0c125702598099fd",
+   "title": "U.K. blames Iran for July cyberattack, charges dual national with spying from inside Foreign Office",
+   "summary": "The U.K. government said Wednesday that Iran likely carried out an international cyberattack in July that disrupted a British company. Separately, a British-Iranian dual national was charged with conducting surveillance on workers at Britain's Foreign Office.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788?cmp=rss",
+   "date": "2026-12-09T12:45:19+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/97a382b4-e763-4dff-9d24-18ff5fa32796,1796813413740/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6048%2C3402%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T16:25:19+00:00"
   },
   {
    "id": "0ffb7d6f81bce4a4",
@@ -8207,26 +8226,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-07T03:01:42+00:00"
-  },
-  {
-   "id": "a1dd21284c8a6b8e",
-   "title": "Eisenkot wants to be different from Netanyahu",
-   "summary": "Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss",
-   "date": "2026-12-07T01:24:56+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796606659.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796606659.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T01:48:38+00:00"
   }
  ]
 }

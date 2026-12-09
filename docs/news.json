@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T20:01:17+00:00",
+ "generatedAt": "2026-12-09T20:10:56+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 5
+   "kept": 7
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "c77391145d52f8c5",
+   "title": "US House passes stopgap funding bill as government shutdown looms",
+   "summary": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+   "date": "2026-12-09T20:02:41+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b19ac0f84c2-1796844559.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b19ac0f84c2-1796844559.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T20:10:56+00:00"
+  },
+  {
    "id": "a485790689e62d9d",
    "title": "House passes stopgap spending bill but Rubio says White House prefers rival Senate proposal as shutdown looms – live",
    "summary": "Secretary of state tells reporters the White House prefers Senate effort to bundle several legislative priorities into a short-term funding package US House approves stopgap funding measure",
@@ -240,10 +260,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-09T20:01:17+00:00"
@@ -288,6 +308,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T15:37:24+00:00"
+  },
+  {
+   "id": "b62d51bc748bcc7e",
+   "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+   "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T19:12:42+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3b0d/live/eaa6b870-f403-11f1-a177-cdd300155b36.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3b0d/live/eaa6b870-f403-11f1-a177-cdd300155b36.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T20:10:56+00:00"
   },
   {
    "id": "dbf833782c6779d9",
@@ -1235,9 +1277,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/77f9d716-23ea-4bdb-bdf8-2a4aa9355f39,1796662762906/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C273%2C4582%2C2577%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/77f9d716-23ea-4bdb-bdf8-2a4aa9355f39,1796662762906/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C273%2C4582%2C2577%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-09T15:56:22+00:00"
@@ -8194,48 +8236,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-07T10:30:31+00:00"
-  },
-  {
-   "id": "fe0ca9b962ac58b0",
-   "title": "Israeli air strike in Gaza kills at least two Palestinians",
-   "summary": "Gaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing 'ceasefire' agreement.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
-   "date": "2026-12-07T10:02:39+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b166d798d24-1796631929.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b166d798d24-1796631929.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T10:21:15+00:00"
-  },
-  {
-   "id": "c151d2a2683e0dda",
-   "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
-   "summary": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
-   "date": "2026-12-07T10:01:00+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F06%2Fdc%2F96871d5d4c5998f2873b1bb8f469%2Fnpr-will-dahlberg-11.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F06%2Fdc%2F96871d5d4c5998f2873b1bb8f469%2Fnpr-will-dahlberg-11.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T10:12:09+00:00"
   }
  ]
 }

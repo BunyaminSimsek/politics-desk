@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T12:11:49+00:00",
+ "generatedAt": "2026-12-09T12:21:10+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -166,50 +166,85 @@
  ],
  "items": [
   {
-   "id": "a485790689e62d9d",
-   "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
-   "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’",
+   "id": "b57b33c2363d3393",
+   "title": "JCB boss faces questioning by MPs over Russian war equipment claims",
+   "summary": "Chief executive called to give evidence after allegations Moscow distributor continued to receive products JCB’s chief executive has been called to parliament to answer questions about the alleged shipping of its diggers to Russia to help Moscow’s war effort…",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-   "date": "2026-12-09T12:04:15+00:00",
-   "topic": "us",
+   "url": "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims",
+   "date": "2026-12-09T12:13:40+00:00",
+   "topic": "ukraine",
    "region": "world",
-   "tags": [
-    "economy"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Evelyn Hockstein/Reuters",
+    "url": "https://i.guim.co.uk/img/media/527cfc7867acd69dfd1a1dd9ab0f4e43c2f64956/543_0_2681_2144/master/2681.jpg?width=700&quality=85&auto=format&fit=max&s=1c428f133e4b514a321dd5a8959ff2b3",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e31e77cf1534fd85c1ce5df27310666e42f43006/1075_259_3806_3046/master/3806.jpg?width=700&quality=85&auto=format&fit=max&s=c3fd5dff54b34026a50b850c1f82a2b8",
-    "w": 700
+    "credit": "Photograph: Rui Vieira/PA"
    },
    "breaking": false,
-   "addedAt": "2026-12-09T11:25:29+00:00"
+   "addedAt": "2026-12-09T12:21:10+00:00"
+  },
+  {
+   "id": "16f52cdf8ca2e436",
+   "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+   "summary": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+   "date": "2026-12-09T12:10:33+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-09T12:21:10+00:00"
   },
   {
    "id": "7fb2c6b91b924c6a",
-   "title": "Burnham to face Badenoch at PMQs ahead of cross-party meeting on social care – UK politics live",
+   "title": "Burnham faces Badenoch at PMQs ahead of their cross-party meeting on social care – UK politics live",
    "summary": "Farage, Davey and the Greens’ Chowns also to attend meeting to discuss reform of sector PM’s plan for care overhaul will not fix system, official review to say At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
-   "date": "2026-12-09T12:00:34+00:00",
+   "date": "2026-12-09T12:09:56+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/452c47598e9e85f3864c395bb81254f14d4f2c0e/116_0_4709_3766/master/4709.jpg?width=700&quality=85&auto=format&fit=max&s=7a267dff3d2908478fda3a79e5db03da",
-    "w": 700,
+    "credit": "Photograph: Andy Rain/EPA",
     "h": 560,
-    "credit": "Photograph: Andy Rain/EPA"
+    "url": "https://i.guim.co.uk/img/media/452c47598e9e85f3864c395bb81254f14d4f2c0e/116_0_4709_3766/master/4709.jpg?width=700&quality=85&auto=format&fit=max&s=7a267dff3d2908478fda3a79e5db03da",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-09T08:57:41+00:00"
   },
   {
+   "id": "ba42ffbeb84c363a",
+   "title": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
+   "summary": "Eisenkot's first major legislative win repeals the controversial 2025 law that sparked protests across Israel",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss",
+   "date": "2026-12-09T11:49:56+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1941bb1239-1796817339.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1941bb1239-1796817339.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T12:21:10+00:00"
+  },
+  {
    "id": "3d4156ee1e8df0a5",
-   "title": "Iran ‘highly likely’ behind cyber-attack on UK company, says security minister",
+   "title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
    "summary": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant UK politics live – latest updates Iran was probably behind a cyber-attack that hit a UK company in July as part of an international hacking…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
@@ -268,6 +303,29 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T12:02:39+00:00"
+  },
+  {
+   "id": "a485790689e62d9d",
+   "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
+   "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+   "date": "2026-12-09T11:32:11+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration",
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Evelyn Hockstein/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/e31e77cf1534fd85c1ce5df27310666e42f43006/1075_259_3806_3046/master/3806.jpg?width=700&quality=85&auto=format&fit=max&s=c3fd5dff54b34026a50b850c1f82a2b8",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T11:25:29+00:00"
   },
   {
    "id": "9e3faacfc5cbdef8",
@@ -8169,66 +8227,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-06T16:53:58+00:00"
-  },
-  {
-   "id": "5232f139a07aaa72",
-   "title": "One killed, 28 wounded in Somalia clashes",
-   "summary": "Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
-   "date": "2026-12-06T16:31:45+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b156f1387ddd-1796566803.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b156f1387ddd-1796566803.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-06T16:53:58+00:00"
-  },
-  {
-   "id": "d7180740d54bc5c7",
-   "title": "Jerusalem Daily: Eisenkot poised to announce government",
-   "summary": "Gadi Eisenkot seeks to replace Benjamin Netanyahu, but still needs Knesset support to begin governing.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
-   "date": "2026-12-06T16:06:46+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796573125.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796573125.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-06T16:17:25+00:00"
-  },
-  {
-   "id": "c176a12634b25c1f",
-   "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
-   "summary": "Iranian Foreign Minister Abbas Araghchi tells Al Jazeera the region cannot continue in a state of neither war nor peace.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
-   "date": "2026-12-06T15:49:09+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796572140.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796572140.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-06T16:17:25+00:00"
   }
  ]
 }

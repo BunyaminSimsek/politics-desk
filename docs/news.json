@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T13:26:07+00:00",
+ "generatedAt": "2026-12-09T13:35:49+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/AFN-chiefs-Ottawa.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1120,
     "h": 747,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/AFN-chiefs-Ottawa.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/AFN-chiefs-Ottawa.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/AFN-chiefs-Ottawa.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1120
    },
    "breaking": false,
    "addedAt": "2026-12-09T13:26:07+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/cfaffd193522b6a71e2578bbc0e4d91df7a3c459/73_0_2854_2283/master/2854.jpg?width=700&quality=85&auto=format&fit=max&s=0a19250912065bcdb56a39b19aa387ed",
-    "w": 700,
+    "credit": "Photograph: Thomas O’Neill/NurPhoto/REX/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Thomas O’Neill/NurPhoto/REX/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/cfaffd193522b6a71e2578bbc0e4d91df7a3c459/73_0_2854_2283/master/2854.jpg?width=700&quality=85&auto=format&fit=max&s=0a19250912065bcdb56a39b19aa387ed",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-09T13:26:07+00:00"
@@ -261,17 +261,57 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/9a166f11-b1eb-44e0-8ffa-7ec0a2306b47,1796811576612/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C150%2C6000%2C3375%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/9a166f11-b1eb-44e0-8ffa-7ec0a2306b47,1796811576612/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C150%2C6000%2C3375%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-09T13:26:07+00:00"
   },
   {
+   "id": "cc3306814a558be9",
+   "title": "Hezbollah supporters block roads in latest protest",
+   "summary": "Pro-Hezbollah supporters have staged protests in Beirut as a political standoff with Lebanon’s government continues.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-supporters-block-roads-in-latest-protest?traffic_source=rss",
+   "date": "2026-12-09T13:06:39+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796821557.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796821557.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T13:35:49+00:00"
+  },
+  {
+   "id": "53659fa6b4ccbe19",
+   "title": "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
+   "summary": "Security minister warns states 'increasingly willing' to wield cyberattacks outside conflict.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
+   "date": "2026-12-09T13:05:41+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-08-21T140409Z_1602179266_RC203NAP4294_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-1796812134.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-08-21T140409Z_1602179266_RC203NAP4294_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-1796812134.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T13:35:49+00:00"
+  },
+  {
    "id": "f8de7504a405dd32",
    "title": "Supreme court to hear challenge to Trump’s ‘third country’ deportation policy | First Thing",
-   "summary": "Advocates claim the policy of deporting people from the US to places where they have no ties puts people at risk. Plus the search for a deadly tiger in India – using elephants Good morning.",
+   "summary": "Advocates claim the policy of deporting people from the US to places where they have no ties puts people at risk. Plus the search for a deadly tiger in India – using elephants Don’t already get First Thing in your inbox? Sign up here Good morning.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/09/first-thing-supreme-court-challenge-trump-deportation",
    "date": "2026-12-09T13:02:07+00:00",
@@ -415,7 +455,7 @@
   {
    "id": "d9d6194613b004e3",
    "title": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
-   "summary": "A timeline of events leading up to present day protests across Lebanon.",
+   "summary": "A timeline of events leading up to present-day protests across Lebanon.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/9/hezbollah-v-the-lebanese-state-key-flashpoints-since-2008?traffic_source=rss",
    "date": "2026-12-09T12:29:22+00:00",
@@ -531,8 +571,8 @@
   },
   {
    "id": "6674bf764fd0564f",
-   "title": "Putin says Russia will take all of Zaporizhia, Donetsk regions",
-   "summary": "Top military commander tells Putin that Russian troops are near Zaporizhzhia city and are preparing to storm it.",
+   "title": "Putin vows to take Donetsk, Zaporizhzhia ahead of US-Europe-Ukraine talks",
+   "summary": "Top military commander tells Putin that Russian troops are preparing to storm Zaporizhzhia city.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss",
    "date": "2026-12-09T11:33:10+00:00",
@@ -8185,45 +8225,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-06T19:49:24+00:00"
-  },
-  {
-   "id": "2c5c374b1735cb7c",
-   "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
-   "summary": "Eisenkot invites Netanyahu's Likud party to join his proposed coalition ahead of a Knesset confidence vote.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
-   "date": "2026-12-06T19:28:45+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261110__D7276G8__v1__HighRes__IsraelPoliticsParliament-1796287620.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261110__D7276G8__v1__HighRes__IsraelPoliticsParliament-1796287620.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-06T19:40:16+00:00"
-  },
-  {
-   "id": "624d020176b0c498",
-   "title": "PM Carney absent at Montreal ceremony on anniversary of Polytechnique massacre",
-   "summary": "Prime Minister Mark Carney did not attend a ceremony honouring victims of the 1989 École Polytechnique massacre Sunday evening in Montreal.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/canada/montreal/prime-minister-absent-polytechnique-massacre-ceremony-9.7450228?cmp=rss",
-   "date": "2026-12-06T19:28:20+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/d9eb247b-cbcc-4c85-ad58-5085436e9925,1796585108098/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C332%2C6370%2C3583%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-06T19:58:27+00:00"
   }
  ]
 }

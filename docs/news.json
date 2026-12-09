@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T15:18:07+00:00",
+ "generatedAt": "2026-12-09T15:27:52+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,29 @@
  ],
  "items": [
   {
+   "id": "a485790689e62d9d",
+   "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
+   "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+   "date": "2026-12-09T15:10:28+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration",
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Evelyn Hockstein/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/e31e77cf1534fd85c1ce5df27310666e42f43006/1075_259_3806_3046/master/3806.jpg?width=700&quality=85&auto=format&fit=max&s=c3fd5dff54b34026a50b850c1f82a2b8",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T11:25:29+00:00"
+  },
+  {
    "id": "88fd27e86bb9d775",
    "title": "Explosives, street clashes and a security court: Lebanon's high-stakes showdown with Hezbollah",
    "summary": "Protests have erupted across Beirut after Lebanon's government referred a massive seizure of Hezbollah-linked explosives to the country's highest security court for the first time.",
@@ -177,9 +200,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/4354b0fb-c4ee-4d7f-a960-98826ac791de,1796808079038/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/4354b0fb-c4ee-4d7f-a960-98826ac791de,1796808079038/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-09T15:18:07+00:00"
@@ -203,29 +226,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T09:25:40+00:00"
-  },
-  {
-   "id": "a485790689e62d9d",
-   "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
-   "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-   "date": "2026-12-09T14:55:54+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration",
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Evelyn Hockstein/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e31e77cf1534fd85c1ce5df27310666e42f43006/1075_259_3806_3046/master/3806.jpg?width=700&quality=85&auto=format&fit=max&s=c3fd5dff54b34026a50b850c1f82a2b8",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T11:25:29+00:00"
   },
   {
    "id": "3f19e8dbe2490193",
@@ -550,9 +550,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/9a166f11-b1eb-44e0-8ffa-7ec0a2306b47,1796811576612/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C150%2C6000%2C3375%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/9a166f11-b1eb-44e0-8ffa-7ec0a2306b47,1796811576612/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C150%2C6000%2C3375%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-09T13:26:07+00:00"
@@ -890,10 +890,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/78/b785969e-7516-4577-a9cd-86f885b97222/6b19326b18d10.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 900,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/78/b785969e-7516-4577-a9cd-86f885b97222/6b19326b18d10.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/78/b785969e-7516-4577-a9cd-86f885b97222/6b19326b18d10.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/78/b785969e-7516-4577-a9cd-86f885b97222/6b19326b18d10.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-09T15:18:07+00:00"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T21:26:43+00:00",
+ "generatedAt": "2026-12-09T21:36:22+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "CBC World",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "BBC News",
@@ -166,6 +166,45 @@
  ],
  "items": [
   {
+   "id": "0e65403c7a8aea83",
+   "title": "NDP leader thrown out of Queen’s Park for calling Ford a coward after cancer treatment decision",
+   "summary": "NDP Leader Marit Stiles was thrown out of the Ontario Legislative Assembly on Wednesday after calling Premier Doug Ford a coward.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/news/canada/toronto/ndp-leader-thrown-out-calls-ford-coward-9.7454752?cmp=rss",
+   "date": "2026-12-09T21:33:51+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/6fd352cf-8099-4ea5-881b-f8634165b95a,1796848214800/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C292%2C7280%2C4095%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T21:36:22+00:00"
+  },
+  {
+   "id": "44d2867677884e72",
+   "title": "Mitch McConnell makes first Senate speech since medical leave",
+   "summary": "The longtime senator's extended absence earlier this year provoked rampant speculation about his health.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c3pw4p4e8wwdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T21:29:31+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4db6/live/2982d020-f417-11f1-a177-cdd300155b36.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4db6/live/2982d020-f417-11f1-a177-cdd300155b36.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T21:36:22+00:00"
+  },
+  {
    "id": "0cbb3cff36880822",
    "title": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
    "summary": "Democratic senator for Massachusetts issues warning against allowing tech companies to regulate themselves Executives who “set loose AI that puts people at risk” should face serious consequences including jail time “if someone gets hurt”, Elizabeth Warren has…",
@@ -177,10 +216,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/d0c3d72aac881ce577ede27afb527c851f0e2f70/370_0_3684_2949/master/3684.jpg?width=700&quality=85&auto=format&fit=max&s=19fc0328286bd283baa28dbb4d1ab9b7",
-    "w": 700,
+    "credit": "Photograph: Allison Robbert/AP",
     "h": 560,
-    "credit": "Photograph: Allison Robbert/AP"
+    "url": "https://i.guim.co.uk/img/media/d0c3d72aac881ce577ede27afb527c851f0e2f70/370_0_3684_2949/master/3684.jpg?width=700&quality=85&auto=format&fit=max&s=19fc0328286bd283baa28dbb4d1ab9b7",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-09T21:26:43+00:00"
@@ -200,10 +239,10 @@
    ],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Aaron Schwartz/Reuters",
+    "url": "https://i.guim.co.uk/img/media/740cd2c873d9f5be668a40a651c90ccc006cdc8f/646_0_5883_4707/master/5883.jpg?width=700&quality=85&auto=format&fit=max&s=6cba36416f4e6b88c960d83900231d3d",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ffdc8c167ec9670edf3c6b75e41378d3d6876afa/1029_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=518ed4c7d029a93a98e4dd3bdea156ba",
-    "w": 700
+    "credit": "Photograph: Allison Robbert/AP"
    },
    "breaking": false,
    "addedAt": "2026-12-09T11:25:29+00:00"
@@ -403,9 +442,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/b97385a2-5001-4592-8dcb-84f6f78f39b1,1796843237486/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5184%2C2916%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/b97385a2-5001-4592-8dcb-84f6f78f39b1,1796843237486/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5184%2C2916%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-09T19:33:20+00:00"
@@ -950,9 +989,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/e4017d19-5c9b-4fe3-81e4-5f2207c8ff81,1796834977716/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/e4017d19-5c9b-4fe3-81e4-5f2207c8ff81,1796834977716/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-09T17:21:39+00:00"
@@ -8200,46 +8239,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-07T12:12:23+00:00"
-  },
-  {
-   "id": "0dc634ca9627525a",
-   "title": "Zelensky warns UK that Russia 'hates you'",
-   "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T11:38:45+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ac89/live/a600a3c0-f219-11f1-99b6-a35a62fa4264.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ac89/live/a600a3c0-f219-11f1-99b6-a35a62fa4264.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T06:04:27+00:00"
-  },
-  {
-   "id": "4362e39731c6bf8e",
-   "title": "What happened when Red Deer’s supervised consumption site was closed?",
-   "summary": "In the year following the closure of the supervised consumption site in Red Deer, Alta., opioid-related overdose deaths increased by 58.3 per cent, to 38 from 24 in the previous year.",
-   "source": "Policy Options",
-   "url": "https://policyoptions.irpp.org/2026/12/red-deer-overdoses/",
-   "date": "2026-12-07T11:30:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "analysis",
-   "image": {
-    "h": 1541,
-    "small": "https://policyoptions.irpp.org/wp-content/uploads/2026/12/Supervised-consumption-site-1.jpg?resize=640%2C427",
-    "url": "https://policyoptions.irpp.org/wp-content/uploads/2026/12/Supervised-consumption-site-1.jpg?resize=1200%2C800",
-    "w": 1920
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T11:35:37+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T07:07:26+00:00",
+ "generatedAt": "2026-12-09T07:16:34+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 19
+   "kept": 20
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,46 @@
   }
  ],
  "items": [
+  {
+   "id": "ddf435ef42f5b07b",
+   "title": "Hezbollah calls for nationwide strike as Lebanon protests escalate",
+   "summary": "Hezbollah is calling for a general shutdown and mass demonstrations starting at 07:00 GMT on December 9.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-calls-for-nationwide-strike-as-lebanon-protests-escalate-3?traffic_source=rss",
+   "date": "2026-12-09T07:15:33+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796800524.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796800524.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T07:16:34+00:00"
+  },
+  {
+   "id": "ae9fba30a1c04c47",
+   "title": "Priti Patel accuses Marine Le Pen of spreading ‘toxic rhetoric’",
+   "summary": "Exclusive: Conservative MP, who is speaking at Giorgia Meloni’s conference, strikes contrast with Badenoch’s line Priti Patel has accused Marine Le Pen of spreading “toxic rhetoric”, in contrast to the stance of the Conservative leader, Kemi Badenoch, who has…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/09/priti-patel-accuses-marine-le-pen-of-spreading-toxic-rhetoric",
+   "date": "2026-12-09T07:00:02+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/67f8c4bad03d472cdb599deda14027575eb6e90f/0_238_4000_3196/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=581a13c3836c28a13184009c4a76bfc8",
+    "w": 700,
+    "h": 559,
+    "credit": "Photograph: Max Mumby/Indigo/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T07:16:34+00:00"
+  },
   {
    "id": "663d6db18d737564",
    "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
@@ -227,7 +267,7 @@
   },
   {
    "id": "4571a75e390fdb61",
-   "title": "Lebanon live: Pro-Hezbollah protesters block roads after calls for shutdown",
+   "title": "Lebanon protests live: Hezbollah supporters block roads in Beirut, Bekaa",
    "summary": "Security forces and protesters face off in Beirut after government doubles down on explosives case against Hezbollah.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss",

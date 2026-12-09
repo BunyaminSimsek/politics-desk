@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T00:45:35+00:00",
+ "generatedAt": "2026-12-09T00:55:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -177,9 +177,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/e185e695-8621-4f4b-9a76-eb6f9cd3154d,1795618843991/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/e185e695-8621-4f4b-9a76-eb6f9cd3154d,1795618843991/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-09T00:45:35+00:00"
@@ -196,13 +196,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/12ca461b8eaa07b337e65a8434a1c7f88b459982/293_0_2083_1667/master/2083.jpg?width=700&quality=85&auto=format&fit=max&s=c0f0694ca7204d24d8af03dc311915c4",
-    "w": 700,
+    "credit": "Photograph: Paige Taylor White/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Paige Taylor White/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/12ca461b8eaa07b337e65a8434a1c7f88b459982/293_0_2083_1667/master/2083.jpg?width=700&quality=85&auto=format&fit=max&s=c0f0694ca7204d24d8af03dc311915c4",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-09T00:45:35+00:00"
+  },
+  {
+   "id": "34cf2e1d741e75d7",
+   "title": "Pierre Poilievre says he'll stay as Conservative leader despite byelection defeat",
+   "summary": "Poilievre acknowledged that his party's byelection loss was the result of “negative reaction” to his decision to hand-pick a candidate.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/pierre-poilievre-says-he-ll-stay-as-conservative-leader-despite-byelection-defeat/article_988ff3a7-7424-468e-9879-282f094f75a5.html",
+   "date": "2026-12-09T00:30:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/b3/fb3fceaa-5a02-5737-a447-49cf2de1302b/6b1835ee1d2bd.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/b3/fb3fceaa-5a02-5737-a447-49cf2de1302b/6b1835ee1d2bd.image.jpg?resize=1200%2C",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-08T17:12:17+00:00"
   },
   {
    "id": "4ae1a397801eb550",
@@ -216,10 +238,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/ea/7eabb9a6-ef54-5ded-91e5-f0d5acc5b37c/6b189ba659b31.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/ea/7eabb9a6-ef54-5ded-91e5-f0d5acc5b37c/6b189ba659b31.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/ea/7eabb9a6-ef54-5ded-91e5-f0d5acc5b37c/6b189ba659b31.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/ea/7eabb9a6-ef54-5ded-91e5-f0d5acc5b37c/6b189ba659b31.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-09T00:45:35+00:00"
@@ -288,12 +310,12 @@
   },
   {
    "id": "e4a8649a56bce799",
-   "title": "What happens next as Senate votes not to block US-Saudi nuclear deal?",
+   "title": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
    "summary": "Experts say questions about the US-Saudi nuclear agreement remain unanswered, leading to proliferation fears.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
    "date": "2026-12-08T23:49:34+00:00",
-   "topic": "mideast",
+   "topic": "us",
    "region": "world",
    "tags": [],
    "kind": "news",
@@ -1719,28 +1741,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T10:29:09+00:00"
-  },
-  {
-   "id": "34cf2e1d741e75d7",
-   "title": "Pierre Poilievre says he'll stay as Conservative leader despite byelection defeat",
-   "summary": "Poilievre acknowledged that his party's byelection loss was the result of “negative reaction” to his decision to hand-pick a candidate.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/pierre-poilievre-says-he-ll-stay-as-conservative-leader-despite-byelection-defeat/article_988ff3a7-7424-468e-9879-282f094f75a5.html",
-   "date": "2026-12-08T16:45:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/b3/fb3fceaa-5a02-5737-a447-49cf2de1302b/6b1835ee1d2bd.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/b3/fb3fceaa-5a02-5737-a447-49cf2de1302b/6b1835ee1d2bd.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T17:12:17+00:00"
   },
   {
    "id": "e3681ba9a9abd3cb",

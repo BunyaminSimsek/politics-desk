@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T20:20:13+00:00",
+ "generatedAt": "2026-12-09T20:29:56+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -29,7 +29,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/toronto/feed/",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "CTV News",
@@ -166,6 +166,49 @@
  ],
  "items": [
   {
+   "id": "dc3edd92ad9f1378",
+   "title": "Carney won’t attend Toronto rally for India PM Narendra Modi",
+   "summary": "Earlier reports suggested Prime Minister Mark Carney would attend the rally in Toronto as part of Narendra Modi's bilateral visit to Canada.",
+   "source": "Global News Toronto",
+   "url": "https://globalnews.ca/news/12186105/mark-carney-not-attending-modi-rally-toronto/",
+   "date": "2026-12-09T20:27:31+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/1e44a24c29741dd75ffb91ea1669f81028543a95eba925612aef7bbc74d051c7.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024,
+    "h": 682,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/1e44a24c29741dd75ffb91ea1669f81028543a95eba925612aef7bbc74d051c7.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T20:29:56+00:00"
+  },
+  {
+   "id": "a485790689e62d9d",
+   "title": "House passes stopgap spending bill but Rubio says White House prefers rival Senate proposal as shutdown looms – live",
+   "summary": "Secretary of state tells reporters the White House prefers Senate effort to bundle several legislative priorities into a short-term funding package US House approves stopgap funding measure",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+   "date": "2026-12-09T20:17:39+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration",
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Aaron Schwartz/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/ffdc8c167ec9670edf3c6b75e41378d3d6876afa/1029_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=518ed4c7d029a93a98e4dd3bdea156ba",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T11:25:29+00:00"
+  },
+  {
    "id": "c77391145d52f8c5",
    "title": "US House passes stopgap funding bill as government shutdown looms",
    "summary": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.",
@@ -184,29 +227,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T20:10:56+00:00"
-  },
-  {
-   "id": "a485790689e62d9d",
-   "title": "House passes stopgap spending bill but Rubio says White House prefers rival Senate proposal as shutdown looms – live",
-   "summary": "Secretary of state tells reporters the White House prefers Senate effort to bundle several legislative priorities into a short-term funding package US House approves stopgap funding measure",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-   "date": "2026-12-09T19:42:10+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration",
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Aaron Schwartz/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ffdc8c167ec9670edf3c6b75e41378d3d6876afa/1029_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=518ed4c7d029a93a98e4dd3bdea156ba",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T11:25:29+00:00"
   },
   {
    "id": "b167f696675297a8",
@@ -603,7 +623,12 @@
     "defence"
    ],
    "kind": "news",
-   "image": null,
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/custom/image/f84403b8-7d76-11ee-9d02-a72a4951957f.png?resize=1200%2C",
+    "w": 1200,
+    "h": 1200,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/custom/image/f84403b8-7d76-11ee-9d02-a72a4951957f.png?resize=640%2C"
+   },
    "breaking": false,
    "addedAt": "2026-12-09T18:27:38+00:00"
   },
@@ -639,9 +664,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/9922e4b9-a132-4d9a-9634-ebc44479ede4,1796837377845/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C184%2C3529%2C1985%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/9922e4b9-a132-4d9a-9634-ebc44479ede4,1796837377845/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C184%2C3529%2C1985%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-09T18:17:54+00:00"
@@ -944,7 +969,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -1033,9 +1058,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/002f94c6-e73c-469d-a662-71a3f1c98cb3,1790621186232/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C309%2C5931%2C3336%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/002f94c6-e73c-469d-a662-71a3f1c98cb3,1790621186232/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C309%2C5931%2C3336%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-09T16:15:38+00:00"
@@ -1562,9 +1587,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/97a382b4-e763-4dff-9d24-18ff5fa32796,1796813413740/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6048%2C3402%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/97a382b4-e763-4dff-9d24-18ff5fa32796,1796813413740/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6048%2C3402%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-09T16:25:19+00:00"
@@ -8216,26 +8241,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-07T10:39:45+00:00"
-  },
-  {
-   "id": "c63cd4326e9dc8ea",
-   "title": "Who is Israel’s Gadi Eisenkot, and who might be in his government?",
-   "summary": "Rival generals, centrists and Arab and Haredi leaders could make up Gadi Eisenkot’s fragile Israeli coalition.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss",
-   "date": "2026-12-07T10:19:08+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b00856e-1795196270.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b00856e-1795196270.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T10:30:31+00:00"
   }
  ]
 }

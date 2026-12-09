@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T18:27:38+00:00",
+ "generatedAt": "2026-12-09T18:37:13+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8105x5403+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F19%2F21e2a9154fbaae644cd015f554e0%2Fgettyimages-2308440685.jpg",
-    "w": 1200,
     "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8105x5403+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F19%2F21e2a9154fbaae644cd015f554e0%2Fgettyimages-2308440685.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8105x5403+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F19%2F21e2a9154fbaae644cd015f554e0%2Fgettyimages-2308440685.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8105x5403+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F19%2F21e2a9154fbaae644cd015f554e0%2Fgettyimages-2308440685.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-09T18:27:38+00:00"
@@ -223,6 +223,29 @@
    "addedAt": "2026-12-09T18:17:54+00:00"
   },
   {
+   "id": "a485790689e62d9d",
+   "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
+   "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+   "date": "2026-12-09T18:13:34+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration",
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Evelyn Hockstein/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/e31e77cf1534fd85c1ce5df27310666e42f43006/1075_259_3806_3046/master/3806.jpg?width=700&quality=85&auto=format&fit=max&s=c3fd5dff54b34026a50b850c1f82a2b8",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T11:25:29+00:00"
+  },
+  {
    "id": "67a5cd065e3e98b8",
    "title": "Why the BBC and licence fee are under pressure, in six charts",
    "summary": "The corporation remains the UK’s most trusted news source, but fewer households are paying and younger viewers are flocking to YouTube After years of heated debate about the BBC’s licence fee, the government is finally poised to make major changes to the way…",
@@ -234,10 +257,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/7ffcd8caa96731320b69f4b0574ff05ec9ad7e14/458_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=6becc220a80ebc0f270c7098e29637cd",
-    "w": 700,
+    "credit": "Photograph: Isabel Infantes/Reuters",
     "h": 560,
-    "credit": "Photograph: Isabel Infantes/Reuters"
+    "url": "https://i.guim.co.uk/img/media/7ffcd8caa96731320b69f4b0574ff05ec9ad7e14/458_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=6becc220a80ebc0f270c7098e29637cd",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-09T18:27:38+00:00"
@@ -280,29 +303,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T15:56:22+00:00"
-  },
-  {
-   "id": "a485790689e62d9d",
-   "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
-   "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-   "date": "2026-12-09T18:06:42+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration",
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Evelyn Hockstein/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e31e77cf1534fd85c1ce5df27310666e42f43006/1075_259_3806_3046/master/3806.jpg?width=700&quality=85&auto=format&fit=max&s=c3fd5dff54b34026a50b850c1f82a2b8",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T11:25:29+00:00"
   },
   {
    "id": "9d1f7dbe4e40264f",
@@ -1280,9 +1280,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/97a382b4-e763-4dff-9d24-18ff5fa32796,1796813413740/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6048%2C3402%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/97a382b4-e763-4dff-9d24-18ff5fa32796,1796813413740/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6048%2C3402%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-09T16:25:19+00:00"

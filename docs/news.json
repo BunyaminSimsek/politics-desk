@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T02:28:45+00:00",
+ "generatedAt": "2026-12-09T02:38:10+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 21
+   "kept": 22
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "7e4341a2494fb2ec",
+   "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+   "summary": "Minister for cyber security says it used to take years for bad actors to find and exploit vulnerabilities, but now it can be done in just 31 minutes Get our breaking news email , free app or daily news podcast Tony Burke has warned cyber-attackers have access…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
+   "date": "2026-12-09T02:18:19+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/db5f34658eedd1f991f58606442f3214db770673/670_0_3350_2680/master/3350.jpg?width=700&quality=85&auto=format&fit=max&s=05ff4121dc894b8f7a945e8f1ea7fdd5",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Lukas Coch/AAP/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T02:38:10+00:00"
+  },
   {
    "id": "dcdeecc50dbbe152",
    "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
@@ -724,9 +744,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/6b73896a-d1a2-43da-92e9-ebcdaed8ee4f,1796767691295/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C147%2C4576%2C2574%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/6b73896a-d1a2-43da-92e9-ebcdaed8ee4f,1796767691295/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C147%2C4576%2C2574%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-08T22:24:08+00:00"

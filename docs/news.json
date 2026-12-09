@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T08:57:41+00:00",
+ "generatedAt": "2026-12-09T09:06:53+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "source": "CBC World",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,63 @@
  ],
  "items": [
   {
+   "id": "21d7ee502dd67a68",
+   "title": "Hundreds of parliamentary speeches likely written with AI, analysis finds",
+   "summary": "An analysis by the Investigative Journalism Foundation and CBC News suggests that MPs of almost every political affiliation have been using AI as part of their speechwriting process for years.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/artificial-intelligence-mp-speeches-parliament-9.7453581?cmp=rss",
+   "date": "2026-12-09T09:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "analysis",
+   "image": {
+    "url": "https://i.cbc.ca/ais/5c8f4afe-a8b6-4b97-a242-779058844bfd,1796781269105/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C6000%2C3375%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T09:06:53+00:00"
+  },
+  {
+   "id": "bca98d5f54c0d43e",
+   "title": "Security officials simulated a catastrophic cyberattack in a bunker. What can Canadians do to prepare?",
+   "summary": "Military, government and industry experts went underground into a decommissioned Cold War bunker to simulate responding to a major cyberattack if it hit Canada.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/cyber-attack-simulation-diefenbunker-advice-canadian-response-9.7453224?cmp=rss",
+   "date": "2026-12-09T09:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/60927c50-2616-4899-9ff8-f5372560f7c6,1796777974097/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C746%2C5712%2C3213%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T09:06:53+00:00"
+  },
+  {
+   "id": "5a4a6ad9e13503d7",
+   "title": "Ontario is accused of 'vibes-based' transit planning. Experts say transparency will help bolster public trust",
+   "summary": "Ontario must improve transparency around its multi-billion dollar transit expansion plan to safeguard public trust and buy-in, experts say, as the opposition at Queen’s Park continues to press the government over a damning probe into two major subway lines.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/news/canada/toronto/ontario-transit-building-transparency-9.7453101?cmp=rss",
+   "date": "2026-12-09T09:00:00+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/0d20a981-c217-4e56-9c64-5ef61644e0bf,1786460658967/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6144%2C3456%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T09:06:53+00:00"
+  },
+  {
    "id": "7fb2c6b91b924c6a",
    "title": "Public sector to be banned from paying ransoms to hackers under government’s cyber plan – UK politics live",
    "summary": "Dan Jarvis, the security minister, will also outline moves to ‘confront the UK’s adversaries’ as part of more than 40 measures Good morning. Today we have got what will probably be Andy Burnham’s last PMQs of 2026.",
@@ -177,10 +234,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/04f2f790e514480aa8885adbcba18d9d9a545389/317_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=48de49ec6896089a461c742a7cea9473",
-    "w": 700,
+    "credit": "Photograph: Yui Mok/PA",
     "h": 560,
-    "credit": "Photograph: Yui Mok/PA"
+    "url": "https://i.guim.co.uk/img/media/04f2f790e514480aa8885adbcba18d9d9a545389/317_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=48de49ec6896089a461c742a7cea9473",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-09T08:57:41+00:00"
@@ -206,6 +263,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T08:11:51+00:00"
+  },
+  {
+   "id": "95c1c9c98520ffc0",
+   "title": "North Korea fires multiple short-range ballistic missiles",
+   "summary": "South Korea's military says projectiles were launched from the Pyongyang area towards the Sea of Japan.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss",
+   "date": "2026-12-09T07:43:46+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-06T073226Z_575935091_RC29ZOAKY560_RTRMADP_3_NORTHKOREA-CHINA-1796804974.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-06T073226Z_575935091_RC29ZOAKY560_RTRMADP_3_NORTHKOREA-CHINA-1796804974.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T09:06:53+00:00"
   },
   {
    "id": "f97d4aee519e1208",
@@ -370,7 +449,7 @@
   {
    "id": "4571a75e390fdb61",
    "title": "Lebanon protests live: Hezbollah supporters block roads in Beirut, Bekaa",
-   "summary": "Security forces and protesters face off in Beirut after government doubles down on explosives case against Hezbollah.",
+   "summary": "Security forces and protesters face-off in Beirut after government doubles down on explosives case against Hezbollah.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss",
    "date": "2026-12-09T06:20:25+00:00",
@@ -8172,67 +8251,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-06T09:14:48+00:00"
-  },
-  {
-   "id": "630b4ba0b6993eea",
-   "title": "‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims",
-   "summary": "Thousands attend event, including prime minister, New South Wales premier and loved ones of people who died on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-   "date": "2026-12-06T09:33:29+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Andrew Quilty",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/348ac046ccbe014f00c14e6ad6b1183522d9478a/13_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=0731cbea9fbb053619870d5ee56e0d47",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-06T08:28:32+00:00"
-  },
-  {
-   "id": "316a5ac3d1f79b09",
-   "title": "Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake",
-   "summary": "There are six byelections on Monday and three of them are in Quebec. Let's look at the ridings, the backdrop for each race and what Monday's results could tell us about the political landscape in the province.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/canada/montreal/quebec-byelection-saint-hyacinthe-bagot-acton-rosemont-laurier-sainte-marie-ndp-plc-bq-cpc-9.7447663?cmp=rss",
-   "date": "2026-12-06T09:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/e118986c-388c-491e-bfa1-7a924125671f,1796443077691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3751%2C2109%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-06T09:05:08+00:00"
-  },
-  {
-   "id": "18f9fd54b4942e7e",
-   "title": "'Cutting contact with my family was devastating, but I found peace'",
-   "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-06T08:58:29+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ea33/live/50c52980-efdf-11f1-a14b-41252eb5a417.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ea33/live/50c52980-efdf-11f1-a14b-41252eb5a417.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-06T09:05:08+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T22:04:42+00:00",
+ "generatedAt": "2026-12-09T22:14:24+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,68 @@
  ],
  "items": [
   {
+   "id": "a485790689e62d9d",
+   "title": "Trump’s DOJ urges Mamdani to let US national guard patrol New York subway system, citing rising crime – live",
+   "summary": "In letter to New York mayor, Todd Blanche scolds Mamdani and claims ‘surge of federal law enforcement resources’ is needed",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+   "date": "2026-12-09T22:08:39+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/1974d8ec5afc488ac45c4d020b3a3a6a203c2c25/0_0_4142_3315/master/4142.jpg?width=700&quality=85&auto=format&fit=max&s=5e2deddb5c6fb93e171a4c3e228309fa",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Jeenah Moon/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T11:25:29+00:00"
+  },
+  {
+   "id": "c4bb05899c2c4690",
+   "title": "Mike Pence blames Republicans’ midterm losses on dissatisfaction with Trump",
+   "summary": "Former vice-president says public is turned off by ‘air of self-dealing and corruption around this administration’ Mike Pence has said Americans have been “alienated” by the “air of self-dealing and corruption” in the second Trump administration.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/mike-pence-midterm-losses-trump",
+   "date": "2026-12-09T22:00:32+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/c3a32024f263f2fa0f7320eb0ddc80d77b254c2d/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=aa6b4901affcb3d82b6b34b506eedeef",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: NBC/Shannon Finney/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T22:14:24+00:00"
+  },
+  {
+   "id": "8efe0c85c997ca77",
+   "title": "Canada's sovereignty at risk from AI-powered attacks, Mark Carney warns",
+   "summary": "\"Prosperity and sovereignty will increasingly belong to those nations that can build, adopt and govern AI on their terms,\" the prime minister said.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/canada-s-sovereignty-at-risk-from-ai-powered-attacks-mark-carney-warns/article_347c6ebb-85e3-48c2-bcc0-78c28569ab3e.html",
+   "date": "2026-12-09T22:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/ab/3abacf51-9223-549c-9402-09c31e19bdc9/6b19bbb6d871a.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/ab/3abacf51-9223-549c-9402-09c31e19bdc9/6b19bbb6d871a.image.jpg?resize=1200%2C",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T20:48:43+00:00"
+  },
+  {
    "id": "8985bd8419c86f9d",
    "title": "Governor General criticized for saying war crime allegations against Israel are 'very credible'",
    "summary": "Gov. Gen. Louise Arbour is facing criticism after saying there are \"very credible\" allegations that Israel has committed war crimes against the people of Gaza.",
@@ -177,9 +239,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/2cb0eb80-a20f-4e49-9bb0-c4e43537f0f6,1796849360268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C203%2C3900%2C2193%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/2cb0eb80-a20f-4e49-9bb0-c4e43537f0f6,1796849360268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C203%2C3900%2C2193%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-09T22:04:42+00:00"
@@ -218,9 +280,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/325adfee-fc03-49ea-9b09-a23f6b7ac326,1796850514826/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C261%2C5000%2C2812%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/325adfee-fc03-49ea-9b09-a23f6b7ac326,1796850514826/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C261%2C5000%2C2812%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-09T22:04:42+00:00"
@@ -266,29 +328,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T14:13:21+00:00"
-  },
-  {
-   "id": "a485790689e62d9d",
-   "title": "House passes stopgap spending bill but Rubio says White House prefers rival Senate proposal as shutdown looms – live",
-   "summary": "Secretary of state tells reporters the White House prefers Senate effort to bundle several legislative priorities into a short-term funding package US House approves stopgap funding measure",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-   "date": "2026-12-09T21:34:59+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration",
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Allison Robbert/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/740cd2c873d9f5be668a40a651c90ccc006cdc8f/646_0_5883_4707/master/5883.jpg?width=700&quality=85&auto=format&fit=max&s=6cba36416f4e6b88c960d83900231d3d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T11:25:29+00:00"
   },
   {
    "id": "0e65403c7a8aea83",
@@ -383,10 +422,10 @@
    ],
    "kind": "news",
    "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg",
+    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b64e/live/7f99d1f0-f40f-11f1-8c97-f113ce053b92.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b64e/live/7f99d1f0-f40f-11f1-8c97-f113ce053b92.jpg",
-    "w": 1200
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-09T21:55:10+00:00"
@@ -431,26 +470,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T21:07:20+00:00"
-  },
-  {
-   "id": "8efe0c85c997ca77",
-   "title": "Canada's sovereignty at risk from AI-powered attacks, Mark Carney warns",
-   "summary": "\"Prosperity and sovereignty will increasingly belong to those nations that can build, adopt and govern AI on their terms,\" the prime minister said.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/canada-s-sovereignty-at-risk-from-ai-powered-attacks-mark-carney-warns/article_347c6ebb-85e3-48c2-bcc0-78c28569ab3e.html",
-   "date": "2026-12-09T20:30:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/ab/3abacf51-9223-549c-9402-09c31e19bdc9/6b19bbb6d871a.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/ab/3abacf51-9223-549c-9402-09c31e19bdc9/6b19bbb6d871a.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T20:48:43+00:00"
   },
   {
    "id": "dc3edd92ad9f1378",
@@ -2465,7 +2484,7 @@
   },
   {
    "id": "dbcc55ac52211526",
-   "title": "AFN chiefs meet to debate major projects, residential school denialism in Ottawa",
+   "title": "AFN chiefs vote down proposal to create sovereign wealth fund for major projects",
    "summary": "More than 300 First Nations chiefs from across the country have registered for the assembly and many of them attended the youth-led rally in front of Parliament.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/news/canada/afn-chiefs-to-debate-major-projects-residential-school-denialism-in-ottawa/article_2495cf02-1b5e-514d-9c5f-d8cedc40caaf.html",
@@ -2543,7 +2562,7 @@
   },
   {
    "id": "5a4a6ad9e13503d7",
-   "title": "Ontario is accused of 'vibes-based' transit planning. Experts say transparency will help bolster public trust",
+   "title": "Ontario is accused of 'vibes-based' transit planning. What experts say will help bolster public trust",
    "summary": "Ontario must improve transparency around its multi-billion dollar transit expansion plan to safeguard public trust and buy-in, experts say, as the opposition at Queen’s Park continues to press the government over a damning probe into two major subway lines.",
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ontario-transit-building-transparency-9.7453101?cmp=rss",
@@ -8226,26 +8245,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-07T12:40:00+00:00"
-  },
-  {
-   "id": "06a79fdf3499c7fa",
-   "title": "Carney meeting premiers, Inuit leaders with internal trade in focus",
-   "summary": "The gathering in Mississauga, Ont., will mark the first meeting of the group since the elections of new governments in Quebec and British Columbia.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12181681/carney-premiers-meeting-dec-2026/",
-   "date": "2026-12-07T12:28:59+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/ee8b4a3ba7dc732af2d85ad11494e8adc98b35c294ba47869a4b1580a1225da4.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/ee8b4a3ba7dc732af2d85ad11494e8adc98b35c294ba47869a4b1580a1225da4.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T12:30:50+00:00"
   }
  ]
 }

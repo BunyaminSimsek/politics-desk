@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T01:32:26+00:00",
+ "generatedAt": "2026-12-09T01:41:39+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,27 @@
  ],
  "items": [
   {
+   "id": "39343ae7e8566404",
+   "title": "Former MP says he warned Poilievre hand-picking candidate would be 'terrible decision' before byelection loss",
+   "summary": "A longtime Conservative MP said he warned leader Pierre Poilievre against hand-picking the candidate for a critical byelection in Ontario this week, a race that ultimately ended in a loss to the reigning Liberals.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/canada/brantford-brant-south-phil-mccoleman-dave-carrol-poilievre-appointed-candidate-9.7453651?cmp=rss",
+   "date": "2026-12-09T01:36:40+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/84ca4ab5-d637-4769-84e6-3466508de28b,1796778226354/full/max/0/default.jpg?im=Crop%2Crect%3D%28341%2C0%2C3236%2C1820%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T01:41:39+00:00"
+  },
+  {
    "id": "6b319190f012fd5e",
    "title": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
    "summary": "Smoke rose over Riyadh as the Saudi-led coalition said it intercepted two Houthi missiles fired from Yemen.",
@@ -179,10 +200,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796778888.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796778888.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796778888.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796778888.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-09T01:32:26+00:00"
@@ -7965,29 +7986,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-06T02:32:48+00:00"
-  },
-  {
-   "id": "a5a33e8f7589cc06",
-   "title": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout",
-   "summary": "Prime minister says ‘best to ignore’ leadership commentary, while Jim Chalmers flags 100 ‘different savings’ in Friday’s mid-year economic update Get our daily political email , free app or daily news podcast Anthony Albanese says he will “definitely” contest…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
-   "date": "2026-12-06T01:39:25+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections",
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mick Tsikas/AAP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/f444a7d99fd8dafffd9149faac2a8a42f40a82e1/260_0_2598_2079/master/2598.jpg?width=700&quality=85&auto=format&fit=max&s=39857f63687479144784dce8405102ae",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-06T02:05:21+00:00"
   }
  ]
 }

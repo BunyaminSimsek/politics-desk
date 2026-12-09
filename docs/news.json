@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T15:27:52+00:00",
+ "generatedAt": "2026-12-09T15:37:24+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "7fb2c6b91b924c6a",
+   "title": "PM says he wants ‘affordable’ licence fee as Badenoch accuses him of planning ‘BBC poll tax’ – UK politics live",
+   "summary": "Andy Burnham says plans for funding of public broadcaster will be announced next week At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
+   "date": "2026-12-09T15:29:26+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Parliament Live",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/74a327f72b55dc21a3296992c5ef9cb598ee0ee5/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=5a53641c8789e7a91f85856a9e16e081",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T08:57:41+00:00"
+  },
+  {
+   "id": "79503c2910ac171b",
+   "title": "Carney government's foreign policy reboot focuses on 'autonomy' and 'resilience'",
+   "summary": "The new foreign policy continues to call the U.S. a key ally but centres Prime Minister Mark Carney's middle-power ethos as its guiding principle.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/carney-government-s-foreign-policy-reboot-focuses-on-autonomy-and-resilience/article_3e10eb1e-38e0-4ec6-8d8f-51b716fb64fe.html",
+   "date": "2026-12-09T15:15:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/e0/4e0bd8b7-5cff-59c9-a2f0-5de02bbf1626/6b196f4b3a04d.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 812,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/e0/4e0bd8b7-5cff-59c9-a2f0-5de02bbf1626/6b196f4b3a04d.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T15:37:24+00:00"
+  },
+  {
    "id": "a485790689e62d9d",
    "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
    "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’",
@@ -187,6 +229,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T11:25:29+00:00"
+  },
+  {
+   "id": "0dd40b3a2990595e",
+   "title": "Dani Alves’s rape conviction reversal confirmed by Spanish Supreme Court",
+   "summary": "Spain's top court reversed the decision on the basis of 'sufficient evidence to convict' the Brazilian footballer.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/dani-alvess-rape-conviction-reversal-confirmed-by-spanish-supreme-court?traffic_source=rss",
+   "date": "2026-12-09T15:08:01+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2024-03-25T154351Z_182242422_UP1EK3P17P22O_RTRMADP_3_SOCCER-CRIME-DANI-ALVES-1796824164.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2024-03-25T154351Z_182242422_UP1EK3P17P22O_RTRMADP_3_SOCCER-CRIME-DANI-ALVES-1796824164.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T15:37:24+00:00"
   },
   {
    "id": "88fd27e86bb9d775",
@@ -268,28 +330,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T14:50:16+00:00"
-  },
-  {
-   "id": "7fb2c6b91b924c6a",
-   "title": "PM says he wants ‘affordable’ licence fee as Badenoch accuses him of planning ‘BBC poll tax’ – UK politics live",
-   "summary": "Andy Burnham says plans for funding of public broadcaster will be announced next week At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
-   "date": "2026-12-09T14:31:46+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Parliament Live",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/74a327f72b55dc21a3296992c5ef9cb598ee0ee5/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=5a53641c8789e7a91f85856a9e16e081",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T08:57:41+00:00"
   },
   {
    "id": "85d9d457934af2e9",
@@ -550,9 +590,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/9a166f11-b1eb-44e0-8ffa-7ec0a2306b47,1796811576612/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C150%2C6000%2C3375%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/9a166f11-b1eb-44e0-8ffa-7ec0a2306b47,1796811576612/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C150%2C6000%2C3375%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-09T13:26:07+00:00"
@@ -860,7 +900,7 @@
   },
   {
    "id": "1dc58d4201ca02c2",
-   "title": "Iran FM Araghchi’s Iraq visit to discuss borders, oil and Kurdish groups",
+   "title": "Borders, oil, Kurdish groups on agenda as Iran FM Araghchi visits Iraq",
    "summary": "Iraq's foreign minister is visiting Baghdad and Erbil for talks with Iraqi and Kurdish officials.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss",
@@ -962,8 +1002,8 @@
   },
   {
    "id": "752eb0b78ffd01f2",
-   "title": "Harvard says manager accused of producing ‘propaganda’ for rebel group no longer at university",
-   "summary": "Human rights experts raised alarms over Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo This story was supported by the Pulitzer Center .",
+   "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
+   "summary": "Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the university This story was supported by the Pulitzer Center .",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
    "date": "2026-12-09T11:00:38+00:00",
@@ -8189,50 +8229,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-06T23:48:32+00:00"
-  },
-  {
-   "id": "f93be9ce3f4f5136",
-   "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
-   "summary": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused of smuggling drugs in the Caribbean Sea, killing two people as the Trump administration wages a…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
-   "date": "2026-12-06T23:24:58+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Joshua Roberts/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b78bd09c92d89960e79cab8a33338868663794eb/171_0_1706_1365/master/1706.jpg?width=700&quality=85&auto=format&fit=max&s=21f0ecad9a613be0304e97a52d386eaa",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-06T23:39:23+00:00"
-  },
-  {
-   "id": "b895975dc34494e5",
-   "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
-   "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
-   "date": "2026-12-06T23:12:36+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Senior Airman Leighton Lucero/US AIR FORCE/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/4305777e2a9e34c2cc8dccfc5781b2f38369618d/41_0_2412_1931/master/2412.jpg?width=700&quality=85&auto=format&fit=max&s=92e3a020f833816c83b4421b0b413a79",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-06T23:30:12+00:00"
   }
  ]
 }

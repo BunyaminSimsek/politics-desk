@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T08:11:51+00:00",
+ "generatedAt": "2026-12-09T08:21:02+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -53,7 +53,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/1b7a81a14def47b6c20948dfdd968131d2cb8ec6/578_0_6650_5320/master/6650.jpg?width=700&quality=85&auto=format&fit=max&s=0322f0e30b93a7ba54ee40953aa40506",
-    "w": 700,
+    "credit": "Photograph: Dan Himbrechts/AAP",
     "h": 560,
-    "credit": "Photograph: Dan Himbrechts/AAP"
+    "url": "https://i.guim.co.uk/img/media/1b7a81a14def47b6c20948dfdd968131d2cb8ec6/578_0_6650_5320/master/6650.jpg?width=700&quality=85&auto=format&fit=max&s=0322f0e30b93a7ba54ee40953aa40506",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-09T08:11:51+00:00"

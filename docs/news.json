@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T05:51:59+00:00",
+ "generatedAt": "2026-12-10T06:01:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -149,7 +149,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/africa/rss",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Conversation",
@@ -165,6 +165,46 @@
   }
  ],
  "items": [
+  {
+   "id": "f82d11ed344a27fd",
+   "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+   "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+   "date": "2026-12-10T06:00:20+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/08382ac6f774e305448d48c502b301256b2f0826/512_0_2562_2049/master/2562.jpg?width=700&quality=85&auto=format&fit=max&s=09d58e3cb877f5b976d74ec4b8b41fa9",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: David Dee Delgado/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T06:01:09+00:00"
+  },
+  {
+   "id": "9bc9eb6622ecb7ce",
+   "title": "Israeli who lost parents on October 7 holds government accountable",
+   "summary": "Gadi Eisenkot’s pledge to investigate the October 7 attacks would be a relief for victims’ families.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss",
+   "date": "2026-12-10T05:57:38+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796882130.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796882130.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T06:01:09+00:00"
+  },
   {
    "id": "0bf183702b434a16",
    "title": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach; ; NAB online banking services return after outage – latest updates",
@@ -688,10 +728,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/278e/live/3f9cd330-f3f7-11f1-a443-271e54337b63.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/278e/live/3f9cd330-f3f7-11f1-a443-271e54337b63.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/278e/live/3f9cd330-f3f7-11f1-a443-271e54337b63.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/278e/live/3f9cd330-f3f7-11f1-a443-271e54337b63.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-10T05:51:59+00:00"
@@ -8189,46 +8229,6 @@
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/96bfcc688c410a03cfb88b45ced62270a01cb4f4/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=3e374e374a4d902d0e87afd1a0821d1c",
     "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T22:23:43+00:00"
-  },
-  {
-   "id": "90d6c543e14c22d6",
-   "title": "White House uses $300m in settlement funds for Trump's DC projects",
-   "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T20:59:09+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/35c3/live/f12802f0-f276-11f1-99b6-a35a62fa4264.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/35c3/live/f12802f0-f276-11f1-99b6-a35a62fa4264.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T22:23:43+00:00"
-  },
-  {
-   "id": "8485c629d2a57e8a",
-   "title": "Bill C-39 does not guarantee project approval, environment minister says",
-   "summary": "Part of the Liberal government's marque bill proposes allowing project proponents to begin preliminary work before getting the necessary cabinet approvals.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12182609/julie-dabrusin-bill-c-39/",
-   "date": "2026-12-07T20:46:15+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Julie-Dabrusin-Bill-C-39.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Julie-Dabrusin-Bill-C-39.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-07T22:23:43+00:00"

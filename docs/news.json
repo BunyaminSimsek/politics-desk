@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T15:54:45+00:00",
+ "generatedAt": "2026-12-10T16:04:07+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1aa7d7-1796909015.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1aa7d7-1796909015.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1aa7d7-1796909015.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1aa7d7-1796909015.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-10T15:54:45+00:00"
@@ -259,10 +259,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796916914.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796916914.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796916914.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796916914.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-10T15:54:45+00:00"
@@ -331,19 +331,21 @@
   },
   {
    "id": "029091aa50e4a1e1",
-   "title": "Canada has been operating a foreign intelligence service for months, with plans to expand mandate",
+   "title": "Canada enters the foreign spy game with secret overseas service",
    "summary": "Canada has quietly established its first dedicated foreign spy service, with intelligence operatives already deployed around the world.",
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/canada-foreign-intelligence-service-9.7455312?cmp=rss",
    "date": "2026-12-10T15:22:42+00:00",
    "topic": "federal",
    "region": "local",
-   "tags": [],
+   "tags": [
+    "defence"
+   ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/ba8f6109-2a94-4fe8-9e50-b071db52fe54,1796917769213/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C717%2C6097%2C3429%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/1.2952171,1423602050000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-10T15:35:29+00:00"
@@ -422,10 +424,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/882aeb6dd67fe1a4e9a4cbdefd7230390e1d2350/498_0_6720_5376/master/6720.jpg?width=700&quality=85&auto=format&fit=max&s=97b82cd05bf723de3a926aab26e91468",
-    "w": 700,
+    "credit": "Photograph: Dan Kitwood/Getty Images",
     "h": 560,
-    "credit": "Photograph: Dan Kitwood/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/882aeb6dd67fe1a4e9a4cbdefd7230390e1d2350/498_0_6720_5376/master/6720.jpg?width=700&quality=85&auto=format&fit=max&s=97b82cd05bf723de3a926aab26e91468",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-10T15:26:10+00:00"

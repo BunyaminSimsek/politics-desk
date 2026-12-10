@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T23:57:47+00:00",
+ "generatedAt": "2026-12-10T00:07:03+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/270a/live/93a59830-f420-11f1-a11e-7d1d67700488.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/270a/live/93a59830-f420-11f1-a11e-7d1d67700488.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/270a/live/93a59830-f420-11f1-a11e-7d1d67700488.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/270a/live/93a59830-f420-11f1-a11e-7d1d67700488.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-09T23:57:47+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4799x3199+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9a%2Fa6%2F6ebda7e640318a20270dedc8f027%2Fgettyimages-2306065551.jpg",
-    "w": 1200,
     "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4799x3199+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9a%2Fa6%2F6ebda7e640318a20270dedc8f027%2Fgettyimages-2306065551.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4799x3199+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9a%2Fa6%2F6ebda7e640318a20270dedc8f027%2Fgettyimages-2306065551.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4799x3199+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9a%2Fa6%2F6ebda7e640318a20270dedc8f027%2Fgettyimages-2306065551.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-09T23:57:47+00:00"
@@ -259,10 +259,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/51e5507cdf14179ea1a5500726d620696ef6f78a/312_51_1287_1029/master/1287.jpg?width=700&quality=85&auto=format&fit=max&s=f46c5d7f7402c4969d17ce4fe5aa12a2",
-    "w": 700,
+    "credit": "Photograph: Reuters",
     "h": 560,
-    "credit": "Photograph: Reuters"
+    "url": "https://i.guim.co.uk/img/media/51e5507cdf14179ea1a5500726d620696ef6f78a/312_51_1287_1029/master/1287.jpg?width=700&quality=85&auto=format&fit=max&s=f46c5d7f7402c4969d17ce4fe5aa12a2",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-09T23:57:47+00:00"
@@ -483,7 +483,7 @@
   {
    "id": "442fa9f3827bdb76",
    "title": "Australians in ‘new era’ of cyber-attacks as Woolworths online shopping outage enters third day",
-   "summary": "Cybersecurity minister says businesses need to provide ‘security over service’ as ‘pretty much everybody’ has had data compromised over past decade Get our breaking news email , free app or daily news podcast Tony Burke says Australia is in a new era of…",
+   "summary": "Cybersecurity minister says businesses need to provide ‘security over service’ as ‘pretty much everybody’ has had data compromised over past decade Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
    "date": "2026-12-09T22:39:05+00:00",
@@ -572,9 +572,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/2cb0eb80-a20f-4e49-9bb0-c4e43537f0f6,1796849360268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C203%2C3900%2C2193%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/2cb0eb80-a20f-4e49-9bb0-c4e43537f0f6,1796849360268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C203%2C3900%2C2193%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-09T22:04:42+00:00"
@@ -613,9 +613,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/325adfee-fc03-49ea-9b09-a23f6b7ac326,1796850514826/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C261%2C5000%2C2812%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/325adfee-fc03-49ea-9b09-a23f6b7ac326,1796850514826/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C261%2C5000%2C2812%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-09T22:04:42+00:00"
@@ -1503,7 +1503,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "analysis",

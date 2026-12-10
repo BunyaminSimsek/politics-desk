@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T10:56:01+00:00",
+ "generatedAt": "2026-12-10T11:05:13+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,32 +166,54 @@
  ],
  "items": [
   {
-   "id": "49870da24790995d",
-   "title": "Vladimir Putin holds annual televised news conference – Europe live",
-   "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for…",
+   "id": "1336c22db2480476",
+   "title": "Chileans turn on far-right president who took power after election landslide",
+   "summary": "José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts Breaking the wave?",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-   "date": "2026-12-10T10:43:59+00:00",
-   "topic": "ukraine",
+   "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+   "date": "2026-12-10T11:00:26+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/06eee304ae03144b7510eb5531900f9c3e7edb56/52_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=93bc9d9da7e8066060c6ecc42e5e9d0f",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Elvis Gonzalez/EPA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T11:05:13+00:00"
+  },
+  {
+   "id": "73187cd398d9f518",
+   "title": "Hezbollah calls for day of protest against the government in Lebanon",
+   "summary": "This is a breaking news story.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
+   "date": "2026-12-10T10:56:29+00:00",
+   "topic": "mideast",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Ramil Sitdikov/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=700&quality=85&auto=format&fit=max&s=617cb4aa47c1d63bbf210e31ac62f76d",
-    "w": 700
+    "url": "https://www.aljazeera.com/wp-content/uploads/2020/09/breaking-news%402x.png?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2020/09/breaking-news%402x.png?resize=640%2C427"
    },
    "breaking": false,
-   "addedAt": "2026-12-10T08:55:48+00:00"
+   "addedAt": "2026-12-10T11:05:13+00:00"
   },
   {
    "id": "96831bbb7331bb17",
    "title": "Hospital flu cases in England jump 50% in a week, NHS figures show – UK politics live",
-   "summary": "An average of 5,793 flu patients were in beds in England each day last week, including 212 in critical care Stephen Kinnock , the Welsh Secretary, is facing scrutiny over his wife Helle Thorning-Schmidt’s shares in the US cybersecurity firm Palo Alto…",
+   "summary": "An average of 5,793 flu patients were in beds in England each day last week, including 212 in critical care The government has issued a statement saying that Stephen Kinnock, the Welsh secretary, has declared relevant interests. (See 10.35am .)",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
-   "date": "2026-12-10T10:35:48+00:00",
+   "date": "2026-12-10T10:52:31+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
@@ -204,6 +226,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T09:23:44+00:00"
+  },
+  {
+   "id": "49870da24790995d",
+   "title": "Vladimir Putin holds annual televised news conference – Europe live",
+   "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+   "date": "2026-12-10T10:45:20+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Ramil Sitdikov/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=700&quality=85&auto=format&fit=max&s=617cb4aa47c1d63bbf210e31ac62f76d",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T08:55:48+00:00"
   },
   {
    "id": "1a8072b218ae0486",
@@ -219,10 +261,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a706f-1796894831.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a706f-1796894831.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a706f-1796894831.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a706f-1796894831.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-10T10:56:01+00:00"
@@ -290,7 +332,7 @@
   {
    "id": "3c571c6086d7a16e",
    "title": "Foreign prison officers in England and Wales to keep jobs as government steps in",
-   "summary": "Source confirms immigration paperwork will be issued to hundreds of foreign prison staff by 31 December deadline UK politics live – latest updates Hundreds of prison officers from overseas in England and Wales hoping to find out whether they will be given…",
+   "summary": "Source confirms immigration paperwork will be issued to hundreds of prison staff by 31 December deadline UK politics live – latest updates Hundreds of prison officers from overseas in England and Wales hoping to find out whether they will be given permission…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs",
    "date": "2026-12-10T09:59:02+00:00",
@@ -382,10 +424,10 @@
   {
    "id": "ef772cc613f4b85d",
    "title": "Carney set to unveil new initiative to bolster Canada's independence",
-   "summary": "OTTAWA - Prime Minister Mark Carney plans to announce new measures today to bolster Canada's strategic independence.",
+   "summary": "The announcement follows the national security strategy released in late October, which stressed the need to manage shocks to the economy.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/carney-set-to-unveil-new-initiative-to-bolster-canada-s-independence/article_4269bc62-2fc7-5bf3-a5a1-a14cfa79702b.html",
-   "date": "2026-12-10T09:00:11+00:00",
+   "date": "2026-12-10T09:00:00+00:00",
    "topic": "federal",
    "region": "local",
    "tags": [],
@@ -411,9 +453,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/5b4d251a-1e50-4073-9968-c525723ba292,1796869500047/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C1676%2C942%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/5b4d251a-1e50-4073-9968-c525723ba292,1796869500047/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C1676%2C942%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-10T09:04:56+00:00"
@@ -432,9 +474,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/2be24fce-fcd9-4666-b6f3-d9d4df61b6e4,1796867409352/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C72%2C1376%2C774%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/2be24fce-fcd9-4666-b6f3-d9d4df61b6e4,1796867409352/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C72%2C1376%2C774%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-10T09:04:56+00:00"
@@ -451,9 +493,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/a74a82a6-1898-47df-8d0a-ab16e9b22c77,1796845718837/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/a74a82a6-1898-47df-8d0a-ab16e9b22c77,1796845718837/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-10T09:04:56+00:00"
@@ -470,9 +512,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/dc7bca10-5973-4161-afa4-eddf146246f7,1796857911219/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C256%2C8359%2C4701%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/dc7bca10-5973-4161-afa4-eddf146246f7,1796857911219/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C256%2C8359%2C4701%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-10T09:04:56+00:00"
@@ -489,10 +531,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/15bfa16e4f33d3bdbdcad37b3e2be463cfdea5f7/194_0_5140_4112/master/5140.jpg?width=700&quality=85&auto=format&fit=max&s=4ac1a7f786efec6f93263af728a2ee3d",
-    "w": 700,
+    "credit": "Photograph: ANP/Shutterstock",
     "h": 560,
-    "credit": "Photograph: ANP/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/15bfa16e4f33d3bdbdcad37b3e2be463cfdea5f7/194_0_5140_4112/master/5140.jpg?width=700&quality=85&auto=format&fit=max&s=4ac1a7f786efec6f93263af728a2ee3d",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-10T10:56:01+00:00"
@@ -584,7 +626,7 @@
   },
   {
    "id": "8e328afc20f6a06e",
-   "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+   "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
    "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
@@ -1399,7 +1441,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -1495,7 +1537,7 @@
    "summary": "OTTAWA - Foreign Affairs Minister Anita Anand released Canada's first new overarching foreign policy document in decades on Wednesday.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/from-abortion-to-embassy-openings-five-take-aways-from-canada-s-new-foreign-policy/article_78eae15c-3749-5609-8110-abaa8639bead.html",
-   "date": "2026-12-09T22:48:45+00:00",
+   "date": "2026-12-09T22:48:00+00:00",
    "topic": "federal",
    "region": "local",
    "tags": [],
@@ -2516,7 +2558,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8193,48 +8235,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T00:35:27+00:00"
-  },
-  {
-   "id": "5e151e82419abde2",
-   "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
-   "summary": "Democrats have argued the diversion of funds is illegal, and warned that ‘January is coming’ The Trump administration is planning to use the funds from a $300m settlement with TikTok to build Donald Trump’s 250ft triumphal arch construction project in…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
-   "date": "2026-12-07T23:46:04+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kylie Cooper/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/fd4e003dd5d076d288128700539483a9510813c9/441_0_4421_3536/master/4421.jpg?width=700&quality=85&auto=format&fit=max&s=1858d27ae7653b4e32332022c2621459",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T22:23:43+00:00"
-  },
-  {
-   "id": "b4d2e71bddf7cde3",
-   "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
-   "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AI The incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
-   "date": "2026-12-07T23:36:26+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Ryan Murphy/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/55f4173d2eac487826672c5d9ad5db065ecede9d/397_0_3972_3179/master/3972.jpg?width=700&quality=85&auto=format&fit=max&s=b94500357d069558cbfdb6eb13560ff9",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T23:49:04+00:00"
   }
  ]
 }

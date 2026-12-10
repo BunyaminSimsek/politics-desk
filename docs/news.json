@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T09:42:08+00:00",
+ "generatedAt": "2026-12-10T09:51:16+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,8 +166,82 @@
  ],
  "items": [
   {
+   "id": "3f8f7ea47010c350",
+   "title": "SCOTUS seems to struggle with how to handle third country deportations",
+   "summary": "The Supreme Court heard arguments about whether the administration can deport people to countries where they have no ties, despite the risks of torture or abuse there.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6070864/scotus-seems-to-struggle-with-how-to-handle-third-country-deportations",
+   "date": "2026-12-10T09:44:58+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-10T09:51:16+00:00"
+  },
+  {
+   "id": "93e636fba7e97180",
+   "title": "Law professor weighs in on SCOTUS arguments on third country removals",
+   "summary": "NPR's Steve Inskeep speaks with Georgetown University professor Stephen Vladeck about arguments made before the Supreme Court on third country removals.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6070597/law-professor-weighs-in-on-scotus-arguments-on-third-country-removals",
+   "date": "2026-12-10T09:44:48+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-10T09:51:16+00:00"
+  },
+  {
+   "id": "49870da24790995d",
+   "title": "Vladimir Putin holds annual televised news conference – Europe live",
+   "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+   "date": "2026-12-10T09:41:39+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=700&quality=85&auto=format&fit=max&s=617cb4aa47c1d63bbf210e31ac62f76d",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Ramil Sitdikov/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T08:55:48+00:00"
+  },
+  {
+   "id": "96831bbb7331bb17",
+   "title": "Rayner says it’s ‘heartbreaking’ that Shelter figures show more than 400,000 homeless people in England – UK politics live",
+   "summary": "Homeless charity’s figures show a rise of 58% in the past decade More than 2,600 jobs will be created in the UK by Indian companies after John Healey’s trade trip to Delhi, the British government has said. Rowena Mason has the story.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
+   "date": "2026-12-10T09:36:46+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "housing"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Will Colebourne/PA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/8b694c8cdb52d7f3ec6d110b4886790f4097fd5c/229_0_5858_4688/master/5858.jpg?width=700&quality=85&auto=format&fit=max&s=b0ff51ba8c5f0a36c1a251a2d33ab9a9",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T09:23:44+00:00"
+  },
+  {
    "id": "442fa9f3827bdb76",
-   "title": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse goes offline and Woolworths faces class action threat",
+   "title": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat",
    "summary": "At least 15 companies report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As Australia is hit by a wave of…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
@@ -184,48 +258,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T21:55:10+00:00"
-  },
-  {
-   "id": "49870da24790995d",
-   "title": "Vladimir Putin holds annual televised news conference – Europe live",
-   "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Oh, we’re going straight in at the deep end.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-   "date": "2026-12-10T09:24:34+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/8d9d472efd1a2322f68c6bef4b3587a004c98df0/350_0_6328_5065/master/6328.jpg?width=700&quality=85&auto=format&fit=max&s=4f3a47fe0837a7355f91f4b82c3ecd2a",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T08:55:48+00:00"
-  },
-  {
-   "id": "96831bbb7331bb17",
-   "title": "Rayner says it’s ‘heartbreaking’ that Shelter figures show more than 400,000 homeless people in England – UK politics live",
-   "summary": "Homeless charity’s figures show a rise of 58% in the past decade Good morning. The number of homeless people in England has risen by 58% in the past decade to more than 400,000, according to figures produced by the charity Shelter today.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
-   "date": "2026-12-10T09:11:55+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "housing"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Will Colebourne/PA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/8b694c8cdb52d7f3ec6d110b4886790f4097fd5c/229_0_5858_4688/master/5858.jpg?width=700&quality=85&auto=format&fit=max&s=b0ff51ba8c5f0a36c1a251a2d33ab9a9",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T09:23:44+00:00"
   },
   {
    "id": "ef772cc613f4b85d",
@@ -8206,45 +8238,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-07T22:33:42+00:00"
-  },
-  {
-   "id": "61661560a9fdae46",
-   "title": "Mark Carney won't say if he's going to Toronto rally for Indian Prime Minister Narendra Modi",
-   "summary": "Carney defended efforts to improve relations with India, which collapsed in 2023 over its alleged links to the killing of a Sikh activist in Canada.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/mark-carney-won-t-say-if-he-s-going-to-toronto-rally-for-indian-prime-minister-narendra-modi/article_80ccb948-dd48-47ac-b064-45025439393a.html",
-   "date": "2026-12-07T22:15:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/5e/45e3299a-509a-5c8c-8c9b-00ef74ef8444/6b172afa703f1.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/5e/45e3299a-509a-5c8c-8c9b-00ef74ef8444/6b172afa703f1.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T22:33:42+00:00"
-  },
-  {
-   "id": "5ff4c51253252349",
-   "title": "Disappointed workers, advocates protest after Ontario drops planned workplace injury benefits expansions",
-   "summary": "Bill 105, which passed Monday morning, initially included several changes to the Workplace Safety and Insurance Board (WSIB), but they were later dropped.",
-   "source": "CBC Toronto",
-   "url": "https://www.cbc.ca/news/canada/toronto/injured-workers-ontario-bill-105-wsib-9.7451445?cmp=rss",
-   "date": "2026-12-07T21:59:39+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/7eb1d7db-4e9c-4df0-ba82-f12ab36ead6d,1796676368040/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T22:23:43+00:00"
   }
  ]
 }

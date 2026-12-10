@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T16:51:34+00:00",
+ "generatedAt": "2026-12-10T17:01:12+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/CP177421073-e1796920198643.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1120,
     "h": 747,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/CP177421073-e1796920198643.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/CP177421073-e1796920198643.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/CP177421073-e1796920198643.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1120
    },
    "breaking": false,
    "addedAt": "2026-12-10T16:51:34+00:00"
@@ -228,6 +228,26 @@
    "addedAt": "2026-12-10T12:56:43+00:00"
   },
   {
+   "id": "09eea68bc4ad92a6",
+   "title": "Trump says House and Senate should ‘fight it out’ over funding impasse; US to extend China trade truce – US politics live",
+   "summary": "President refuses to endorse either stopgap proposal a day after White House supported Senate; trade comment comes ahead of G20 meeting with Xi",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+   "date": "2026-12-10T16:35:44+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Bonnie Cash/EPA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/965c50aaf817ef9afac688137705d05c450456c7/850_0_6712_5373/master/6712.jpg?width=700&quality=85&auto=format&fit=max&s=dc7afa28369616ea1f836b73f31c4852",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T12:19:44+00:00"
+  },
+  {
    "id": "4d99786a88526cf6",
    "title": "Carney says it 'made sense' to skip Modi rally during visit due to meeting schedule",
    "summary": "OTTAWA - Prime Minister Mark Carney says he will not attend Indian Prime Minister Narendra Modi's rally planned for Friday in Toronto, adding he and Modi have a full agenda of meetings scheduled on finalizing a trade deal.",
@@ -266,26 +286,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T08:55:48+00:00"
-  },
-  {
-   "id": "09eea68bc4ad92a6",
-   "title": "Trump says House and Senate should ‘fight it out’ over funding impasse; US to extend China trade truce – US politics live",
-   "summary": "President refuses to endorse either stopgap proposal a day after White House supported Senate; trade comment comes ahead of G20 meeting with Xi",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-   "date": "2026-12-10T16:19:41+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Bonnie Cash/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/965c50aaf817ef9afac688137705d05c450456c7/850_0_6712_5373/master/6712.jpg?width=700&quality=85&auto=format&fit=max&s=dc7afa28369616ea1f836b73f31c4852",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:19:44+00:00"
   },
   {
    "id": "dfb26dcb1a356a75",
@@ -476,14 +476,16 @@
   },
   {
    "id": "8dc65192a31bcf61",
-   "title": "Canada’s spies cleared to target “competitors,” not just adversaries",
-   "summary": "Prime Minister Mark Carney is making clear that Canada’s “competitors,” not just “adversaries,” are fair game in the spy world, as the Liberals unveil a new intelligence strategy.",
+   "title": "New foreign spy agency to keep tabs on ‘competitors,’ not just adversaries",
+   "summary": "The Liberal government’s new intelligence strategy takes a more “comprehensive” approach to spying, including collecting economic intel.",
    "source": "Global News",
    "url": "https://globalnews.ca/news/12187163/liberals-new-spy-strategy-melds-national-interest-with-national-security/",
    "date": "2026-12-10T15:13:15+00:00",
    "topic": "federal",
    "region": "local",
-   "tags": [],
+   "tags": [
+    "defence"
+   ],
    "kind": "news",
    "image": {
     "h": 800,
@@ -628,9 +630,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/7d6b2a46-16aa-4983-b3b0-bd8f61cfe66b,1796909244386/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4291%2C2413%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/7d6b2a46-16aa-4983-b3b0-bd8f61cfe66b,1796909244386/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4291%2C2413%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-10T14:48:54+00:00"
@@ -2801,7 +2803,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",

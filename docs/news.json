@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T06:01:09+00:00",
+ "generatedAt": "2026-12-10T06:10:14+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/08382ac6f774e305448d48c502b301256b2f0826/512_0_2562_2049/master/2562.jpg?width=700&quality=85&auto=format&fit=max&s=09d58e3cb877f5b976d74ec4b8b41fa9",
-    "w": 700,
+    "credit": "Photograph: David Dee Delgado/Reuters",
     "h": 560,
-    "credit": "Photograph: David Dee Delgado/Reuters"
+    "url": "https://i.guim.co.uk/img/media/08382ac6f774e305448d48c502b301256b2f0826/512_0_2562_2049/master/2562.jpg?width=700&quality=85&auto=format&fit=max&s=09d58e3cb877f5b976d74ec4b8b41fa9",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-10T06:01:09+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796882130.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796882130.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796882130.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796882130.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-10T06:01:09+00:00"
@@ -211,7 +211,7 @@
    "summary": "Woolworths website and apps remain offline due to security breach, a day after NAB also suffered an online banking outage.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
-   "date": "2026-12-10T05:42:59+00:00",
+   "date": "2026-12-10T05:52:39+00:00",
    "topic": "asia",
    "region": "world",
    "tags": [],
@@ -224,6 +224,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T02:00:03+00:00"
+  },
+  {
+   "id": "442fa9f3827bdb76",
+   "title": "At least 14 Australian companies caught up in cyber-attacks as Woolworths faces class action threat",
+   "summary": "Growing number of businesses report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ Live: Australia cyber-attacks – latest news and updates Reader callout: tell us your experience with the Woolworths online…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+   "date": "2026-12-10T05:49:13+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/17665005d59fa55e93640c57ab44fd24c7e94c7c/510_0_4425_3541/master/4425.jpg?width=700&quality=85&auto=format&fit=max&s=13386b9b017a2592b10c3389187957c0",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Jaimi Joy/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T21:55:10+00:00"
   },
   {
    "id": "2e4c1b94f8fe1c86",
@@ -306,26 +326,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T05:23:59+00:00"
-  },
-  {
-   "id": "442fa9f3827bdb76",
-   "title": "At least 14 Australian companies caught up in ‘new era’ of cyber-attacks as Woolworths outage continues",
-   "summary": "Growing number of businesses report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ Live: Australia cyber-attacks – latest news and updates Reader callout: tell us your experience with the Woolworths online…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-   "date": "2026-12-10T04:31:44+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Hollie Adams/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/fecded438f4815d0a54d101fc13cb544f7e7818c/513_32_1734_1388/master/1734.jpg?width=700&quality=85&auto=format&fit=max&s=851c91ad87e14c284aaab84c2c4ab3b2",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T21:55:10+00:00"
   },
   {
    "id": "4e73755f5a9ae35c",

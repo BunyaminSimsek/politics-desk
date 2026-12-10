@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T00:07:03+00:00",
+ "generatedAt": "2026-12-10T00:16:38+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "a485790689e62d9d",
+   "title": "Trump’s DoJ claims New York City needs ‘surge’ of national guard officers, citing crime on subway – live",
+   "summary": "In letter to New York mayor, Todd Blanche scolds Mamdani and claims ‘surge of federal law enforcement resources’ is needed",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+   "date": "2026-12-09T23:59:33+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Jeenah Moon/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/1974d8ec5afc488ac45c4d020b3a3a6a203c2c25/0_0_4142_3315/master/4142.jpg?width=700&quality=85&auto=format&fit=max&s=5e2deddb5c6fb93e171a4c3e228309fa",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-09T11:25:29+00:00"
+  },
+  {
    "id": "04edf8b53397e317",
    "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
    "summary": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up.",
@@ -204,28 +226,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T23:57:47+00:00"
-  },
-  {
-   "id": "a485790689e62d9d",
-   "title": "Trump’s DoJ claims New York City needs ‘surge’ of national guard officers, citing crime on subway – live",
-   "summary": "In letter to New York mayor, Todd Blanche scolds Mamdani and claims ‘surge of federal law enforcement resources’ is needed",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-   "date": "2026-12-09T23:40:43+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jeenah Moon/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/1974d8ec5afc488ac45c4d020b3a3a6a203c2c25/0_0_4142_3315/master/4142.jpg?width=700&quality=85&auto=format&fit=max&s=5e2deddb5c6fb93e171a4c3e228309fa",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T11:25:29+00:00"
   },
   {
    "id": "11aa50837527b2a3",
@@ -572,9 +572,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/2cb0eb80-a20f-4e49-9bb0-c4e43537f0f6,1796849360268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C203%2C3900%2C2193%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/2cb0eb80-a20f-4e49-9bb0-c4e43537f0f6,1796849360268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C203%2C3900%2C2193%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-09T22:04:42+00:00"
@@ -613,9 +613,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/325adfee-fc03-49ea-9b09-a23f6b7ac326,1796850514826/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C261%2C5000%2C2812%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/325adfee-fc03-49ea-9b09-a23f6b7ac326,1796850514826/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C261%2C5000%2C2812%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-09T22:04:42+00:00"
@@ -1158,10 +1158,10 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5849x3899+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2F2c%2F9ed7f11c4203818db7e322354a0d%2Fgettyimages-2309053682.jpg",
+    "w": 1200,
     "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8105x5403+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F19%2F21e2a9154fbaae644cd015f554e0%2Fgettyimages-2308440685.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8105x5403+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F19%2F21e2a9154fbaae644cd015f554e0%2Fgettyimages-2308440685.jpg",
-    "w": 1200
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5849x3899+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2F2c%2F9ed7f11c4203818db7e322354a0d%2Fgettyimages-2309053682.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-09T18:27:38+00:00"
@@ -1503,7 +1503,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "analysis",

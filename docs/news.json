@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T13:05:56+00:00",
+ "generatedAt": "2026-12-10T13:15:47+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "4d330190ab5d9672",
+   "title": "Eritrean nationals blocked from visiting UK after row over migrant returns",
+   "summary": "It marks the first time the UK has used a blanket visa suspension against an entire country - the Home Office says it is in response to the Eritrean government's refusal to \"take back criminals and failed asylum seekers\".",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T13:12:27+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/30fe/live/86c32970-f489-11f1-82ed-d7a9ea026b70.png",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/30fe/live/86c32970-f489-11f1-82ed-d7a9ea026b70.png",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T12:28:57+00:00"
+  },
+  {
    "id": "460766f49fa04d96",
    "title": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war",
    "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
@@ -186,28 +208,6 @@
    "addedAt": "2026-12-10T11:51:53+00:00"
   },
   {
-   "id": "4d330190ab5d9672",
-   "title": "Eritrean nationals blocked from UK after row over migrant returns",
-   "summary": "It marks the first time the UK has used a blanket visa suspension against an entire country - the Home Office says it is in response to the Eritrean government's refusal to \"take back criminals and failed asylum seekers\".",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-10T13:00:49+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/30fe/live/86c32970-f489-11f1-82ed-d7a9ea026b70.png",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/30fe/live/86c32970-f489-11f1-82ed-d7a9ea026b70.png",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:28:57+00:00"
-  },
-  {
    "id": "235d6ab9a3934149",
    "title": "Mining the holy mountain: Ecuadorians fight to save their sacred lands",
    "summary": "As the government embraces foreign-owned open-pit mines, Indigenous communities say SilverCorp is polluting the water – and trampling on their cultural identity In Ecuador ’s Bolívar province, between the highlands and the coast, an ancestral Indigenous…",
@@ -219,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/7620e99388b99d5484ede38cfacb1a9298949258/0_0_4486_3588/master/4486.jpg?width=700&quality=85&auto=format&fit=max&s=553b833306c36a8a0abf66f46977907b",
-    "w": 700,
+    "credit": "Photograph: David Diaz Arcos/The Guardian",
     "h": 560,
-    "credit": "Photograph: David Diaz Arcos/The Guardian"
+    "url": "https://i.guim.co.uk/img/media/7620e99388b99d5484ede38cfacb1a9298949258/0_0_4486_3588/master/4486.jpg?width=700&quality=85&auto=format&fit=max&s=553b833306c36a8a0abf66f46977907b",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-10T13:05:56+00:00"
@@ -259,10 +259,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/99126645dfc8d5b8748a5433aaf78cde22c4e6d8/0_30_3392_2714/master/3392.jpg?width=700&quality=85&auto=format&fit=max&s=db08b963eb2172c13e92d92a532d3b23",
-    "w": 700,
+    "credit": "Photograph: Allison Bailey/NurPhoto/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Allison Bailey/NurPhoto/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/99126645dfc8d5b8748a5433aaf78cde22c4e6d8/0_30_3392_2714/master/3392.jpg?width=700&quality=85&auto=format&fit=max&s=db08b963eb2172c13e92d92a532d3b23",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-10T13:05:56+00:00"
@@ -596,10 +596,10 @@
    ],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Guy Corbishley/Alamy",
+    "url": "https://i.guim.co.uk/img/media/861ad3733e7b19f8be013d52c52b7a2d3eea2061/522_152_4599_3679/master/4599.jpg?width=700&quality=85&auto=format&fit=max&s=2b74d85b0205687401394878b19cc9c3",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/d03c4dd8f158f5b71007f48a6011380165fc8b7d/825_0_4800_3840/master/4800.jpg?width=700&quality=85&auto=format&fit=max&s=2541081d0925f20f1b910bce0a800e73",
-    "w": 700
+    "credit": "Photograph: Gareth Fuller/PA"
    },
    "breaking": false,
    "addedAt": "2026-12-10T12:01:13+00:00"
@@ -1067,9 +1067,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/5b4d251a-1e50-4073-9968-c525723ba292,1796869500047/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C1676%2C942%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/5b4d251a-1e50-4073-9968-c525723ba292,1796869500047/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C1676%2C942%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-10T09:04:56+00:00"
@@ -1088,9 +1088,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/2be24fce-fcd9-4666-b6f3-d9d4df61b6e4,1796867409352/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C72%2C1376%2C774%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/2be24fce-fcd9-4666-b6f3-d9d4df61b6e4,1796867409352/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C72%2C1376%2C774%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-10T09:04:56+00:00"
@@ -1107,9 +1107,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/a74a82a6-1898-47df-8d0a-ab16e9b22c77,1796845718837/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/a74a82a6-1898-47df-8d0a-ab16e9b22c77,1796845718837/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-10T09:04:56+00:00"
@@ -1126,9 +1126,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/dc7bca10-5973-4161-afa4-eddf146246f7,1796857911219/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C256%2C8359%2C4701%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/dc7bca10-5973-4161-afa4-eddf146246f7,1796857911219/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C256%2C8359%2C4701%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-10T09:04:56+00:00"
@@ -3172,7 +3172,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "analysis",

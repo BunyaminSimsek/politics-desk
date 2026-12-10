@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T14:29:55+00:00",
+ "generatedAt": "2026-12-10T14:39:14+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 17
+   "kept": 16
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,110 @@
  ],
  "items": [
   {
+   "id": "776b73e5c96fce67",
+   "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
+   "summary": "Russian president claims Moscow is winning on battlefield and challenges UK and French leaders to publicly deny fake phone conversation Europe live – latest updates Vladimir Putin has vowed to press ahead with the war in Ukraine and bolster Russia’s military…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+   "date": "2026-12-10T14:29:25+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/3ff0bc59d4bb4bb1d963580bf1fac9050898fa2c/613_0_3998_3199/master/3998.jpg?width=700&quality=85&auto=format&fit=max&s=bc4b654c9f2aadddc0e30e9ea310a276",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Pavel Bednyakov/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T14:39:14+00:00"
+  },
+  {
+   "id": "49870da24790995d",
+   "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
+   "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+   "date": "2026-12-10T14:28:56+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Ramil Sitdikov/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=700&quality=85&auto=format&fit=max&s=617cb4aa47c1d63bbf210e31ac62f76d",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T08:55:48+00:00"
+  },
+  {
+   "id": "4e5bc921d6941d4d",
+   "title": "Tory MP accuses Reform of ‘disgraceful’ attack for his Commons vote absence",
+   "summary": "Richard Holden had been ‘paired’ with Labour MP amid impending funeral of his mother UK politics live – latest updates A Conservative MP has accused Reform UK and Nigel Farage of launching a “disgraceful” personal attack on him for being absent during a…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/10/tory-mp-richard-holden-reform-disgraceful-attack-commons-vote-absence",
+   "date": "2026-12-10T14:25:53+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/cc2bb0eceb7f0def5b40c6055538d1ef7511fad9/829_0_4099_3280/master/4099.jpg?width=700&quality=85&auto=format&fit=max&s=ea487e99c051eec6be1d02d3f19e1072",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: DW Images/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T14:39:14+00:00"
+  },
+  {
+   "id": "96831bbb7331bb17",
+   "title": "Farage welcomes Mahmood’s Eritrea visa ban – but says she should do same to Pakistan – UK politics live",
+   "summary": "Reform leader says ‘many more countries’ should be included in home secretary’s move Home Office bans all Eritreans from visiting UK in unprecedented move The government has issued a statement saying that Stephen Kinnock, the Welsh secretary, has declared…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
+   "date": "2026-12-10T14:25:21+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Guy Corbishley/Alamy",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/b95551e78ef46344471e63c9da209763725fb22e/848_0_4800_3840/master/4800.jpg?width=700&quality=85&auto=format&fit=max&s=f4673e2588c6d7989d63384ea518073f",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T09:23:44+00:00"
+  },
+  {
+   "id": "09eea68bc4ad92a6",
+   "title": "House intelligence committee to grill Jensen Huang in classified hearing – US politics live",
+   "summary": "The Nvidia CEO will face questions from lawmakers for the fourth time in two weeks",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+   "date": "2026-12-10T14:22:00+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Jonathan Ernst/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/96be2916c9432c4d71791fe35f7584a4c50760c9/300_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=217ad27dad3c7d42a8859e3ab25d92df",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T12:19:44+00:00"
+  },
+  {
    "id": "59fe5ae55c8d9298",
    "title": "Mamdani apologised for response to subway attack, community leaders say",
    "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
@@ -184,6 +288,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T10:37:21+00:00"
+  },
+  {
+   "id": "51c0c4bc806b16e7",
+   "title": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
+   "summary": "The Knesset will vote at 8.30pm local time. If it passes, the new government will be sworn in immediately Benjamin Netanyahu is pictured arriving at the Knesset ahead of a confidence vote that could bring his time in office to an end: Former prime minister…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+   "date": "2026-12-10T14:18:45+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Abir Sultan/EPA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/d8858c9bafa76923999f03c7f18a91a30bd510da/421_70_2782_2226/master/2782.jpg?width=700&quality=85&auto=format&fit=max&s=a63076991eb9e2f673c6ba6be51b7bb8",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T12:56:43+00:00"
   },
   {
    "id": "3928144cc483efa3",
@@ -266,26 +390,6 @@
    "addedAt": "2026-12-10T14:20:41+00:00"
   },
   {
-   "id": "51c0c4bc806b16e7",
-   "title": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
-   "summary": "The Knesset will vote at 8.30pm local time. If it passes, the new government will be sworn in immediately Former prime minister Naftali Bennett, who defected from Eisenkot’s bloc last week and broke away from his own party, said he will vote against…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-   "date": "2026-12-10T14:07:03+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Abir Sultan/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/d8858c9bafa76923999f03c7f18a91a30bd510da/421_70_2782_2226/master/2782.jpg?width=700&quality=85&auto=format&fit=max&s=a63076991eb9e2f673c6ba6be51b7bb8",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:56:43+00:00"
-  },
-  {
    "id": "0aedc3ae2937d2d3",
    "title": "Lebanon protests live: Hezbollah supporters take to the streets of Beirut",
    "summary": "Hezbollah supporters take to streets of capital in what they have labelled an 'existential' fight against the government",
@@ -304,26 +408,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T14:20:41+00:00"
-  },
-  {
-   "id": "49870da24790995d",
-   "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
-   "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-   "date": "2026-12-10T14:00:37+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Ramil Sitdikov/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=700&quality=85&auto=format&fit=max&s=617cb4aa47c1d63bbf210e31ac62f76d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T08:55:48+00:00"
   },
   {
    "id": "aaee9e14ea82ab02",
@@ -386,50 +470,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T14:11:29+00:00"
-  },
-  {
-   "id": "96831bbb7331bb17",
-   "title": "Farage welcomes Mahmood’s Eritrea visa ban – but says she should do same to Pakistan – UK politics live",
-   "summary": "Reform leader says ‘many more countries’ should be included in home secretary’s move Home Office bans all Eritreans from visiting UK in unprecedented move The government has issued a statement saying that Stephen Kinnock, the Welsh secretary, has declared…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
-   "date": "2026-12-10T13:49:54+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Guy Corbishley/Alamy",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b95551e78ef46344471e63c9da209763725fb22e/848_0_4800_3840/master/4800.jpg?width=700&quality=85&auto=format&fit=max&s=f4673e2588c6d7989d63384ea518073f",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T09:23:44+00:00"
-  },
-  {
-   "id": "09eea68bc4ad92a6",
-   "title": "House intelligence committee to grill Jensen Huang in classified hearing – US politics live",
-   "summary": "The Nvidia CEO will face questions from lawmakers for the fourth time in two weeks",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-   "date": "2026-12-10T13:49:28+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jonathan Ernst/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/96be2916c9432c4d71791fe35f7584a4c50760c9/300_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=217ad27dad3c7d42a8859e3ab25d92df",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:19:44+00:00"
   },
   {
    "id": "d0764ec9fefcb3b7",
@@ -2931,6 +2971,27 @@
    "addedAt": "2026-12-09T21:07:20+00:00"
   },
   {
+   "id": "6fc038ce6803557f",
+   "title": "Should Canada take an interim tariff deal now or wait and see?",
+   "summary": "There is speculation that Canada and the U.S. are close to signing an interim deal. But whether it is in Canada's best interest to sign a deal now or later is up for debate.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/radio/canada-u-s-tariff-deal-9.7454592?cmp=rss",
+   "date": "2026-12-09T20:42:22+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "trade"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/ec8b97fb-4fc6-4ed2-98fd-fd55bcd44c47,1796845237190/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C251%2C2279%2C1281%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T14:39:14+00:00"
+  },
+  {
    "id": "dc3edd92ad9f1378",
    "title": "Carney won’t attend Toronto rally for India PM Narendra Modi",
    "summary": "Earlier reports suggested Prime Minister Mark Carney would attend the rally in Toronto as part of Narendra Modi's bilateral visit to Canada.",
@@ -3611,7 +3672,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8185,66 +8246,6 @@
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/c29cea5473c618300493b8983bd45086d2a6c786/468_0_4680_3744/master/4680.jpg?width=700&quality=85&auto=format&fit=max&s=f4443c8f5d21b0312eb4b3fd56e7a3b1",
     "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T11:24:20+00:00"
-  },
-  {
-   "id": "fc89c07ecb871e75",
-   "title": "The Baaja law is a preview of Democratic betrayals | Judith Levine",
-   "summary": "The Bipartisan American Affordablity and Jobs Act ensures neither affordability nor jobs.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/08/baaja-permitting-bill-democrats-betrayal",
-   "date": "2026-12-08T11:00:45+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Finn Gomez/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ad354ef2b649f733db137f6620fd820472cd2f5d/500_0_4473_3579/master/4473.jpg?width=700&quality=85&auto=format&fit=max&s=a9cf9cf6d8e3d9f60b798830ce546b96",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T11:24:20+00:00"
-  },
-  {
-   "id": "0fbcc4d05c58c25b",
-   "title": "Ford government says lobbyist donation had ‘no bearing’ on last-minute legislative change",
-   "summary": "The government insists the changes had nothing to do with donations, and blamed U.S. tariffs which caused significant changes to Ontario's economy.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12183031/ford-government-says-lobbyist-donation-had-no-bearing-on-last-minute-legislative-change/",
-   "date": "2026-12-08T11:00:41+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 604,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/donation-only-1-819x1024-1-e1796690804501.png?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/donation-only-1-819x1024-1-e1796690804501.png?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 819
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T11:05:47+00:00"
-  },
-  {
-   "id": "7c22f523579de0d6",
-   "title": "AfD loses first vote to put far-right party in control of German state",
-   "summary": "Ulrich Siegmund, the AfD's 36-year-old candidate, got 41 votes, only one short of a majority in the 83-seat assembly.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/8/afd-loses-first-vote-to-put-far-right-party-in-control-of-german-state?traffic_source=rss",
-   "date": "2026-12-08T11:00:24+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26342353234103-1796725341.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26342353234103-1796725341.jpg?resize=1200%2C800",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-08T11:24:20+00:00"

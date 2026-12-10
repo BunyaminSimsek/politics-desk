@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T09:51:16+00:00",
+ "generatedAt": "2026-12-10T10:00:34+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -209,10 +209,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=700&quality=85&auto=format&fit=max&s=617cb4aa47c1d63bbf210e31ac62f76d",
-    "w": 700,
+    "credit": "Photograph: Ramil Sitdikov/Reuters",
     "h": 560,
-    "credit": "Photograph: Ramil Sitdikov/Reuters"
+    "url": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=700&quality=85&auto=format&fit=max&s=617cb4aa47c1d63bbf210e31ac62f76d",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-10T08:55:48+00:00"
@@ -342,11 +342,11 @@
    "id": "fac56520b9cc1ec0",
    "title": "Modi's visit a stunning reversal of Canada-India diplomatic ties",
    "summary": "When Indian Prime Minister Narendra Modi touches down in Toronto this week, he and Prime Minister Mark Carney will be capping one of the fastest diplomatic turnarounds in recent Canadian history.",
-   "source": "CBC News",
+   "source": "CBC World",
    "url": "https://www.cbc.ca/news/world/india-modi-visit-canada-diplomatic-renewal-9.7453139?cmp=rss",
    "date": "2026-12-10T09:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
+   "topic": "asia",
+   "region": "world",
    "tags": [],
    "kind": "news",
    "image": {

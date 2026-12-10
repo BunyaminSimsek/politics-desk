@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T16:41:47+00:00",
+ "generatedAt": "2026-12-10T16:51:34+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 14
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,24 +166,46 @@
  ],
  "items": [
   {
-   "id": "4d99786a88526cf6",
-   "title": "Carney says it 'made sense' to skip Modi rally during visit due to meeting schedule",
-   "summary": "OTTAWA - Prime Minister Mark Carney says he will not attend Indian Prime Minister Narendra Modi's rally planned for Friday in Toronto, adding he and Modi have a full agenda of meetings scheduled on finalizing a trade deal.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/carney-says-it-made-sense-to-skip-modi-rally-during-visit-due-to-meeting-schedule/article_ce06d087-a850-59c7-a033-498ff7c9ec8f.html",
-   "date": "2026-12-10T16:33:52+00:00",
+   "id": "6a06da35757067bb",
+   "title": "Carney says U.S. trade deal can’t happen “until everything’s agreed”",
+   "summary": "Prime Minister Mark Carney was asked Thursday by Global News how the trade talks with Trump were going and whether he expects a deal soon.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12187306/mark-carney-trade-negotiations-trump/",
+   "date": "2026-12-10T16:43:55+00:00",
    "topic": "federal",
    "region": "local",
+   "tags": [
+    "trade"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/CP177421073-e1796920198643.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1120,
+    "h": 747,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/CP177421073-e1796920198643.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T16:51:34+00:00"
+  },
+  {
+   "id": "96831bbb7331bb17",
+   "title": "Burnham says BBC funding leaks ‘unfortunate’ but public reaction to them will influence final decision – UK politics live",
+   "summary": "‘I wish we hadn’t had all of this stuff come out early,’ PM says of public debate about options for funding the BBC Home Office bans all Eritreans from visiting UK in unprecedented move The government has issued a statement saying that Stephen Kinnock, the…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
+   "date": "2026-12-10T16:42:51+00:00",
+   "topic": "europe",
+   "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/11/511a8818-a965-5c39-aa43-fbd3efcdddfb/6b1ad4b62ba0c.image.jpg?resize=1200%2C",
-    "w": 1200,
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/11/511a8818-a965-5c39-aa43-fbd3efcdddfb/6b1ad4b62ba0c.image.jpg?resize=640%2C"
+    "credit": "Photograph: Heritage Image Partnership Ltd/Alamy",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/484ed2d166167333878df238625c35922bcb1139/0_0_5846_4676/master/5846.jpg?width=700&quality=85&auto=format&fit=max&s=2d8e417fb8c4ea7abb8c710085ce1d60",
+    "w": 700
    },
    "breaking": false,
-   "addedAt": "2026-12-10T16:41:47+00:00"
+   "addedAt": "2026-12-10T09:23:44+00:00"
   },
   {
    "id": "51c0c4bc806b16e7",
@@ -191,7 +213,7 @@
    "summary": "The Knesset will vote at 8.30pm local time. If it passes, the new government will be sworn in immediately with Netanyahu being replaced as PM About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-   "date": "2026-12-10T16:29:43+00:00",
+   "date": "2026-12-10T16:41:59+00:00",
    "topic": "mideast",
    "region": "world",
    "tags": [],
@@ -206,8 +228,28 @@
    "addedAt": "2026-12-10T12:56:43+00:00"
   },
   {
+   "id": "4d99786a88526cf6",
+   "title": "Carney says it 'made sense' to skip Modi rally during visit due to meeting schedule",
+   "summary": "OTTAWA - Prime Minister Mark Carney says he will not attend Indian Prime Minister Narendra Modi's rally planned for Friday in Toronto, adding he and Modi have a full agenda of meetings scheduled on finalizing a trade deal.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/carney-says-it-made-sense-to-skip-modi-rally-during-visit-due-to-meeting-schedule/article_ce06d087-a850-59c7-a033-498ff7c9ec8f.html",
+   "date": "2026-12-10T16:33:52+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/11/511a8818-a965-5c39-aa43-fbd3efcdddfb/6b1ad4b62ba0c.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/11/511a8818-a965-5c39-aa43-fbd3efcdddfb/6b1ad4b62ba0c.image.jpg?resize=1200%2C",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T16:41:47+00:00"
+  },
+  {
    "id": "49870da24790995d",
-   "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
+   "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
    "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
@@ -244,26 +286,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T12:19:44+00:00"
-  },
-  {
-   "id": "96831bbb7331bb17",
-   "title": "Burnham says BBC funding leaks ‘unfortunate’ but public reaction to them will influence final decision – UK politics live",
-   "summary": "‘I wish we hadn’t had all of this stuff come out early,’ PM says of public debate about options for funding the BBC Home Office bans all Eritreans from visiting UK in unprecedented move The government has issued a statement saying that Stephen Kinnock, the…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
-   "date": "2026-12-10T16:12:31+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Heritage Image Partnership Ltd/Alamy",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/484ed2d166167333878df238625c35922bcb1139/0_0_5846_4676/master/5846.jpg?width=700&quality=85&auto=format&fit=max&s=2d8e417fb8c4ea7abb8c710085ce1d60",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T09:23:44+00:00"
   },
   {
    "id": "dfb26dcb1a356a75",
@@ -328,7 +350,7 @@
   {
    "id": "776b73e5c96fce67",
    "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
-   "summary": "Russian president claims Moscow is winning on battlefield and challenges UK and French leaders to publicly deny fake phone conversation Europe live – latest updates Vladimir Putin has vowed to press ahead with the war in Ukraine and bolster Russia’s military…",
+   "summary": "President claims Russia is winning on battlefield and challenges UK and French leaders to publicly deny fake phone conversation Vladimir Putin has vowed to press ahead with the war in Ukraine and bolster Russia’s military presence in the Baltic exclave of…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
    "date": "2026-12-10T15:37:31+00:00",
@@ -606,9 +628,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/7d6b2a46-16aa-4983-b3b0-bd8f61cfe66b,1796909244386/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4291%2C2413%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/7d6b2a46-16aa-4983-b3b0-bd8f61cfe66b,1796909244386/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4291%2C2413%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-10T14:48:54+00:00"
@@ -3229,9 +3251,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/ec8b97fb-4fc6-4ed2-98fd-fd55bcd44c47,1796845237190/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C251%2C2279%2C1281%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/ec8b97fb-4fc6-4ed2-98fd-fd55bcd44c47,1796845237190/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C251%2C2279%2C1281%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-10T14:39:14+00:00"
@@ -3917,7 +3939,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8243,21 +8265,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T12:10:56+00:00"
-  },
-  {
-   "id": "d7f4b2f83102e9da",
-   "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
-   "summary": "The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTok settlement.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
-   "date": "2026-12-08T11:57:52+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-08T12:01:28+00:00"
   }
  ]
 }

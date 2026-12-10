@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T02:46:23+00:00",
+ "generatedAt": "2026-12-10T02:55:55+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "0bf183702b434a16",
+   "title": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach; ; NAB online banking services return after outage – latest updates",
+   "summary": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+   "date": "2026-12-10T02:38:45+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Hollie Adams/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/1a8784442535682957178411b57700b6377c9827/1365_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=313cdf7e1e69d9293a05b6488dafaba6",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T02:00:03+00:00"
+  },
+  {
    "id": "a485790689e62d9d",
    "title": "Trump’s DoJ claims New York City needs ‘surge’ of national guard officers, citing crime on subway – live",
    "summary": "In letter to New York mayor, Todd Blanche scolds Mamdani and claims ‘surge of federal law enforcement resources’ is needed",
@@ -186,26 +206,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T11:25:29+00:00"
-  },
-  {
-   "id": "0bf183702b434a16",
-   "title": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach; ; NAB online banking services return after outage – latest updates",
-   "summary": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
-   "date": "2026-12-10T02:21:34+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Hollie Adams/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/1a8784442535682957178411b57700b6377c9827/1365_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=313cdf7e1e69d9293a05b6488dafaba6",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T02:00:03+00:00"
   },
   {
    "id": "71cff4cb9f69160c",
@@ -465,9 +465,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/444358eb-7d0c-4d4f-bf8b-c1fc4bdc5637,1796862620313/full/max/0/default.jpg?im=Crop%2Crect%3D%28138%2C262%2C2142%2C1204%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/444358eb-7d0c-4d4f-bf8b-c1fc4bdc5637,1796862620313/full/max/0/default.jpg?im=Crop%2Crect%3D%28138%2C262%2C2142%2C1204%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-10T00:44:24+00:00"
@@ -717,7 +717,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -1832,7 +1832,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "analysis",

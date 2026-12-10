@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T22:47:48+00:00",
+ "generatedAt": "2026-12-10T22:57:13+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "BBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 17
+   "kept": 18
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 27
+   "kept": 26
   },
   {
    "source": "The Guardian",
@@ -192,13 +192,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/12/5129a473-f642-57c3-82f2-cdaf58bc4ff6/6b1aee808cb42.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 835,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/12/5129a473-f642-57c3-82f2-cdaf58bc4ff6/6b1aee808cb42.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/12/5129a473-f642-57c3-82f2-cdaf58bc4ff6/6b1aee808cb42.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/12/5129a473-f642-57c3-82f2-cdaf58bc4ff6/6b1aee808cb42.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-10T22:47:48+00:00"
+  },
+  {
+   "id": "51c0c4bc806b16e7",
+   "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
+   "summary": "Leaders of US, France, UK, EU and Ukraine among those congratulating Eisenkot, who appeared emotional as he read and signed pledge of allegiance Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+   "date": "2026-12-10T22:36:00+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Ohad Zwigenberg/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/05ce7a33f317e04f34f84fb41dc403aa3b492931/381_0_4035_3228/master/4035.jpg?width=700&quality=85&auto=format&fit=max&s=fd25ade61a77aba5963ba33b8562252d",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T12:56:43+00:00"
   },
   {
    "id": "09eea68bc4ad92a6",
@@ -241,28 +263,6 @@
    },
    "breaking": true,
    "addedAt": "2026-12-10T20:35:28+00:00"
-  },
-  {
-   "id": "51c0c4bc806b16e7",
-   "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
-   "summary": "Leaders of France, UK, EU and Ukraine welcome swearing in of Eisenkot, who appeared emotional as he read and signed pledge of allegiance Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-   "date": "2026-12-10T22:19:58+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Ohad Zwigenberg/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/05ce7a33f317e04f34f84fb41dc403aa3b492931/381_0_4035_3228/master/4035.jpg?width=700&quality=85&auto=format&fit=max&s=fd25ade61a77aba5963ba33b8562252d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:56:43+00:00"
   },
   {
    "id": "aa1fb0e254e6c99c",
@@ -522,9 +522,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/005e4bcc-7ca1-4c26-a6f4-5e79a5de0354,1796935029606/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C174%2C3337%2C1877%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/005e4bcc-7ca1-4c26-a6f4-5e79a5de0354,1796935029606/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C174%2C3337%2C1877%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-10T20:35:28+00:00"

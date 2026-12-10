@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T12:10:33+00:00",
+ "generatedAt": "2026-12-10T12:19:44+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "49870da24790995d",
+   "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
+   "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+   "date": "2026-12-10T12:13:00+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Ramil Sitdikov/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=700&quality=85&auto=format&fit=max&s=617cb4aa47c1d63bbf210e31ac62f76d",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T08:55:48+00:00"
+  },
+  {
+   "id": "09eea68bc4ad92a6",
+   "title": "House intelligence committee to grill Jensen Huang in classified hearing – US politics live",
+   "summary": "The Nvidia CEO Huang will face questions from lawmakers for a fourth time in two weeks",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+   "date": "2026-12-10T12:09:53+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/96be2916c9432c4d71791fe35f7584a4c50760c9/300_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=217ad27dad3c7d42a8859e3ab25d92df",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Jonathan Ernst/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T12:19:44+00:00"
+  },
+  {
    "id": "f8f84086c2bedb72",
    "title": "Starvation is being used as a weapon of war in Sudan, investigators warn",
    "summary": "UK minister says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a…",
@@ -184,26 +226,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T12:01:13+00:00"
-  },
-  {
-   "id": "49870da24790995d",
-   "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
-   "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-   "date": "2026-12-10T11:59:52+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Ramil Sitdikov/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=700&quality=85&auto=format&fit=max&s=617cb4aa47c1d63bbf210e31ac62f76d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T08:55:48+00:00"
   },
   {
    "id": "96831bbb7331bb17",
@@ -2835,7 +2857,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8206,28 +8228,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T04:10:27+00:00"
-  },
-  {
-   "id": "42dc8276fcfeff6b",
-   "title": "CP NewsAlert: Liberals hold on to Scarborough North seat in byelection",
-   "summary": "TORONTO - The Liberals have won the Toronto riding of Scarborough North, one of six byelections held Monday.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/news/ontario/cp-newsalert-liberals-hold-on-to-scarborough-north-seat-in-byelection/article_cc8c9a0c-4246-548b-9353-a2002126c16b.html",
-   "date": "2026-12-08T03:35:05+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/02/80239792-9fd8-5e81-980f-2564fae9a44a/6b177af94e1d1.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/02/80239792-9fd8-5e81-980f-2564fae9a44a/6b177af94e1d1.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T03:42:47+00:00"
   }
  ]
 }

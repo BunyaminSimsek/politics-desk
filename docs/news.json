@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T19:01:17+00:00",
+ "generatedAt": "2026-12-10T19:10:47+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "CBC World",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 31
+   "kept": 30
   },
   {
    "source": "The Guardian",
@@ -177,9 +177,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/b20edf1a-627d-4606-a6e4-ffa010a11aa2,1796919874239/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6144%2C3456%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/b20edf1a-627d-4606-a6e4-ffa010a11aa2,1796919874239/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6144%2C3456%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-10T19:01:17+00:00"
@@ -196,13 +196,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/7cc320aac57e65eeb03ff6ec3db5de2518dcb00438f4ebcfabf906dfc16ae6e0.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/7cc320aac57e65eeb03ff6ec3db5de2518dcb00438f4ebcfabf906dfc16ae6e0.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/7cc320aac57e65eeb03ff6ec3db5de2518dcb00438f4ebcfabf906dfc16ae6e0.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/7cc320aac57e65eeb03ff6ec3db5de2518dcb00438f4ebcfabf906dfc16ae6e0.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-12-10T19:01:17+00:00"
+  },
+  {
+   "id": "09eea68bc4ad92a6",
+   "title": "Trump says House and Senate should ‘fight it out’ over funding impasse; US to extend China trade truce – US politics live",
+   "summary": "President refuses to endorse either stopgap proposal a day after White House supported Senate; trade comment comes ahead of G20 meeting with Xi",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+   "date": "2026-12-10T18:54:51+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Bonnie Cash/EPA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/965c50aaf817ef9afac688137705d05c450456c7/850_0_6712_5373/master/6712.jpg?width=700&quality=85&auto=format&fit=max&s=dc7afa28369616ea1f836b73f31c4852",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T12:19:44+00:00"
   },
   {
    "id": "51c0c4bc806b16e7",
@@ -223,26 +243,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T12:56:43+00:00"
-  },
-  {
-   "id": "09eea68bc4ad92a6",
-   "title": "Trump says House and Senate should ‘fight it out’ over funding impasse; US to extend China trade truce – US politics live",
-   "summary": "President refuses to endorse either stopgap proposal a day after White House supported Senate; trade comment comes ahead of G20 meeting with Xi",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-   "date": "2026-12-10T18:34:00+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Bonnie Cash/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/965c50aaf817ef9afac688137705d05c450456c7/850_0_6712_5373/master/6712.jpg?width=700&quality=85&auto=format&fit=max&s=dc7afa28369616ea1f836b73f31c4852",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:19:44+00:00"
   },
   {
    "id": "6a68431ef8d1cb88",
@@ -340,10 +340,10 @@
    ],
    "kind": "news",
    "image": {
-    "h": 819,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/5e/c5ec52a4-5faf-5ae1-95ff-659a3e85e85d/6b1ab67a6ed5a.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/5e/c5ec52a4-5faf-5ae1-95ff-659a3e85e85d/6b1ab67a6ed5a.image.jpg?resize=1200%2C",
-    "w": 1200
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/0c/20cb95f8-8af2-5a3f-9c79-a93d6b45962d/6b1aee8234877.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/0c/20cb95f8-8af2-5a3f-9c79-a93d6b45962d/6b1aee8234877.image.jpg?resize=640%2C"
    },
    "breaking": false,
    "addedAt": "2026-12-10T15:35:29+00:00"
@@ -360,9 +360,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/d36e3c4e-3167-4d61-b794-3f5bbd8ea5ea,1796924843298/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C157%2C3671%2C2064%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/d36e3c4e-3167-4d61-b794-3f5bbd8ea5ea,1796924843298/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C157%2C3671%2C2064%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-10T19:01:17+00:00"
@@ -3272,7 +3272,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -4410,7 +4410,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "analysis",

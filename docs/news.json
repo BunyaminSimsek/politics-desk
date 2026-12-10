@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T18:23:20+00:00",
+ "generatedAt": "2026-12-10T18:32:34+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "b6a2061f2717fe67",
+   "title": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
+   "summary": "Amid US-Israel-Iran war and regional tensions, GCC countries are not retreating, but recalibrating in 2027 budgets.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
+   "date": "2026-12-10T18:26:24+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-19.47.08-1-1796921857.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-19.47.08-1-1796921857.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T18:32:34+00:00"
+  },
+  {
+   "id": "73371e418f263f11",
+   "title": "‘Gap is being filled’: Canada’s Carney to launch foreign spy service",
+   "summary": "Prime minister says expanded intelligence on foreign diplomacy, trade will help Canada to determine its 'own destiny'.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss",
+   "date": "2026-12-10T18:20:23+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ae33aa5cf-1796924218.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ae33aa5cf-1796924218.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T18:32:34+00:00"
+  },
+  {
    "id": "36ecd20521ca4186",
    "title": "Canada has a secret spy service operating abroad, Mark Carney reveals",
    "summary": "Carney said Canadian spies are operating covertly abroad as part of an intelligence strategy unveiled Thursday at CSIS headquarters.",
@@ -186,6 +228,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T15:35:29+00:00"
+  },
+  {
+   "id": "4ae0e0f6aa88ed05",
+   "title": "Trump signs new US crime orders after fatal beating of Chinese immigrant",
+   "summary": "The US president's largely symbolic executive order includes a host of measures aimed at addressing violent offences.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/trump-signs-new-us-crime-orders-after-fatal-beating-of-chinese-immigrant?traffic_source=rss",
+   "date": "2026-12-10T18:11:34+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ae1be31e7-1796923838.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ae1be31e7-1796923838.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T18:32:34+00:00"
   },
   {
    "id": "dd08bbb39bd3826e",
@@ -323,10 +385,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/4539fbb71ff0bd07bf1567a9d63230ae255c17ae/573_0_4667_3734/master/4667.jpg?width=700&quality=85&auto=format&fit=max&s=595c8f0f61c0e11d9faf12efb6877494",
-    "w": 700,
+    "credit": "Photograph: Vuk Valcic/ZUMA Press Wire/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Vuk Valcic/ZUMA Press Wire/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/4539fbb71ff0bd07bf1567a9d63230ae255c17ae/573_0_4667_3734/master/4667.jpg?width=700&quality=85&auto=format&fit=max&s=595c8f0f61c0e11d9faf12efb6877494",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-10T12:01:13+00:00"
@@ -8204,68 +8266,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T14:11:51+00:00"
-  },
-  {
-   "id": "3e7e8fd098221548",
-   "title": "Disabled girl seeking asylum left sleeping on hostel floor after Home Office hotel ban",
-   "summary": "Internal documents reveal shortage of accessible properties for asylum seekers as 12-year-old remains in hostel after five months A 12-year-old asylum seeker with complex disabilities has been left in a hostel for five months, sometimes having to sleep on the…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/08/disabled-girl-seeking-asylum-left-sleeping-on-hostel-floor-after-home-office-hotel-ban",
-   "date": "2026-12-08T14:00:40+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Janice Lin/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/75638abf413b82965efee9c7dbb57364eb60196d/662_0_3560_2848/master/3560.jpg?width=700&quality=85&auto=format&fit=max&s=39da48b41fd63ae56fd5c7e6ebbf4e95",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T14:02:33+00:00"
-  },
-  {
-   "id": "a5950d741e1e0330",
-   "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
-   "summary": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-   "date": "2026-12-08T13:58:43+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7515x5010+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F4e%2F751f52ee430b807e5dd75c50ce0d%2Fgettyimages-2304032991.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7515x5010+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F4e%2F751f52ee430b807e5dd75c50ce0d%2Fgettyimages-2304032991.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T14:11:51+00:00"
-  },
-  {
-   "id": "68a37fe8270edeb1",
-   "title": "Zelenskyy says he hopes US will not suspend aid to Ukraine",
-   "summary": "Trump has threatened to pull back international aid and military footprint if Democratic lawmakers block the budget.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine?traffic_source=rss",
-   "date": "2026-12-08T13:43:34+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-08T115851Z_153456808_RC2N3PAITP40_RTRMADP_3_UKRAINE-CRISIS-FINLAND-1796731721.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-08T115851Z_153456808_RC2N3PAITP40_RTRMADP_3_UKRAINE-CRISIS-FINLAND-1796731721.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T14:02:33+00:00"
   }
  ]
 }

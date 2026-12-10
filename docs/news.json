@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T20:35:28+00:00",
+ "generatedAt": "2026-12-10T20:45:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 15
   },
   {
    "source": "The Guardian",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/98d097d9c03a1c715b579e9e3fc446899b43a4d8/388_0_3883_3106/master/3883.jpg?width=700&quality=85&auto=format&fit=max&s=bac6e13ec55cf521b8170154b3a4e56f",
-    "w": 700,
+    "credit": "Photograph: Abir Sultan/Pool EPA/AP",
     "h": 560,
-    "credit": "Photograph: Abir Sultan/Pool EPA/AP"
+    "url": "https://i.guim.co.uk/img/media/98d097d9c03a1c715b579e9e3fc446899b43a4d8/388_0_3883_3106/master/3883.jpg?width=700&quality=85&auto=format&fit=max&s=bac6e13ec55cf521b8170154b3a4e56f",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-10T12:56:43+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/9b3d4951e6241ec0ded586871eded44cfb9111e6/0_62_2433_1947/master/2433.jpg?width=700&quality=85&auto=format&fit=max&s=c0b9da04aa9f17bde78f034cb373a97d",
-    "w": 700,
+    "credit": "Photograph: Abir Sultan/EPA",
     "h": 560,
-    "credit": "Photograph: Abir Sultan/EPA"
+    "url": "https://i.guim.co.uk/img/media/9b3d4951e6241ec0ded586871eded44cfb9111e6/0_62_2433_1947/master/2433.jpg?width=700&quality=85&auto=format&fit=max&s=c0b9da04aa9f17bde78f034cb373a97d",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-10T20:35:28+00:00"
@@ -217,12 +217,34 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/c9810892-1fdb-41cf-85d5-bb494b157381,1796836268169/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C68%2C4342%2C2442%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/c9810892-1fdb-41cf-85d5-bb494b157381,1796836268169/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C68%2C4342%2C2442%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-10T20:35:28+00:00"
+  },
+  {
+   "id": "c64bdd6044aadc10",
+   "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
+   "summary": "For the first time, Nvidia CEO confirms he held security clearances in the past, and lawmakers want to understand whether he had access to national security secrets Nvidia CEO Jensen Huang expressed regret as he appeared before a classified hearing in…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+   "date": "2026-12-10T20:24:42+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/c20d4ee566b6b36094da3b19c25fd73d05092d37/1176_133_3904_3123/master/3904.jpg?width=700&quality=85&auto=format&fit=max&s=42742cf9b85b77339b7cf13f97420f28",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Finn Gomez/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T10:09:43+00:00"
   },
   {
    "id": "e2b9ce6aedd80429",
@@ -245,6 +267,68 @@
    "addedAt": "2026-12-10T20:35:28+00:00"
   },
   {
+   "id": "09eea68bc4ad92a6",
+   "title": "Jensen Huang says affair with alleged Chinese spy ‘reflected poor judgment about security’ in statement to House committee – live",
+   "summary": "Nvidia CEO is expected to tell lawmakers of ‘significant change’ to stop chip diversions to China as closed-door hearing begins",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+   "date": "2026-12-10T20:22:52+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Shawn Thew/EPA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/90e29557ab93739b514124bcb993d0387b42e860/222_0_2880_2304/master/2880.jpg?width=700&quality=85&auto=format&fit=max&s=df676499f1476dda952c84f319c87712",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T12:19:44+00:00"
+  },
+  {
+   "id": "3be8779fa362ffdc",
+   "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+   "summary": "Gadi Eisenkot, the former IDF chief is Israel’s new prime minister.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+   "date": "2026-12-10T20:22:42+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796934154.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796934154.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T20:45:09+00:00"
+  },
+  {
+   "id": "740c5982bac7d12b",
+   "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+   "summary": "A total of 58 voting lawmakers in the Knesset back Eisenkot in a confidence vote, while 50 vote against him.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+   "date": "2026-12-10T20:21:38+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1ad6d879f0e-1796921048.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1ad6d879f0e-1796921048.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T20:45:09+00:00"
+  },
+  {
    "id": "41d212d64ee02adc",
    "title": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
    "summary": "The chipmaking giant said it was making a \"significant change\" in how it does business overseas, amid mounting scrutiny of its security and compliance with U.S. export laws.",
@@ -263,28 +347,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T20:26:10+00:00"
-  },
-  {
-   "id": "09eea68bc4ad92a6",
-   "title": "Jensen Huang says affair with alleged Chinese spy ‘reflected poor judgment about security’ in statement to House committee – live",
-   "summary": "Nvidia CEO is expected to tell lawmakers of ‘significant change’ to stop chip diversions to China as closed-door hearing begins",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-   "date": "2026-12-10T20:12:56+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Shawn Thew/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/90e29557ab93739b514124bcb993d0387b42e860/222_0_2880_2304/master/2880.jpg?width=700&quality=85&auto=format&fit=max&s=df676499f1476dda952c84f319c87712",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:19:44+00:00"
   },
   {
    "id": "43b4a115da380491",
@@ -450,7 +512,7 @@
   {
    "id": "33834728242a44b9",
    "title": "Ex-aide to California governor Gavin Newsom sentenced to 24 months for fraud",
-   "summary": "Dana Williamson conspired to divert $225,000 from campaign account of governor-elect Xavier Becerra A political operative who orbited California’s most powerful and had the ears of outgoing governor Gavin Newsom and governor-elect Xavier Becerra, was…",
+   "summary": "Dana Williamson conspired to divert $225,000 from campaign account of governor-elect Xavier Becerra A political operative who orbited California’s most powerful and had the ears of outgoing governor Gavin Newsom and governor-elect Xavier Becerra was sentenced…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/10/california-gavin-newsom-dana-williamson-sentenced-fraud",
    "date": "2026-12-10T19:13:48+00:00",
@@ -506,6 +568,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T19:20:04+00:00"
+  },
+  {
+   "id": "6db30ea1784f826c",
+   "title": "President Trump is now an FBI Special Agent. What does that mean?",
+   "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T18:59:39+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/412e/live/a83b8480-f4ca-11f1-8195-9b194497d3ab.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/412e/live/a83b8480-f4ca-11f1-8195-9b194497d3ab.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T20:45:09+00:00"
   },
   {
    "id": "a04cf221840e714c",
@@ -2442,26 +2524,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T10:28:01+00:00"
-  },
-  {
-   "id": "c64bdd6044aadc10",
-   "title": "Jensen Huang to testify before House intelligence committee",
-   "summary": "This will be the CEO’s fourth government committee appearance after reports of his affair with a businesswoman suspected of helping smuggle Nvidia chips to China The Nvidia CEO, Jensen Huang, will appear before a classified hearing in Washington DC on…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
-   "date": "2026-12-10T10:00:24+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jonathan Ernst/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/260b5f1a1d35258a4306168aba460a521418501c/389_0_3896_3117/master/3896.jpg?width=700&quality=85&auto=format&fit=max&s=a08283b047e8eb686a3b0480f08bc901",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T10:09:43+00:00"
   },
   {
    "id": "1c5834d5fbc2a272",
@@ -8191,69 +8253,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T10:02:25+00:00"
-  },
-  {
-   "id": "e3681ba9a9abd3cb",
-   "title": "Poilievre takes responsibility for disappointing byelection results — but vows to stay as leader",
-   "summary": "Conservative Leader Pierre Poilievre told reporters on Tuesday that he takes responsibility for the party's loss in a former Ontario stronghold, while also vowing to stay on as leader to continue the fight against the governing Liberals.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/poilievre-takes-responsibility-for-disappointing-byelection-results-but-vows-to-stay-as-leader-9.7452559?cmp=rss",
-   "date": "2026-12-08T16:32:22+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/2d408dd8-3b4e-4295-8727-8472428b543f,1796749089455/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C249%2C7210%2C4055%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T16:43:00+00:00"
-  },
-  {
-   "id": "2c6fe732c23521a4",
-   "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
-   "summary": "German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-Anhalt Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-   "date": "2026-12-08T16:27:37+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Sean Gallup/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b46491def341c03fdb170c998d02b4c6989e39dc/522_0_5648_4520/master/5648.jpg?width=700&quality=85&auto=format&fit=max&s=d508a377d2be9ec4afa14300ff936bcc",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T08:56:25+00:00"
-  },
-  {
-   "id": "964b1e811f386a7a",
-   "title": "German migrant organisations call for protection as far-right premier elected",
-   "summary": "AfD, which has taken power in Saxony-Anhalt, promised to educate refugees separately in schools and wants funds for integration to be redirected to ‘remigration’ Migrant organisations in Germany have called on federal and state governments to do more to…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
-   "date": "2026-12-08T16:25:30+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Clemens Bilan/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/59f6da7e3fe9212c2d8805756abb157910bdbf31/541_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=ad8752c762540b8abf5861cde01a45ae",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T16:33:24+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T23:45:02+00:00",
+ "generatedAt": "2026-12-10T23:54:42+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -65,7 +65,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "source": "Al Jazeera",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 26
+   "kept": 27
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,12 +166,32 @@
  ],
  "items": [
   {
+   "id": "29a9585d78c6e6fb",
+   "title": "US House passes fourth war powers resolution in effort to end Iran war",
+   "summary": "Resolution introduced by Thomas Massie passes by 213-208 vote, with support of all Democrats and four Republicans The US House of Representatives on Thursday for a fourth time approved a resolution intended to force Donald Trump to end the war with Iran…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+   "date": "2026-12-10T23:43:53+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/a67553a60f7de9daa1baa9b90a832c8a5056ea31/683_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=fa80964edb4c93c7bbd721d852a3744a",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Nathan Posner/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T23:54:42+00:00"
+  },
+  {
    "id": "51c0c4bc806b16e7",
    "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
    "summary": "Leaders of US, France, UK, EU and Ukraine among those congratulating Eisenkot, who appeared emotional as he read and signed pledge of allegiance Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-   "date": "2026-12-10T23:29:57+00:00",
+   "date": "2026-12-10T23:40:34+00:00",
    "topic": "mideast",
    "region": "world",
    "tags": [
@@ -186,6 +206,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T12:56:43+00:00"
+  },
+  {
+   "id": "0ae333770134ff21",
+   "title": "Trump awarded honorary FBI agent title despite felony convictions",
+   "summary": "US President Donald Trump was named an honorary FBI special agent during a FBI graduation ceremony.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss",
+   "date": "2026-12-10T23:39:32+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796945963.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796945963.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T23:54:42+00:00"
   },
   {
    "id": "998357fabbbf8273",
@@ -1265,9 +1305,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/0192e652-94ef-4150-8107-f8cd19ebcc77,1796920824051/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/0192e652-94ef-4150-8107-f8cd19ebcc77,1796920824051/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-10T21:41:34+00:00"
@@ -8195,46 +8235,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T18:46:22+00:00"
-  },
-  {
-   "id": "3c959c47112e51ca",
-   "title": "US government accuses executive of diverting Nvidia AI chips to China",
-   "summary": "Department of Justice accuses several businessmen of seeking to circumvent US export controls to send chips to China.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
-   "date": "2026-12-08T18:20:45+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b18450080-1796752640.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b18450080-1796752640.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T18:46:22+00:00"
-  },
-  {
-   "id": "0dba1a5dbd8ef493",
-   "title": "Labour should be bolder than the Tories with stamp duty on shares – just abolish it | Nils Pratley",
-   "summary": "The 0.5% levy is bad for UK growth and investment – no wonder global stock markets shy away from following suit At last, a major political party is talking about the stupidity of charging UK savers a 0.5% levy on buying shares in most UK-listed companies.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it",
-   "date": "2026-12-08T18:20:37+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Hannah McKay/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/c19210e0910d72c420e364d75ac252e1c09b46f9/546_0_4434_3547/master/4434.jpg?width=700&quality=85&auto=format&fit=max&s=3c9c4588ffd8c95a94f165ce6c9d869e",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T19:24:28+00:00"
   }
  ]
 }

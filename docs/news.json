@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T13:34:01+00:00",
+ "generatedAt": "2026-12-10T13:43:13+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 29
+   "kept": 30
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,108 @@
   }
  ],
  "items": [
+  {
+   "id": "8495e3a1797d1341",
+   "title": "Rwanda’s Foreign Minister: from global sports to migrant return hubs",
+   "summary": "Olivier Nduhungirehe, Rwanda’s Foreign Minister, sits down with Al Jazeera.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/on-the-record/2026/12/10/rwandas-foreign-minister-from-global-sports-to-migrant-return-hubs?traffic_source=rss",
+   "date": "2026-12-10T13:34:53+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/16_9-1796909451.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/16_9-1796909451.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T13:43:13+00:00"
+  },
+  {
+   "id": "96831bbb7331bb17",
+   "title": "Hospital flu cases in England jump 50% in a week, NHS figures show – UK politics live",
+   "summary": "An average of 5,793 flu patients were in beds in England each day last week, including 212 in critical care The government has issued a statement saying that Stephen Kinnock, the Welsh secretary, has declared relevant interests. (See 10.35am .)",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
+   "date": "2026-12-10T13:26:55+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: David Levene/The Guardian",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/01e96ace9336d4d93536b1595f794756877e5658/665_0_5122_4098/master/5122.jpg?width=700&quality=85&auto=format&fit=max&s=08a08500cad4f1d1ce8d60ca1fc616bd",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T09:23:44+00:00"
+  },
+  {
+   "id": "51c0c4bc806b16e7",
+   "title": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
+   "summary": "The Knesset will vote at 8.30pm local time. If it passes, the new government will be sworn in immediately What lies behind Gadi Eisenkot’s rise from military chief to potential political heavyweight?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+   "date": "2026-12-10T13:25:38+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Abir Sultan/EPA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/d8858c9bafa76923999f03c7f18a91a30bd510da/421_70_2782_2226/master/2782.jpg?width=700&quality=85&auto=format&fit=max&s=a63076991eb9e2f673c6ba6be51b7bb8",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T12:56:43+00:00"
+  },
+  {
+   "id": "09eea68bc4ad92a6",
+   "title": "House intelligence committee to grill Jensen Huang in classified hearing – US politics live",
+   "summary": "The Nvidia CEO will face questions from lawmakers for the fourth time in two weeks",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+   "date": "2026-12-10T13:23:31+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Jonathan Ernst/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/96be2916c9432c4d71791fe35f7584a4c50760c9/300_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=217ad27dad3c7d42a8859e3ab25d92df",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T12:19:44+00:00"
+  },
+  {
+   "id": "49870da24790995d",
+   "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
+   "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+   "date": "2026-12-10T13:20:48+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Ramil Sitdikov/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=700&quality=85&auto=format&fit=max&s=617cb4aa47c1d63bbf210e31ac62f76d",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T08:55:48+00:00"
+  },
   {
    "id": "6f2bada35d282bf3",
    "title": "Tell us: are you affected by UK’s ban on entries from Eritrea?",
@@ -228,66 +330,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T12:28:57+00:00"
-  },
-  {
-   "id": "96831bbb7331bb17",
-   "title": "Hospital flu cases in England jump 50% in a week, NHS figures show – UK politics live",
-   "summary": "An average of 5,793 flu patients were in beds in England each day last week, including 212 in critical care The government has issued a statement saying that Stephen Kinnock, the Welsh secretary, has declared relevant interests. (See 10.35am .)",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
-   "date": "2026-12-10T13:10:52+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: David Levene/The Guardian",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/01e96ace9336d4d93536b1595f794756877e5658/665_0_5122_4098/master/5122.jpg?width=700&quality=85&auto=format&fit=max&s=08a08500cad4f1d1ce8d60ca1fc616bd",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T09:23:44+00:00"
-  },
-  {
-   "id": "49870da24790995d",
-   "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
-   "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-   "date": "2026-12-10T13:06:51+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Ramil Sitdikov/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=700&quality=85&auto=format&fit=max&s=617cb4aa47c1d63bbf210e31ac62f76d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T08:55:48+00:00"
-  },
-  {
-   "id": "51c0c4bc806b16e7",
-   "title": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
-   "summary": "The Knesset will vote at 8.30pm local time. If it passes, the new government will be sworn in immediately The graphic below shows the current composition of Israel’s Knesset, with the 120 seats broken down by political party.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-   "date": "2026-12-10T13:04:40+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Abir Sultan/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/d8858c9bafa76923999f03c7f18a91a30bd510da/421_70_2782_2226/master/2782.jpg?width=700&quality=85&auto=format&fit=max&s=a63076991eb9e2f673c6ba6be51b7bb8",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:56:43+00:00"
   },
   {
    "id": "460766f49fa04d96",
@@ -394,7 +436,7 @@
   {
    "id": "87c476fef76326da",
    "title": "First Thing: Huang to face more Capitol scrutiny as new salary details revealed",
-   "summary": "The Nvidia chief executive will take questions at a closed-door session of the House intelligence committee. Plus Diana’s ‘revenge dress’ sets a new record Good morning.",
+   "summary": "The Nvidia chief executive will take questions at a closed-door session of the House intelligence committee. Plus Diana’s ‘revenge dress’ sets a new record Don’t already get First Thing in your inbox? Sign up here Good morning.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/10/first-thing-jensen-huang-capitol-scrutiny-salary-details",
    "date": "2026-12-10T12:58:01+00:00",
@@ -433,26 +475,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T13:24:52+00:00"
-  },
-  {
-   "id": "09eea68bc4ad92a6",
-   "title": "House intelligence committee to grill Jensen Huang in classified hearing – US politics live",
-   "summary": "The Nvidia CEO will face questions from lawmakers for the fourth time in two weeks",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-   "date": "2026-12-10T12:49:16+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jonathan Ernst/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/96be2916c9432c4d71791fe35f7584a4c50760c9/300_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=217ad27dad3c7d42a8859e3ab25d92df",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:19:44+00:00"
   },
   {
    "id": "9a2af98c5e2a55fe",
@@ -661,10 +683,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/ce/6ceaf148-054c-5282-8e0d-9dca9d8dda49/6b1919c119e18.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 820,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/ce/6ceaf148-054c-5282-8e0d-9dca9d8dda49/6b1919c119e18.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/ce/6ceaf148-054c-5282-8e0d-9dca9d8dda49/6b1919c119e18.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/ce/6ceaf148-054c-5282-8e0d-9dca9d8dda49/6b1919c119e18.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-10T13:34:01+00:00"
@@ -1083,9 +1105,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/a83b41e8-b0a0-4f76-9439-bfbe3d84e2bb,1796852601425/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/a83b41e8-b0a0-4f76-9439-bfbe3d84e2bb,1796852601425/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-10T11:42:19+00:00"
@@ -2083,7 +2105,7 @@
   {
    "id": "dffcad633d5ac912",
    "title": "Mitch McConnell speaks on Senate floor for first time since hospitalization – video",
-   "summary": "Senator Mitch McConnell spoke on the Senate floor on 9 December for the first time since he was hospitalized in June. The Kentucky senator used his time to speak about his friendship with John Barasso, a Wyoming senator.",
+   "summary": "Senator Mitch McConnell spoke on the Senate floor on Wednesday for the first time since he was hospitalized in June. The Kentucky senator used his time to speak about his friendship with John Barrasso, a Wyoming senator.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/video/2026/dec/09/mitch-mcconnell-speaks-on-senate-floor-for-first-time-since-hospitalization-video",
    "date": "2026-12-09T23:36:02+00:00",
@@ -8202,26 +8224,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T14:49:48+00:00"
-  },
-  {
-   "id": "48d13eda655787ca",
-   "title": "The Gambia shows why Africa must change more than its presidents",
-   "summary": "Barrow’s re-election exposes the dangers of democratic transitions that leave authoritarian power structures intact.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/opinions/2026/12/8/the-gambia-shows-why-africa-must-change-more-than-its-presidents?traffic_source=rss",
-   "date": "2026-12-08T08:37:24+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b17c16a29e0-1796718954.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b17c16a29e0-1796718954.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T09:05:33+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T23:26:13+00:00",
+ "generatedAt": "2026-12-10T23:35:23+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,47 @@
  ],
  "items": [
   {
+   "id": "51c0c4bc806b16e7",
+   "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
+   "summary": "Leaders of US, France, UK, EU and Ukraine among those congratulating Eisenkot, who appeared emotional as he read and signed pledge of allegiance Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+   "date": "2026-12-10T23:29:57+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Ohad Zwigenberg/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/05ce7a33f317e04f34f84fb41dc403aa3b492931/381_0_4035_3228/master/4035.jpg?width=700&quality=85&auto=format&fit=max&s=fd25ade61a77aba5963ba33b8562252d",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T12:56:43+00:00"
+  },
+  {
+   "id": "998357fabbbf8273",
+   "title": "'Everything's on the table,' Mississauga mayor says of possible service cuts as he meets with Ford",
+   "summary": "One day after Mississauga's councillors approved multiple increases to various fees, Mayor Alvin Tejdo met with Ontario Premier Doug Ford to push for deeper ties with the province.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/news/canada/toronto/mississauga-mayor-alvin-tedjo-seeking-deeper-provincial-ties-as-budget-talks-continue-9.7455943?cmp=rss",
+   "date": "2026-12-10T23:28:02+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/82c7d7d4-4d61-4828-a40f-c3c5947d6ace,1794958686571/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T23:35:23+00:00"
+  },
+  {
    "id": "1cef4d712047e8ec",
    "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
    "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
@@ -186,26 +227,24 @@
    "addedAt": "2026-12-10T22:19:43+00:00"
   },
   {
-   "id": "51c0c4bc806b16e7",
-   "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
-   "summary": "Leaders of US, France, UK, EU and Ukraine among those congratulating Eisenkot, who appeared emotional as he read and signed pledge of allegiance Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s…",
+   "id": "09eea68bc4ad92a6",
+   "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – US politics live",
+   "summary": "Resolution introduced by outgoing Republican congressman Thomas Massie passes with 213-208 votes",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-   "date": "2026-12-10T23:14:49+00:00",
-   "topic": "mideast",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+   "date": "2026-12-10T23:15:56+00:00",
+   "topic": "us",
    "region": "world",
-   "tags": [
-    "elections"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Ohad Zwigenberg/AP",
+    "credit": "Photograph: Allison Robbert/AP",
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/05ce7a33f317e04f34f84fb41dc403aa3b492931/381_0_4035_3228/master/4035.jpg?width=700&quality=85&auto=format&fit=max&s=fd25ade61a77aba5963ba33b8562252d",
+    "url": "https://i.guim.co.uk/img/media/d821c74027b5cabb736770de6cf85c138617a438/691_0_6911_5529/master/6911.jpg?width=700&quality=85&auto=format&fit=max&s=66e7c9c1e75647bba2a23ab916916351",
     "w": 700
    },
    "breaking": false,
-   "addedAt": "2026-12-10T12:56:43+00:00"
+   "addedAt": "2026-12-10T12:19:44+00:00"
   },
   {
    "id": "6081001880853cc6",
@@ -240,26 +279,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-10T23:16:35+00:00"
-  },
-  {
-   "id": "09eea68bc4ad92a6",
-   "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – US politics live",
-   "summary": "Resolution introduced by outgoing Republican congressman Thomas Massie passes with 213-208 votes",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-   "date": "2026-12-10T23:02:01+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Allison Robbert/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/d821c74027b5cabb736770de6cf85c138617a438/691_0_6911_5529/master/6911.jpg?width=700&quality=85&auto=format&fit=max&s=66e7c9c1e75647bba2a23ab916916351",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:19:44+00:00"
   },
   {
    "id": "425758fbfa0d8ca4",
@@ -670,7 +689,7 @@
   {
    "id": "740c5982bac7d12b",
    "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
-   "summary": "Israeli Knesset votes 58-50 to install the ex-military chief's new government, in rebuke of Netanyahu's rule.",
+   "summary": "Israeli Knesset votes 58-50 to install the ex-military chief's new government, in rebuke of Netanyahu's tenure.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
    "date": "2026-12-10T20:21:38+00:00",
@@ -841,9 +860,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/0da09463-2ed4-4737-abac-facb15316b61,1796930086558/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C208%2C8176%2C4599%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/0da09463-2ed4-4737-abac-facb15316b61,1796930086558/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C208%2C8176%2C4599%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-10T19:29:19+00:00"
@@ -2654,7 +2673,7 @@
   {
    "id": "79879582cb88ad33",
    "title": "Chalmers says Myefo will be ‘most responsible’ ever as Labor looks to reset political narrative",
-   "summary": "Treasurer’s mid-year economic and fiscal outlook will contain more than $13bn of government savings in effort to fight inflation Get our breaking news email , free app or daily news podcast Jim Chalmers has boasted he will deliver “the most responsible…",
+   "summary": "Treasurer’s mid-year economic and fiscal outlook will contain more than $13bn of government savings in effort to fight inflation Myefo 2026 live updates Chalmers announces cuts to infrastructure, NDIS and home battery programs as part of $13bn in savings Get…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/australia-news/2026/dec/10/chalmers-says-myefo-will-be-most-responsible-ever-as-labor-looks-to-reset-political-narrative",
    "date": "2026-12-10T11:30:26+00:00",
@@ -5090,7 +5109,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8216,26 +8235,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T19:24:28+00:00"
-  },
-  {
-   "id": "e9556fed4f83de19",
-   "title": "Resisting the ‘anti-gender’ movement in Africa is vital for democracy and peace | Letters",
-   "summary": "Prof Toni Haastrup explains that the west’s withdrawal from funding gender equality not only fuels a conservative agenda but is also a blow to human rights and democracy Your investigation into the transnational anti-gender mobilisation in Africa highlights a…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/08/resisting-the-anti-gender-movement-in-africa-is-vital-for-democracy-and-peace",
-   "date": "2026-12-08T18:04:37+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Ihsaan Haffejee/Anadolu/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b3768ea359927c2af385c3b26624ffa64f078229/500_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=edf9d26f8fce335c4404a4f2ea9846b3",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T18:08:17+00:00"
   }
  ]
 }

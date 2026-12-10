@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T13:43:13+00:00",
+ "generatedAt": "2026-12-10T13:52:51+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 30
+   "kept": 31
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "460766f49fa04d96",
+   "title": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war",
+   "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T13:44:50+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d746/live/8a5fd0d0-f48c-11f1-95e4-7551c3b45a6e.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d746/live/8a5fd0d0-f48c-11f1-95e4-7551c3b45a6e.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T11:51:53+00:00"
+  },
+  {
+   "id": "49870da24790995d",
+   "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
+   "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+   "date": "2026-12-10T13:37:00+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Ramil Sitdikov/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=700&quality=85&auto=format&fit=max&s=617cb4aa47c1d63bbf210e31ac62f76d",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T08:55:48+00:00"
+  },
+  {
    "id": "8495e3a1797d1341",
    "title": "Rwanda’s Foreign Minister: from global sports to migrant return hubs",
    "summary": "Olivier Nduhungirehe, Rwanda’s Foreign Minister, sits down with Al Jazeera.",
@@ -179,33 +219,13 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/16_9-1796909451.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/16_9-1796909451.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/16_9-1796909451.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/16_9-1796909451.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-10T13:43:13+00:00"
-  },
-  {
-   "id": "96831bbb7331bb17",
-   "title": "Hospital flu cases in England jump 50% in a week, NHS figures show – UK politics live",
-   "summary": "An average of 5,793 flu patients were in beds in England each day last week, including 212 in critical care The government has issued a statement saying that Stephen Kinnock, the Welsh secretary, has declared relevant interests. (See 10.35am .)",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
-   "date": "2026-12-10T13:26:55+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: David Levene/The Guardian",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/01e96ace9336d4d93536b1595f794756877e5658/665_0_5122_4098/master/5122.jpg?width=700&quality=85&auto=format&fit=max&s=08a08500cad4f1d1ce8d60ca1fc616bd",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T09:23:44+00:00"
   },
   {
    "id": "51c0c4bc806b16e7",
@@ -213,7 +233,7 @@
    "summary": "The Knesset will vote at 8.30pm local time. If it passes, the new government will be sworn in immediately What lies behind Gadi Eisenkot’s rise from military chief to potential political heavyweight?",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-   "date": "2026-12-10T13:25:38+00:00",
+   "date": "2026-12-10T13:31:44+00:00",
    "topic": "mideast",
    "region": "world",
    "tags": [],
@@ -226,6 +246,48 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T12:56:43+00:00"
+  },
+  {
+   "id": "20396cf3b7a42ad7",
+   "title": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
+   "summary": "The federal government has clashed with the agency, accusing them of obstructing offshore oil drilling and SpaceX development along the state’s coast The Trump administration suspended funding from a powerful California coastal regulatory agency on Wednesday…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
+   "date": "2026-12-10T13:30:28+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/a76a70cff9e022d8ffb6994eea2aaf8e4963f724/412_0_5200_4160/master/5200.jpg?width=700&quality=85&auto=format&fit=max&s=e2662f0ca3bb6453f753d0476b70a1e6",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Easy Life/VCG/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T13:52:51+00:00"
+  },
+  {
+   "id": "96831bbb7331bb17",
+   "title": "Farage welcomes Mahmood’s Eritrea visa ban – but says she should do same to Pakistan – UK politics live",
+   "summary": "Reform leader says ‘many more countries’ should be included in home secretary’s move Home Office bans all Eritreans from visiting UK in unprecedented move The government has issued a statement saying that Stephen Kinnock, the Welsh secretary, has declared…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
+   "date": "2026-12-10T13:26:55+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/b95551e78ef46344471e63c9da209763725fb22e/848_0_4800_3840/master/4800.jpg?width=700&quality=85&auto=format&fit=max&s=f4673e2588c6d7989d63384ea518073f",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Guy Corbishley/Alamy"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T09:23:44+00:00"
   },
   {
    "id": "09eea68bc4ad92a6",
@@ -246,26 +308,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T12:19:44+00:00"
-  },
-  {
-   "id": "49870da24790995d",
-   "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
-   "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-   "date": "2026-12-10T13:20:48+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Ramil Sitdikov/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=700&quality=85&auto=format&fit=max&s=617cb4aa47c1d63bbf210e31ac62f76d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T08:55:48+00:00"
   },
   {
    "id": "6f2bada35d282bf3",
@@ -330,26 +372,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T12:28:57+00:00"
-  },
-  {
-   "id": "460766f49fa04d96",
-   "title": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war",
-   "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-10T13:04:08+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d746/live/8a5fd0d0-f48c-11f1-95e4-7551c3b45a6e.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d746/live/8a5fd0d0-f48c-11f1-95e4-7551c3b45a6e.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T11:51:53+00:00"
   },
   {
    "id": "3d9afccf5bad76bf",
@@ -1105,9 +1127,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/a83b41e8-b0a0-4f76-9439-bfbe3d84e2bb,1796852601425/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/a83b41e8-b0a0-4f76-9439-bfbe3d84e2bb,1796852601425/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-10T11:42:19+00:00"
@@ -2224,7 +2246,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -3341,7 +3363,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8205,25 +8227,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T09:05:33+00:00"
-  },
-  {
-   "id": "df9a518f61c16cd3",
-   "title": "Hundreds protest Bill C-39 as Assembly of First Nations chiefs gather in Ottawa",
-   "summary": "First Nations people filled the streets of Ottawa on Tuesday in a youth-led protest against the Carney government's omnibus bill to streamline major project approvals, the Building Canada Strong Act, or Bill C-39.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/indigenous/bill-c39-first-nations-youth-9.7451287?cmp=rss",
-   "date": "2026-12-08T09:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/1ee5684e-72b2-4d02-a449-181d725513ee,1796762009209/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T14:49:48+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T14:39:14+00:00",
+ "generatedAt": "2026-12-10T14:48:54+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 12
+   "kept": 10
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 16
+   "kept": 17
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,45 @@
  ],
  "items": [
   {
+   "id": "df859a2b1e27e58b",
+   "title": "Kabila's rebels ask Burundi to stay out of DR Congo conflict",
+   "summary": "Burundian troops are currently deployed in DR Congo under a bilateral security agreement and are fighting FRN forces.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm9w92pgq2d7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T14:45:00+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5e2f/live/01ce2e70-f495-11f1-95e4-7551c3b45a6e.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/5e2f/live/01ce2e70-f495-11f1-95e4-7551c3b45a6e.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T12:38:21+00:00"
+  },
+  {
+   "id": "ce4e1c0fe4bf834d",
+   "title": "Putin vows to capture parts of Donetsk before considering any 'agreements'",
+   "summary": "President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing…",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/putin-yearend-news-conference-ukraine-nato-9.7455493?cmp=rss",
+   "date": "2026-12-10T14:39:47+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/7d6b2a46-16aa-4983-b3b0-bd8f61cfe66b,1796909244386/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4291%2C2413%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T14:48:54+00:00"
+  },
+  {
    "id": "776b73e5c96fce67",
    "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
    "summary": "Russian president claims Moscow is winning on battlefield and challenges UK and French leaders to publicly deny fake phone conversation Europe live – latest updates Vladimir Putin has vowed to press ahead with the war in Ukraine and bolster Russia’s military…",
@@ -177,10 +216,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/3ff0bc59d4bb4bb1d963580bf1fac9050898fa2c/613_0_3998_3199/master/3998.jpg?width=700&quality=85&auto=format&fit=max&s=bc4b654c9f2aadddc0e30e9ea310a276",
-    "w": 700,
+    "credit": "Photograph: Pavel Bednyakov/AP",
     "h": 560,
-    "credit": "Photograph: Pavel Bednyakov/AP"
+    "url": "https://i.guim.co.uk/img/media/3ff0bc59d4bb4bb1d963580bf1fac9050898fa2c/613_0_3998_3199/master/3998.jpg?width=700&quality=85&auto=format&fit=max&s=bc4b654c9f2aadddc0e30e9ea310a276",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-10T14:39:14+00:00"
@@ -217,10 +256,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/cc2bb0eceb7f0def5b40c6055538d1ef7511fad9/829_0_4099_3280/master/4099.jpg?width=700&quality=85&auto=format&fit=max&s=ea487e99c051eec6be1d02d3f19e1072",
-    "w": 700,
+    "credit": "Photograph: DW Images/Shutterstock",
     "h": 560,
-    "credit": "Photograph: DW Images/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/cc2bb0eceb7f0def5b40c6055538d1ef7511fad9/829_0_4099_3280/master/4099.jpg?width=700&quality=85&auto=format&fit=max&s=ea487e99c051eec6be1d02d3f19e1072",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-10T14:39:14+00:00"
@@ -392,7 +431,7 @@
   {
    "id": "0aedc3ae2937d2d3",
    "title": "Lebanon protests live: Hezbollah supporters take to the streets of Beirut",
-   "summary": "Hezbollah supporters take to streets of capital in what they have labelled an 'existential' fight against the government",
+   "summary": "Hezbollah supporters take to streets of capital in what they labelled an 'existential' fight against the government.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut?traffic_source=rss",
    "date": "2026-12-10T14:04:49+00:00",
@@ -927,26 +966,6 @@
    "addedAt": "2026-12-10T12:28:57+00:00"
   },
   {
-   "id": "df859a2b1e27e58b",
-   "title": "Kabila's rebels ask Burundi to stay out of DR Congo conflict",
-   "summary": "Burundian troops are currently deployed in DR Congo under a bilateral security agreement and are fighting FRN forces.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm9w92pgq2d7o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-10T12:23:54+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5e2f/live/01ce2e70-f495-11f1-95e4-7551c3b45a6e.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/5e2f/live/01ce2e70-f495-11f1-95e4-7551c3b45a6e.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:38:21+00:00"
-  },
-  {
    "id": "2966245389f47266",
    "title": "As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned",
    "summary": "Protests are planned during his first official visit since a row over the murder of a Sikh separatist.",
@@ -1323,8 +1342,8 @@
   },
   {
    "id": "73187cd398d9f518",
-   "title": "Hezbollah calls day of protest against Lebanon’s government",
-   "summary": "The demonstrations are timed to coincide with a cabinet meeting that Hezbollah ministers are boycotting.",
+   "title": "Lebanon postpones cabinet meeting after Hezbollah protests block access",
+   "summary": "Protesters block roads and surround Beirut's Grand Serail on the 10th day of unrest over a Hezbollah-linked case.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
    "date": "2026-12-10T10:56:29+00:00",
@@ -1589,25 +1608,6 @@
     "caption": "",
     "credit": "",
     "url": "https://i.cbc.ca/ais/a74a82a6-1898-47df-8d0a-ab16e9b22c77,1796845718837/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T09:04:56+00:00"
-  },
-  {
-   "id": "fac56520b9cc1ec0",
-   "title": "Modi's visit a stunning reversal of Canada-India diplomatic ties",
-   "summary": "When Indian Prime Minister Narendra Modi touches down in Toronto this week, he and Prime Minister Mark Carney will be capping one of the fastest diplomatic turnarounds in recent Canadian history.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/india-modi-visit-canada-diplomatic-renewal-9.7453139?cmp=rss",
-   "date": "2026-12-10T09:00:00+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/dc7bca10-5973-4161-afa4-eddf146246f7,1796857911219/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C256%2C8359%2C4701%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-10T09:04:56+00:00"
@@ -2984,9 +2984,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/ec8b97fb-4fc6-4ed2-98fd-fd55bcd44c47,1796845237190/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C251%2C2279%2C1281%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/ec8b97fb-4fc6-4ed2-98fd-fd55bcd44c47,1796845237190/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C251%2C2279%2C1281%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-10T14:39:14+00:00"
@@ -3672,7 +3672,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "analysis",

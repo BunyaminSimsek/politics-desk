@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T01:57:13+00:00",
+ "generatedAt": "2026-12-11T02:06:25+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 16
+   "kept": 15
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 27
+   "kept": 26
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -168,16 +168,16 @@
   {
    "id": "290e8a6fbac971eb",
    "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
-   "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Australian attorney general’s department hit by cyber-attack as Woolworths remains offline The lieutenant…",
+   "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albanese defends…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-   "date": "2026-12-11T01:44:45+00:00",
+   "date": "2026-12-11T01:56:49+00:00",
    "topic": "asia",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/7751266f54938787c1ea1eb5db1736e14454b6d7/786_0_7857_6286/master/7857.jpg?width=700&quality=85&auto=format&fit=max&s=c4bb4a32166c859f528cad893e5f16cc",
+    "url": "https://i.guim.co.uk/img/media/4a52af8aeb7470a26acd832ac7e8f60ac0ed2a39/1379_0_7857_6286/master/7857.jpg?width=700&quality=85&auto=format&fit=max&s=c2f9ac1519e3e4044cf196d9be9fd592",
     "w": 700,
     "h": 560,
     "credit": "Photograph: Bianca de Marchi/AAP"
@@ -191,7 +191,7 @@
    "summary": "Resolution introduced by outgoing Republican congressman Thomas Massie passes with 213-208 votes",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-   "date": "2026-12-11T01:39:14+00:00",
+   "date": "2026-12-11T01:50:48+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -206,6 +206,25 @@
    "addedAt": "2026-12-10T12:19:44+00:00"
   },
   {
+   "id": "5522756781a3b679",
+   "title": "Federal, Ontario governments working on deal to prevent sale of Stellantis assembly plant",
+   "summary": "The federal and provincial governments are finalizing a deal to keep a Brampton, Ont., assembly plant in the hands of Stellantis and halt a previously announced sale to armoured vehicle maker Roshel, sources confirm to CBC News.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/canada/toronto/brampton-stellantis-plant-deal-ottawa-ontario-9.7456942?cmp=rss",
+   "date": "2026-12-11T01:50:20+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/f2765eb0-da67-4f4a-97ed-4a721416571c,1786734150949/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C433%2C5127%2C2883%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T02:06:25+00:00"
+  },
+  {
    "id": "86efb6579db17acf",
    "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
    "summary": "Jensen Huang's third appearance before US Congress receives cool reaction from lawmakers.",
@@ -217,10 +236,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261210__E27969E__v1__MidRes__UsPoliticsCongressNvidiaHuang-1796949918_7e1fee-1796950027.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261210__E27969E__v1__MidRes__UsPoliticsCongressNvidiaHuang-1796949918_7e1fee-1796950027.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261210__E27969E__v1__MidRes__UsPoliticsCongressNvidiaHuang-1796949918_7e1fee-1796950027.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261210__E27969E__v1__MidRes__UsPoliticsCongressNvidiaHuang-1796949918_7e1fee-1796950027.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-11T01:57:13+00:00"
@@ -286,6 +305,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T01:00:33+00:00"
+  },
+  {
+   "id": "16576b2773649e94",
+   "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+   "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-11T00:12:22+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1b0c/live/f9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1b0c/live/f9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T02:06:25+00:00"
   },
   {
    "id": "1cef4d712047e8ec",
@@ -676,9 +715,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/bc90e23a-c1bf-4063-9e24-151ccb0f4d51,1796937971094/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C169%2C8256%2C4644%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/bc90e23a-c1bf-4063-9e24-151ccb0f4d51,1796937971094/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C169%2C8256%2C4644%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-10T22:00:48+00:00"
@@ -702,6 +741,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T21:51:11+00:00"
+  },
+  {
+   "id": "a7835e02a3dd05e6",
+   "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+   "summary": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T21:37:53+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b59d/live/ba00f150-f4e8-11f1-8b27-0d794c29198a.jpg",
+    "w": 1200,
+    "h": 676,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b59d/live/ba00f150-f4e8-11f1-8b27-0d794c29198a.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T02:06:25+00:00"
   },
   {
    "id": "92e273bb8a955d8b",
@@ -8169,66 +8228,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T19:52:10+00:00"
-  },
-  {
-   "id": "20783552a599ab25",
-   "title": "Trump administration told Congress it does not track people it deports to third countries",
-   "summary": "Senate Democrats release report suggesting third-country deportation policy is operating with little oversight The Trump administration told Congress it does not track people it deports to third countries, even as some migrants report beatings and months of…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/trump-administration-congress-deportation-tracking",
-   "date": "2026-12-08T19:16:41+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Lindsey Wasson/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b8dc74e880b8b6b3b616c2797fa44a4be68eede0/66_0_4035_3228/master/4035.jpg?width=700&quality=85&auto=format&fit=max&s=ac9f96e7bd63dab6fa09b3291781adc7",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T17:40:32+00:00"
-  },
-  {
-   "id": "3b43d400db27e609",
-   "title": "Cuba demands federal government address incident where Canadian pilot flew over Havana",
-   "summary": "Cuba's foreign ministry is calling on the Canadian government to address an incident where a Canadian pilot reportedly flew over Havana dropping leaflets last Friday.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/canadian-pilot-havana-cuba-government-responds-9.7452939?cmp=rss",
-   "date": "2026-12-08T19:13:24+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/4747d924-8109-402f-a5a3-83feceb0f17b,1796755896423/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C457%2C1178%2C662%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T19:24:28+00:00"
-  },
-  {
-   "id": "9d24bb98e24abbf2",
-   "title": "Ottawa says it expects Stellantis 'commitments to be honoured' as possible Windsor shift cut looms",
-   "summary": "The Canadian government says it expects global automaker Stellantis to honour its commitments to the country as possible job cuts now loom at facilities in two Ontario cities.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/canada/windsor/stellantis-joly-funding-windsor-third-shift-brampton-unifor-9.7452829?cmp=rss",
-   "date": "2026-12-08T19:03:22+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/4b9441ff-2e42-4479-af2e-0f03d222c3d7,1796757197343/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C283%2C5425%2C3051%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T20:01:54+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T10:53:01+00:00",
+ "generatedAt": "2026-12-11T11:02:14+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "0957a7c26002067c",
+   "title": "Economy versus security: What’s at stake as Modi visits Canada",
+   "summary": "India's Prime Minister Narendra Modi's visit, Prime Minister Mark Carney has said, is intended to show the two countries are working towards an \"enhanced\" trading relationship.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12187657/modi-visit-carney-economy/",
+   "date": "2026-12-11T11:00:51+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/CP176470402-e1796932476141.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1120,
+    "h": 747,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/CP176470402-e1796932476141.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T11:02:14+00:00"
+  },
   {
    "id": "3be41be877c58f1e",
    "title": "Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live",
@@ -421,10 +443,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-10T22:19:43+00:00"
@@ -6253,7 +6275,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8214,26 +8236,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T17:12:17+00:00"
-  },
-  {
-   "id": "4ae1a397801eb550",
-   "title": "Mute at first, Quebec's separatist leader ends up dominating premiers' meeting",
-   "summary": "Paul St-Pierre Plamondon bristles after Wab Kinew's remarks on religious rights, then pitches a \"common front\" against Ottawa over funding.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/political-opinion/mute-at-first-quebec-s-separatist-leader-ends-up-dominating-premiers-meeting/article_cfc3b5b9-016b-40c5-93a1-7ca1400c1110.html",
-   "date": "2026-12-09T00:15:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/ea/7eabb9a6-ef54-5ded-91e5-f0d5acc5b37c/6b189ba659b31.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/ea/7eabb9a6-ef54-5ded-91e5-f0d5acc5b37c/6b189ba659b31.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T00:45:35+00:00"
   }
  ]
 }

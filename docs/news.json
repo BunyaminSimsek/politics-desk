@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T13:21:16+00:00",
+ "generatedAt": "2026-12-11T13:30:34+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -217,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b3230cde31f67dbc7ed3417e9f978421a3943658/786_0_7857_6286/master/7857.jpg?width=700&quality=85&auto=format&fit=max&s=c72ef89bee17d92fd60d10e0a1f5ca95",
-    "w": 700,
+    "credit": "Photograph: Bianca de Marchi/AAP",
     "h": 560,
-    "credit": "Photograph: Bianca de Marchi/AAP"
+    "url": "https://i.guim.co.uk/img/media/b3230cde31f67dbc7ed3417e9f978421a3943658/786_0_7857_6286/master/7857.jpg?width=700&quality=85&auto=format&fit=max&s=c72ef89bee17d92fd60d10e0a1f5ca95",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-11T00:13:41+00:00"
@@ -1444,7 +1444,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/brampton-stellantis-plant-deal-ottawa-ontario-9.7456942?cmp=rss",
    "date": "2026-12-11T01:50:20+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -5459,7 +5459,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6597,7 +6597,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "analysis",

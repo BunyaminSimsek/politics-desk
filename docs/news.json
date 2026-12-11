@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T05:30:47+00:00",
+ "generatedAt": "2026-12-11T05:39:58+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "290e8a6fbac971eb",
+   "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+   "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+   "date": "2026-12-11T05:19:36+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Hilary Wardhaugh/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/04378f6e2f5179fdacf9e821b29fa83b5a20e882/295_0_2952_2363/master/2952.jpg?width=700&quality=85&auto=format&fit=max&s=3f5c5850440968ef2402cf98c5117ad6",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T01:09:43+00:00"
+  },
+  {
    "id": "6627a964533aeb5b",
    "title": "South African teen bypasses airport travel checks to board flight to Hong Kong",
    "summary": "The airport operator blamed a third-party service provider for the security failure.",
@@ -184,6 +204,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T05:21:37+00:00"
+  },
+  {
+   "id": "d7bb9fe8847a9c85",
+   "title": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
+   "summary": "Pro-Hezbollah protests entered their 10th day in Beirut, with roadblocks forcing a cabinet meeting postponement.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
+   "date": "2026-12-11T05:11:05+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796965859.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796965859.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T05:39:58+00:00"
   },
   {
    "id": "9180e95f1eac2fac",
@@ -244,26 +286,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T05:21:37+00:00"
-  },
-  {
-   "id": "290e8a6fbac971eb",
-   "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
-   "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-   "date": "2026-12-11T05:00:40+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Hilary Wardhaugh/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/04378f6e2f5179fdacf9e821b29fa83b5a20e882/295_0_2952_2363/master/2952.jpg?width=700&quality=85&auto=format&fit=max&s=3f5c5850440968ef2402cf98c5117ad6",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T01:09:43+00:00"
   },
   {
    "id": "1cef4d712047e8ec",
@@ -8206,26 +8228,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T20:48:59+00:00"
-  },
-  {
-   "id": "f607892ea3778848",
-   "title": "Trump assistant Natalie Harp faces scrutiny over cancer claims in new report",
-   "summary": "President’s close aide has claimed diagnoses of leukemia and bone cancer, and said Right to Try Act saved her life Natalie Harp, Donald Trump’s executive assistant , is facing renewed scrutiny following allegations that her past accounts of her medical…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/trump-assistant-natalie-harp-medical-history-claims",
-   "date": "2026-12-08T20:28:57+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kevin Dietsch/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/15ae8e6e3150c671aaa67ebb690d9c33a06b9b91/443_0_4414_3533/master/4414.jpg?width=700&quality=85&auto=format&fit=max&s=f76a0f4750c624a7d964aa38f85f62ad",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T20:39:41+00:00"
   }
  ]
 }

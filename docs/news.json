@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T21:29:19+00:00",
+ "generatedAt": "2026-12-11T21:38:28+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,32 +166,12 @@
  ],
  "items": [
   {
-   "id": "485471e41fc548fa",
-   "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-   "summary": "Governor Wes Moore declared emergency as state shut down unemployment insurance portal in response to attacks Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-   "date": "2026-12-11T21:17:05+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=700&quality=85&auto=format&fit=max&s=aa907a83d5be5f3be94400d08acb22a0",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: Jamie Sabau/Getty Images"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T21:29:19+00:00"
-  },
-  {
    "id": "3fa350ced0cee7eb",
    "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
    "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-   "date": "2026-12-11T21:14:30+00:00",
+   "date": "2026-12-11T21:32:17+00:00",
    "topic": "ukraine",
    "region": "world",
    "tags": [
@@ -206,6 +186,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T11:11:40+00:00"
+  },
+  {
+   "id": "485471e41fc548fa",
+   "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+   "summary": "Governor Wes Moore declared emergency as state shut down unemployment insurance portal in response to attacks Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+   "date": "2026-12-11T21:17:05+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Jamie Sabau/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=700&quality=85&auto=format&fit=max&s=aa907a83d5be5f3be94400d08acb22a0",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T21:29:19+00:00"
   },
   {
    "id": "39e6eb5dc062d6ce",
@@ -246,6 +246,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T13:39:44+00:00"
+  },
+  {
+   "id": "b83a1427c1a1aab4",
+   "title": "Live updates: Modi now in Toronto; tensions arise outside of Rogers Centre ahead of rally",
+   "summary": "India's Prime Minister Narendra Modi will hold a rally at the Rogers Centre, which is expected to draw over 30,000 people.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/modi-visits-canada-carney-live/article_ca79f74c-b45e-441b-9d21-7b07140baa64.html",
+   "date": "2026-12-11T21:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/db/7dbf4554-de5d-506c-9969-81de42a75f3e/6b1c697c2e8d8.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/db/7dbf4554-de5d-506c-9969-81de42a75f3e/6b1c697c2e8d8.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T10:06:42+00:00"
   },
   {
    "id": "8b3965dad9e6f1ad",
@@ -630,26 +650,6 @@
    "addedAt": "2026-12-11T18:49:09+00:00"
   },
   {
-   "id": "b83a1427c1a1aab4",
-   "title": "Live updates: Modi now in Toronto; tensions arise outside of Rogers Centre ahead of rally",
-   "summary": "India's Prime Minister Narendra Modi will hold a rally at the Rogers Centre, which is expected to draw over 30,000 people.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/modi-visits-canada-carney-live/article_ca79f74c-b45e-441b-9d21-7b07140baa64.html",
-   "date": "2026-12-11T18:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/48/d4848af0-4bff-559f-a958-2529d8928ac6/6b1c52462639d.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/48/d4848af0-4bff-559f-a958-2529d8928ac6/6b1c52462639d.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T10:06:42+00:00"
-  },
-  {
    "id": "c28d1c5b1172d0db",
    "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
    "summary": "Remains of first Norman king of England to be exhumed next year could reveal his hair, skin and eye colour All that is left of him is a thigh bone, but France will next year mark the 1,000th birthday of William the Conqueror by unearthing what little remains…",
@@ -841,9 +841,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/d134eb24-500a-496d-8096-19ea8f5d4131,1772739352492/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C17%2C4942%2C2779%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/d134eb24-500a-496d-8096-19ea8f5d4131,1772739352492/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C17%2C4942%2C2779%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-11T17:33:09+00:00"
@@ -1115,7 +1115,7 @@
   {
    "id": "1a63a8bcc7a8848e",
    "title": "Counter-intelligence officer sentenced to demotion, $20,000 fine over intel leak",
-   "summary": "OTTAWA - A military judge has sentenced a Canadian counter-intelligence officer to a $20,000 fine, a severe reprimand and a rank demotion for leaking sensitive information to a foreign country.",
+   "summary": "OTTAWA - A military judge sentenced a Canadian counter-intelligence officer on Friday to an “unprecedented” $20,000 fine, a severe reprimand and a rank demotion for leaking sensitive information to a foreign country.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/counter-intelligence-officer-sentenced-to-demotion-20-000-fine-over-intel-leak/article_d4f825e8-07f6-575c-8a00-98d1c9fe7914.html",
    "date": "2026-12-11T15:39:48+00:00",
@@ -7742,7 +7742,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "analysis",

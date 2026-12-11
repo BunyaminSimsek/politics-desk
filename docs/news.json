@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T23:11:27+00:00",
+ "generatedAt": "2026-12-11T23:20:34+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -186,6 +186,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T11:11:40+00:00"
+  },
+  {
+   "id": "f27de7a33703b635",
+   "title": "Explainer: How the Governor General's comments on Israel triggered controversy",
+   "summary": "OTTAWA - Gov. Gen. Louise Arbour this week called allegations of Israeli war crimes in Gaza and Lebanon \"very credible.\"",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/explainer-how-the-governor-general-s-comments-on-israel-triggered-controversy/article_3610a3a4-1f37-5c3d-a976-874a2813129e.html",
+   "date": "2026-12-11T22:58:59+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "analysis",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/d8/5d8da62f-b151-5e9a-bc85-00369eb9c4ba/6b1c8071559bf.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/d8/5d8da62f-b151-5e9a-bc85-00369eb9c4ba/6b1c8071559bf.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T23:20:34+00:00"
   },
   {
    "id": "485471e41fc548fa",
@@ -351,7 +371,7 @@
   },
   {
    "id": "b83a1427c1a1aab4",
-   "title": "Modi lands in Toronto for rally amid protests at Rogers Centre",
+   "title": "Modi supporters revel in cultural performances at Rogers Centre rally, while crowd of protesters thins out",
    "summary": "India's Prime Minister Narendra Modi will hold a rally at the Rogers Centre, which is expected to draw over 30,000 people.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/modi-visits-canada-carney-live/article_ca79f74c-b45e-441b-9d21-7b07140baa64.html",
@@ -6706,7 +6726,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -7844,7 +7864,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8222,28 +8242,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T13:44:56+00:00"
-  },
-  {
-   "id": "d8f8bc5459b6bac2",
-   "title": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war?",
-   "summary": "Analysts warn that protectionism alone cannot restore Europe's competitiveness.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss",
-   "date": "2026-12-09T13:31:14+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "trade"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20250702__64JY8WE__v1__HighRes__BelgiumEuChinaDiplomacy-1751491880-1796819303.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20250702__64JY8WE__v1__HighRes__BelgiumEuChinaDiplomacy-1751491880-1796819303.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T14:04:15+00:00"
   }
  ]
 }

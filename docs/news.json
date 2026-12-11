@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T16:37:51+00:00",
+ "generatedAt": "2026-12-11T16:46:52+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "BBC News",
@@ -53,7 +53,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
    "ok": true,
-   "kept": 13
+   "kept": 14
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "66744aed3d5f75ef",
+   "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+   "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-11T16:43:48+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d4c5/live/8d65c780-f581-11f1-a11e-7d1d67700488.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d4c5/live/8d65c780-f581-11f1-a11e-7d1d67700488.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T16:46:52+00:00"
+  },
+  {
+   "id": "d0faca964a5337d4",
+   "title": "‘Short-sighted’: Ford government slams Toronto’s ‘hyperscale’ data centre moratorium",
+   "summary": "The vote was immediately met with derision from Premier Doug Ford who accused city councillors of being \"short sighted\" and called on Mayor Chow to reverse the decision.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12189060/toronto-data-centre-moratorium-ontario-reaction/",
+   "date": "2026-12-11T16:42:05+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2024/11/CP170091438.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2024/11/CP170091438.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T16:46:52+00:00"
+  },
+  {
    "id": "9ff7ca3f9bb337e5",
    "title": "Jerusalem Daily: Eisenkot Takes Power in Israel",
    "summary": "Gadi Eisenkot becomes Israel’s new prime minister, ending Benjamin Netanyahu’s long grip on power.",
@@ -186,6 +228,26 @@
    "addedAt": "2026-12-11T16:28:27+00:00"
   },
   {
+   "id": "8b50d0d436169e27",
+   "title": "A political blame game has emerged after New York City subway killing of Jacky Jie Cai Liang",
+   "summary": "Since the fatal beating of the Chinese chef, rightwing commentators have leapt in to stoke racial fears and distort crime figures Family of Jacky Jie Cai Liang urge people outraged after chef’s brutal killing to come together The death of a 42-year-old chef…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/11/new-york-subway-attack-jacky-jie-cai-liang",
+   "date": "2026-12-11T16:20:44+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: SelÃ§uk Acar/Anadolu/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/7a4308956d032abfae58432de00b889a65dc6982/310_0_4216_3373/master/4216.jpg?width=700&quality=85&auto=format&fit=max&s=23520f29122f08d5fc5a35623403dd4d",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T12:07:25+00:00"
+  },
+  {
    "id": "2e83db5bcc05ec98",
    "title": "CAF officer demoted, reprimanded and fined in leaking case",
    "summary": "Matthew Robar, who was a master warrant officer in the Canadian Armed Forces, had pleaded guilty to three charges.",
@@ -197,10 +259,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/0c/80c795c1-088e-563c-8975-8d6ac8ce3b07/6b1983aebca7b.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 804,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/0c/80c795c1-088e-563c-8975-8d6ac8ce3b07/6b1983aebca7b.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/0c/80c795c1-088e-563c-8975-8d6ac8ce3b07/6b1983aebca7b.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/0c/80c795c1-088e-563c-8975-8d6ac8ce3b07/6b1983aebca7b.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-11T16:37:51+00:00"
@@ -654,7 +716,7 @@
   },
   {
    "id": "ef44a049b1310ec2",
-   "title": "Stellantis agrees to stop sale of its Ontario plant. What’s in the deal?",
+   "title": "Stellantis Ontario plant job guarantees still unclear as new deal reached",
    "summary": "The announcement came early Friday in a joint statement from Stellantis, the Ontario and federal governments, and Unifor, which represents about 2,200 workers at the plant.",
    "source": "Global News",
    "url": "https://globalnews.ca/news/12188892/stellantis-brampton-assembly-plant-sale/",
@@ -808,26 +870,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T12:25:46+00:00"
-  },
-  {
-   "id": "8b50d0d436169e27",
-   "title": "A political blame game has emerged after New York City subway killing of Jacky Jie Cai Liang",
-   "summary": "Since the fatal beating of the Chinese chef, rightwing commentators have leapt in to stoke racial fears and distort crime figures Family of Jacky Jie Cai Liang urge people outraged after chef’s brutal killing to come together The death of a 42-year-old chef…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/11/new-york-subway-attack-jacky-jie-cai-liang",
-   "date": "2026-12-11T12:00:07+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: SelÃ§uk Acar/Anadolu/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/7a4308956d032abfae58432de00b889a65dc6982/310_0_4216_3373/master/4216.jpg?width=700&quality=85&auto=format&fit=max&s=23520f29122f08d5fc5a35623403dd4d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T12:07:25+00:00"
   },
   {
    "id": "1087fe3c9fae2d4e",
@@ -8192,45 +8234,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-09T09:53:03+00:00"
-  },
-  {
-   "id": "e75e340b97c622f4",
-   "title": "Constitutional law expert on SCOTUS third-country deportations case",
-   "summary": "NPR's A Martinez speaks to constitutional law expert Kim Wehle about the arguments the Supreme Court will hear on third-country deportations.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6069538/constitutional-law-expert-on-scotus-third-country-deportations-case",
-   "date": "2026-12-09T09:41:42+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-09T09:53:03+00:00"
-  },
-  {
-   "id": "d7e5ec97c8abf6f2",
-   "title": "Changes to Australia’s building code could lead to hotter homes and higher bills, housing advocates warn",
-   "summary": "Proposed changes to energy efficiency and accessibility rules to speed up new housing builds could hit renters hardest Get our daily political email , free app or daily news podcast Labor’s plans to wind back energy and accessibility regulations for…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia",
-   "date": "2026-12-09T09:25:32+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "housing"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Dan Himbrechts/AAP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/1b7a81a14def47b6c20948dfdd968131d2cb8ec6/578_0_6650_5320/master/6650.jpg?width=700&quality=85&auto=format&fit=max&s=0322f0e30b93a7ba54ee40953aa40506",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T08:11:51+00:00"
   }
  ]
 }

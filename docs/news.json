@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T01:47:34+00:00",
+ "generatedAt": "2026-12-11T01:57:13+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "290e8a6fbac971eb",
+   "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+   "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Australian attorney general’s department hit by cyber-attack as Woolworths remains offline The lieutenant…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+   "date": "2026-12-11T01:44:45+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/7751266f54938787c1ea1eb5db1736e14454b6d7/786_0_7857_6286/master/7857.jpg?width=700&quality=85&auto=format&fit=max&s=c4bb4a32166c859f528cad893e5f16cc",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Bianca de Marchi/AAP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T01:09:43+00:00"
+  },
+  {
    "id": "09eea68bc4ad92a6",
    "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – US politics live",
    "summary": "Resolution introduced by outgoing Republican congressman Thomas Massie passes with 213-208 votes",
@@ -186,12 +206,32 @@
    "addedAt": "2026-12-10T12:19:44+00:00"
   },
   {
+   "id": "86efb6579db17acf",
+   "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
+   "summary": "Jensen Huang's third appearance before US Congress receives cool reaction from lawmakers.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
+   "date": "2026-12-11T01:34:40+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261210__E27969E__v1__MidRes__UsPoliticsCongressNvidiaHuang-1796949918_7e1fee-1796950027.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261210__E27969E__v1__MidRes__UsPoliticsCongressNvidiaHuang-1796949918_7e1fee-1796950027.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T01:57:13+00:00"
+  },
+  {
    "id": "51c0c4bc806b16e7",
    "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
    "summary": "Leaders of US, France, UK, EU and Ukraine among those congratulating Eisenkot, who appeared emotional as he read and signed pledge of allegiance Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-   "date": "2026-12-11T01:28:31+00:00",
+   "date": "2026-12-11T01:32:51+00:00",
    "topic": "mideast",
    "region": "world",
    "tags": [
@@ -206,26 +246,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T12:56:43+00:00"
-  },
-  {
-   "id": "290e8a6fbac971eb",
-   "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
-   "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Anthony Albanese has…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-   "date": "2026-12-11T01:24:51+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Hilary Wardhaugh/AAP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/0e9dca7c9e94446383a80bbc5d2065a6fe806b55/250_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=4c96939d59af8e4e6889fc00b56b1bbf",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T01:09:43+00:00"
   },
   {
    "id": "19f0821b38da80e8",
@@ -1425,9 +1445,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/0192e652-94ef-4150-8107-f8cd19ebcc77,1796920824051/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/0192e652-94ef-4150-8107-f8cd19ebcc77,1796920824051/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-10T21:41:34+00:00"
@@ -4755,7 +4775,7 @@
    "id": "dbf833782c6779d9",
    "title": "Carney won't attend Modi's Toronto stadium rally on Friday",
    "summary": "Prime Minister Mark Carney will not attend a rally Indian Prime Minister Narendra Modi is planning to hold in Toronto this week.",
-   "source": "CBC Toronto",
+   "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/carney-modi-rally-9.7454568?cmp=rss",
    "date": "2026-12-09T19:09:42+00:00",
    "topic": "federal",
@@ -8209,28 +8229,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T20:01:54+00:00"
-  },
-  {
-   "id": "a7ab1925fde42d26",
-   "title": "Supreme court justices appear split over Trump-backed push for voters to prove citizenship – as it happened",
-   "summary": "This blog is now closed. You can read our full report here: US supreme court seems split on GOP purges of voter rolls Justice Amy Coney Barrett also earlier pointed out that federal law still allows the removal of non-citizens close to elections, as long as…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
-   "date": "2026-12-08T18:45:35+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Eric Lee/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/5d4b55eeb5e9a165bec4bbb2714cb5f8eb558fba/917_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=dcfcc25e73c8cd3fde1841e6addf1cba",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T15:27:33+00:00"
   }
  ]
 }

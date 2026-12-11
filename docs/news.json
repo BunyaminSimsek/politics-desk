@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T09:48:15+00:00",
+ "generatedAt": "2026-12-11T09:57:35+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "1cef4d712047e8ec",
+   "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+   "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-11T09:53:07+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e5ca/live/a8038820-f518-11f1-9d1b-c5903865e9ad.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e5ca/live/a8038820-f518-11f1-9d1b-c5903865e9ad.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T22:19:43+00:00"
+  },
+  {
+   "id": "3be41be877c58f1e",
+   "title": "Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live",
+   "summary": "A security researcher claims he discovered security flaws in immigration systems of six nations Hello and welcome to the UK politics live blog.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates",
+   "date": "2026-12-11T09:44:41+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/b5a30bb5a4b6452d787f2096454bd0898b73af40/244_0_2512_2010/master/2512.jpg?width=700&quality=85&auto=format&fit=max&s=f3c5f27123f9f95b11e5508d18f86da6",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Jonathan Brady/Pool PA/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T09:57:35+00:00"
+  },
+  {
    "id": "ab8eb18dfb981745",
    "title": "Rep. Raja Krishnamoorthi on Jensen Huang's third appearance before Congress",
    "summary": "NPR's A Martínez speaks with Rep. Raja Krishnamoorthi, D-Ill., about Nvidia CEO Jensen Huang's testimony in a closed-door session with the House Intelligence Committee.",
@@ -194,6 +236,28 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-11T09:48:15+00:00"
+  },
+  {
+   "id": "5a4dfcf8f6c731c1",
+   "title": "French PM faces no-confidence motions over social security budget plans for 2027 – Europe live",
+   "summary": "Sébastien Lecornu has made a concession to Marine Le Pen’s National Rally in a bid to win their support Meanwhile, I am also monitoring reports of a car explosion near Sophia Square in central Kyiv, and the capital’s mayor Vitaly Klitschko said “preliminary…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+   "date": "2026-12-11T09:40:21+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Jumeau Alexis/ABACA/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/ab3bb35b4b7847fa19695a9ca90b8dd2b8248121/1173_0_5611_4491/master/5611.jpg?width=700&quality=85&auto=format&fit=max&s=0febfd2c742320b79157fc40bd0003f6",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T08:52:57+00:00"
   },
   {
    "id": "679b72c2051b49d3",
@@ -329,28 +393,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T09:11:14+00:00"
-  },
-  {
-   "id": "5a4dfcf8f6c731c1",
-   "title": "French PM faces no-confidence motions over social security budget plans for 2027 – Europe live",
-   "summary": "Sébastien Lecornu has made a concession to Marine Le Pen’s National Rally in a bid to win their support The debate in the French National Assembly is now under way. I am keeping an eye on this for you in the background.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-   "date": "2026-12-11T08:52:00+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jumeau Alexis/ABACA/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ab3bb35b4b7847fa19695a9ca90b8dd2b8248121/1173_0_5611_4491/master/5611.jpg?width=700&quality=85&auto=format&fit=max&s=0febfd2c742320b79157fc40bd0003f6",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T08:52:57+00:00"
   },
   {
    "id": "3bff4e5e0b863324",
@@ -685,26 +727,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T05:21:37+00:00"
-  },
-  {
-   "id": "1cef4d712047e8ec",
-   "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-   "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-11T04:22:31+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e5ca/live/a8038820-f518-11f1-9d1b-c5903865e9ad.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e5ca/live/a8038820-f518-11f1-9d1b-c5903865e9ad.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T22:19:43+00:00"
   },
   {
    "id": "8636efcb8742935a",
@@ -6051,7 +6073,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8215,26 +8237,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T00:36:19+00:00"
-  },
-  {
-   "id": "8aca77d0639c9604",
-   "title": "Montreal-area mayor explains why city is flying an Israeli flag outside town hall",
-   "summary": "Hampstead Mayor Jeremy Levi, who was recently fined for making anti-Palestine comments online, said he wants to support the wishes of the local community.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/news/canada/montreal-area-mayor-explains-why-city-is-flying-an-israeli-flag-outside-town-hall/article_b1486743-154e-5689-8d61-fda0f0c120a5.html",
-   "date": "2026-12-08T22:44:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 927,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/53/a530f0d6-99d2-52ad-a4b5-7b222df0d5f4/6b18899a4d3a5.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/53/a530f0d6-99d2-52ad-a4b5-7b222df0d5f4/6b18899a4d3a5.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T23:01:43+00:00"
   }
  ]
 }

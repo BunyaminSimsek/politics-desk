@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T19:55:37+00:00",
+ "generatedAt": "2026-12-11T20:05:08+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 15
+   "kept": 16
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -415,7 +415,7 @@
   },
   {
    "id": "f61faa33d12a5b64",
-   "title": "Modi lands in Toronto as protesters gather ahead of rally that will kick off Indian PM's Canada visit",
+   "title": "Modi lands in Canada as protesters, supporters face off outside rally venue in Toronto",
    "summary": "",
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/livestory/india-prime-minister-narendra-modi-visit-canada-toronto-rally-live-updates-9.7456812?cmp=rss",
@@ -685,9 +685,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/9c7267a1-c45a-4893-ae92-58517824a10d,1797011551176/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5175%2C2910%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/9c7267a1-c45a-4893-ae92-58517824a10d,1797011551176/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5175%2C2910%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-11T17:23:38+00:00"
@@ -868,9 +868,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/d3bb60d0-98c2-44f4-a651-e2fab6a948ee,1797018924392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C459%2C7520%2C4230%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/d3bb60d0-98c2-44f4-a651-e2fab6a948ee,1797002511463/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C459%2C7520%2C4230%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-11T16:18:47+00:00"
@@ -949,9 +949,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1.6087005,1625094895000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1.6087005,1625094895000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-11T15:51:04+00:00"
@@ -6407,7 +6407,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

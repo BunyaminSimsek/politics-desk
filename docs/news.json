@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T21:20:07+00:00",
+ "generatedAt": "2026-12-11T21:29:19+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 25
+   "kept": 26
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "485471e41fc548fa",
+   "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+   "summary": "Governor Wes Moore declared emergency as state shut down unemployment insurance portal in response to attacks Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+   "date": "2026-12-11T21:17:05+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=700&quality=85&auto=format&fit=max&s=aa907a83d5be5f3be94400d08acb22a0",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Jamie Sabau/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T21:29:19+00:00"
+  },
+  {
+   "id": "3fa350ced0cee7eb",
+   "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+   "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+   "date": "2026-12-11T21:14:30+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Xinhua/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T11:11:40+00:00"
+  },
+  {
    "id": "39e6eb5dc062d6ce",
    "title": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
    "summary": "New York Mayor Zohran Mamdani welcomed Benjamin Netanyahu’s departure as Israeli prime minister.",
@@ -177,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797023461.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797023461.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797023461.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797023461.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-11T21:20:07+00:00"
@@ -206,28 +248,6 @@
    "addedAt": "2026-12-11T13:39:44+00:00"
   },
   {
-   "id": "3fa350ced0cee7eb",
-   "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
-   "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-   "date": "2026-12-11T21:04:38+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Xinhua/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T11:11:40+00:00"
-  },
-  {
    "id": "8b3965dad9e6f1ad",
    "title": "Why India’s Modi visit to Canada is dividing the diaspora",
    "summary": "As India's prime minister arrives in Canada, some communities have embraced his visit while others have objected.",
@@ -239,10 +259,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1c20c5f2d8-1797005510.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1c20c5f2d8-1797005510.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1c20c5f2d8-1797005510.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1c20c5f2d8-1797005510.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-11T21:20:07+00:00"
@@ -7722,7 +7742,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8223,28 +8243,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T13:35:49+00:00"
-  },
-  {
-   "id": "f8de7504a405dd32",
-   "title": "Supreme court to hear challenge to Trump’s ‘third country’ deportation policy | First Thing",
-   "summary": "Advocates claim the policy of deporting people from the US to places where they have no ties puts people at risk. Plus the search for a deadly tiger in India – using elephants Don’t already get First Thing in your inbox? Sign up here Good morning.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/09/first-thing-supreme-court-challenge-trump-deportation",
-   "date": "2026-12-09T13:02:07+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kathleen Flynn/The Guardian",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/00186dd25cf3c072a5463c5c1cf5488d6ae783ce/312_0_4583_3668/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=a7b3f2782cb07c32a3ecf281baa5c53c",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T13:16:27+00:00"
   }
  ]
 }

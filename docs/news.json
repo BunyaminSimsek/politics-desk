@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T12:07:25+00:00",
+ "generatedAt": "2026-12-11T12:16:31+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -149,7 +149,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/africa/rss",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "The Conversation",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/7a4308956d032abfae58432de00b889a65dc6982/310_0_4216_3373/master/4216.jpg?width=700&quality=85&auto=format&fit=max&s=23520f29122f08d5fc5a35623403dd4d",
-    "w": 700,
+    "credit": "Photograph: SelÃ§uk Acar/Anadolu/Getty Images",
     "h": 560,
-    "credit": "Photograph: SelÃ§uk Acar/Anadolu/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/7a4308956d032abfae58432de00b889a65dc6982/310_0_4216_3373/master/4216.jpg?width=700&quality=85&auto=format&fit=max&s=23520f29122f08d5fc5a35623403dd4d",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-11T12:07:25+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/86f0539ab34d85f08fbc08f9bac74f82262820d3/542_0_5417_4335/master/5417.jpg?width=700&quality=85&auto=format&fit=max&s=3ffd7cbce2121a7db909e8079753f3c5",
-    "w": 700,
+    "credit": "Photograph: Leonardo Fernández Viloria/Reuters",
     "h": 560,
-    "credit": "Photograph: Leonardo Fernández Viloria/Reuters"
+    "url": "https://i.guim.co.uk/img/media/86f0539ab34d85f08fbc08f9bac74f82262820d3/542_0_5417_4335/master/5417.jpg?width=700&quality=85&auto=format&fit=max&s=3ffd7cbce2121a7db909e8079753f3c5",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-11T12:07:25+00:00"
@@ -217,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/8848b7e1676560b67d0372925eb857b135137cb7/936_0_4629_3704/master/4629.jpg?width=700&quality=85&auto=format&fit=max&s=683e37227434406a3bb7670f48b4cfec",
-    "w": 700,
+    "credit": "Photograph: Bloomberg/Getty Images",
     "h": 560,
-    "credit": "Photograph: Bloomberg/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/8848b7e1676560b67d0372925eb857b135137cb7/936_0_4629_3704/master/4629.jpg?width=700&quality=85&auto=format&fit=max&s=683e37227434406a3bb7670f48b4cfec",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-11T12:07:25+00:00"
@@ -237,10 +237,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/a23990fa6c00d844f8148eeaea7fe819899d6344/309_0_3093_2475/master/3093.jpg?width=700&quality=85&auto=format&fit=max&s=69780dc32df65b238f8e5340b6a3e93e",
-    "w": 700,
+    "credit": "Photograph: AP",
     "h": 560,
-    "credit": "Photograph: AP"
+    "url": "https://i.guim.co.uk/img/media/a23990fa6c00d844f8148eeaea7fe819899d6344/309_0_3093_2475/master/3093.jpg?width=700&quality=85&auto=format&fit=max&s=69780dc32df65b238f8e5340b6a3e93e",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-11T12:07:25+00:00"
@@ -248,7 +248,7 @@
   {
    "id": "5e01dc35112b2124",
    "title": "Eritrea condemns UK’s visa ban over migrant returns",
-   "summary": "Home Office has banned all visitors from Eritrea it refused to accept migrant returns Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.",
+   "summary": "Home Office has banned all visitors from Eritrea after it refused to take back refused asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
    "date": "2026-12-11T11:48:18+00:00",
@@ -560,7 +560,7 @@
   },
   {
    "id": "53a41c914d8df192",
-   "title": "Federal THC ban is a buzzkill for customers and businesses",
+   "title": "A Federal THC ban is a buzzkill for customers and businesses",
    "summary": "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles.",
    "source": "NPR",
    "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",

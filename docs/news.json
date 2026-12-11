@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T13:11:42+00:00",
+ "generatedAt": "2026-12-11T13:21:16+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "3fa350ced0cee7eb",
+   "title": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
+   "summary": "There are growing hopes a shutdown can be avoided after Republican leaders ditched plans to push through broader spending package",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+   "date": "2026-12-11T13:12:06+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Xinhua/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T11:11:40+00:00"
+  },
+  {
    "id": "ef44a049b1310ec2",
    "title": "Stellantis agrees to reverse sale of idled Ontario assembly plant",
    "summary": "The announcement came early Friday in a joint statement from Stellantis, the Ontario and federal governments, and Unifor, which represents about 2,200 workers at the plant.",
@@ -177,13 +197,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Stellantis-Brampton.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Stellantis-Brampton.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Stellantis-Brampton.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Stellantis-Brampton.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-11T13:11:42+00:00"
+  },
+  {
+   "id": "5f0d6a9d36c42873",
+   "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
+   "summary": "Department store says customer data stolen as intelligence agency boss says ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+   "date": "2026-12-11T13:08:44+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/b3230cde31f67dbc7ed3417e9f978421a3943658/786_0_7857_6286/master/7857.jpg?width=700&quality=85&auto=format&fit=max&s=c72ef89bee17d92fd60d10e0a1f5ca95",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Bianca de Marchi/AAP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T00:13:41+00:00"
   },
   {
    "id": "c9ff8dfdae8eaca5",
@@ -246,26 +286,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T12:44:13+00:00"
-  },
-  {
-   "id": "3fa350ced0cee7eb",
-   "title": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
-   "summary": "There are growing hopes a shutdown can be avoided after Republican leaders ditched plans to push through broader spending package",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-   "date": "2026-12-11T12:23:49+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Xinhua/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T11:11:40+00:00"
   },
   {
    "id": "36e953dfad6b7fce",
@@ -594,26 +614,6 @@
    "addedAt": "2026-12-11T11:11:40+00:00"
   },
   {
-   "id": "5f0d6a9d36c42873",
-   "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
-   "summary": "Department store says customer data stolen as intelligence agency boss says ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-   "date": "2026-12-11T10:47:02+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Dan Himbrechts/AAP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/5afa03d6ebb5fa632d8aada8b20408c28762d72c/278_0_6532_5226/master/6532.jpg?width=700&quality=85&auto=format&fit=max&s=ee45a7a8a868aca9eeff1f531e52fe9d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T00:13:41+00:00"
-  },
-  {
    "id": "cce6c7d4f3c0034f",
    "title": "Russian strikes kill at least 16, target key infrastructure across Ukraine",
    "summary": "Russia is trying to split Ukraine in two by striking key bridges that divide the country, says President Zelenskyy.",
@@ -894,9 +894,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/b8481d03-fd75-4ab8-8797-1349616556e2,1796938962836/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C264%2C3500%2C1968%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/b8481d03-fd75-4ab8-8797-1349616556e2,1796938962836/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C264%2C3500%2C1968%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-11T09:11:14+00:00"
@@ -913,9 +913,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/487edd94-9b7b-447f-b760-ae8fdc053d88,1796666531149/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6583%2C3702%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/487edd94-9b7b-447f-b760-ae8fdc053d88,1796666531149/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6583%2C3702%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-11T09:11:14+00:00"

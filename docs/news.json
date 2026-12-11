@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T18:20:37+00:00",
+ "generatedAt": "2026-12-11T18:30:19+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 26
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,50 @@
  ],
  "items": [
   {
+   "id": "3fa350ced0cee7eb",
+   "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+   "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+   "date": "2026-12-11T18:17:22+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Xinhua/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T11:11:40+00:00"
+  },
+  {
+   "id": "9f617823fab21740",
+   "title": "Mark Kelly can’t be punished for telling service members to ignore illegal orders, court rules",
+   "summary": "Pete Hegseth tried to strip veteran senator’s pension and rank after he told soldiers to ignore unconstitutional orders The US defense secretary, Pete Hegseth , cannot punish Mark Kelly, a Democratic senator , for advising members of the military, in a widely…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/11/mark-kelly-pete-hegseth-punishment",
+   "date": "2026-12-11T18:06:01+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/0aacef2aa651be6c08513f24979896bcdb86f1f2/673_0_4889_3910/master/4889.jpg?width=700&quality=85&auto=format&fit=max&s=c6aa2698503f7bda4a8217e1f05f23b6",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Rebecca Noble/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T18:30:19+00:00"
+  },
+  {
    "id": "f1e06959b07d670a",
    "title": "Ontario legislature sat for 53 days in 2026, the fewest in a non-election year since 1976",
    "summary": "The Ontario legislature sat for 53 days in 2026, the fewest in a non-election year since 1976. The next session will begin on March 30, 2027, giving MPPs 110 days away from parliament.",
@@ -185,6 +229,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T18:11:10+00:00"
+  },
+  {
+   "id": "b83a1427c1a1aab4",
+   "title": "Modi in Toronto live: Protesters gathering ahead of Rogers Centre rally; Increased police presence downtown",
+   "summary": "India's Prime Minister Narendra Modi will hold a rally at the Rogers Centre, which is expected to draw over 30,000 people.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/modi-visits-canada-carney-live/article_ca79f74c-b45e-441b-9d21-7b07140baa64.html",
+   "date": "2026-12-11T18:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/da/5daf10d8-df84-5d09-831f-929a0a7ca440/6b1c2f1e52cce.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/da/5daf10d8-df84-5d09-831f-929a0a7ca440/6b1c2f1e52cce.image.jpg?resize=1200%2C",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T10:06:42+00:00"
   },
   {
    "id": "c28d1c5b1172d0db",
@@ -225,28 +289,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T18:11:10+00:00"
-  },
-  {
-   "id": "3fa350ced0cee7eb",
-   "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
-   "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-   "date": "2026-12-11T17:49:48+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Xinhua/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T11:11:40+00:00"
   },
   {
    "id": "c6da1b74ebef3986",
@@ -307,26 +349,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T12:07:25+00:00"
-  },
-  {
-   "id": "b83a1427c1a1aab4",
-   "title": "Modi in Toronto live: Protesters gathering ahead of rally at Rogers Centre",
-   "summary": "India's Prime Minister Narendra Modi will hold a rally at the Rogers Centre, which is expected to draw over 30,000 people.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/modi-visits-canada-carney-live/article_ca79f74c-b45e-441b-9d21-7b07140baa64.html",
-   "date": "2026-12-11T17:30:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/da/5daf10d8-df84-5d09-831f-929a0a7ca440/6b1c2f1e52cce.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/da/5daf10d8-df84-5d09-831f-929a0a7ca440/6b1c2f1e52cce.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T10:06:42+00:00"
   },
   {
    "id": "2e83db5bcc05ec98",
@@ -644,9 +666,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/d3bb60d0-98c2-44f4-a651-e2fab6a948ee,1797002511463/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C459%2C7520%2C4230%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/d3bb60d0-98c2-44f4-a651-e2fab6a948ee,1797002511463/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C459%2C7520%2C4230%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-11T16:18:47+00:00"
@@ -1632,7 +1654,7 @@
   },
   {
    "id": "138e70bef716f942",
-   "title": "Ex-Supreme Court justice Sheilah Martin to lead board probing Wainwright fire",
+   "title": "Former Supreme Court justice Sheilah Martin to lead board probing Wainwright fire",
    "summary": "OTTAWA - Former Supreme Court justice Sheilah Martin will lead a public board of inquiry into the deadly fire that broke out at Canadian Forces Base Wainwright in Alberta nearly eight weeks ago.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/deadly-fire-at-cfb-wainwright-to-be-investigated-by-public-board-of-inquiry/article_a322fa7a-6f14-54b6-8831-137570e793ba.html",
@@ -8228,26 +8250,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T09:44:02+00:00"
-  },
-  {
-   "id": "31b8d1212630eb40",
-   "title": "TikTok first company to be fined under Australia's social media ban",
-   "summary": "The firm failed to hand over documents as Australia investigates breaches of its law, the government says.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-09T11:01:36+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b19d/live/75a18410-f426-11f1-98bd-7b8833281694.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b19d/live/75a18410-f426-11f1-98bd-7b8833281694.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T11:06:48+00:00"
   }
  ]
 }

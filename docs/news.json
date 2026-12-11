@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T05:12:28+00:00",
+ "generatedAt": "2026-12-11T05:21:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -166,12 +166,92 @@
  ],
  "items": [
   {
+   "id": "6627a964533aeb5b",
+   "title": "South African teen bypasses airport travel checks to board flight to Hong Kong",
+   "summary": "The airport operator blamed a third-party service provider for the security failure.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwm2jrp3383ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-11T05:17:04+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/0def/live/48a5b780-f51e-11f1-9171-8bc9b93f0ad4.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0def/live/48a5b780-f51e-11f1-9171-8bc9b93f0ad4.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T05:21:37+00:00"
+  },
+  {
+   "id": "9180e95f1eac2fac",
+   "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
+   "summary": "Yemen's government aims to challenge Houthi control of telecoms with a new $810m Saudi-backed company.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
+   "date": "2026-12-11T05:04:56+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/0S7A9046-1796959467.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/0S7A9046-1796959467.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T05:21:37+00:00"
+  },
+  {
+   "id": "ed5d1156004e6f64",
+   "title": "‘Extraordinary’ manuscript find suggests Shakespeare was being quoted even in his day",
+   "summary": "Lines from Much Ado About Nothing found among quotes compiled by law students to use in speeches soon after the play was published in 1600 Four centuries after his death, William Shakespeare remains the most quoted author in the English language, his idioms…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/culture/2026/dec/11/extraordinary-manuscript-find-suggests-shakespeare-was-being-quoted-even-in-his-day",
+   "date": "2026-12-11T05:00:50+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/2cf186172bf142998346ed155720ae52f7a67a36/0_0_3759_3005/master/3759.jpg?width=700&quality=85&auto=format&fit=max&s=ed55099a62d04d3ab8390664d745707b",
+    "w": 700,
+    "h": 560,
+    "credit": "Illustration: GraphicaArtis/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T05:21:37+00:00"
+  },
+  {
+   "id": "561767669fb42243",
+   "title": "With AOC out, will any women run to be president in 2028? – podcast",
+   "summary": "After Chuck Schumer announced he would not seek re-election to the US Senate in a couple of years’ time, Alexandria Ocasio-Cortez, the progressive congresswoman from New York, announced she would run to replace him … and therefore would not run for president.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/audio/2026/dec/11/aoc-alexandria-ocasio-cortez-women-2028-president-election-podcast",
+   "date": "2026-12-11T05:00:48+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/32a054cc604f073cb352f18e611fa97cb07acc36/274_0_2785_2228/master/2785.jpg?width=700&quality=85&auto=format&fit=max&s=84d7e9643985b4c8c716ffcd2fe6fec1",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: J Scott Applewhite/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T05:21:37+00:00"
+  },
+  {
    "id": "290e8a6fbac971eb",
-   "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+   "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
    "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-   "date": "2026-12-11T04:55:30+00:00",
+   "date": "2026-12-11T05:00:40+00:00",
    "topic": "asia",
    "region": "world",
    "tags": [],
@@ -4354,7 +4434,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -5492,7 +5572,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8146,88 +8226,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T20:39:41+00:00"
-  },
-  {
-   "id": "de3b8d0c9c5d155d",
-   "title": "CDC urged to use state tallies in measles death count: ‘Progress is going in the wrong direction’",
-   "summary": "Council of State and Territorial Epidemiologists also proposes a definition for what counts as a measles death The national epidemiology organization in the US proposed a definition for what counts as a measles death on Monday while calling upon the US…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/cdc-measles-deaths",
-   "date": "2026-12-08T20:25:40+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: George Frey/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/3cd307152c6a1d868153f9fa5577433f17059b06/277_0_2770_2216/master/2770.jpg?width=700&quality=85&auto=format&fit=max&s=d0024525688db85d63c2651ddd88de45",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T20:48:59+00:00"
-  },
-  {
-   "id": "1e2fd6bca59c84de",
-   "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
-   "summary": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out The Ukrainian president, Volodymyr Zelenskyy , has urged the US not to withdraw its troops from Europe , arguing that they are a…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
-   "date": "2026-12-08T20:24:44+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/aa0799c01bbc1a4db48b445f52600b836fbb63fc/507_0_6192_4955/master/6192.jpg?width=700&quality=85&auto=format&fit=max&s=dde866f080120ceb014738e23634a028",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T19:14:49+00:00"
-  },
-  {
-   "id": "be9138469fa2adfa",
-   "title": "Jewish student disrupts AfD vote in German state parliament",
-   "summary": "The president of the Jewish Students' Union of Germany, disrupted the vote to elect the state premier of Saxony-Anhalt.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss",
-   "date": "2026-12-08T20:20:39+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796761205.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796761205.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T20:48:59+00:00"
-  },
-  {
-   "id": "ff7936bf4a5306b5",
-   "title": "AOC puts White House ambitions on hold with safer bet on Senate run",
-   "summary": "A Senate campaign is a gamble nonetheless, one that offers a window into her political calculations.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-08T20:07:00+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7de4/live/08963dc0-f33b-11f1-bf02-8d4190b3cf30.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7de4/live/08963dc0-f33b-11f1-bf02-8d4190b3cf30.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T19:24:28+00:00"
   }
  ]
 }

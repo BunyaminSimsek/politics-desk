@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T02:53:32+00:00",
+ "generatedAt": "2026-12-11T03:02:51+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "Global News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "09eea68bc4ad92a6",
+   "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – US politics live",
+   "summary": "Resolution introduced by outgoing Republican congressman Thomas Massie passes with 213-208 votes",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+   "date": "2026-12-11T02:53:15+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Allison Robbert/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/d821c74027b5cabb736770de6cf85c138617a438/691_0_6911_5529/master/6911.jpg?width=700&quality=85&auto=format&fit=max&s=66e7c9c1e75647bba2a23ab916916351",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-10T12:19:44+00:00"
+  },
+  {
    "id": "51c0c4bc806b16e7",
    "title": "World leaders welcome Eisenkot’s election – as it happpened",
    "summary": "This blog is now closed. See our full reports: Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career?",
@@ -219,10 +239,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/45150e4fefdedc2f0a39c391baaf8c6336793b69/0_0_1704_1364/master/1704.jpg?width=700&quality=85&auto=format&fit=max&s=6ff98644d2577f05f08f7f631445d549",
-    "w": 700,
+    "credit": "Photograph: Christopher Hopkins/AAP",
     "h": 560,
-    "credit": "Photograph: Christopher Hopkins/AAP"
+    "url": "https://i.guim.co.uk/img/media/45150e4fefdedc2f0a39c391baaf8c6336793b69/0_0_1704_1364/master/1704.jpg?width=700&quality=85&auto=format&fit=max&s=6ff98644d2577f05f08f7f631445d549",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-11T02:53:32+00:00"
@@ -246,26 +266,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T02:25:23+00:00"
-  },
-  {
-   "id": "09eea68bc4ad92a6",
-   "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – US politics live",
-   "summary": "Resolution introduced by outgoing Republican congressman Thomas Massie passes with 213-208 votes",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-   "date": "2026-12-11T01:50:48+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Allison Robbert/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/d821c74027b5cabb736770de6cf85c138617a438/691_0_6911_5529/master/6911.jpg?width=700&quality=85&auto=format&fit=max&s=66e7c9c1e75647bba2a23ab916916351",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:19:44+00:00"
   },
   {
    "id": "5522756781a3b679",
@@ -4250,7 +4250,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -5388,7 +5388,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "analysis",

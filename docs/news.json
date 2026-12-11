@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T21:01:29+00:00",
+ "generatedAt": "2026-12-11T21:10:56+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "384ec852deaed53e",
+   "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+   "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-11T21:09:39+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T13:39:44+00:00"
+  },
+  {
+   "id": "3fa350ced0cee7eb",
+   "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+   "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+   "date": "2026-12-11T21:04:38+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Xinhua/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T11:11:40+00:00"
+  },
+  {
    "id": "67e3e018f039933d",
    "title": "Police respond to Milwaukee shooting, mayor's office says possibly 'multiple victims'",
    "summary": "Police were responding Friday to a shooting at the Islamic Dawa Center in Milwaukee, where there were possibly \"multiple victims,\" according to the mayor's office.",
@@ -181,26 +223,26 @@
    "addedAt": "2026-12-11T21:01:29+00:00"
   },
   {
-   "id": "3fa350ced0cee7eb",
-   "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
-   "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-   "date": "2026-12-11T20:37:00+00:00",
-   "topic": "ukraine",
-   "region": "world",
+   "id": "ad5efaef34e8937e",
+   "title": "Former spy chiefs warn Carney to tread carefully with new foreign spy service",
+   "summary": "Questions being floated include: What kind of information is Canada looking for? What countries are we prepared to target?",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/former-spy-chiefs-warn-carney-to-tread-carefully-with-new-foreign-spy-service/article_9add579e-5310-4176-9a59-653809265e5e.html",
+   "date": "2026-12-11T20:45:00+00:00",
+   "topic": "federal",
+   "region": "local",
    "tags": [
     "defence"
    ],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Xinhua/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70",
-    "w": 700
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/aa/6aa723e0-7912-5a43-92ed-4049e4d03b40/6b1c5fe007c44.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 810,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/aa/6aa723e0-7912-5a43-92ed-4049e4d03b40/6b1c5fe007c44.image.jpg?resize=640%2C"
    },
    "breaking": false,
-   "addedAt": "2026-12-11T11:11:40+00:00"
+   "addedAt": "2026-12-11T21:10:56+00:00"
   },
   {
    "id": "d36e9c490d1923aa",
@@ -398,34 +440,12 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/04bba85e-c497-4d1e-b11b-3652d0556978,1797011656723/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6144%2C3456%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/04bba85e-c497-4d1e-b11b-3652d0556978,1797011656723/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6144%2C3456%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-11T18:58:47+00:00"
-  },
-  {
-   "id": "384ec852deaed53e",
-   "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
-   "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-11T18:47:24+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T13:39:44+00:00"
   },
   {
    "id": "dbd7420c22704212",
@@ -6524,7 +6544,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -7662,7 +7682,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8225,26 +8245,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T13:07:14+00:00"
-  },
-  {
-   "id": "0535290b050fc867",
-   "title": "Career college retraining veterans takes a hit amid OSAP pause",
-   "summary": "While many veterans fund their education at Willis College through Veterans Affairs Canada programs, about 70 per cent of all students rely on OSAP, Buda said.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12185501/osap-career-college-impacts/",
-   "date": "2026-12-09T12:48:25+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 670,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/9599d4f9817ea77438dc7f9c88866287e6ff367889822fb06c616e5795c83931.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/9599d4f9817ea77438dc7f9c88866287e6ff367889822fb06c616e5795c83931.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T12:48:49+00:00"
   }
  ]
 }

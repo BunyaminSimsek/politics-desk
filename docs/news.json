@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T12:25:46+00:00",
+ "generatedAt": "2026-12-11T12:35:04+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -192,10 +192,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/aa63094ab7980d97c42f1abf6d1572f7ab602a56/2352_465_6288_5031/master/6288.jpg?width=700&quality=85&auto=format&fit=max&s=5af1f7617b5b0cd1f63c84f7796eea18",
-    "w": 700,
+    "credit": "Photograph: Christopher Thomond/The Guardian",
     "h": 560,
-    "credit": "Photograph: Christopher Thomond/The Guardian"
+    "url": "https://i.guim.co.uk/img/media/aa63094ab7980d97c42f1abf6d1572f7ab602a56/2352_465_6288_5031/master/6288.jpg?width=700&quality=85&auto=format&fit=max&s=5af1f7617b5b0cd1f63c84f7796eea18",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-11T12:25:46+00:00"
@@ -212,10 +212,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1bdf23f0037-1796988707.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1bdf23f0037-1796988707.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1bdf23f0037-1796988707.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1bdf23f0037-1796988707.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-11T12:25:46+00:00"
@@ -1384,7 +1384,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/brampton-stellantis-plant-deal-ottawa-ontario-9.7456942?cmp=rss",
    "date": "2026-12-11T01:50:20+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -5399,7 +5399,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6537,7 +6537,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "analysis",

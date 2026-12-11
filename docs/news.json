@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T20:33:20+00:00",
+ "generatedAt": "2026-12-11T20:42:51+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -64,20 +64,20 @@
   {
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 3
   },
   {
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 14
+   "kept": 11
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 26
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -166,9 +166,49 @@
  ],
  "items": [
   {
+   "id": "d36e9c490d1923aa",
+   "title": "Can Gadi Eisenkot deliver political change in Israel?",
+   "summary": "New Israeli prime minister is leading a politically disparate coalition government.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
+   "date": "2026-12-11T20:31:19+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797018376.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797018376.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T20:42:51+00:00"
+  },
+  {
+   "id": "811934fd1eed69f6",
+   "title": "UK PM Burnham details 54 Man City events after criticism of links to club",
+   "summary": "Andy Burnham details 54 events with Manchester City figures after criticism of support for Premier League club's owners.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss",
+   "date": "2026-12-11T20:23:05+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-1233094524-1797017593.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-1233094524-1797017593.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T20:42:51+00:00"
+  },
+  {
    "id": "9a905ef429cdc203",
    "title": "Burnham promises ‘profound’ change for struggling families in 10-year plan",
-   "summary": "Exclusive: Prime minister vows people will feel ‘tangible’ economic benefits of plan before next general election • Read the full interview with Andy Burnham here on Saturday morning Andy Burnham has promised to provide more cost of living support so that…",
+   "summary": "Exclusive: Prime minister vows people will feel ‘tangible’ economic benefits of plan before next general election Andy Burnham has promised to provide more cost of living support so that struggling families will start to feel the “tangible benefits” of his…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
    "date": "2026-12-11T20:00:20+00:00",
@@ -908,9 +948,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/d3bb60d0-98c2-44f4-a651-e2fab6a948ee,1797021306372/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C360%2C7520%2C4230%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/d3bb60d0-98c2-44f4-a651-e2fab6a948ee,1797018924392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C459%2C7520%2C4230%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-11T16:18:47+00:00"
@@ -6447,7 +6487,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -7585,7 +7625,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8203,46 +8243,6 @@
     "h": 800,
     "small": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ad4c8d72b992-1792329943.jpg?resize=640%2C427",
     "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ad4c8d72b992-1792329943.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T12:57:56+00:00"
-  },
-  {
-   "id": "7b9833ba1f2841a5",
-   "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
-   "summary": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-   "date": "2026-12-09T12:32:30+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Abedin Taherkenareh/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/091011c070cc5eaad1e0622d575c62ed77854d8a/426_0_4373_3499/master/4373.jpg?width=700&quality=85&auto=format&fit=max&s=029f7707885eaac016c66acfc8da879a",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T09:16:32+00:00"
-  },
-  {
-   "id": "d9d6194613b004e3",
-   "title": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
-   "summary": "A timeline of events leading up to present-day protests across Lebanon.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/9/hezbollah-v-the-lebanese-state-key-flashpoints-since-2008?traffic_source=rss",
-   "date": "2026-12-09T12:29:22+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b19358e4084-1796814222.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b19358e4084-1796814222.jpg?resize=1200%2C800",
     "w": 1200
    },
    "breaking": false,

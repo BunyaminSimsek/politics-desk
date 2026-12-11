@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T09:39:09+00:00",
+ "generatedAt": "2026-12-11T09:48:15+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -89,7 +89,7 @@
    "source": "NPR",
    "url": "https://feeds.npr.org/1014/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,51 @@
   }
  ],
  "items": [
+  {
+   "id": "ab8eb18dfb981745",
+   "title": "Rep. Raja Krishnamoorthi on Jensen Huang's third appearance before Congress",
+   "summary": "NPR's A Martínez speaks with Rep. Raja Krishnamoorthi, D-Ill., about Nvidia CEO Jensen Huang's testimony in a closed-door session with the House Intelligence Committee.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6071768/rep-raja-krishnamoorthi-on-jensen-huangs-third-appearance-before-congress",
+   "date": "2026-12-11T09:42:32+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-11T09:48:15+00:00"
+  },
+  {
+   "id": "939e58aee3d6ab09",
+   "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
+   "summary": "Jensen Huang once again answered lawmakers' questions about chip diversion to China and his relationship with a woman suspected of having connections to Chinese intelligence.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6070724/lawmakers-call-nvidia-scandal-a-counterintelligence-catastrophe-after-hearing",
+   "date": "2026-12-11T09:42:16+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-11T09:48:15+00:00"
+  },
+  {
+   "id": "679b72c2051b49d3",
+   "title": "With potential government shutdown looming, Senate races to pass funding bill",
+   "summary": "With government funding due to expire at midnight Friday, lawmakers in the Senate are racing to pass legislation to stave off what would be the third shutdown of 2026.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6071892/with-potential-government-shutdown-looming-senate-races-to-pass-funding-bill",
+   "date": "2026-12-11T09:38:02+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-11T09:48:15+00:00"
+  },
   {
    "id": "5f0d6a9d36c42873",
    "title": "Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services",
@@ -6006,7 +6051,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8190,66 +8235,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-08T23:01:43+00:00"
-  },
-  {
-   "id": "3fb3aaf70cee0b87",
-   "title": "Canada's Governor General calls allegations of war crimes in Gaza 'credible'",
-   "summary": "Gov. Gen. Louise Arbour said there are 'credible' allegations that Israeli forces have committed war crimes in Gaza.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/canada-s-governor-general-calls-allegations-of-war-crimes-in-gaza-credible/article_e675f453-0509-4464-832a-a2ea6027d70b.html",
-   "date": "2026-12-08T22:40:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/3d/b3d11b54-a025-56ed-935b-63e6d766547c/6b18781026d6d.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/3d/b3d11b54-a025-56ed-935b-63e6d766547c/6b18781026d6d.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T22:52:32+00:00"
-  },
-  {
-   "id": "57e794e820c93d2a",
-   "title": "Protesters urge Senate to reject Bill C-39 at rallies across Canada",
-   "summary": "Protesters gathered in communities across the country as part of a day of action against Bill C-39, or the Building Canada Strong Act.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12183703/bill-c-39-protests/",
-   "date": "2026-12-08T22:35:11+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/bill-c-39.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/bill-c-39.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T22:43:17+00:00"
-  },
-  {
-   "id": "16ddee86fcd5cb2c",
-   "title": "Premiers agree to disagree after days of tension",
-   "summary": "After days of tensions over minority rights, the first ministers parked their differences Tuesday to focus on shared interests.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/provincial/premiers-agree-to-disagree-after-days-of-tension/article_dd572f59-8725-408d-a43d-763b63f81059.html",
-   "date": "2026-12-08T22:30:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/6e/36e9185f-1957-5475-ab9a-1380e033adff/6b1883fa2cdfd.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/6e/36e9185f-1957-5475-ab9a-1380e033adff/6b1883fa2cdfd.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T22:52:32+00:00"
   }
  ]
 }

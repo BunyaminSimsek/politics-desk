@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T16:46:52+00:00",
+ "generatedAt": "2026-12-11T16:55:59+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d4c5/live/8d65c780-f581-11f1-a11e-7d1d67700488.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d4c5/live/8d65c780-f581-11f1-a11e-7d1d67700488.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d4c5/live/8d65c780-f581-11f1-a11e-7d1d67700488.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d4c5/live/8d65c780-f581-11f1-a11e-7d1d67700488.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-11T16:46:52+00:00"
@@ -199,13 +199,73 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2024/11/CP170091438.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2024/11/CP170091438.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2024/11/CP170091438.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2024/11/CP170091438.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-11T16:46:52+00:00"
+  },
+  {
+   "id": "5a4dfcf8f6c731c1",
+   "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv - Europe live",
+   "summary": "Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was ‘absolutely insane, savage Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+   "date": "2026-12-11T16:40:42+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: State Emergency Service of Ukraine/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/afbd84e469074f6e1cd23d4e9569a509d433fef4/347_70_910_728/master/910.jpg?width=700&quality=85&auto=format&fit=max&s=ed95b5a653c1e65317438a0a0aa5820a",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T08:52:57+00:00"
+  },
+  {
+   "id": "3fa350ced0cee7eb",
+   "title": "Senate races to pass funding bill ahead of government shutdown deadline; farm bill passes House – US politics live",
+   "summary": "Hopes grow shutdown can be avoided after Republican leaders ditch plans to push through broader spending package; bill to support farmers passes House 376-43",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+   "date": "2026-12-11T16:39:04+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Xinhua/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T11:11:40+00:00"
+  },
+  {
+   "id": "b83a1427c1a1aab4",
+   "title": "Narendra Modi in Toronto: live updates and analysis",
+   "summary": "India's Prime Minister Narendra Modi will hold a rally at the Rogers Centre, which is expected to draw over 30,000 people.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/modi-visits-canada-carney-live/article_ca79f74c-b45e-441b-9d21-7b07140baa64.html",
+   "date": "2026-12-11T16:30:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "analysis",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/7a/b7a6b65c-6bd4-5817-b0cd-d410adc03c17/6b1c2818c8d1a.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/7a/b7a6b65c-6bd4-5817-b0cd-d410adc03c17/6b1c2818c8d1a.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T10:06:42+00:00"
   },
   {
    "id": "9ff7ca3f9bb337e5",
@@ -287,46 +347,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T16:18:47+00:00"
-  },
-  {
-   "id": "3fa350ced0cee7eb",
-   "title": "Senate races to pass funding bill ahead of government shutdown deadline; farm bill passes House – US politics live",
-   "summary": "Hopes grow shutdown can be avoided after Republican leaders ditch plans to push through broader spending package; bill to support farmers passes House 376-43",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-   "date": "2026-12-11T16:10:46+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Xinhua/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T11:11:40+00:00"
-  },
-  {
-   "id": "5a4dfcf8f6c731c1",
-   "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv - Europe live",
-   "summary": "Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was ‘absolutely insane, savage Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-   "date": "2026-12-11T16:06:40+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: State Emergency Service of Ukraine/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/afbd84e469074f6e1cd23d4e9569a509d433fef4/347_70_910_728/master/910.jpg?width=700&quality=85&auto=format&fit=max&s=ed95b5a653c1e65317438a0a0aa5820a",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T08:52:57+00:00"
   },
   {
    "id": "b42204f129e61791",
@@ -430,26 +450,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T15:51:04+00:00"
-  },
-  {
-   "id": "b83a1427c1a1aab4",
-   "title": "Narendra Modi in Toronto: live updates and analysis",
-   "summary": "India's Prime Minister Narendra Modi will hold a rally at the Rogers Centre, which is expected to draw over 30,000 people.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/modi-visits-canada-carney-live/article_ca79f74c-b45e-441b-9d21-7b07140baa64.html",
-   "date": "2026-12-11T15:30:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "analysis",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/cc/ecc40561-e49e-5822-ad76-a8449d39fefd/6b1ad74a3a7c7.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/cc/ecc40561-e49e-5822-ad76-a8449d39fefd/6b1ad74a3a7c7.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T10:06:42+00:00"
   },
   {
    "id": "26a266f6a09488d2",
@@ -1192,10 +1192,10 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7323x4884+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2F90%2Fd6d06e3d4d28ba25c49396736b5f%2Fgettyimages-2309374283.jpg",
+    "w": 1200,
     "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7830x5223+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faf%2Fe3%2Fc69a19784e68b5a042bd6d3a6c55%2Fgettyimages-2308889973.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7830x5223+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faf%2Fe3%2Fc69a19784e68b5a042bd6d3a6c55%2Fgettyimages-2308889973.jpg",
-    "w": 1200
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7323x4884+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2F90%2Fd6d06e3d4d28ba25c49396736b5f%2Fgettyimages-2309374283.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-11T10:06:42+00:00"

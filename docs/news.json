@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T12:35:04+00:00",
+ "generatedAt": "2026-12-11T12:44:13+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -29,7 +29,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/toronto/feed/",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "CTV News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,46 @@
   }
  ],
  "items": [
+  {
+   "id": "030d87ffc08dbb4d",
+   "title": "Modi rally expected to draw thousands in Toronto on Friday",
+   "summary": "Indian PM Narendra Modi kicks off his first official visit to Canada in over a decade in Toronto and will head to Ottawa on Saturday to meet Prime Minister Mark Carney.",
+   "source": "Global News Toronto",
+   "url": "https://globalnews.ca/news/12188858/modi-rally-toronto/",
+   "date": "2026-12-11T12:36:59+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Narendra-Modi.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Narendra-Modi.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T12:44:13+00:00"
+  },
+  {
+   "id": "3fa350ced0cee7eb",
+   "title": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
+   "summary": "There are growing hopes a shutdown can be avoided after Republican leaders ditched plans to push through broader spending package",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+   "date": "2026-12-11T12:23:49+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Xinhua/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T11:11:40+00:00"
+  },
   {
    "id": "36e953dfad6b7fce",
    "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
@@ -302,7 +342,7 @@
   },
   {
    "id": "5e01dc35112b2124",
-   "title": "Eritrea condemns UK’s visa ban over migrant returns",
+   "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
    "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
@@ -344,26 +384,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T09:57:35+00:00"
-  },
-  {
-   "id": "3fa350ced0cee7eb",
-   "title": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
-   "summary": "There are growing hopes a shutdown can be avoided after Republican leaders ditched plans to push through broader spending package",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-   "date": "2026-12-11T11:46:28+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Xinhua/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T11:11:40+00:00"
   },
   {
    "id": "1cef4d712047e8ec",
@@ -1384,7 +1404,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/brampton-stellantis-plant-deal-ottawa-ontario-9.7456942?cmp=rss",
    "date": "2026-12-11T01:50:20+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -5399,7 +5419,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6537,7 +6557,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8211,26 +8231,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T05:16:25+00:00"
-  },
-  {
-   "id": "268b411fb6f59a35",
-   "title": "Protests hit Canada over bill to speed major projects",
-   "summary": "Prime Minister Carney says legislation is essential to improve Canada's economic sovereignty against US tariffs.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss",
-   "date": "2026-12-09T04:25:18+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18b8d9b88a-1796782297.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18b8d9b88a-1796782297.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T04:48:28+00:00"
   }
  ]
 }

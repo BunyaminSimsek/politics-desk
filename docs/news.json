@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T12:16:31+00:00",
+ "generatedAt": "2026-12-11T12:25:46+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 8
   },
   {
    "source": "BBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 25
+   "kept": 26
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,61 @@
   }
  ],
  "items": [
+  {
+   "id": "36e953dfad6b7fce",
+   "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+   "summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+   "date": "2026-12-11T12:14:30+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-11T12:25:46+00:00"
+  },
+  {
+   "id": "fffb1830915c3dfd",
+   "title": "Reform’s leader on Bolton council calls disabled resident a ‘scrounger’",
+   "summary": "Trevor Jones got into verbal altercation while driving a byelection battlebus through Westhoughton The leader of the Reform UK group on Bolton council called a disabled resident a “scrounger” and questioned his disability as he drove the party’s battlebus…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/11/reforms-leader-on-bolton-council-calls-disabled-resident-a-scrounger",
+   "date": "2026-12-11T12:13:03+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/aa63094ab7980d97c42f1abf6d1572f7ab602a56/2352_465_6288_5031/master/6288.jpg?width=700&quality=85&auto=format&fit=max&s=5af1f7617b5b0cd1f63c84f7796eea18",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Christopher Thomond/The Guardian"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T12:25:46+00:00"
+  },
+  {
+   "id": "2ad5bfe92e847283",
+   "title": "Rise of Eisenkot, Israel’s first Mizrahi premier, not an ‘Obama moment’",
+   "summary": "Born to Moroccan Jewish immigrants, Eisenkot is the first prime minister of North African descent.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/11/rise-of-eisenkot-israels-first-mizrahi-premier-not-an-obama-moment?traffic_source=rss",
+   "date": "2026-12-11T12:07:58+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1bdf23f0037-1796988707.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1bdf23f0037-1796988707.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T12:25:46+00:00"
+  },
   {
    "id": "8b50d0d436169e27",
    "title": "A political blame game has emerged after New York City subway killing of Jacky Jie Cai Liang",
@@ -248,7 +303,7 @@
   {
    "id": "5e01dc35112b2124",
    "title": "Eritrea condemns UK’s visa ban over migrant returns",
-   "summary": "Home Office has banned all visitors from Eritrea after it refused to take back refused asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.",
+   "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
    "date": "2026-12-11T11:48:18+00:00",
@@ -1329,7 +1384,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/brampton-stellantis-plant-deal-ottawa-ontario-9.7456942?cmp=rss",
    "date": "2026-12-11T01:50:20+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -5344,7 +5399,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6482,7 +6537,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8176,67 +8231,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T04:48:28+00:00"
-  },
-  {
-   "id": "0e98b90889a86f20",
-   "title": "How Chuck Schumer's exit could shape the future of the U.S. Democratic Party",
-   "summary": "New York Democratic Senator Chuck Schumer's announced retirement represents a significant change for the Democrats, with a new generation expected to play a more significant role in guiding the future of the party, according to some political observers.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/chuck-schumer-retires-democrats-future-9.7452869?cmp=rss",
-   "date": "2026-12-09T03:21:34+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/3fa5f850-a47f-4f92-9ef3-830c8969a063,1796786007365/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C60%2C6000%2C3375%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T03:24:39+00:00"
-  },
-  {
-   "id": "47dd6fab2efe4c3d",
-   "title": "New White House press secretary urged Republican voters in 2016 to ‘stop Trump now’",
-   "summary": "Michael Waltz appeared in a campaign ad condemning Trump’s record on military service and his comments about prisoners of war Early in 2016, a decade before Donald Trump would choose him as his White House press secretary, Michael Waltz recorded a television…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/michael-waltz-urged-republicans-stop-trump",
-   "date": "2026-12-09T03:05:52+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: David Swanson/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/c029fee8efcdf2ab1bc22243752a85c054b7af39/0_0_4583_3668/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=7fc8c0890de74619473c395f3dd346c1",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T03:24:39+00:00"
-  },
-  {
-   "id": "b48c70cb2ca1bf72",
-   "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – as it happened",
-   "summary": "This live blog is now closed. Alexandria Ocasio-Cortez announces run for US Senate in 2028",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-   "date": "2026-12-09T03:03:32+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Aaron Schwartz/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=700&quality=85&auto=format&fit=max&s=f13f52f48ae2087fcc30880468435d14",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T11:24:20+00:00"
   }
  ]
 }

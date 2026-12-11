@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T05:03:14+00:00",
+ "generatedAt": "2026-12-11T05:12:28+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 14
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "290e8a6fbac971eb",
+   "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+   "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+   "date": "2026-12-11T04:55:30+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Hilary Wardhaugh/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/04378f6e2f5179fdacf9e821b29fa83b5a20e882/295_0_2952_2363/master/2952.jpg?width=700&quality=85&auto=format&fit=max&s=3f5c5850440968ef2402cf98c5117ad6",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T01:09:43+00:00"
+  },
+  {
    "id": "1cef4d712047e8ec",
    "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
    "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
@@ -204,26 +224,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T04:44:49+00:00"
-  },
-  {
-   "id": "290e8a6fbac971eb",
-   "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
-   "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-   "date": "2026-12-11T04:13:42+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Hilary Wardhaugh/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/04378f6e2f5179fdacf9e821b29fa83b5a20e882/295_0_2952_2363/master/2952.jpg?width=700&quality=85&auto=format&fit=max&s=3f5c5850440968ef2402cf98c5117ad6",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T01:09:43+00:00"
   },
   {
    "id": "7041cbacea6ff8ea",
@@ -462,10 +462,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg",
-    "w": 1200,
     "h": 673,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-11T05:03:14+00:00"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T17:51:58+00:00",
+ "generatedAt": "2026-12-11T18:01:34+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -197,13 +197,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/6f36d157dc60215ffbcf7e23c3896cdcdf1cb650/428_0_4278_3423/master/4278.jpg?width=700&quality=85&auto=format&fit=max&s=2355b39d7f0e292c15d967d02790a81c",
-    "w": 700,
+    "credit": "Photograph: Kevin Carter/Getty Images",
     "h": 560,
-    "credit": "Photograph: Kevin Carter/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/6f36d157dc60215ffbcf7e23c3896cdcdf1cb650/428_0_4278_3423/master/4278.jpg?width=700&quality=85&auto=format&fit=max&s=2355b39d7f0e292c15d967d02790a81c",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-11T17:51:58+00:00"
+  },
+  {
+   "id": "27308210075ea6a4",
+   "title": "Federal ban on hemp-derived products throws THC edibles and beverage industry into turmoil",
+   "summary": "Last-minute legal action failed to block closing of loophole in 2018 Farm Act that permitted sale of THC products A federal ban took effect on Friday that outlaws the sale of hemp-derived products such as gummies and beverages infused with higher levels of…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
+   "date": "2026-12-11T17:42:11+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/ae79198ddb9c62050f3a0140e3fbc92fc8deb37c/905_0_5842_4672/master/5842.jpg?width=700&quality=85&auto=format&fit=max&s=fc9a87d9f351cca9d3df49ec7c29a0d0",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Allen G Breed/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T18:01:34+00:00"
   },
   {
    "id": "8b50d0d436169e27",
@@ -257,10 +277,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/55/d55108ec-261e-54b6-b05c-7f604f0366c4/6b1c31b2e3a90.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 845,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/55/d55108ec-261e-54b6-b05c-7f604f0366c4/6b1c31b2e3a90.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/55/d55108ec-261e-54b6-b05c-7f604f0366c4/6b1c31b2e3a90.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/55/d55108ec-261e-54b6-b05c-7f604f0366c4/6b1c31b2e3a90.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-11T16:37:51+00:00"
@@ -378,9 +398,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/9c7267a1-c45a-4893-ae92-58517824a10d,1797011551176/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5175%2C2910%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/fad626d4-1965-4600-a59d-09c5a4122afd,1797008727233/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-11T17:23:38+00:00"
@@ -662,9 +682,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1.6087005,1625094895000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1.6087005,1625094895000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-11T15:51:04+00:00"
@@ -1133,7 +1153,7 @@
   },
   {
    "id": "c9d045da766ff6f1",
-   "title": "We can’t let billionaire tech CEOs set the rules",
+   "title": "We can’t let billionaire tech CEOs set the rules | Elizabeth Warren",
    "summary": "Executives who set loose AI, putting people at risk, should face serious consequences, even jail time, if someone gets hurt Last week, Americans witnessed on live television the dangers of letting AI companies regulate themselves.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
@@ -8225,26 +8245,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T11:15:58+00:00"
-  },
-  {
-   "id": "5ce8697c09ea131a",
-   "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-   "summary": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’ The former prime minister of Sudan has called for international leaders to focus attention on…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
-   "date": "2026-12-09T11:00:37+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Daniel Irungu/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/372ce4fea12c47d555c2b69b9a1ddc8ea340d8f7/68_0_3264_2613/master/3264.jpg?width=700&quality=85&auto=format&fit=max&s=b70484b09d44aebb8b6654f387a72e5d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T11:06:48+00:00"
   }
  ]
 }

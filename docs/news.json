@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T09:02:07+00:00",
+ "generatedAt": "2026-12-11T09:11:14+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,12 +166,70 @@
  ],
  "items": [
   {
+   "id": "05a0b7786703a8a1",
+   "title": "NDP Leader Avi Lewis says he's preparing to run for a seat in House of Commons",
+   "summary": "As his party celebrates a Quebec byelection upset earlier this week, NDP Leader Avi Lewis says he's preparing to run for a seat in the House of Commons, likely in 2027.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/avi-lewis-ndp-leader-byelection-seat-house-of-commons-2027-9.7456500?cmp=rss",
+   "date": "2026-12-11T09:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/b8481d03-fd75-4ab8-8797-1349616556e2,1796938962836/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C264%2C3500%2C1968%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T09:11:14+00:00"
+  },
+  {
+   "id": "aa57835f5640f9bc",
+   "title": "The U.S. presidential race will soon heat up. Here are the early contenders for each party",
+   "summary": "The presidential primaries for 2028 for both U.S. parties are considered wide open. For Republican candidates, there are compelling questions as to how they will navigate Donald Trump's legacy. On the Democratic side, the first debate is only six months away.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/us-2028-elections-preview-9.7436876?cmp=rss",
+   "date": "2026-12-11T09:00:00+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/487edd94-9b7b-447f-b760-ae8fdc053d88,1796666531149/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6583%2C3702%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T09:11:14+00:00"
+  },
+  {
+   "id": "3e2ada25346ae6e8",
+   "title": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
+   "summary": "Wes Streeting says firm’s 10-year MoD contract helps to make ‘war less likely’ as Europe faces increased threats BAE Systems has been awarded a £3.9bn contract to assist the Royal Air Force with fighter jet maintenance and support, weeks after Britain’s…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
+   "date": "2026-12-11T08:53:06+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/585fdd9984cf68e4f7127ee366d34b135dbe190a/192_5_4952_3964/master/4952.jpg?width=700&quality=85&auto=format&fit=max&s=dc4b031ba6ae3e5c27a4b5fa251b705d",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Joe Giddens/PA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T09:11:14+00:00"
+  },
+  {
    "id": "5a4dfcf8f6c731c1",
    "title": "French PM faces no-confidence motions over social security budget plans for 2027 – Europe live",
-   "summary": "Sébastien Lecornu has made a concession to Marine Le Pen’s National Rally in a bid to win their support French prime minister Sébastien Lecornu is facing two no-confidence votes this morning over his social security budget plans, although he is expected to…",
+   "summary": "Sébastien Lecornu has made a concession to Marine Le Pen’s National Rally in a bid to win their support The debate in the French National Assembly is now under way. I am keeping an eye on this for you in the background.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-   "date": "2026-12-11T08:39:06+00:00",
+   "date": "2026-12-11T08:52:00+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [
@@ -201,10 +259,10 @@
    ],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Nicolas Tucat/Pool AFP/AP",
+    "url": "https://i.guim.co.uk/img/media/dcf26199b43bf2e3e62e67c8dd06c74be9f72f26/651_3_2276_1822/master/2276.jpg?width=700&quality=85&auto=format&fit=max&s=af5a3448855387239d5307c569261b0d",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/6dc1d900193a04d85525a2744aec5cfa29cb3d07/1052_0_6195_4956/master/6195.jpg?width=700&quality=85&auto=format&fit=max&s=3e3a256b4853b6171943db294997728e",
-    "w": 700
+    "credit": "Photograph: Shutterstock"
    },
    "breaking": false,
    "addedAt": "2026-12-11T08:43:48+00:00"
@@ -3848,6 +3906,25 @@
    "addedAt": "2026-12-10T17:45:36+00:00"
   },
   {
+   "id": "fac56520b9cc1ec0",
+   "title": "Modi's visit a stunning reversal of Canada-India diplomatic ties",
+   "summary": "When Indian Prime Minister Narendra Modi touches down in Toronto this week, he and Prime Minister Mark Carney will be capping one of the fastest diplomatic turnarounds in recent Canadian history.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/news/world/india-modi-visit-canada-diplomatic-renewal-9.7453139?cmp=rss",
+   "date": "2026-12-10T09:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "caption": "",
+    "credit": "",
+    "url": "https://i.cbc.ca/ais/dc7bca10-5973-4161-afa4-eddf146246f7,1796857911219/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C256%2C8359%2C4701%29%3B"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T09:11:14+00:00"
+  },
+  {
    "id": "1656705b04f78577",
    "title": "Fifa peace prize will not be awarded this year with future uncertain after Trump backlash",
    "summary": "Prize could be repurposed for promoting social harmony It was given to Donald Trump before World Cup draw The Fifa peace prize will not be awarded this year with a decision on the long-term future of Gianni Infantino’s controversial award delayed until 2027.",
@@ -5887,7 +5964,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8168,84 +8245,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-08T22:43:17+00:00"
-  },
-  {
-   "id": "d12486d1ef72d5ad",
-   "title": "Ex-head of USAID responds to Trump administration posting agency's internal documents",
-   "summary": "NPR's Sacha Pfeiffer talks with Samantha Power, who led USAID during the Biden administration, about the Trump administration's sharing of internal USAID documents.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents",
-   "date": "2026-12-08T22:25:29+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-08T22:33:55+00:00"
-  },
-  {
-   "id": "c7c404101456c9ac",
-   "title": "Two more soldiers injured in fire at CFB Wainwright released from hospital: military",
-   "summary": "The Canadian Armed Forces say 19 soldiers remain in hospital in Alberta and Ontario.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/news/canada/two-more-soldier-injured-in-fire-at-cfb-wainwright-released-from-hospital-military/article_8272c8d7-d955-569f-a87c-32f6aba7b146.html",
-   "date": "2026-12-08T22:22:00+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/93/f93bbd3a-ac74-5b49-b841-653dacf5dd1d/6b1883bdccd6b.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/93/f93bbd3a-ac74-5b49-b841-653dacf5dd1d/6b1883bdccd6b.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T22:33:55+00:00"
-  },
-  {
-   "id": "888f50ca258cdccb",
-   "title": "Ontario Liberals shrug off plunge in polls under new leader",
-   "summary": "The latest Abacus Data tracking poll in the Star showed the Liberals falling to 22 per cent support — tied with the NDP.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/provincial/ontario-liberals-shrug-off-plunge-in-polls-under-new-leader/article_98eaa373-259b-4785-a080-658cbc104676.html",
-   "date": "2026-12-08T22:15:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/48/0485c16a-46bf-5f61-af05-e968071d8155/6b1881a17f6dd.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/48/0485c16a-46bf-5f61-af05-e968071d8155/6b1881a17f6dd.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T22:33:55+00:00"
-  },
-  {
-   "id": "977c0102523f0275",
-   "title": "Manitoba and Quebec premiers keep it cordial, shake hands despite dispute over constitutional issues",
-   "summary": "Manitoba Premier Wab Kinew and his Quebec counterpart, Paul St-Pierre Plamondon, have agreed to set aside their differences and focus on what can help the country.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/canada/manitoba/premiers-manitoba-quebec-kinew-st-pierre-plamondon-9.7453322?cmp=rss",
-   "date": "2026-12-08T22:13:05+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/6b73896a-d1a2-43da-92e9-ebcdaed8ee4f,1796767691295/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C147%2C4576%2C2574%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-08T22:24:08+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T22:34:35+00:00",
+ "generatedAt": "2026-12-11T22:43:42+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "CBC World",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "3fa350ced0cee7eb",
+   "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+   "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+   "date": "2026-12-11T22:26:02+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Xinhua/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T11:11:40+00:00"
+  },
+  {
    "id": "384ec852deaed53e",
    "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
    "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
@@ -186,28 +208,6 @@
    "addedAt": "2026-12-11T13:39:44+00:00"
   },
   {
-   "id": "3fa350ced0cee7eb",
-   "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
-   "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-   "date": "2026-12-11T22:08:26+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Xinhua/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T11:11:40+00:00"
-  },
-  {
    "id": "620ce8dfad0156fa",
    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
    "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
@@ -219,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
-    "w": 1200,
     "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-11T22:34:35+00:00"
@@ -6706,7 +6706,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -7844,7 +7844,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "analysis",

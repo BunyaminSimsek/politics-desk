@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T21:48:04+00:00",
+ "generatedAt": "2026-12-11T21:57:21+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -171,7 +171,7 @@
    "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-   "date": "2026-12-11T21:32:17+00:00",
+   "date": "2026-12-11T21:48:11+00:00",
    "topic": "ukraine",
    "region": "world",
    "tags": [
@@ -188,6 +188,26 @@
    "addedAt": "2026-12-11T11:11:40+00:00"
   },
   {
+   "id": "7050cc2b7c460ad8",
+   "title": "Israeli strikes kill 10 in Gaza on Eisenkot’s first day as PM",
+   "summary": "Former national basketball team player and married couple among those killed in series of strikes across strip Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+   "date": "2026-12-11T21:41:24+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/23a377b80976bafd587f1fd75fa2e4443f9a9834/39_0_3752_3000/master/3752.jpg?width=700&quality=85&auto=format&fit=max&s=550d73ea9017cdf748bfbfd700afe0cd",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Tariq Mohammad/APAImages/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T21:57:21+00:00"
+  },
+  {
    "id": "06a2dfaea8fcde16",
    "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
    "summary": "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays.",
@@ -201,10 +221,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12ae5334767-1796386387.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12ae5334767-1796386387.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12ae5334767-1796386387.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12ae5334767-1796386387.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-11T21:48:04+00:00"
@@ -6626,7 +6646,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -8225,26 +8245,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T13:26:07+00:00"
-  },
-  {
-   "id": "cc3306814a558be9",
-   "title": "Hezbollah supporters block roads in latest protest",
-   "summary": "Pro-Hezbollah supporters have staged protests in Beirut as a political standoff with Lebanon’s government continues.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-supporters-block-roads-in-latest-protest?traffic_source=rss",
-   "date": "2026-12-09T13:06:39+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796821557.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796821557.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T13:35:49+00:00"
   }
  ]
 }

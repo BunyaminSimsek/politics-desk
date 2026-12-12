@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T09:20:39+00:00",
+ "generatedAt": "2026-12-12T09:29:48+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "ea7f94cb16df6a56",
+   "title": "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
+   "summary": "Government forces say they have repelled attacks on several fronts as the siege of the city enters its 70th day.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
+   "date": "2026-12-12T09:13:31+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b058574b0bc-1795523956.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b058574b0bc-1795523956.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T09:29:48+00:00"
+  },
+  {
    "id": "4364e8a96f4cc5f8",
    "title": "Ontario gave a non-profit $2M for a defibrillator registry. 2 years later, its owners are fighting in court",
    "summary": "The co-founder of an Ontario non-profit awarded a contract by the Ford government to build a province-wide defibrillator registry is suing her counterpart for wrongful dismissal, court records obtained by CBC News show.",
@@ -187,7 +207,7 @@
   {
    "id": "1233d06e8e3c2a80",
    "title": "The Guardian charity telethon 2026: speak to our journalists and donate",
-   "summary": "Call 020 3353 4368 to make a donation to our climate emergency appeal and talk to some of our best-known journalists Donate to the charity appeal here The Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors…",
+   "summary": "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalists Donate to the charity appeal here The Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors staffing the…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
    "date": "2026-12-12T08:45:39+00:00",
@@ -8216,28 +8236,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-07T07:17:48+00:00"
-  },
-  {
-   "id": "b1592003ec0dfe48",
-   "title": "Carney government releases new foreign policy document focused on economy",
-   "summary": "The document reiterates Prime Minister Mark Carney's approach to international relations by stressing the need for new partnerships.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12185775/carney-government-new-foreign-policy/",
-   "date": "2026-12-09T16:43:30+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Carney-government-new-foreign-policy.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Carney-government-new-foreign-policy.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T16:44:14+00:00"
   }
  ]
 }

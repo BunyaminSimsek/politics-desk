@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T09:29:48+00:00",
+ "generatedAt": "2026-12-12T09:38:55+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 26
+   "kept": 27
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "2b6382a67b518950",
+   "title": "Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
+   "summary": "‘There is almost no house [in the area] that has not been damaged,’ local official says Ursula von der Leyen, president of the European Commission, said the EU was ready to help after the Serbia blast.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+   "date": "2026-12-12T09:33:23+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/40a90be94d466c4c19149b083bc2440b0cc143a9/310_0_4167_3333/master/4167.jpg?width=700&quality=85&auto=format&fit=max&s=0558410f2d1b0d94ac22e582bd8988ee",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Marko Đurica/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T09:38:55+00:00"
+  },
+  {
    "id": "ea7f94cb16df6a56",
    "title": "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
    "summary": "Government forces say they have repelled attacks on several fronts as the siege of the city enters its 70th day.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b058574b0bc-1795523956.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b058574b0bc-1795523956.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b058574b0bc-1795523956.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b058574b0bc-1795523956.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-12T09:29:48+00:00"
@@ -7128,7 +7148,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -8214,28 +8234,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T14:22:30+00:00"
-  },
-  {
-   "id": "d6e16e0c39d15ad9",
-   "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
-   "summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-09T16:47:57+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e9d4/live/08ba4000-f208-11f1-b710-032e260b4bb8.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e9d4/live/08ba4000-f208-11f1-b710-032e260b4bb8.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-07T07:17:48+00:00"
   }
  ]
 }

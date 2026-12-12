@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T06:54:10+00:00",
+ "generatedAt": "2026-12-12T07:03:20+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -143,7 +143,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/americas/rss",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "9bfd2b04a45f6d04",
+   "title": "India’s Modi faces Sikh protesters at Toronto rally",
+   "summary": "Sikh separatist activists were heckled as they tried to protest Indian PM Narendra Modi at his rally in Toronto, Canada.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss",
+   "date": "2026-12-12T06:39:01+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-modi-protest-1112-1797057339.png?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-modi-protest-1112-1797057339.png?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T07:03:20+00:00"
+  },
   {
    "id": "620ce8dfad0156fa",
    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
@@ -8222,26 +8242,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T15:56:22+00:00"
-  },
-  {
-   "id": "b386883834be8bb1",
-   "title": "What is it really like to cover Mark Carney's travels? Star reporters answer",
-   "summary": "Star reporters Tonda MacCharles, Alex Ballingall and Allan Woods took reader questions in a live Q&A about life on the road with the prime minister, who pays for the trips and what they accomplished.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/we-travelled-around-the-world-with-mark-carney-this-year-ask-us-anything/article_40f00c68-9078-4194-a043-90bc57dc284b.html",
-   "date": "2026-12-09T15:37:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 785,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/a8/ea8ebf96-e5bd-56dd-9e5e-9dc14b74b0a7/68fca0cf2de74.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/a8/ea8ebf96-e5bd-56dd-9e5e-9dc14b74b0a7/68fca0cf2de74.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T15:46:41+00:00"
   }
  ]
 }

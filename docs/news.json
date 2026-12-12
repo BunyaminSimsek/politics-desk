@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T11:47:28+00:00",
+ "generatedAt": "2026-12-12T11:56:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "25238b9d9763a4fc",
+   "title": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+   "summary": "Puigdemont, who fled to Belgium in 2017 to avoid arrest, has returned after amnesty decision by Supreme Court.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss",
+   "date": "2026-12-12T11:40:51+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T080552Z_1708176493_RC266PAP47MU_RTRMADP_3_SPAIN-POLITICS-CATALONIA-1797069368.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T080552Z_1708176493_RC266PAP47MU_RTRMADP_3_SPAIN-POLITICS-CATALONIA-1797069368.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T11:56:37+00:00"
+  },
   {
    "id": "a64b714eb3d23ab9",
    "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
@@ -8208,28 +8228,6 @@
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/1d1e9388302f8f67293b50456a19ce422d7c9445/613_77_4341_3474/master/4341.jpg?width=700&quality=85&auto=format&fit=max&s=7f8e0cae472f73d108ad019e5d303d93",
     "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T18:08:49+00:00"
-  },
-  {
-   "id": "ca9fbda0f1588fee",
-   "title": "Carney won't attend Indian PM Narendra Modi’s rally in Toronto: PMO",
-   "summary": "OTTAWA - Prime Minister Mark Carney will not attend a rally for Indian Prime Minister Narendra Modi planned for Toronto later this week, though he expects the two leaders will reach a free trade deal.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/carney-won-t-attend-indian-pm-narendra-modi-s-rally-in-toronto-pmo-source/article_84366844-7541-5fac-80c5-e911aa1082f1.html",
-   "date": "2026-12-09T17:57:47+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "trade"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/e8/2e8d5511-a7ec-55ae-9dbf-675da1893b90/6b1997222c146.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/e8/2e8d5511-a7ec-55ae-9dbf-675da1893b90/6b1997222c146.image.jpg?resize=1200%2C",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-09T18:08:49+00:00"

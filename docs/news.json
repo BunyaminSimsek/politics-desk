@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T22:14:28+00:00",
+ "generatedAt": "2026-12-12T22:23:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -1295,6 +1295,27 @@
    },
    "breaking": false,
    "addedAt": "2026-12-12T19:45:00+00:00"
+  },
+  {
+   "id": "8007d284fe602b90",
+   "title": "Supporters, detractors greet Narendra Modi as Indian PM visits Ottawa",
+   "summary": "Detractors and supporters of Narendra Modi took to Ottawa's downtown Saturday as the Indian Prime Minister visited Canada's capital to hammer out a comprehensive free trade agreement .",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/canada/ottawa/supporters-detractors-greet-narendra-modi-as-indian-pm-visits-ottawa-9.7458252?cmp=rss",
+   "date": "2026-12-12T09:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "trade"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/d50a9459-120f-4f13-a5c2-0e44f175a185,1797110777083/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T22:23:37+00:00"
   },
   {
    "id": "1233d06e8e3c2a80",
@@ -8211,26 +8232,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T23:19:58+00:00"
-  },
-  {
-   "id": "8441e01de7d73148",
-   "title": "House of Commons rises for winter break after busy fall sitting",
-   "summary": "The House of Commons has adopted a motion to adjourn until Jan. 25.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/cp-newsalert-house-of-commons-rises-for-winter-break/article_c05b618c-aa33-5f78-802e-61b48df837e0.html",
-   "date": "2026-12-09T22:53:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 770,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/de/8dee00ea-b7d4-5193-b827-2d2a39f4ddb4/6b1734993acaf.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/de/8dee00ea-b7d4-5193-b827-2d2a39f4ddb4/6b1734993acaf.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-12T22:05:25+00:00"
   }
  ]
 }

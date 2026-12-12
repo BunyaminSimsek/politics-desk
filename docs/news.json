@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T02:44:59+00:00",
+ "generatedAt": "2026-12-12T02:54:05+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "3fa350ced0cee7eb",
+   "title": "Senate passes short-term spending bill to avert government shutdown – US politics live",
+   "summary": "US lawmakers voted 82-14 on Friday night to approve a short-term spending bill that funds continuing government operations until 19 March",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+   "date": "2026-12-12T02:46:06+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: J Scott Applewhite/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/16a8413977cac8d83457d9d79af027f63c217c73/226_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=4b6170c84e09e90635f79bf49462318e",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T11:11:40+00:00"
+  },
+  {
    "id": "5eaccf4616465f9f",
    "title": "Senate passes funding bill to avert US government shutdown",
    "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
@@ -204,28 +226,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-12T02:07:28+00:00"
-  },
-  {
-   "id": "3fa350ced0cee7eb",
-   "title": "Senate passes short-term spending bill to avert government shutdown – US politics live",
-   "summary": "US lawmakers voted 82-14 on Friday night to approve a short-term spending bill that funds continuing government operations until 19 March",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-   "date": "2026-12-12T01:58:02+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: J Scott Applewhite/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/16a8413977cac8d83457d9d79af027f63c217c73/226_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=4b6170c84e09e90635f79bf49462318e",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T11:11:40+00:00"
   },
   {
    "id": "1a043f89a32ab60d",
@@ -8045,7 +8045,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "analysis",

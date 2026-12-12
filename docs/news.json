@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T00:16:00+00:00",
+ "generatedAt": "2026-12-12T00:25:07+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -171,7 +171,7 @@
    "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-   "date": "2026-12-12T00:04:51+00:00",
+   "date": "2026-12-12T00:15:06+00:00",
    "topic": "ukraine",
    "region": "world",
    "tags": [
@@ -188,6 +188,25 @@
    "addedAt": "2026-12-11T11:11:40+00:00"
   },
   {
+   "id": "47d4672fadf8679a",
+   "title": "CBC reporter reviews first Northlander passenger train north",
+   "summary": "The Northlander is back on the rails, 14 years after being shut by the provincial government. CBC’s Haydn Watters was aboard Thursday’s nearly 14-hour trip from Toronto to Cochrane, Ontario. Here's an inside look at his journey.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/player/play/9.7458681?cmp=rss",
+   "date": "2026-12-12T00:13:16+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/55e9bab8-b4a7-495c-a928-08d8e1cd6e00,1797033251920/full/max/0/default.jpg?im=Crop%2Crect%3D%28214%2C0%2C5464%2C3073%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T00:25:07+00:00"
+  },
+  {
    "id": "d6b0d91c18437adb",
    "title": "The key questions about Andy Burnham’s meetings with Manchester City officials",
    "summary": "The prime minister had more than 5o encounters, including with the club’s chair, and public interest is mounting about what was discussed Andy Burnham has released a long-awaited list of his meetings and engagements with officials at Manchester City from his…",
@@ -199,10 +218,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/c337bf640cb67ec1c96c0a482fa7cba9c94bb4ab/45_16_2217_1774/master/2217.jpg?width=700&quality=85&auto=format&fit=max&s=fea1c88c383e407ee959bee8b7cc7bd2",
-    "w": 700,
+    "credit": "Photograph: Jeff Overs/BBC/PA",
     "h": 560,
-    "credit": "Photograph: Jeff Overs/BBC/PA"
+    "url": "https://i.guim.co.uk/img/media/c337bf640cb67ec1c96c0a482fa7cba9c94bb4ab/45_16_2217_1774/master/2217.jpg?width=700&quality=85&auto=format&fit=max&s=fea1c88c383e407ee959bee8b7cc7bd2",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-12T00:16:00+00:00"
@@ -1054,16 +1073,14 @@
   },
   {
    "id": "5f0318a1447db31f",
-   "title": "Defence minister appoints former Supreme Court justice to lead public inquiry into CFB Wainwright fire",
-   "summary": "A former Supreme Court justice has been selected to lead the military board inquiry into the tragic fire at the training range in Wainwright, Alta., that claimed the lives of five soldiers.",
+   "title": "Former Supreme Court justice to lead public inquiry into CFB Wainwright fire",
+   "summary": "A former Supreme Court justice has been selected to lead the military board of inquiry into the tragic fire at the training range in Wainwright, Alta., that claimed the lives of five soldiers.",
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/cfb-wainwright-public-inquiry-9.7457633?cmp=rss",
    "date": "2026-12-11T17:14:27+00:00",
    "topic": "federal",
    "region": "local",
-   "tags": [
-    "defence"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
     "caption": "",
@@ -8222,27 +8239,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T14:31:42+00:00"
-  },
-  {
-   "id": "9c0c7ea9559cc912",
-   "title": "Bank of Canada raises key interest rate to 2.75% amid inflation concerns",
-   "summary": "",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/business/livestory/interest-rates-announcement-benchmark-bank-tiff-macklem-9.7453822?cmp=rss",
-   "date": "2026-12-09T13:46:41+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/77f9d716-23ea-4bdb-bdf8-2a4aa9355f39,1796662762906/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C273%2C4582%2C2577%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T15:56:22+00:00"
   }
  ]
 }

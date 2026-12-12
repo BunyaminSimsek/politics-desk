@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T01:02:20+00:00",
+ "generatedAt": "2026-12-12T01:12:12+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 26
+   "kept": 27
   },
   {
    "source": "The Guardian",
@@ -89,7 +89,7 @@
    "source": "NPR",
    "url": "https://feeds.npr.org/1014/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "e091a590d48c1d04",
+   "title": "Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang",
+   "summary": "She stands accused for jumping a turnstile to board the train without paying, menacing and attempted assault The 15-year-old girl at the center of a confrontation that led to the fatal beating of a Chinese chef in New York City will remain in custody, a…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
+   "date": "2026-12-12T01:03:36+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/189b4da76ce829692a8162cfc69768b04cb50f8e/669_0_6667_5337/master/6667.jpg?width=700&quality=85&auto=format&fit=max&s=3340b1db9c45f7d59977ecb5eb62a7b2",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Adam Gray/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T01:12:12+00:00"
+  },
+  {
+   "id": "3fa350ced0cee7eb",
+   "title": "Mark Kelly says he is considering presidential run and his wife, Gabby Giffords, ‘gets a say in this’ – US politics live",
+   "summary": "Democratic senator from Arizona has been a staunch critic of Trump’s Iran war and faced ire of Pete Hegseth after telling soldiers to refuse unconstitutional orders",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+   "date": "2026-12-12T00:55:20+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/152b267de63dc765bfdc82fce9a3a82b732a38c3/331_0_2500_2001/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=fc7384d31b9521a36a712645fd8b72c3",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Anna Rose Layden/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T11:11:40+00:00"
+  },
+  {
    "id": "9dd27fd56bfd09a8",
    "title": "CSIS working 'very differently' in recent months to prepare for more foreign spying: director",
    "summary": "The head of Canada's spy service says the agency has been working \"very differently\" over the past few months — including a shift to economic intelligence — as it prepares for a generational change in its operations.",
@@ -177,34 +217,12 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/c6b76170-7a13-4c9a-b952-d77cb396862b,1797032616912/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C405%2C7772%2C4371%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/c6b76170-7a13-4c9a-b952-d77cb396862b,1797032616912/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C405%2C7772%2C4371%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-12T01:02:20+00:00"
-  },
-  {
-   "id": "3fa350ced0cee7eb",
-   "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
-   "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-   "date": "2026-12-12T00:47:35+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Xinhua/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T11:11:40+00:00"
   },
   {
    "id": "47d4672fadf8679a",
@@ -7962,7 +7980,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "analysis",
@@ -8218,26 +8236,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T14:50:16+00:00"
-  },
-  {
-   "id": "4be35c63bfd91af4",
-   "title": "Healey pledges to strip ‘unnecessary cost’ from multibillion-pound repair bill for parliament",
-   "summary": "Chancellor says he is ‘hugely conscious of cost pressures on government’ as MPs commit £3bn for preliminary work UK politics live – latest updates John Healey has pledged to strip out “unnecessary cost” from the £11bn to £40bn plan to repair the Houses of…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/09/john-healey-pledges-cut-cost-multibillion-houses-of-parliament-repairs",
-   "date": "2026-12-09T14:00:40+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Stefan Rousseau/PA",
-    "h": 561,
-    "url": "https://i.guim.co.uk/img/media/82626722ad3a2a82813d1ff8863a274571a8d8dc/1125_111_2466_1975/master/2466.jpg?width=700&quality=85&auto=format&fit=max&s=dfd88145b7e72f78775c94833954bf95",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T14:22:30+00:00"
   }
  ]
 }

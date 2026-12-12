@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T19:26:40+00:00",
+ "generatedAt": "2026-12-12T19:35:52+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -53,7 +53,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
    "ok": true,
-   "kept": 15
+   "kept": 16
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1d981add90-1797101594.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1d981add90-1797101594.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1d981add90-1797101594.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1d981add90-1797101594.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-12T19:26:40+00:00"
@@ -199,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2025/05/getty_6835729019-1748333200.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2025/05/getty_6835729019-1748333200.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2025/05/getty_6835729019-1748333200.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2025/05/getty_6835729019-1748333200.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-12T19:26:40+00:00"
@@ -219,13 +219,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/5de22e5f748510a17090372b8fb2169e43ec9dc1/0_0_2530_2024/master/2530.jpg?width=700&quality=85&auto=format&fit=max&s=1d3955659f86c3eb07430bad40dd8ee2",
-    "w": 700,
+    "credit": "Photograph: Kylie Cooper/Reuters/AP",
     "h": 560,
-    "credit": "Photograph: Kylie Cooper/Reuters/AP"
+    "url": "https://i.guim.co.uk/img/media/5de22e5f748510a17090372b8fb2169e43ec9dc1/0_0_2530_2024/master/2530.jpg?width=700&quality=85&auto=format&fit=max&s=1d3955659f86c3eb07430bad40dd8ee2",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-12T19:26:40+00:00"
+  },
+  {
+   "id": "7f0b6e7073ea69ca",
+   "title": "Belgium's prime minister resigns after failed budget negotiations",
+   "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T19:03:04+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T19:35:52+00:00"
   },
   {
    "id": "1ea0fa93dd3bbc79",
@@ -7979,7 +8001,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -8209,27 +8231,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T19:23:42+00:00"
-  },
-  {
-   "id": "4aad9679e6675ca5",
-   "title": "Trump administration notifies WTO of plans to block Canadian businesses from selling to U.S. government",
-   "summary": "The Trump administration has taken a formal step towards trying to prevent Canadian businesses from selling goods and services to the U.S. government, CBC News has confirmed.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/politics/trump-block-procurement-canadian-goods-trade-war-9.7454798?cmp=rss",
-   "date": "2026-12-09T21:50:00+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "trade"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/325adfee-fc03-49ea-9b09-a23f6b7ac326,1796850514826/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C261%2C5000%2C2812%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T22:04:42+00:00"
   }
  ]
 }

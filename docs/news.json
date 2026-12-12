@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T01:30:30+00:00",
+ "generatedAt": "2026-12-12T01:40:08+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,9 +177,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/dc6ad067-3f3e-40d6-ba76-19b33ee2eed3,1797038383327/full/max/0/default.jpg?im=Crop%2Crect%3D%2849%2C0%2C990%2C556%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/dc6ad067-3f3e-40d6-ba76-19b33ee2eed3,1797038383327/full/max/0/default.jpg?im=Crop%2Crect%3D%2849%2C0%2C990%2C556%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-12T01:30:30+00:00"
@@ -530,14 +530,16 @@
   },
   {
    "id": "b83a1427c1a1aab4",
-   "title": "Modi arrives to cheers from thousands at Rogers Centre rally in Toronto; Stephen Harper also in attendance",
+   "title": "'We dream. We deliver.': Modi praises Indo-Canadians, touts India’s economic growth at Toronto rally",
    "summary": "India's Prime Minister Narendra Modi will hold a rally at the Rogers Centre, which is expected to draw over 30,000 people.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/modi-visits-canada-carney-live/article_ca79f74c-b45e-441b-9d21-7b07140baa64.html",
    "date": "2026-12-11T21:00:00+00:00",
    "topic": "federal",
    "region": "local",
-   "tags": [],
+   "tags": [
+    "economy"
+   ],
    "kind": "news",
    "image": {
     "h": 789,
@@ -891,7 +893,7 @@
   },
   {
    "id": "f61faa33d12a5b64",
-   "title": "Modi holds Toronto rally to begin visit to Canada",
+   "title": "Relationship between India and Canada has 'new energy,' Modi tells Toronto rally",
    "summary": "",
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/livestory/india-prime-minister-narendra-modi-visit-canada-toronto-rally-live-updates-9.7456812?cmp=rss",
@@ -6861,7 +6863,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -7999,7 +8001,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201",
    "date": "2026-12-09T16:43:10+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "analysis",

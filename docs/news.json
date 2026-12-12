@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T13:56:19+00:00",
+ "generatedAt": "2026-12-12T14:05:25+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "a0aaf7571d447e83",
+   "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+   "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T13:56:31+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T12:51:25+00:00"
+  },
+  {
    "id": "f77f27aeaa8b510e",
    "title": "‘Sense of betrayal’ for some Sikhs as Canada seeks to improve India ties",
    "summary": "Indo-Canadians in Surrey renew debate over the security and the safety of people who criticise the Indian government.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Al-Jazeera-Carney-Modi-7-1797018031.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/Al-Jazeera-Carney-Modi-7-1797018031.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/Al-Jazeera-Carney-Modi-7-1797018031.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Al-Jazeera-Carney-Modi-7-1797018031.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-12T13:56:19+00:00"
@@ -217,10 +237,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1adbfe56df-1796922366.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1adbfe56df-1796922366.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1adbfe56df-1796922366.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1adbfe56df-1796922366.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-12T13:56:19+00:00"
@@ -314,26 +334,6 @@
    ],
    "kind": "news",
    "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-12T12:51:25+00:00"
-  },
-  {
-   "id": "a0aaf7571d447e83",
-   "title": "Ex-Catalan separatist leader returns to Spain from self-imposed exile",
-   "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-12T12:33:50+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
-    "w": 1200
-   },
    "breaking": false,
    "addedAt": "2026-12-12T12:51:25+00:00"
   },
@@ -1234,7 +1234,7 @@
   },
   {
    "id": "b83a1427c1a1aab4",
-   "title": "'We dream. We deliver.': Modi praises Indo-Canadians, touts India’s economic growth at Toronto rally",
+   "title": "Recap: Modi praises Indo-Canadians, touts India’s economic growth at Toronto rally",
    "summary": "India's Prime Minister Narendra Modi held a rally at Rogers Centre, delivering a speech to thousands of Indo-Canadians.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/modi-visits-canada-carney-live/article_ca79f74c-b45e-441b-9d21-7b07140baa64.html",
@@ -7549,7 +7549,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal-government-open-to-flexibility-on-ontario-daycare-deadlines-minister-s-office-says/article_87e4f17f-906f-42ad-a308-1e38835ecb00.html",
    "date": "2026-12-09T23:19:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",

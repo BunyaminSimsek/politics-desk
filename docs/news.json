@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T22:42:30+00:00",
+ "generatedAt": "2026-12-12T22:52:18+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -199,15 +199,16 @@
   },
   {
    "id": "b488b0bffc9760d5",
-   "title": "CP NewsAlert: Canada, India negotiate trade agreement as Narendra Modi visits Ottawa",
-   "summary": "OTTAWA - Canada and India have completed negotiations for a comprehensive trade deal during Indian Prime Minister Narendra Modi's official visit to Ottawa.",
+   "title": "Canada, India conclude trade talks, ink defence deal as Narendra Modi visits Ottawa",
+   "summary": "OTTAWA - Canada and India completed negotiations Saturday for a comprehensive trade deal during Indian Prime Minister Narendra Modi's official visit to Ottawa.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/indian-prime-minister-narendra-modi-set-to-visit-parliament-hill-rideau-hall-today/article_57ba00c7-6927-57c1-815f-fdfcb0577861.html",
    "date": "2026-12-12T21:50:01+00:00",
    "topic": "federal",
    "region": "local",
    "tags": [
-    "trade"
+    "trade",
+    "defence"
    ],
    "kind": "news",
    "image": {
@@ -1363,9 +1364,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/d50a9459-120f-4f13-a5c2-0e44f175a185,1797110777083/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/d50a9459-120f-4f13-a5c2-0e44f175a185,1797110777083/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-12T22:42:30+00:00"

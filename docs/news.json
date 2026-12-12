@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T07:39:51+00:00",
+ "generatedAt": "2026-12-12T07:49:01+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -326,6 +326,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T20:14:46+00:00"
+  },
+  {
+   "id": "035b81dd1d332d58",
+   "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+   "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T03:26:49+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b2cc/live/35fe7b60-f27d-11f1-8165-b54a730d8d42.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b2cc/live/35fe7b60-f27d-11f1-8165-b54a730d8d42.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T07:49:01+00:00"
   },
   {
    "id": "485471e41fc548fa",
@@ -8218,26 +8238,6 @@
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/fe4a3d794d687e16018270ca7ad44fe8c477f867/458_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=43ba6d7e9ed531bf88e8c417ee4ef5c3",
     "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T16:44:14+00:00"
-  },
-  {
-   "id": "64998feead523020",
-   "title": "Carney government says Governor General is 'entitled to her views' on Gaza war crimes allegations",
-   "summary": "The Carney government is defending Louise Arbour while declining to endorse her comments about allegations of war crimes in Gaza.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/carney-government-says-governor-general-is-entitled-to-her-views-on-gaza-war-crimes-allegations/article_3452492b-246d-459b-9984-d1f8f1ca606c.html",
-   "date": "2026-12-09T16:15:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/5a/55a598b3-40c9-5d60-bfa0-5cedc6eadd9c/6b19765274974.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/5a/55a598b3-40c9-5d60-bfa0-5cedc6eadd9c/6b19765274974.image.jpg?resize=1200%2C",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-09T16:44:14+00:00"

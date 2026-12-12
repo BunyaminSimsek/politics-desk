@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T00:06:49+00:00",
+ "generatedAt": "2026-12-12T00:16:00+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "3fa350ced0cee7eb",
+   "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+   "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+   "date": "2026-12-12T00:04:51+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Xinhua/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T11:11:40+00:00"
+  },
+  {
+   "id": "d6b0d91c18437adb",
+   "title": "The key questions about Andy Burnham’s meetings with Manchester City officials",
+   "summary": "The prime minister had more than 5o encounters, including with the club’s chair, and public interest is mounting about what was discussed Andy Burnham has released a long-awaited list of his meetings and engagements with officials at Manchester City from his…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
+   "date": "2026-12-12T00:01:12+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/c337bf640cb67ec1c96c0a482fa7cba9c94bb4ab/45_16_2217_1774/master/2217.jpg?width=700&quality=85&auto=format&fit=max&s=fea1c88c383e407ee959bee8b7cc7bd2",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Jeff Overs/BBC/PA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T00:16:00+00:00"
+  },
+  {
    "id": "a3597c279f5dc17e",
    "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
    "summary": "Houthi ballistic missiles are downed near Riyadh while fighting rises in Yemen and pressure tightens on besieged Taiz.",
@@ -179,13 +221,35 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091652Z_984486472_RC264PACWLOF_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797026434.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091652Z_984486472_RC264PACWLOF_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797026434.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091652Z_984486472_RC264PACWLOF_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797026434.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091652Z_984486472_RC264PACWLOF_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797026434.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-12T00:06:49+00:00"
+  },
+  {
+   "id": "ad5efaef34e8937e",
+   "title": "Former spy chiefs warn Mark Carney to tread carefully with new foreign spy service",
+   "summary": "Questions being floated include: What kind of information is Canada looking for? What countries are we prepared to target?",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/former-spy-chiefs-warn-carney-to-tread-carefully-with-new-foreign-spy-service/article_9add579e-5310-4176-9a59-653809265e5e.html",
+   "date": "2026-12-12T00:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 810,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/aa/6aa723e0-7912-5a43-92ed-4049e4d03b40/6b1c5fe007c44.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/aa/6aa723e0-7912-5a43-92ed-4049e4d03b40/6b1c5fe007c44.image.jpg?resize=1200%2C",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-11T21:10:56+00:00"
   },
   {
    "id": "d2f438e9fb72ad62",
@@ -206,28 +270,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T23:57:44+00:00"
-  },
-  {
-   "id": "3fa350ced0cee7eb",
-   "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
-   "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-   "date": "2026-12-11T23:00:09+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Xinhua/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T11:11:40+00:00"
   },
   {
    "id": "f27de7a33703b635",
@@ -465,28 +507,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-11T21:01:29+00:00"
-  },
-  {
-   "id": "ad5efaef34e8937e",
-   "title": "Former spy chiefs warn Carney to tread carefully with new foreign spy service",
-   "summary": "Questions being floated include: What kind of information is Canada looking for? What countries are we prepared to target?",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/former-spy-chiefs-warn-carney-to-tread-carefully-with-new-foreign-spy-service/article_9add579e-5310-4176-9a59-653809265e5e.html",
-   "date": "2026-12-11T20:45:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 810,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/aa/6aa723e0-7912-5a43-92ed-4049e4d03b40/6b1c5fe007c44.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/aa/6aa723e0-7912-5a43-92ed-4049e4d03b40/6b1c5fe007c44.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T21:10:56+00:00"
   },
   {
    "id": "d36e9c490d1923aa",
@@ -8223,26 +8243,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T15:56:22+00:00"
-  },
-  {
-   "id": "b57b33c2363d3393",
-   "title": "JCB boss faces questioning by MPs over Russian war equipment claims",
-   "summary": "Chief executive called to give evidence after allegations Moscow distributor continued to receive products JCB’s chief executive has been called to parliament to answer questions about the alleged shipping of its diggers to Russia to help Moscow’s war effort…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims",
-   "date": "2026-12-09T13:39:06+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Rui Vieira/PA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/527cfc7867acd69dfd1a1dd9ab0f4e43c2f64956/543_0_2681_2144/master/2681.jpg?width=700&quality=85&auto=format&fit=max&s=1c428f133e4b514a321dd5a8959ff2b3",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T12:21:10+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T01:21:19+00:00",
+ "generatedAt": "2026-12-12T01:30:30+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,25 @@
   }
  ],
  "items": [
+  {
+   "id": "1a043f89a32ab60d",
+   "title": "Following copyright lawsuit, Liberal Party admits to planting 'Make Canada Great Again' buttons",
+   "summary": "The Liberal Party of Canada admits it made buttons saying \"MAKE CANADA GREAT AGAIN\" and acknowledges that it used a trademark that happened to be owned by Rebel News's Ezra Levant in doing so.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/ezra-levant-lawsuit-liberal-party-buttons-9.7458793?cmp=rss",
+   "date": "2026-12-12T01:19:48+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/dc6ad067-3f3e-40d6-ba76-19b33ee2eed3,1797038383327/full/max/0/default.jpg?im=Crop%2Crect%3D%2849%2C0%2C990%2C556%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T01:30:30+00:00"
+  },
   {
    "id": "e091a590d48c1d04",
    "title": "Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang",
@@ -521,10 +540,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/7e/47e16d00-c280-5bda-a0ae-bea38fe5fcd6/6b1c9eea84516.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 789,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/7e/47e16d00-c280-5bda-a0ae-bea38fe5fcd6/6b1c9eea84516.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/7e/47e16d00-c280-5bda-a0ae-bea38fe5fcd6/6b1c9eea84516.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/7e/47e16d00-c280-5bda-a0ae-bea38fe5fcd6/6b1c9eea84516.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-11T10:06:42+00:00"
@@ -8214,28 +8233,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T14:40:58+00:00"
-  },
-  {
-   "id": "67029538d07c6e88",
-   "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’",
-   "summary": "Diversify EU proposals will restrict access to markets if necessary and ‘act in advance’ to stop trade dependencies Business live – latest updates The European Commission has revealed a set of rapid-action measures to protect the bloc in a trade war…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
-   "date": "2026-12-09T14:30:21+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "trade"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Nicolas Economou/NurPhoto/REX/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/6b48f55c8d400ab029e8035e687bdd81b2408fe0/418_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=87cacf3a1dd74448e833e7b4a244777a",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T14:50:16+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T15:09:27+00:00",
+ "generatedAt": "2026-12-12T15:18:56+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,13 +177,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Modi-e1797087704112.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Modi-e1797087704112.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Modi-e1797087704112.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Modi-e1797087704112.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-12T15:09:27+00:00"
+  },
+  {
+   "id": "baada44692b965a8",
+   "title": "‘A referendum on the cruelty of our politics’: victorious trans state lawmakers take office",
+   "summary": "Trans lawmakers ran on progressive tax, housing and healthcare policy – and overcame Republicans fixated on their identity Joanna Whaley will become Michigan’s first transgender state lawmaker after her surprising victory in November’s midterm elections.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/12/trans-state-lawmakers-take-office",
+   "date": "2026-12-12T15:00:37+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/4051d79d334d55a4f9c54a73caa29b03dc4baf45/488_0_4865_3894/master/4865.jpg?width=700&quality=85&auto=format&fit=max&s=93e8fd8272d50719e9df29c61078ff50",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Ryan Sun/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T15:18:56+00:00"
   },
   {
    "id": "510d8a23370379e5",
@@ -197,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/0902ae809f6b78fe115a50f7f93cf84c7c32a430/0_0_3840_3072/master/3840.jpg?width=700&quality=85&auto=format&fit=max&s=9ebf3a29ec9e386cab2daa074489ff0b",
-    "w": 700,
+    "credit": "Photograph: Eric Renom/ZUMA Press Wire/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Eric Renom/ZUMA Press Wire/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/0902ae809f6b78fe115a50f7f93cf84c7c32a430/0_0_3840_3072/master/3840.jpg?width=700&quality=85&auto=format&fit=max&s=9ebf3a29ec9e386cab2daa074489ff0b",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-12T15:09:27+00:00"
@@ -742,9 +764,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/e569bde7-b154-4b85-917d-03961e54bb6d,1797036945844/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C8640%2C4860%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/e569bde7-b154-4b85-917d-03961e54bb6d,1797036945844/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C8640%2C4860%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-12T13:00:44+00:00"
@@ -8209,27 +8231,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T20:01:17+00:00"
-  },
-  {
-   "id": "3265de14de889fe2",
-   "title": "U.S. Federal Reserve lifts key interest rate despite Trump's pressure",
-   "summary": "The U.S. Federal Reserve brushed off President Donald Trump's complaints that interest rates are too high and hiked its benchmark rate on Wednesday, while suggesting more rate hikes are likely next year.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/business/federal-reserve-december-trump-9.7454613?cmp=rss",
-   "date": "2026-12-09T19:23:11+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/b97385a2-5001-4592-8dcb-84f6f78f39b1,1796843237486/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5184%2C2916%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T19:33:20+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T15:00:08+00:00",
+ "generatedAt": "2026-12-12T15:09:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 24
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "3e9cf85849f729bf",
+   "title": "Indian PM Modi set to visit Parliament Hill, Rideau Hall Saturday",
+   "summary": "Indian flags have been set up around the parliamentary precinct ahead of Prime Minister Mark Carney welcoming Modi to his office.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12190297/indias-modi-in-ottawa/",
+   "date": "2026-12-12T15:04:14+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Modi-e1797087704112.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Modi-e1797087704112.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T15:09:27+00:00"
+  },
+  {
+   "id": "510d8a23370379e5",
+   "title": "Catalan separatist leader returns to Spain after nine years in exile",
+   "summary": "Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, who was the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exilereiterating his…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
+   "date": "2026-12-12T14:52:36+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/0902ae809f6b78fe115a50f7f93cf84c7c32a430/0_0_3840_3072/master/3840.jpg?width=700&quality=85&auto=format&fit=max&s=9ebf3a29ec9e386cab2daa074489ff0b",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Eric Renom/ZUMA Press Wire/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T15:09:27+00:00"
+  },
+  {
    "id": "beb15ce87bbba894",
    "title": "Iraq denies it is seeking to buy Russian S-400 air defences",
    "summary": "Baghdad says reports 'unfounded' after US President Trump suggests Iraq is 'looking at' buying the systems from Turkiye.",
@@ -177,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1d4d0d69-1797082381.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1d4d0d69-1797082381.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1d4d0d69-1797082381.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1d4d0d69-1797082381.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-12T15:00:08+00:00"
@@ -702,9 +742,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/e569bde7-b154-4b85-917d-03961e54bb6d,1797036945844/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C8640%2C4860%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/e569bde7-b154-4b85-917d-03961e54bb6d,1797036945844/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C8640%2C4860%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-12T13:00:44+00:00"
@@ -8190,48 +8230,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-09T19:33:20+00:00"
-  },
-  {
-   "id": "79503c2910ac171b",
-   "title": "Carney government's foreign policy reboot focuses on 'autonomy' and 'resilience'",
-   "summary": "The new foreign policy continues to call the U.S. a key ally but centres Mark Carney's middle-power ethos as its guiding principle.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/carney-government-s-foreign-policy-reboot-focuses-on-autonomy-and-resilience/article_3e10eb1e-38e0-4ec6-8d8f-51b716fb64fe.html",
-   "date": "2026-12-09T19:15:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 812,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/e0/4e0bd8b7-5cff-59c9-a2f0-5de02bbf1626/6b196f4b3a04d.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/e0/4e0bd8b7-5cff-59c9-a2f0-5de02bbf1626/6b196f4b3a04d.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T15:37:24+00:00"
-  },
-  {
-   "id": "b62d51bc748bcc7e",
-   "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
-   "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-09T19:12:42+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3b0d/live/eaa6b870-f403-11f1-a177-cdd300155b36.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3b0d/live/eaa6b870-f403-11f1-a177-cdd300155b36.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T20:10:56+00:00"
   }
  ]
 }

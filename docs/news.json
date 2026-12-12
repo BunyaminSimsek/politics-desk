@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T20:31:48+00:00",
+ "generatedAt": "2026-12-12T20:41:02+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,25 @@
   }
  ],
  "items": [
+  {
+   "id": "2199d77af4bb8569",
+   "title": "Carney, India's Modi to deliver remarks after bilateral meeting",
+   "summary": "Prime Minister Mark Carney and India's Prime Minister Narendra Modi will deliver a joint statement following their meeting in Ottawa on Saturday. Modi is in Canada for a two-day visit as the two countries continue trade talks.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/player/play/9.7459215?cmp=rss",
+   "date": "2026-12-12T21:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/70d8039e-92a0-46f1-a4d6-17b639d3e50d,1797107179715/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C100%2C1920%2C1080%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T20:41:02+00:00"
+  },
   {
    "id": "0879a357dd9baafb",
    "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
@@ -8210,26 +8229,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T03:32:57+00:00"
-  },
-  {
-   "id": "c4bb05899c2c4690",
-   "title": "Mike Pence blames Republicans’ midterm losses on dissatisfaction with Trump",
-   "summary": "Former vice-president says public is turned off by ‘air of self-dealing and corruption around this administration’ Mike Pence has said Americans have been “alienated” by the “air of self-dealing and corruption” in the second Trump administration.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/09/mike-pence-midterm-losses-trump",
-   "date": "2026-12-09T22:00:32+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: NBC/Shannon Finney/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/c3a32024f263f2fa0f7320eb0ddc80d77b254c2d/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=aa6b4901affcb3d82b6b34b506eedeef",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T22:14:24+00:00"
   }
  ]
 }

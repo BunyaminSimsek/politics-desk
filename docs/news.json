@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T11:10:25+00:00",
+ "generatedAt": "2026-12-12T11:19:31+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 12
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/bcb42e80498ce4584408c4ca5cef1b858895e86a/259_0_4529_3624/master/4529.jpg?width=700&quality=85&auto=format&fit=max&s=656718d52b4c36f977f016a13e7a9354",
-    "w": 700,
+    "credit": "Photograph: Aaron Chown/PA",
     "h": 560,
-    "credit": "Photograph: Aaron Chown/PA"
+    "url": "https://i.guim.co.uk/img/media/bcb42e80498ce4584408c4ca5cef1b858895e86a/259_0_4529_3624/master/4529.jpg?width=700&quality=85&auto=format&fit=max&s=656718d52b4c36f977f016a13e7a9354",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-12T11:10:25+00:00"
@@ -199,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/6b/86b24037-6da8-5df2-8b46-4c92e06be87e/6b1d2a5ebb0a0.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/6b/86b24037-6da8-5df2-8b46-4c92e06be87e/6b1d2a5ebb0a0.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/6b/86b24037-6da8-5df2-8b46-4c92e06be87e/6b1d2a5ebb0a0.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/6b/86b24037-6da8-5df2-8b46-4c92e06be87e/6b1d2a5ebb0a0.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-12T11:10:25+00:00"
@@ -219,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/33/a33c68d0-3a3a-54a9-8ac1-569cd428d3e7/6b1d2a5ddbd39.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/33/a33c68d0-3a3a-54a9-8ac1-569cd428d3e7/6b1d2a5ddbd39.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/33/a33c68d0-3a3a-54a9-8ac1-569cd428d3e7/6b1d2a5ddbd39.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/33/a33c68d0-3a3a-54a9-8ac1-569cd428d3e7/6b1d2a5ddbd39.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-12T11:10:25+00:00"
@@ -299,9 +299,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/4bdf640f-ee66-470e-ba58-5ab28a88e8d7,1797013361030/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C694%2C5712%2C3213%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/4bdf640f-ee66-470e-ba58-5ab28a88e8d7,1797013361030/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C694%2C5712%2C3213%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-12T09:11:06+00:00"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T21:46:05+00:00",
+ "generatedAt": "2026-12-12T21:55:48+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 26
+   "kept": 27
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "59d0e1edd95df868",
+   "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+   "summary": "Representatives from about 35 countries to discuss issues including wars in Iran and Ukraine, trade, AI governance and tariffs World leaders are arriving in Florida this weekend for the G20 as a defiant Donald Trump hosts an international summit overshadowed…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+   "date": "2026-12-12T21:48:48+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/ad5376446d64dc943560addba5249be69f3ccb05/416_0_4521_3616/master/4521.jpg?width=700&quality=85&auto=format&fit=max&s=b8ad52648466423030ddda6a65a324e6",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Yves Herman/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T21:55:48+00:00"
+  },
+  {
+   "id": "b488b0bffc9760d5",
+   "title": "CP NewsAlert: Canada, India negotiate trade agreement as Narendra Modi visits Ottawa",
+   "summary": "OTTAWA - Canada and India have completed negotiations for a comprehensive trade deal during Indian Prime Minister Narendra Modi's official visit to Ottawa.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/indian-prime-minister-narendra-modi-set-to-visit-parliament-hill-rideau-hall-today/article_57ba00c7-6927-57c1-815f-fdfcb0577861.html",
+   "date": "2026-12-12T21:45:01+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "trade"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/33/a33c68d0-3a3a-54a9-8ac1-569cd428d3e7/6b1d2a5ddbd39.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/33/a33c68d0-3a3a-54a9-8ac1-569cd428d3e7/6b1d2a5ddbd39.image.jpg?resize=1200%2C",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T11:10:25+00:00"
+  },
+  {
    "id": "1ccb91829c2d8446",
    "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
    "summary": "US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia.",
@@ -177,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797111281.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797111281.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797111281.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797111281.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-12T21:46:05+00:00"
@@ -315,9 +357,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/e9dc3357-8478-441d-9f93-97a7c3953f73,1797104381952/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/e9dc3357-8478-441d-9f93-97a7c3953f73,1797104381952/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-12T19:54:37+00:00"
@@ -1155,26 +1197,6 @@
    "addedAt": "2026-12-12T11:10:25+00:00"
   },
   {
-   "id": "b488b0bffc9760d5",
-   "title": "Canada, India ink security, skills agreements during Narendra Modi's visit to Ottawa",
-   "summary": "OTTAWA - Canada and India have signed agreements on security, the defence sector and skills during Indian Prime Minister Narendra Modi's official visit to Ottawa.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/indian-prime-minister-narendra-modi-set-to-visit-parliament-hill-rideau-hall-today/article_57ba00c7-6927-57c1-815f-fdfcb0577861.html",
-   "date": "2026-12-12T11:00:19+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/33/a33c68d0-3a3a-54a9-8ac1-569cd428d3e7/6b1d2a5ddbd39.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/33/a33c68d0-3a3a-54a9-8ac1-569cd428d3e7/6b1d2a5ddbd39.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-12T11:10:25+00:00"
-  },
-  {
    "id": "79aca02825096886",
    "title": "Is the world still on the menu for Trump at the G20 after his loss of grip at home?",
    "summary": "At Mar-a-Lago, leaders will face a president who can still do plenty of deals – as well as mischief – on his way out of office Donald Trump may be losing his grip on the US, but he’ll hold court next week amid the glittering chandeliers and gilded columns of…",
@@ -1286,9 +1308,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/338ce1f6-d878-4852-9eb7-030ad664a846,1797101961250/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/338ce1f6-d878-4852-9eb7-030ad664a846,1797101961250/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-12T19:45:00+00:00"
@@ -8205,25 +8227,6 @@
     "caption": "",
     "credit": "",
     "url": "https://i.cbc.ca/ais/ff65c586-dff8-46fa-88b7-3a82156c3daa,1796857257388/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C162%2C6813%2C3832%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-09T23:19:58+00:00"
-  },
-  {
-   "id": "a4513d7101e4089a",
-   "title": "Sikh separatist group alleges India surveilling Canadians, including sitting MP, ahead of Modi's visit",
-   "summary": "A prominent Sikh separatist group on Wednesday released a list it said contained the names of dozens of Canadians allegedly under surveillance by the government in India.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/india-surveillance-100-canadians-sukh-dhaliwal-sikhs-for-justice-9.7454821?cmp=rss",
-   "date": "2026-12-09T23:15:30+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/6db6eb9e-7691-412c-9913-eb25a5d62d8b,1796850711075/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C179%2C5881%2C3308%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-09T23:19:58+00:00"

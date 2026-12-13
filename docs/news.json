@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T19:45:28+00:00",
+ "generatedAt": "2026-12-13T19:54:38+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797176693.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797176693.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797176693.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797176693.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-13T19:45:28+00:00"
@@ -199,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/c9ff1a5c10d9a1445c395364904b4ca047f2dcf3/1891_609_4055_3244/master/4055.jpg?width=700&quality=85&auto=format&fit=max&s=d888363530642af33372212439f02f2d",
-    "w": 700,
+    "credit": "Photograph: Stephen Lam/San Francisco Chronicle/AP",
     "h": 560,
-    "credit": "Photograph: Stephen Lam/San Francisco Chronicle/AP"
+    "url": "https://i.guim.co.uk/img/media/c9ff1a5c10d9a1445c395364904b4ca047f2dcf3/1891_609_4055_3244/master/4055.jpg?width=700&quality=85&auto=format&fit=max&s=d888363530642af33372212439f02f2d",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-13T19:45:28+00:00"
@@ -6469,26 +6469,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T20:07:49+00:00"
-  },
-  {
-   "id": "7c33db2d536f0a77",
-   "title": "US ends temporary protected status for eligible Lebanese people",
-   "summary": "Announcement comes as US state department warns American citizens: ‘Do not travel to Lebanon for any reason’ The US is terminating temporary protected status (TPS) for Lebanon, ending protections for eligible Lebanese nationals living in the United States.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
-   "date": "2026-12-10T19:50:03+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mark Felix/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/56c9a747076c49a204d1d242bc5a7c4103aaa7d7/559_0_5593_4474/master/5593.jpg?width=700&quality=85&auto=format&fit=max&s=b0d2b9605cb99f2f356e72d515e2b0c9",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T19:58:38+00:00"
   }
  ]
 }

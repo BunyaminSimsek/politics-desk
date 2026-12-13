@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T12:30:35+00:00",
+ "generatedAt": "2026-12-13T12:39:53+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -207,10 +207,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/4711ed9aee5fc8ac7bcd109b38928c9dd8926fc9/376_10_4391_3513/master/4391.jpg?width=700&quality=85&auto=format&fit=max&s=9a7ee0a6a30ab8950ee314475837c42e",
-    "w": 700,
+    "credit": "Photograph: Anna Moneymaker/Getty Images",
     "h": 560,
-    "credit": "Photograph: Anna Moneymaker/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/4711ed9aee5fc8ac7bcd109b38928c9dd8926fc9/376_10_4391_3513/master/4391.jpg?width=700&quality=85&auto=format&fit=max&s=9a7ee0a6a30ab8950ee314475837c42e",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-12T21:55:48+00:00"
@@ -227,10 +227,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/4e4e6e8d74c791b20a6eca9ddc9ca5260eda49c7/373_412_4032_3228/master/4032.jpg?width=700&quality=85&auto=format&fit=max&s=a04960207abb263e8c4f795c3698f7e2",
-    "w": 700,
+    "credit": "Photograph: Stefan Rousseau/PA",
     "h": 560,
-    "credit": "Photograph: Stefan Rousseau/PA"
+    "url": "https://i.guim.co.uk/img/media/4e4e6e8d74c791b20a6eca9ddc9ca5260eda49c7/373_412_4032_3228/master/4032.jpg?width=700&quality=85&auto=format&fit=max&s=a04960207abb263e8c4f795c3698f7e2",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-13T12:30:35+00:00"
@@ -7511,26 +7511,6 @@
     "small": "https://globalnews.ca/wp-content/uploads/2026/12/78ddae6c888be0084f64e1356545db319f772937d61665f563f439659012f487.jpg?w=640&h=427&crop=1&quality=70&strip=all",
     "url": "https://globalnews.ca/wp-content/uploads/2026/12/78ddae6c888be0084f64e1356545db319f772937d61665f563f439659012f487.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
     "w": 1024
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:47:31+00:00"
-  },
-  {
-   "id": "558db7279dedba2b",
-   "title": "South Korea parliament votes to impeach Supreme Court chief justice",
-   "summary": "Chaos unfolds in parliament, as top judge Jo Hee-de impeached over martial law cases, a first in South Korea's history.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
-   "date": "2026-12-10T12:31:02+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a74b7-1796895927.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a74b7-1796895927.jpg?resize=1200%2C800",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-10T12:47:31+00:00"

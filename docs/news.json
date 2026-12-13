@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T11:45:08+00:00",
+ "generatedAt": "2026-12-13T11:54:18+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "59d0e1edd95df868",
+   "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+   "summary": "US president says Putin will join remotely and says of Ukraine not being invited: ‘Russia’s a member of the G20, Zelenskyy’s not’ World leaders are arriving in Florida this weekend for the G20 as a defiant Donald Trump hosts an international summit…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+   "date": "2026-12-13T11:39:59+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Yves Herman/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/ad5376446d64dc943560addba5249be69f3ccb05/416_0_4521_3616/master/4521.jpg?width=700&quality=85&auto=format&fit=max&s=b8ad52648466423030ddda6a65a324e6",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T21:55:48+00:00"
+  },
+  {
    "id": "bd1ad6dd73767b77",
    "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
    "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
@@ -179,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-13T11:45:08+00:00"
@@ -954,26 +974,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-12T11:10:25+00:00"
-  },
-  {
-   "id": "59d0e1edd95df868",
-   "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
-   "summary": "Representatives from about 35 countries to discuss issues including wars in Iran and Ukraine, trade, AI governance and tariffs World leaders are arriving in Florida this weekend for the G20 as a defiant Donald Trump hosts an international summit overshadowed…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
-   "date": "2026-12-12T21:48:48+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Yves Herman/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ad5376446d64dc943560addba5249be69f3ccb05/416_0_4521_3616/master/4521.jpg?width=700&quality=85&auto=format&fit=max&s=b8ad52648466423030ddda6a65a324e6",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-12T21:55:48+00:00"
   },
   {
    "id": "1ccb91829c2d8446",
@@ -7556,48 +7556,6 @@
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/06a019b5803421bb2731f707928db52e142e6fdd/244_0_4850_3880/master/4850.jpg?width=700&quality=85&auto=format&fit=max&s=5555abc3463dc171544762a3b27f5067",
     "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:01:13+00:00"
-  },
-  {
-   "id": "a218ba8581cbb36c",
-   "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
-   "summary": "Russian president will not give timeline for end of Ukraine war, but says Russia is ready to sign security guarantees.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss",
-   "date": "2026-12-10T11:49:09+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a7a5db652-1796897373.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a7a5db652-1796897373.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:01:13+00:00"
-  },
-  {
-   "id": "9b9bcc4c375c2b55",
-   "title": "Gadi Eisenkot’s incoming Israeli cabinet: Who might be in it?",
-   "summary": "Meet the rival hawks, returning Haredi ministers and controversial picks in Gadi Eisenkot’s potential Israeli cabinet.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/10/gadi-eisenkots-incoming-israeli-cabinet-who-might-be-in-it?traffic_source=rss",
-   "date": "2026-12-10T11:48:51+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1a61fb94-1796891131.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1a61fb94-1796891131.jpg?resize=1200%2C800",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-10T12:01:13+00:00"

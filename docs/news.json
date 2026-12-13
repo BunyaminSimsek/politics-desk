@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T10:12:44+00:00",
+ "generatedAt": "2026-12-13T10:22:06+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2252+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2F10%2F317b447244dc807b41dd57dd8691%2F20261119-afghanwheelchairbasketball-cl-58.jpg",
-    "w": 1200,
     "h": 901,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2252+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2F10%2F317b447244dc807b41dd57dd8691%2F20261119-afghanwheelchairbasketball-cl-58.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2252+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2F10%2F317b447244dc807b41dd57dd8691%2F20261119-afghanwheelchairbasketball-cl-58.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2252+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2F10%2F317b447244dc807b41dd57dd8691%2F20261119-afghanwheelchairbasketball-cl-58.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-13T10:12:44+00:00"
@@ -199,13 +199,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4284x5712+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F71%2Fed1330f54fc996dcf66ccdd11e97%2Fimg-1488.jpeg",
-    "w": 1200,
     "h": 1600,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4284x5712+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F71%2Fed1330f54fc996dcf66ccdd11e97%2Fimg-1488.jpeg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4284x5712+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F71%2Fed1330f54fc996dcf66ccdd11e97%2Fimg-1488.jpeg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4284x5712+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F71%2Fed1330f54fc996dcf66ccdd11e97%2Fimg-1488.jpeg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-13T10:12:44+00:00"
+  },
+  {
+   "id": "8dca6133ce16d135",
+   "title": "Court rejects Air Canada's use of the word 'and' to deny compensation claim",
+   "summary": "The Federal Court of Appeal said the airline’s argument against compensating a passenger was not supported by “the ordinary rules of grammar.”",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/court-rejects-air-canada-s-use-of-the-word-and-to-deny-compensation-claim/article_07f66d1c-12bc-49ae-b410-4df916586ad0.html",
+   "date": "2026-12-13T10:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/31/931f46a2-f968-563f-a6d2-8c3f927581a8/6b1c6799c0678.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 675,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/31/931f46a2-f968-563f-a6d2-8c3f927581a8/6b1c6799c0678.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-13T10:22:06+00:00"
   },
   {
    "id": "af566413202a3aa0",
@@ -7655,26 +7675,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T10:56:01+00:00"
-  },
-  {
-   "id": "a52ecaf40affeb6e",
-   "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-   "summary": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-10T10:18:59+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a1f8/live/7949d580-f47c-11f1-a84a-317f12e8f123.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a1f8/live/7949d580-f47c-11f1-a84a-317f12e8f123.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T10:28:01+00:00"
   }
  ]
 }

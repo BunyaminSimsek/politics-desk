@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T04:33:56+00:00",
+ "generatedAt": "2026-12-13T04:43:02+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,68 @@
   }
  ],
  "items": [
+  {
+   "id": "29dc957406626d47",
+   "title": "Republicans stave off Democratic challenges in two Louisiana congressional runoffs",
+   "summary": "Two midterm races had remained undecided after no candidate won more than 50% of the vote in November Republican candidates have triumphed in two congressional runoff elections in Louisiana , staving off embarrassment in the deep red state and stopping the…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections",
+   "date": "2026-12-13T04:22:09+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/cb5bf15ecaa1ba698ae9c59d4082b4f7e5af9e53/0_0_4606_3685/master/4606.jpg?width=700&quality=85&auto=format&fit=max&s=0ae602168419d3d32986babdb5f99461",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Sue Dorfman/ZUMA Press Wire/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-13T04:43:02+00:00"
+  },
+  {
+   "id": "82ca35a471d064f2",
+   "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
+   "summary": "The mass exodus begins days after troops from El Salvador landed in Carrefour to oust gangs controlling the city.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
+   "date": "2026-12-13T04:18:59+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26347001293914-1797127129.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26347001293914-1797127129.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-13T04:43:02+00:00"
+  },
+  {
+   "id": "564005f230ad7667",
+   "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
+   "summary": "Prime minister lands in Miami for the G20 hosted by US president Donald Trump across two of his Florida properties Anthony Albanese will tell tech chiefs their companies must “be a solution, not an accelerant” to the global wave of cyber-attacks, as the prime…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+   "date": "2026-12-13T03:46:04+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/49f20f385b96657653a6e56c9f3cac85e9e2b8e8/173_0_6495_5196/master/6495.jpg?width=700&quality=85&auto=format&fit=max&s=706b139fdbf5be968254ad0d15ce11ce",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Lukas Coch/AAP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-13T04:43:02+00:00"
+  },
   {
    "id": "ba4b55dd982d8567",
    "title": "Vance warns against the rise of socialism in US",

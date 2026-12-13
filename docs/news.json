@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T12:21:29+00:00",
+ "generatedAt": "2026-12-13T12:30:35+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -89,7 +89,7 @@
    "source": "NPR",
    "url": "https://feeds.npr.org/1014/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,76 @@
   }
  ],
  "items": [
+  {
+   "id": "9bbcdcbb1b7389c9",
+   "title": "How midterm losses are emboldening Republicans to push back against Trump",
+   "summary": "China is a source of many of the challenges facing the Trump administration at the moment.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump",
+   "date": "2026-12-13T12:15:52+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-13T12:30:35+00:00"
+  },
+  {
+   "id": "3dada397ef3a1021",
+   "title": "All eyes are on Trump and Xi at the Miami G20 summit",
+   "summary": "President Trump will meet China's President Xi Jinping again this week. They will be attending a summit of world leaders in Miami starting Monday.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
+   "date": "2026-12-13T12:15:36+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": true,
+   "addedAt": "2026-12-13T12:30:35+00:00"
+  },
+  {
+   "id": "59d0e1edd95df868",
+   "title": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+   "summary": "US president says of Ukraine counterpart not being invited: ‘Russia’s a member of the G20, Zelenskyy’s not’ Vladimir Putin will attend the G20 summit by video link, the Kremlin has confirmed, as Donald Trump prepares to host a gathering in Florida…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+   "date": "2026-12-13T12:11:11+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/4711ed9aee5fc8ac7bcd109b38928c9dd8926fc9/376_10_4391_3513/master/4391.jpg?width=700&quality=85&auto=format&fit=max&s=9a7ee0a6a30ab8950ee314475837c42e",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Anna Moneymaker/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-12T21:55:48+00:00"
+  },
+  {
+   "id": "566deda66f7e6c76",
+   "title": "Unions clash with business lobby over proposed talks on zero-hours contract ban",
+   "summary": "Exclusive: CBI says two sides must find ‘workable landing zone’ with Labour under pressure over ‘hours threshold’ Britain’s foremost business lobby group is urging the government to broker a deal between bosses and trade unions over Labour’s forthcoming ban…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/13/unions-clash-business-lobby-talks-zero-hours-contract-ban",
+   "date": "2026-12-13T12:06:28+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/4e4e6e8d74c791b20a6eca9ddc9ca5260eda49c7/373_412_4032_3228/master/4032.jpg?width=700&quality=85&auto=format&fit=max&s=a04960207abb263e8c4f795c3698f7e2",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Stefan Rousseau/PA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-13T12:30:35+00:00"
+  },
   {
    "id": "26036e974248ab05",
    "title": "Reform apologises for attack on Tory MP who missed EU vote to attend mother’s funeral",
@@ -244,26 +314,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-13T12:12:25+00:00"
-  },
-  {
-   "id": "59d0e1edd95df868",
-   "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
-   "summary": "US president says Putin will join remotely and says of Ukraine not being invited: ‘Russia’s a member of the G20, Zelenskyy’s not’ World leaders are arriving in Florida this weekend for the G20 as a defiant Donald Trump hosts an international summit…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
-   "date": "2026-12-13T11:39:59+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Yves Herman/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ad5376446d64dc943560addba5249be69f3ccb05/416_0_4521_3616/master/4521.jpg?width=700&quality=85&auto=format&fit=max&s=b8ad52648466423030ddda6a65a324e6",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-12T21:55:48+00:00"
   },
   {
    "id": "bd1ad6dd73767b77",
@@ -7484,46 +7534,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T12:47:31+00:00"
-  },
-  {
-   "id": "92b2e3376cf9c585",
-   "title": "Israel live: Eisenkot faces confidence vote, Netanyahu ouster imminent",
-   "summary": "Ex-General Gadi Eisenkot seeks vote of confidence to form a minority government, more than six weeks after elections.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss",
-   "date": "2026-12-10T12:30:00+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0ef697-1796142743.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0ef697-1796142743.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:47:31+00:00"
-  },
-  {
-   "id": "ae75eeba67c2814f",
-   "title": "House of Commons adjourned for winter break until January 25",
-   "summary": "The federal government's controversial major projects bill took a big step closer to becoming law last week by passing its final vote in the House of Commons.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12187024/house-of-commons-winter-break-2026/",
-   "date": "2026-12-10T12:28:46+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 656,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/2e7189cb1e45d83ade48bc5bec1edfce6a98abdfbae20cc1b61d7f908ab928af_dabdbf.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/2e7189cb1e45d83ade48bc5bec1edfce6a98abdfbae20cc1b61d7f908ab928af_dabdbf.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:28:57+00:00"
   }
  ]
 }

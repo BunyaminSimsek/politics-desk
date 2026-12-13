@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T06:05:31+00:00",
+ "generatedAt": "2026-12-13T06:14:36+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 14
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 24
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,66 @@
   }
  ],
  "items": [
+  {
+   "id": "783564823633ec92",
+   "title": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
+   "summary": "US Ambassador to Israel, Mike Huckabee claimed Palestinians commit more violence than Israelis in the occupied West Bank",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss",
+   "date": "2026-12-13T06:06:10+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797141863.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797141863.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-13T06:14:36+00:00"
+  },
+  {
+   "id": "dda466e341cf806c",
+   "title": "Can Europe create a rival to Elon Musk’s Starlink?",
+   "summary": "Brussels faces numerous obstacles to its plan for a ‘sovereign’ rival to deliver mobile services and military communications Last year, a Vodafone engineer camped out overnight on a snowy mountain in Wales and made the first ever video call via satellite…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
+   "date": "2026-12-13T06:00:05+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/1491298b2d2c7d614f49b175b911e3f2debb131b/24_0_975_780/master/975.jpg?width=700&quality=85&auto=format&fit=max&s=7059531b0997bef4a8566b166035b49b",
+    "w": 700,
+    "h": 560,
+    "credit": "Illustration: Eutelsat"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-13T06:14:36+00:00"
+  },
+  {
+   "id": "fd2a1dcc2351715c",
+   "title": "The four key items in Andy Burnham’s bulging in-tray",
+   "summary": "The BBC licence fee, net zero, the care system and EU relations top the prime minister’s priority list The run-up to Christmas is always stressful, with too much to do and too little time to do it in.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/global/2026/dec/13/the-four-key-items-in-andy-burnhams-bulging-in-tray",
+   "date": "2026-12-13T06:00:05+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/6c03f3dad9f5238a7fdb4c91eef831ad2dd43e18/7_0_6293_5034/master/6293.jpg?width=700&quality=85&auto=format&fit=max&s=38f7536ee6b90b33ff9e9a7a6927e9b0",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Andy Rain/EPA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-13T06:14:36+00:00"
+  },
   {
    "id": "2cf8b730e7f8bf8f",
    "title": "Protests in Italy call for Meloni’s resignation over high cost of living",
@@ -7725,28 +7785,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T02:00:03+00:00"
-  },
-  {
-   "id": "8e328afc20f6a06e",
-   "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-   "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-10T06:07:39+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T08:00:30+00:00"
   }
  ]
 }

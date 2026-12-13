@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T21:37:22+00:00",
+ "generatedAt": "2026-12-13T21:46:56+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -177,29 +177,31 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/paul-martin.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/paul-martin.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/paul-martin.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/paul-martin.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-13T21:37:22+00:00"
   },
   {
    "id": "fd87b62935d9f403",
-   "title": "Paul Martin, Canada's 21st prime minister, is dead at 88",
+   "title": "Former PM Paul Martin, remembered for balancing federal budget, is dead at 88",
    "summary": "Paul Martin, Canada’s 21st prime minister and one of the most important finance ministers in the country’s history, has died at the age of 88.",
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/paul-martin-former-prime-minister-dead-88-years-old-9.7460070?cmp=rss",
    "date": "2026-12-13T21:33:18+00:00",
    "topic": "federal",
    "region": "local",
-   "tags": [],
+   "tags": [
+    "economy"
+   ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/4c4df57f-01ac-4085-a96e-a90fdb0ff1b6,1797197067466/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C69%2C4214%2C2370%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/4c4df57f-01ac-4085-a96e-a90fdb0ff1b6,1797197067466/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C69%2C4214%2C2370%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-13T21:37:22+00:00"
@@ -216,9 +218,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/57ed2df3-0a18-4937-b673-67d1fd4119cb,1797196299669/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C382%2C4364%2C2454%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/57ed2df3-0a18-4937-b673-67d1fd4119cb,1797196299669/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C382%2C4364%2C2454%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-13T21:37:22+00:00"
@@ -6306,46 +6308,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T22:00:48+00:00"
-  },
-  {
-   "id": "c1a38f5430d12195",
-   "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
-   "summary": "Yashar party leader Gadi Eisenkot, 66, was officially sworn in as Israel’s 15th prime minister on Thursday.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
-   "date": "2026-12-10T21:44:43+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-21.41.48-1796939017.png?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-21.41.48-1796939017.png?resize=1200%2C800",
-    "w": 1199
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T21:51:11+00:00"
-  },
-  {
-   "id": "a7835e02a3dd05e6",
-   "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-   "summary": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-10T21:37:53+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 676,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b59d/live/ba00f150-f4e8-11f1-8b27-0d794c29198a.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b59d/live/ba00f150-f4e8-11f1-8b27-0d794c29198a.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T02:06:25+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T12:12:25+00:00",
+ "generatedAt": "2026-12-13T12:21:29+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/0beaa3f4d3de55d036299bfef64d82e1dbdbcb11/3464_1022_4720_3778/master/4720.jpg?width=700&quality=85&auto=format&fit=max&s=65e5b6cb055121b5e62e81f484034333",
-    "w": 700,
+    "credit": "Photograph: Murdo MacLeod/The Guardian",
     "h": 560,
-    "credit": "Photograph: Murdo MacLeod/The Guardian"
+    "url": "https://i.guim.co.uk/img/media/0beaa3f4d3de55d036299bfef64d82e1dbdbcb11/3464_1022_4720_3778/master/4720.jpg?width=700&quality=85&auto=format&fit=max&s=65e5b6cb055121b5e62e81f484034333",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-13T12:12:25+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8289x5526+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2Fad%2F21335c474d44b3d179ab6fac711d%2Fap26320668632466.jpg",
-    "w": 1200,
     "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8289x5526+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2Fad%2F21335c474d44b3d179ab6fac711d%2Fap26320668632466.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8289x5526+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2Fad%2F21335c474d44b3d179ab6fac711d%2Fap26320668632466.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8289x5526+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2Fad%2F21335c474d44b3d179ab6fac711d%2Fap26320668632466.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-13T12:12:25+00:00"
@@ -217,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/7c6f62b7d5630ff7c8438d50ea45e504bb8a9a79/323_0_3334_2667/master/3334.jpg?width=700&quality=85&auto=format&fit=max&s=4a1226040406c7cceb88375a6bcc6bd9",
-    "w": 700,
+    "credit": "Photograph: Julius Constantine Motal/The Guardian",
     "h": 560,
-    "credit": "Photograph: Julius Constantine Motal/The Guardian"
+    "url": "https://i.guim.co.uk/img/media/7c6f62b7d5630ff7c8438d50ea45e504bb8a9a79/323_0_3334_2667/master/3334.jpg?width=700&quality=85&auto=format&fit=max&s=4a1226040406c7cceb88375a6bcc6bd9",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-13T12:12:25+00:00"
@@ -237,10 +237,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/f2bc2bffc8ab3d5bce8aa9b62dd9b5b440b437bf/520_0_5200_4160/master/5200.jpg?width=700&quality=85&auto=format&fit=max&s=767b0a71484656dc814f9529bb43ace9",
-    "w": 700,
+    "credit": "Photograph: Maya Levin/AP",
     "h": 560,
-    "credit": "Photograph: Maya Levin/AP"
+    "url": "https://i.guim.co.uk/img/media/f2bc2bffc8ab3d5bce8aa9b62dd9b5b440b437bf/520_0_5200_4160/master/5200.jpg?width=700&quality=85&auto=format&fit=max&s=767b0a71484656dc814f9529bb43ace9",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-13T12:12:25+00:00"
@@ -286,26 +286,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-13T11:45:08+00:00"
-  },
-  {
-   "id": "99b537644610e856",
-   "title": "Carney heading to Miami today for Trump's G20 summit as he pushes for AI safeguards",
-   "summary": "OTTAWA - Prime Minister Mark Carney is headed to Miami today for the G20 summit hosted by U.S. President Donald Trump.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/carney-heading-to-miami-today-for-trump-s-g20-summit-as-he-pushes-for-ai-safeguards/article_0e24b4ea-b2b5-520e-a243-f559fba46c36.html",
-   "date": "2026-12-13T11:00:11+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 939,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/27/d27c7b20-d259-5f64-8aa1-190a1977ff46/6b1e7bdda95e2.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/27/d27c7b20-d259-5f64-8aa1-190a1977ff46/6b1e7bdda95e2.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-13T11:17:48+00:00"
   },
   {
    "id": "fa5c7e465a31365e",
@@ -363,6 +343,26 @@
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/ad5376446d64dc943560addba5249be69f3ccb05/452_0_4520_3616/master/4520.jpg?width=700&quality=85&auto=format&fit=max&s=b7d2d5612a0450fa87aeff25f9715654",
     "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-13T11:17:48+00:00"
+  },
+  {
+   "id": "99b537644610e856",
+   "title": "Carney heading to Miami today for Trump's G20 summit as he pushes for AI safeguards",
+   "summary": "Carney has said he will make a major push for AI security and regulation, despite Trump rejecting most calls for rules around the development of artificial intelligence.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/carney-heading-to-miami-today-for-trump-s-g20-summit-as-he-pushes-for-ai-safeguards/article_0e24b4ea-b2b5-520e-a243-f559fba46c36.html",
+   "date": "2026-12-13T11:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 939,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/27/d27c7b20-d259-5f64-8aa1-190a1977ff46/6b1e7bdda95e2.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/27/d27c7b20-d259-5f64-8aa1-190a1977ff46/6b1e7bdda95e2.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-13T11:17:48+00:00"
@@ -7524,61 +7524,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T12:28:57+00:00"
-  },
-  {
-   "id": "2966245389f47266",
-   "title": "As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned",
-   "summary": "Protests are planned during his first official visit since a row over the murder of a Sikh separatist.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-10T12:21:28+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/aa2e/live/375fd7a0-f413-11f1-84f9-d5a4a4fd693d.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/aa2e/live/375fd7a0-f413-11f1-84f9-d5a4a4fd693d.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:28:57+00:00"
-  },
-  {
-   "id": "2158e74a3a1b3709",
-   "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-   "summary": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
-   "date": "2026-12-10T12:19:15+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-10T12:28:57+00:00"
-  },
-  {
-   "id": "3b9f9b3611622277",
-   "title": "Thames Water in limbo, Capita in a fresh crisis: why trouble lies ahead for Burnham’s war on neoliberalism",
-   "summary": "As UK awaits PM’s 10-year plan, critics say mooted policies are a ‘political fudge’ to appease private finance “Water is a symbol of what has gone wrong with Britain,” Andy Burnham told Labour’s conference this autumn.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/10/thames-water-capita-andy-burnham-war-on-neoliberalism-10-year-plan",
-   "date": "2026-12-10T12:17:45+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Christopher Thomond/The Guardian",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/3b2df1837b542859c1a39db419a94a93bb54334e/303_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=d5142be4b7467d68589b7242ff2221e8",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T12:38:21+00:00"
   }
  ]
 }

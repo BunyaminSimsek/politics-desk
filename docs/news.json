@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T17:26:24+00:00",
+ "generatedAt": "2026-12-13T17:35:36+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "be070b926576249c",
+   "title": "Republicans win final two seats in US Congress",
+   "summary": "Republicans have secured the final congressional runoffs.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss",
+   "date": "2026-12-13T17:29:40+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797182875.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797182875.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-13T17:35:36+00:00"
+  },
   {
    "id": "8e1dae08a0eeb29c",
    "title": "Asian communities grapple with what ‘justice for Jacky’ actually looks like",
@@ -6829,48 +6849,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T21:41:34+00:00"
-  },
-  {
-   "id": "7307444dc64a8a56",
-   "title": "Louisiana governor’s office thwarts use of John Lewis bus to get seniors to polls",
-   "summary": "ACLU threatens legal action after voting rights group denied use of bus with civil rights giant’s photo Officials in the Louisiana governor’s office prevented voting rights groups from transporting senior citizens to the polls over concerns the groups planned…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/10/john-lewis-voting-buses-louisiana",
-   "date": "2026-12-10T17:33:32+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Gerald Herbert/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/4b5abd5d3b3635c664bf88fea971c71c31ec8522/731_467_3713_2970/master/3713.jpg?width=700&quality=85&auto=format&fit=max&s=06379c08915ac417d9bed4e86b325391",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T17:45:36+00:00"
-  },
-  {
-   "id": "59fe5ae55c8d9298",
-   "title": "Mamdani apologised for response to subway attack, community leaders say",
-   "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-10T17:31:39+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T10:37:21+00:00"
   }
  ]
 }

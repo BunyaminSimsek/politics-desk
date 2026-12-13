@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T15:16:53+00:00",
+ "generatedAt": "2026-12-13T15:26:01+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 24
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "8f61d1f0af931db2",
+   "title": "BBC chief signals he does not support household levy through council tax",
+   "summary": "Matt Brittin says current licence fee payers could pay less if every household contributed, as ministers prepare to publish their proposals Matt Brittin, the director general of the BBC, has signalled he does not support funding the corporation through a levy…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/media/2026/dec/13/bbc-chief-matt-brittin-does-not-support-licence-fee-council-tax-levy",
+   "date": "2026-12-13T15:14:21+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/a59865bfc2f74ea24455394f482b753db5fcf5d0/295_0_2627_2103/master/2627.jpg?width=700&quality=85&auto=format&fit=max&s=afdb9d095c673d8ff8871caf3e7daba2",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Jeff Overs/BBC/PA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-13T15:26:01+00:00"
+  },
+  {
+   "id": "acd198e98e960117",
+   "title": "Iraqi foreign minister: ‘Decision-making is coming back into Iraqi hands’",
+   "summary": "Fuad Hussein says balancing relationships with Tehran and Washington is key to regional stability.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/13/iraqi-foreign-minister-decision-making-is-coming-back-into-iraqi-hands?traffic_source=rss",
+   "date": "2026-12-13T15:12:09+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797174720.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797174720.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-13T15:26:01+00:00"
+  },
+  {
    "id": "834bf748861341a6",
    "title": "Bank of England expected to raise interest rates for second month in row",
    "summary": "Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills The Bank of England is expected to raise interest rates for a second time in as many months on Thursday for fear that inflation triggered by the war in…",
@@ -179,10 +219,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/df01002c7617fb3dee1431ac7e9c1bc72ef8b76d/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=3fdf7277de6e26baa2b41577d28c4a67",
-    "w": 700,
+    "credit": "Photograph: Yui Mok/PA",
     "h": 560,
-    "credit": "Photograph: Yui Mok/PA"
+    "url": "https://i.guim.co.uk/img/media/df01002c7617fb3dee1431ac7e9c1bc72ef8b76d/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=3fdf7277de6e26baa2b41577d28c4a67",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-13T15:16:53+00:00"
@@ -308,7 +348,7 @@
   },
   {
    "id": "14e0eeef4fd4487b",
-   "title": "Violence and chants of ‘death to Arabs’ break out at Israeli anti-government protest",
+   "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
    "summary": "Police in Tel Aviv injured as group attack journalists and threaten Palestinian-Israeli politician Thousands of Israelis joined a violent, racist protest against their new government on Saturday night, shouting “death to Arabs” and threatening an elected…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
@@ -7015,49 +7055,6 @@
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/4f2745e4ae0f7493ca2ae3774f4f8b7717cd0889/616_0_6170_4935/master/6170.jpg?width=700&quality=85&auto=format&fit=max&s=2ffcef3111b0caea7eb8f728f4c61c52",
     "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T15:35:29+00:00"
-  },
-  {
-   "id": "e5dd26aa1c21db39",
-   "title": "Canada has quietly launched a full-fledged foreign spy service",
-   "summary": "OTTAWA - Canada has quietly created a full-fledged foreign intelligence service, Prime Minister Mark Carney revealed Thursday.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/cp-newsalert-canada-is-creating-a-full-fledged-foreign-spy-service/article_cf3bd5eb-62ac-59de-9dd8-f25a16361553.html",
-   "date": "2026-12-10T15:25:01+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 819,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/31/831990c8-0987-5a9a-acf6-7d4ce21bfc74/6b1a6b3d7b183.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/31/831990c8-0987-5a9a-acf6-7d4ce21bfc74/6b1a6b3d7b183.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T15:35:29+00:00"
-  },
-  {
-   "id": "029091aa50e4a1e1",
-   "title": "Canada enters the foreign spy game with secret overseas service",
-   "summary": "Canada has quietly established its first dedicated foreign spy service, with intelligence operatives already deployed around the world.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/canada-foreign-intelligence-service-9.7455312?cmp=rss",
-   "date": "2026-12-10T15:22:42+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/ba8f6109-2a94-4fe8-9e50-b071db52fe54,1796927928517/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C612%2C6097%2C3429%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-10T15:35:29+00:00"

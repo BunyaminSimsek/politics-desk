@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T23:56:58+00:00",
+ "generatedAt": "2026-12-13T00:06:33+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "b4a5819477591663",
+   "title": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
+   "summary": "Israel’s ex-National Security Minister Itamar Ben-Gvir was sprayed by a water cannon at anti-Eisenkot protests.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss",
+   "date": "2026-12-12T23:54:21+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-ben-gvir-1212-1797116768.png?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-ben-gvir-1212-1797116768.png?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-13T00:06:33+00:00"
+  },
+  {
    "id": "695e7ee7460edb31",
    "title": "Ontario’s consumption site buffer deemed unconstitutional, province to appeal",
    "summary": "An Ontario judge has declared the province’s ban on supervised consumption sites that are within 200 metres of schools and daycares to be unconstitutional.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/consumption-site-e1797119400853.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/consumption-site-e1797119400853.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/consumption-site-e1797119400853.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/consumption-site-e1797119400853.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-12T23:56:58+00:00"
@@ -451,9 +471,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/e9dc3357-8478-441d-9f93-97a7c3953f73,1797104381952/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/e9dc3357-8478-441d-9f93-97a7c3953f73,1797104381952/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-12T19:54:37+00:00"
@@ -8129,48 +8149,6 @@
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/5104802ae55ba4562fc418cf183ed5af74ff7012/567_0_5572_4458/master/5572.jpg?width=700&quality=85&auto=format&fit=max&s=7848e09dd9258d6e546b0fa8152868ed",
     "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T00:25:58+00:00"
-  },
-  {
-   "id": "008b9f1b5747d3bf",
-   "title": "Who are the foreign military contractors operating in eastern DRC?",
-   "summary": "UN experts have documented the involvement of foreign contractors in military operations alongside Congolese forces.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
-   "date": "2026-12-10T00:06:18+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2025/06/getty_685be0d24a-1750851794.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2025/06/getty_685be0d24a-1750851794.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-10T00:25:58+00:00"
-  },
-  {
-   "id": "cfa4ea223bd28134",
-   "title": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
-   "summary": "US President Trump says US is \"winning the war with Iran\" and cannot \"bring home the troops and quit\".",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
-   "date": "2026-12-10T00:00:00+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261209__D9XV38P__v1__HighRes__IranUsIsraelWarEnergy-1796854286.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261209__D9XV38P__v1__HighRes__IranUsIsraelWarEnergy-1796854286.jpg?resize=1200%2C800",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-10T00:25:58+00:00"

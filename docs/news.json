@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T17:39:29+00:00",
+ "generatedAt": "2026-12-14T17:49:03+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "3d50ffe28969c39e",
+   "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
+   "summary": "The court denied a request to review the Texas cases, despite a 1980 supreme court ruling that struck down a similar law in Kentucky",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+   "date": "2026-12-14T17:39:47+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/dae90b724e11b2cb4a3fcca2c3ca329135fb6014/1033_182_6452_5164/master/6452.jpg?width=700&quality=85&auto=format&fit=max&s=65e15b28bd278924ba1d5bb98a27170b",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Emily Curiel/EPA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T13:54:00+00:00"
+  },
   {
    "id": "a6f25709faaeff61",
    "title": "Badenoch claims Burnham not being transparent about dealings with Man City – UK politics live",
@@ -217,33 +237,13 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "credit": "Photograph: Nathan Posner/Anadolu/Getty Images",
+    "h": 560,
     "url": "https://i.guim.co.uk/img/media/5d13158b9f63ef0edb2e6a14ae7ba733b68fb7d4/1080_0_6078_4864/master/6078.jpg?width=700&quality=85&auto=format&fit=max&s=a60d768cc1ed0a18abc8ccef342c78cc",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: Nathan Posner/Anadolu/Getty Images"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T17:39:29+00:00"
-  },
-  {
-   "id": "3d50ffe28969c39e",
-   "title": "House expected to vote on legislation to ‘fix problems’ in farm bill, says Mike Johnson – US politics live",
-   "summary": "Republican House speaker set to hold votes on Monday or Tuesday on provision to bar Chinese entities from buying US farmland PolitiFact, the nonprofit fact-checking outfit operated by the Poynter Institute, named its annual “lie of the year” today: the US…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
-   "date": "2026-12-14T17:16:35+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Alan Look/ZUMA Press Wire/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e25d1e6090106a071107cbd4170e380e97c599c8/456_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=43a25c6aa4c78386e12dd62b6352dd08",
     "w": 700
    },
    "breaking": false,
-   "addedAt": "2026-12-14T13:54:00+00:00"
+   "addedAt": "2026-12-14T17:39:29+00:00"
   },
   {
    "id": "aa85f0713e4d75dd",
@@ -435,10 +435,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/b2/9b230db9-56d0-413e-bc16-68620d52a175/6b201a6f9d2a1.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 723,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/b2/9b230db9-56d0-413e-bc16-68620d52a175/6b201a6f9d2a1.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/b2/9b230db9-56d0-413e-bc16-68620d52a175/6b201a6f9d2a1.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/b2/9b230db9-56d0-413e-bc16-68620d52a175/6b201a6f9d2a1.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-14T17:39:29+00:00"
@@ -515,9 +515,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/3cb8d9d5-ae8d-49d6-b38b-5990968663d7,1797259341748/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/3cb8d9d5-ae8d-49d6-b38b-5990968663d7,1797259341748/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-14T15:37:04+00:00"
@@ -804,7 +804,7 @@
   },
   {
    "id": "6d16864119a609c4",
-   "title": "Cooling inflation gives Bank of Canada clear signal to pause rate hikes in 2027, economists say",
+   "title": "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say",
    "summary": "The national inflation rate slowed to 2.4 per cent year-over-year in November, according to data released by Statistics Canada on Monday.",
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/business/cpi-inflation-november-9.7460429?cmp=rss",
@@ -1365,6 +1365,25 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T10:03:08+00:00"
+  },
+  {
+   "id": "3f84ca2bef35092b",
+   "title": "U.K. 'almost certain' Russia behind energy cyberattack, Burnham says",
+   "summary": "Britain is \"almost certain\" that Russia's FSB security service launched a cyberattack on the U.K. energy sector in June, Prime Minister Andy Burnham has said, outlining new sanctions in response but cautioning against any escalation with Moscow.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/u-k-burnham-russia-energy-cyberattack-9.7460350?cmp=rss",
+   "date": "2026-12-14T09:35:53+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/032843b0-7be9-4e02-a084-b9966a3b3401,1797236204447/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C594%2C334%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T17:49:03+00:00"
   },
   {
    "id": "cce6b99eb26c8aeb",
@@ -6027,46 +6046,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T18:11:10+00:00"
-  },
-  {
-   "id": "c6da1b74ebef3986",
-   "title": "US Senate advances short-term funding bill to avert government shutdown",
-   "summary": "Newly elected Democratic majorities in Senate and House will need to negotiate with Trump over long-term funding The US Senate on Friday advanced a short-term funding bill that will prevent a government shutdown from beginning at midnight if it passes.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
-   "date": "2026-12-11T17:42:50+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kevin Carter/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/6f36d157dc60215ffbcf7e23c3896cdcdf1cb650/428_0_4278_3423/master/4278.jpg?width=700&quality=85&auto=format&fit=max&s=2355b39d7f0e292c15d967d02790a81c",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T17:51:58+00:00"
-  },
-  {
-   "id": "27308210075ea6a4",
-   "title": "Federal ban on hemp-derived products throws THC edibles and beverage industry into turmoil",
-   "summary": "Last-minute legal action failed to block closing of loophole in 2018 Farm Act that permitted sale of THC products A federal ban took effect on Friday that outlaws the sale of hemp-derived products such as gummies and beverages infused with higher levels of…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
-   "date": "2026-12-11T17:42:11+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Dirk Shadd/Tampa Bay Times/ZUMA Press Wire/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/a620f949a27c1d591e9d84db8e63e363f2dc6004/342_0_4892_3914/master/4892.jpg?width=700&quality=85&auto=format&fit=max&s=a7817ba1d5666b08b52314d14aca8cf4",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T18:01:34+00:00"
   }
  ]
 }

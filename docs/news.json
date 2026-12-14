@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T17:10:58+00:00",
+ "generatedAt": "2026-12-14T17:20:33+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "source": "BBC News",
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/ac80e77fe692b36fdb8713cf588d6bad60547c8b/368_0_4040_3233/master/4040.jpg?width=700&quality=85&auto=format&fit=max&s=62e04a67dfc86481fbae8e1d69cf7763",
-    "w": 700,
+    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Mandel Ngan/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/ac80e77fe692b36fdb8713cf588d6bad60547c8b/368_0_4040_3233/master/4040.jpg?width=700&quality=85&auto=format&fit=max&s=62e04a67dfc86481fbae8e1d69cf7763",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-14T17:10:58+00:00"
@@ -217,9 +217,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/c4d8dbab-4feb-4909-abf4-db8fc9fbf9fb,1797263407936/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5000%2C2812%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/c4d8dbab-4feb-4909-abf4-db8fc9fbf9fb,1797263407936/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5000%2C2812%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-14T17:10:58+00:00"
@@ -756,9 +756,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/f52f466e-c26f-43c9-9088-8b3573620b1f,1797256840911/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/f52f466e-c26f-43c9-9088-8b3573620b1f,1797256840911/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-14T15:17:58+00:00"
@@ -1537,9 +1537,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/57b5bcb0-4dd4-4dda-84ad-5917fa6fd37c,1796940307233/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C4994%2C2809%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/57b5bcb0-4dd4-4dda-84ad-5917fa6fd37c,1796940307233/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C4994%2C2809%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-14T15:17:58+00:00"
@@ -6087,84 +6087,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T17:33:09+00:00"
-  },
-  {
-   "id": "83feebe5a1acbda8",
-   "title": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
-   "summary": "Rights group says Ethiopian army's shelling of Alamata and Maichew killed and wounded at least 62 civilians.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray?traffic_source=rss",
-   "date": "2026-12-11T17:20:13+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1c1cbccd-1797004476.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1c1cbccd-1797004476.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T17:33:09+00:00"
-  },
-  {
-   "id": "90a19dea9ca01241",
-   "title": "Province calls Toronto council 'fundamentally unserious' for data centre moratorium, urges reversal",
-   "summary": "The Ontario government has issued a letter to Toronto Mayor Olivia Chow slamming city council's vote to freeze the construction of new data centres and urging a reversal of the decision.",
-   "source": "CBC Toronto",
-   "url": "https://www.cbc.ca/news/canada/toronto/ontario-toronto-moratorium-data-centres-9.7457528?cmp=rss",
-   "date": "2026-12-11T17:19:14+00:00",
-   "topic": "toronto",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/d134eb24-500a-496d-8096-19ea8f5d4131,1772739352492/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C17%2C4942%2C2779%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T17:33:09+00:00"
-  },
-  {
-   "id": "46c10dca96475bb8",
-   "title": "After Ocasio-Cortez passes on White House, what do US progressives do now?",
-   "summary": "The search for the movement’s new standard-bearer is under way as the 2028 presidential election prepares to kick off.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/11/after-ocasio-cortez-passes-on-white-house-what-do-us-progressives-do-now?traffic_source=rss",
-   "date": "2026-12-11T17:15:39+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-07-22T230538Z_1073949601_RC29JMAZI44X_RTRMADP_3_USA-DEFENSE-CONGRESS-1796999187.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-07-22T230538Z_1073949601_RC29JMAZI44X_RTRMADP_3_USA-DEFENSE-CONGRESS-1796999187.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T17:33:09+00:00"
-  },
-  {
-   "id": "5f0318a1447db31f",
-   "title": "Former Supreme Court justice to lead public inquiry into CFB Wainwright fire",
-   "summary": "A former Supreme Court justice has been selected to lead the military board of inquiry into the tragic fire at the training range in Wainwright, Alta., that claimed the lives of five soldiers.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/cfb-wainwright-public-inquiry-9.7457633?cmp=rss",
-   "date": "2026-12-11T17:14:27+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/9c7267a1-c45a-4893-ae92-58517824a10d,1797011551176/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5175%2C2910%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T17:23:38+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T00:42:32+00:00",
+ "generatedAt": "2026-12-14T00:51:46+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "ccea47bfff4b4da6",
+   "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
+   "summary": "Raman, a progressive, says her priorities will be California city’s homelessness crisis, housing costs and public safety Nithya Raman , the progressive city councilor who beat out incumbent Democrat Karen Bass, was sworn in on Sunday as the 44th mayor of Los…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
+   "date": "2026-12-14T00:40:02+00:00",
+   "topic": "toronto",
+   "region": "local",
+   "tags": [
+    "housing"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/bf48cbde20f9910b646ba9a4ecc0f1b82fa09534/219_0_2463_1970/master/2463.jpg?width=700&quality=85&auto=format&fit=max&s=45f4ec6ec458f9fa569e80c2589bc6c6",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Caroline Brehman/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-13T22:23:35+00:00"
+  },
   {
    "id": "25f3b3ff2ba1af6a",
    "title": "Canada's former Prime Minister Paul Martin dies aged 88",
@@ -243,10 +265,10 @@
    ],
    "kind": "analysis",
    "image": {
-    "url": "https://images.theconversation.com/files/640429/original/file-20250102-17-x1evgb.jpg?ixlib=rb-4.1.1&rect=0%2C350%2C3436%2C1715&q=45&auto=format&h=668&w=1200&fit=clip",
-    "w": 1200,
     "h": 599,
-    "small": "https://images.theconversation.com/files/640429/original/file-20250102-17-x1evgb.jpg?ixlib=rb-4.1.1&rect=0%2C350%2C3436%2C1715&q=45&auto=format&h=668&w=640&fit=clip"
+    "small": "https://images.theconversation.com/files/640429/original/file-20250102-17-x1evgb.jpg?ixlib=rb-4.1.1&rect=0%2C350%2C3436%2C1715&q=45&auto=format&h=668&w=640&fit=clip",
+    "url": "https://images.theconversation.com/files/640429/original/file-20250102-17-x1evgb.jpg?ixlib=rb-4.1.1&rect=0%2C350%2C3436%2C1715&q=45&auto=format&h=668&w=1200&fit=clip",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-14T00:42:32+00:00"
@@ -333,7 +355,7 @@
   },
   {
    "id": "fdc20ea286ac1890",
-   "title": "Carney speaks about the death of former prime minister Paul Martin",
+   "title": "Carney chokes up in tribute to former PM Paul Martin, 'a great Canadian'",
    "summary": "",
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/livestory/paul-martin-death-reaction-9.7460110?cmp=rss",
@@ -369,28 +391,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-13T22:41:58+00:00"
-  },
-  {
-   "id": "ccea47bfff4b4da6",
-   "title": "Democratic socialist Nithya Raman to be sworn in as Los Angeles mayor",
-   "summary": "Raman, a progressive, says her priorities will be California city’s homelessness crisis, housing costs and public safety Nithya Raman , the progressive city councilor who beat out incumbent Democrat Karen Bass, will be sworn in on Sunday as the 44th mayor of…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
-   "date": "2026-12-13T22:06:06+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "housing"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jae C Hong/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/73a8cb0bea98e01c8d5abf58fccc4661817fe668/758_256_5872_4698/master/5872.jpg?width=700&quality=85&auto=format&fit=max&s=31f20e0319802333d296c1619e74b5fa",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-13T22:23:35+00:00"
   },
   {
    "id": "45903aa4ceda1ad0",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T02:42:37+00:00",
+ "generatedAt": "2026-12-14T02:51:42+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "Global News",
@@ -29,7 +29,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/toronto/feed/",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "source": "CTV News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/194d5fac6adb8c31a0fab2be97b9f54f2e968cfe/325_427_4254_3403/master/4254.jpg?width=700&quality=85&auto=format&fit=max&s=f5e0fbd1893bb43d4dfd3643fbb6dcd4",
-    "w": 700,
+    "credit": "Photograph: Mack Heard/AAP",
     "h": 560,
-    "credit": "Photograph: Mack Heard/AAP"
+    "url": "https://i.guim.co.uk/img/media/194d5fac6adb8c31a0fab2be97b9f54f2e968cfe/325_427_4254_3403/master/4254.jpg?width=700&quality=85&auto=format&fit=max&s=f5e0fbd1893bb43d4dfd3643fbb6dcd4",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-14T02:42:37+00:00"
@@ -199,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797214209.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797214209.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797214209.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797214209.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-14T02:42:37+00:00"
@@ -219,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b1a9/live/ac2b89f0-f768-11f1-8964-799caae4d6ea.jpg",
+    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ffda/live/0fc87bc0-f71f-11f1-8809-836296c609cb.png",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ffda/live/0fc87bc0-f71f-11f1-8809-836296c609cb.png",
-    "w": 1200
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b1a9/live/ac2b89f0-f768-11f1-8964-799caae4d6ea.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-14T02:24:15+00:00"
@@ -6160,26 +6160,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-10T12:19:44+00:00"
-  },
-  {
-   "id": "1205a9956627719c",
-   "title": "Netanyahu is out. So what’s next for Palestinians?",
-   "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister. Could things change for Palestinians?",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss",
-   "date": "2026-12-11T02:45:56+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1-1796958084.png?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1-1796958084.png?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T03:11:58+00:00"
   }
  ]
 }

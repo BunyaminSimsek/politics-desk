@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T14:40:11+00:00",
+ "generatedAt": "2026-12-14T14:49:56+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 15
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -168,7 +168,7 @@
   {
    "id": "abec11411cffe3ea",
    "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
-   "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government Gunmen killed at least 13 people in a guerrilla-controlled region of south-west Colombia, Abelardo de la Espriella, Colombia’s president, said Monday…",
+   "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government Gunmen killed at least 13 people in a guerrilla-controlled region of south-west Colombia, Abelardo de la Espriella, Colombia’s president, said on Monday…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
    "date": "2026-12-14T14:34:54+00:00",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/786cd3bc93ff012d2ac62a3a7e6a392470800c45/409_388_3255_2605/master/3255.jpg?width=700&quality=85&auto=format&fit=max&s=540b06ec847b4accb56339625cf7853f",
-    "w": 700,
+    "credit": "Photograph: Camilo Erasso/LongVisual/ZUMA Press Wire/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Camilo Erasso/LongVisual/ZUMA Press Wire/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/786cd3bc93ff012d2ac62a3a7e6a392470800c45/409_388_3255_2605/master/3255.jpg?width=700&quality=85&auto=format&fit=max&s=540b06ec847b4accb56339625cf7853f",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-14T14:40:11+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/a4fbe99b352a6e317391806d27561a8644b44247/273_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=49abbb8edccec2f8c49d5fc6c43cf25e",
-    "w": 700,
+    "credit": "Photograph: Cecilia Fabiano/LaPresse/AP",
     "h": 560,
-    "credit": "Photograph: Cecilia Fabiano/LaPresse/AP"
+    "url": "https://i.guim.co.uk/img/media/a4fbe99b352a6e317391806d27561a8644b44247/273_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=49abbb8edccec2f8c49d5fc6c43cf25e",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-14T08:58:23+00:00"
@@ -226,6 +226,25 @@
    "addedAt": "2026-12-14T09:26:22+00:00"
   },
   {
+   "id": "cb7dbf4679d85eee",
+   "title": "Carney has no meeting planned with Trump at G20, but he's going to Mar-a-Lago",
+   "summary": "Prime Minister Mark Carney has no bilateral meeting planned with his American counterpart while he is in Doral, Fla., for the G20 summit, but he could have a chance for some informal facetime with U.S.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/carney-trump-g20-9.7460505?cmp=rss",
+   "date": "2026-12-14T14:28:14+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/23bdd171-33cc-4f38-9cec-d4ffda5372c7,1797256937593/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C413%2C7918%2C4453%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T14:49:56+00:00"
+  },
+  {
    "id": "6bfb964ef72f93f0",
    "title": "Ontario career colleges concerned over proposed OSAP ban on online programs",
    "summary": "The proposed regulation is part of a suite of new measures being brought in by Colleges and Universities Minister Nolan Quinn in response to skyrocketing OSAP usage in the career college sector and alleged misuse at some schools.",
@@ -237,9 +256,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/dd6b1780-7db1-4b60-a88b-3de3f63d9b65,1795466604797/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C73%2C2709%2C1523%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/dd6b1780-7db1-4b60-a88b-3de3f63d9b65,1795466604797/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C73%2C2709%2C1523%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-14T14:40:11+00:00"
@@ -931,14 +950,16 @@
   },
   {
    "id": "eb1c696c1bbda9f1",
-   "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+   "title": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
    "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-14T10:55:44+00:00",
    "topic": "mideast",
    "region": "world",
-   "tags": [],
+   "tags": [
+    "elections"
+   ],
    "kind": "news",
    "image": {
     "h": 674,
@@ -6312,26 +6333,6 @@
     "h": 800,
     "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797000865.jpg?quality=80&resize=640%2C427",
     "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797000865.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T15:12:16+00:00"
-  },
-  {
-   "id": "27f8ce5fe39d1b8e",
-   "title": "Muslim student referred to counter-terrorism unit after Palestine protests",
-   "summary": "University student Niamh Grant told Al Jazeera she was referred to the UK’s Prevent programme by King’s College London.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/muslim-student-referred-to-counter-terrorism-unit-after-palestine-protests?traffic_source=rss",
-   "date": "2026-12-11T14:46:43+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797000362.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797000362.jpg?quality=80&resize=1200%2C800",
     "w": 1200
    },
    "breaking": false,

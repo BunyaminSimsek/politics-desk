@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T23:26:55+00:00",
+ "generatedAt": "2026-12-14T23:36:22+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 14
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3adf/live/bb6cc4d0-f7f2-11f1-955c-975520b26ff2.jpg",
-    "w": 1200,
     "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3adf/live/bb6cc4d0-f7f2-11f1-955c-975520b26ff2.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3adf/live/bb6cc4d0-f7f2-11f1-955c-975520b26ff2.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3adf/live/bb6cc4d0-f7f2-11f1-955c-975520b26ff2.jpg",
+    "w": 1200
    },
    "breaking": true,
    "addedAt": "2026-12-14T23:26:55+00:00"
@@ -624,9 +624,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1d700237-0bf1-4147-87a7-6de05f31d0d4,1797280836229/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C2580%2C1451%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1d700237-0bf1-4147-87a7-6de05f31d0d4,1797280836229/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C2580%2C1451%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-14T21:25:13+00:00"
@@ -2297,10 +2297,10 @@
   {
    "id": "7fc46581dd835836",
    "title": "Federal departments now using AI to find contraband, review disability applications",
-   "summary": "OTTAWA - Federal departments and agencies are expanding their use of artificial intelligence to areas such as finding contraband and reviewing disability benefit applications, government documents show.",
+   "summary": "Dozens of departments and agencies outlined how they've been using AI in departmental results reports released last month.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/federal-departments-now-using-ai-to-find-contraband-review-disability-applications/article_15e70486-daa3-5c12-adb9-a7b7e769bbd5.html",
-   "date": "2026-12-14T09:00:02+00:00",
+   "date": "2026-12-14T09:00:00+00:00",
    "topic": "federal",
    "region": "local",
    "tags": [],

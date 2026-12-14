@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T08:12:39+00:00",
+ "generatedAt": "2026-12-14T08:21:50+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "b49512be582ca4da",
+   "title": "Burnham will call out Putin if he joins G20 via video",
+   "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T08:13:56+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/44e5/live/e4bd47c0-f76a-11f1-a177-cdd300155b36.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/44e5/live/e4bd47c0-f76a-11f1-a177-cdd300155b36.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T02:24:15+00:00"
+  },
   {
    "id": "8ff3cf494e0193d3",
    "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
@@ -468,26 +488,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T02:42:37+00:00"
-  },
-  {
-   "id": "b49512be582ca4da",
-   "title": "Burnham will call out Putin if he joins G20 via video",
-   "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-14T01:18:38+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/44e5/live/e4bd47c0-f76a-11f1-a177-cdd300155b36.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/44e5/live/e4bd47c0-f76a-11f1-a177-cdd300155b36.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T02:24:15+00:00"
   },
   {
    "id": "25f3b3ff2ba1af6a",
@@ -6029,28 +6029,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T09:11:14+00:00"
-  },
-  {
-   "id": "089039d52c562b1f",
-   "title": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
-   "summary": "A 'seven-minute war' could bring countries to a standstill, leaving governments powerless to intervene.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss",
-   "date": "2026-12-11T08:21:20+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1aa799379d-1796908953.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1aa799379d-1796908953.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T08:25:25+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T17:49:03+00:00",
+ "generatedAt": "2026-12-14T17:58:49+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 20
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "7f222e3f1d934230",
+   "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+   "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T17:53:53+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T01:56:54+00:00"
+  },
+  {
+   "id": "09705c94df1eea80",
+   "title": "G20 live updates: Putin denies Ukraine invasion in remote remarks as Trump hosts world leaders in Florida",
+   "summary": "Putin says no peace deal can be achieved without a Ukrainian election during his remote speech; Trump says he hopes discussions will be ‘mostly peace’ Burnham hopes to confront Putin over Ukraine at G20 summit The G20 summit is being hosted at the Trump…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+   "date": "2026-12-14T17:45:55+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Jonathan Ernst/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/0dd8aaf0955419a5304f7cc4aa7bcdf9d56a8d20/345_0_3320_2656/master/3320.jpg?width=700&quality=85&auto=format&fit=max&s=228e1e546de6b71cd5ce5e137c4df033",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T11:16:27+00:00"
+  },
+  {
    "id": "3d50ffe28969c39e",
    "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
    "summary": "The court denied a request to review the Texas cases, despite a 1980 supreme court ruling that struck down a similar law in Kentucky",
@@ -177,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/dae90b724e11b2cb4a3fcca2c3ca329135fb6014/1033_182_6452_5164/master/6452.jpg?width=700&quality=85&auto=format&fit=max&s=65e15b28bd278924ba1d5bb98a27170b",
-    "w": 700,
+    "credit": "Photograph: Emily Curiel/EPA",
     "h": 560,
-    "credit": "Photograph: Emily Curiel/EPA"
+    "url": "https://i.guim.co.uk/img/media/dae90b724e11b2cb4a3fcca2c3ca329135fb6014/1033_182_6452_5164/master/6452.jpg?width=700&quality=85&auto=format&fit=max&s=65e15b28bd278924ba1d5bb98a27170b",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-14T13:54:00+00:00"
@@ -204,26 +244,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T09:26:22+00:00"
-  },
-  {
-   "id": "09705c94df1eea80",
-   "title": "G20 live updates: Putin denies Ukraine invasion in remote remarks as Trump hosts world leaders in Florida",
-   "summary": "Putin says no peace deal can be achieved without a Ukrainian election during his remote speech; Trump says he hopes discussions will be ‘mostly peace’ Burnham hopes to confront Putin over Ukraine at G20 summit The G20 summit is being hosted at the Trump…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-   "date": "2026-12-14T17:29:32+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jonathan Ernst/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/0dd8aaf0955419a5304f7cc4aa7bcdf9d56a8d20/345_0_3320_2656/master/3320.jpg?width=700&quality=85&auto=format&fit=max&s=228e1e546de6b71cd5ce5e137c4df033",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T11:16:27+00:00"
   },
   {
    "id": "96a18fafdebbc25c",
@@ -1378,9 +1398,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/032843b0-7be9-4e02-a084-b9966a3b3401,1797236204447/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C594%2C334%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/032843b0-7be9-4e02-a084-b9966a3b3401,1797236204447/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C594%2C334%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-14T17:49:03+00:00"
@@ -1983,26 +2003,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-13T22:23:35+00:00"
-  },
-  {
-   "id": "7f222e3f1d934230",
-   "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-   "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-14T00:28:12+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T01:56:54+00:00"
   },
   {
    "id": "0942d5a6373c680d",
@@ -6006,46 +6006,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T18:49:09+00:00"
-  },
-  {
-   "id": "c28d1c5b1172d0db",
-   "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
-   "summary": "Remains of first Norman king of England to be exhumed next year could reveal his hair, skin and eye colour All that is left of him is a thigh bone, but France will next year mark the 1,000th birthday of William the Conqueror by unearthing what little remains…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
-   "date": "2026-12-11T17:51:37+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Archivart/Alamy",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/8f5e28752047f2a4c7c544b4faaeb4e7e2c15774/15_88_3519_2814/master/3519.jpg?width=700&quality=85&auto=format&fit=max&s=0edbfa0dfb71394f5ddb1fd112854c4c",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T17:14:31+00:00"
-  },
-  {
-   "id": "8606354222083930",
-   "title": "Putin appears to forget Russian national anthem on live television",
-   "summary": "Russian President Putin froze on live television as he appeared to forget the lyrics of Russia’s national anthem.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/putin-appears-to-forget-russian-national-anthem-on-live-television?traffic_source=rss",
-   "date": "2026-12-11T17:51:00+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 655,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-17.42.15-1797011200.png?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-17.42.15-1797011200.png?resize=1200%2C800",
-    "w": 986
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T18:11:10+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T00:24:09+00:00",
+ "generatedAt": "2026-12-14T00:33:23+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -200,26 +200,24 @@
    ],
    "kind": "analysis",
    "image": {
-    "url": "https://images.theconversation.com/files/640429/original/file-20250102-17-x1evgb.jpg?ixlib=rb-4.1.1&rect=0%2C350%2C3436%2C1715&q=45&auto=format&h=668&w=1200&fit=clip",
-    "w": 1200,
     "h": 599,
-    "small": "https://images.theconversation.com/files/640429/original/file-20250102-17-x1evgb.jpg?ixlib=rb-4.1.1&rect=0%2C350%2C3436%2C1715&q=45&auto=format&h=668&w=640&fit=clip"
+    "small": "https://images.theconversation.com/files/640429/original/file-20250102-17-x1evgb.jpg?ixlib=rb-4.1.1&rect=0%2C350%2C3436%2C1715&q=45&auto=format&h=668&w=640&fit=clip",
+    "url": "https://images.theconversation.com/files/640429/original/file-20250102-17-x1evgb.jpg?ixlib=rb-4.1.1&rect=0%2C350%2C3436%2C1715&q=45&auto=format&h=668&w=1200&fit=clip",
+    "w": 1200
    },
    "breaking": true,
    "addedAt": "2026-12-14T00:24:09+00:00"
   },
   {
    "id": "35b1b956a9b017a0",
-   "title": "Iran war live: Araghchi urges talks; Houthis fire four missiles at Marib",
+   "title": "Iran war live: Araghchi says Tehran will never surrender to US pressure",
    "summary": "Top diplomat says 'there is no military solution' to disputes as fighting rages in Yemen and Israel kills nine in Gaza.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
    "date": "2026-12-14T00:00:00+00:00",
    "topic": "mideast",
    "region": "world",
-   "tags": [
-    "defence"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
     "h": 800,
@@ -312,7 +310,7 @@
   },
   {
    "id": "fdc20ea286ac1890",
-   "title": "Carney to speak about the death of former prime minister Paul Martin",
+   "title": "Carney speaks about the death of former prime minister Paul Martin",
    "summary": "",
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/livestory/paul-martin-death-reaction-9.7460110?cmp=rss",

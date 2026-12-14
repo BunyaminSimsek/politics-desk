@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T18:44:51+00:00",
+ "generatedAt": "2026-12-14T18:54:40+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,12 +166,52 @@
  ],
  "items": [
   {
+   "id": "a1990ff21ea84c5e",
+   "title": "Thirteen killed in Colombia’s Cauca region amid wave of attacks",
+   "summary": "President Abelardo de la Espriella accused two trucks of men of carrying out a predawn shooting in the province Cauca.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss",
+   "date": "2026-12-14T18:51:45+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b201da3b0a1-1797266851.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b201da3b0a1-1797266851.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T18:54:40+00:00"
+  },
+  {
+   "id": "c9d5d0286a969a50",
+   "title": "Carney says AI cyberattacks are a ‘crisis’: ‘We need to get ahead’",
+   "summary": "Before heading to the G20 summit, Carney told reporters that Canada would make a major push for international co-operation on AI security and regulation.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12191957/mark-carney-g20-ai-crisis/",
+   "date": "2026-12-14T18:50:25+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Carney-G20-AI.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Carney-G20-AI.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T18:54:40+00:00"
+  },
+  {
    "id": "09705c94df1eea80",
    "title": "G20 live updates: Putin denies Ukraine invasion in remote remarks as Trump hosts world leaders in Florida",
    "summary": "Putin says no peace deal can be achieved without a Ukrainian election during his remote speech; Trump says he hopes discussions will be ‘mostly peace’ UK prime minister Andy Burnham begins push for G20 deal on AI but says getting US and China onboard will be…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-   "date": "2026-12-14T18:23:01+00:00",
+   "date": "2026-12-14T18:49:58+00:00",
    "topic": "ukraine",
    "region": "world",
    "tags": [],
@@ -184,6 +224,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T11:16:27+00:00"
+  },
+  {
+   "id": "45e795fa2ab1b59f",
+   "title": "EU imposes new sanctions on Iran citing supermarket hacks",
+   "summary": "Brussels sanctions IRGC's 'offensive cyber unit' Shahid Kaveh for attacks that sparked fires and wasted food.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
+   "date": "2026-12-14T18:44:48+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6af305e6-1794311654.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6af305e6-1794311654.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T18:54:40+00:00"
   },
   {
    "id": "c24a1692a8e36712",
@@ -224,6 +284,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T13:54:00+00:00"
+  },
+  {
+   "id": "64b884e7edda97cf",
+   "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+   "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T18:17:42+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T18:54:40+00:00"
   },
   {
    "id": "9380da492ecd34de",
@@ -458,9 +538,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/a27ffd2a-6c58-4592-9731-3336ac2e373d,1797265217782/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/a27ffd2a-6c58-4592-9731-3336ac2e373d,1797265217782/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-14T16:42:24+00:00"
@@ -676,9 +756,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/23bdd171-33cc-4f38-9cec-d4ffda5372c7,1797256937593/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C413%2C7918%2C4453%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/23bdd171-33cc-4f38-9cec-d4ffda5372c7,1797256937593/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C413%2C7918%2C4453%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-14T14:49:56+00:00"
@@ -695,9 +775,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/dd6b1780-7db1-4b60-a88b-3de3f63d9b65,1795466604797/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C73%2C2709%2C1523%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/dd6b1780-7db1-4b60-a88b-3de3f63d9b65,1795466604797/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C73%2C2709%2C1523%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-14T14:40:11+00:00"
@@ -1611,14 +1691,16 @@
   },
   {
    "id": "e527b8c85e3cbe10",
-   "title": "Carney meeting one-on-one with several world leaders at G20 — but not Trump",
+   "title": "Carney urges 'fiscal discipline,' AI guardrails at Trump's G20 summit in Miami",
    "summary": "Carney plans to meet with the leaders of Australia and India, the heads of the European Commission and European Council, and German Chancellor Friedrich Merz.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/news/canada/carney-has-one-on-one-time-with-several-world-leaders-at-g20-but-not-with-trump/article_f6708084-0d7d-5462-a44d-9bab7678bc65.html",
    "date": "2026-12-14T09:00:00+00:00",
    "topic": "federal",
    "region": "local",
-   "tags": [],
+   "tags": [
+    "economy"
+   ],
    "kind": "news",
    "image": {
     "h": 761,
@@ -5925,25 +6007,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T08:06:46+00:00"
-  },
-  {
-   "id": "935053c94ae93f3a",
-   "title": "City to remove stretch of controversial, temporary priority bus lanes in Scarborough",
-   "summary": "Toronto’s city council voted to remove a stretch of controversial priority bus lanes in Scarborough Thursday.",
-   "source": "CBC Toronto",
-   "url": "https://www.cbc.ca/news/canada/toronto/scarborough-temporary-priority-bus-lane-removal-9.7457810?cmp=rss",
-   "date": "2026-12-11T18:50:48+00:00",
-   "topic": "toronto",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/04bba85e-c497-4d1e-b11b-3652d0556978,1797011656723/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6144%2C3456%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T18:58:47+00:00"
   }
  ]
 }

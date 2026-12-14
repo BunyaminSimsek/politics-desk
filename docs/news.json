@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T23:36:22+00:00",
+ "generatedAt": "2026-12-14T23:45:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 21
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,65 @@
  ],
  "items": [
   {
+   "id": "d5694b6aadf69264",
+   "title": "Chow accuses Ford of skimping on shelter funding ahead of opening day for 280-bed respite centre",
+   "summary": "Mayor Olivia Chow accused Ontario Premier Doug Ford of skimping on shelter funding because he won't renew a financial deal with the city, saying it will lead to more \"lives lost on the street.\"",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/news/canada/toronto/toronto-homelessness-support-ontario-funding-chow-ford-9.7461593?cmp=rss",
+   "date": "2026-12-14T23:39:24+00:00",
+   "topic": "toronto",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/e2c76ee0-17e5-40b5-998f-d8b78097c920,1795650127952/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C895%2C8601%2C4838%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T23:45:27+00:00"
+  },
+  {
+   "id": "3d50ffe28969c39e",
+   "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
+   "summary": "The court denied a request to review the Texas cases, despite a 1980 supreme court ruling that struck down a similar law in Kentucky US supreme court won’t hear case on Ten Commandments in public schools",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+   "date": "2026-12-14T23:28:13+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Emily Curiel/EPA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/dae90b724e11b2cb4a3fcca2c3ca329135fb6014/1033_182_6452_5164/master/6452.jpg?width=700&quality=85&auto=format&fit=max&s=65e15b28bd278924ba1d5bb98a27170b",
+    "w": 700
+   },
+   "breaking": true,
+   "addedAt": "2026-12-14T13:54:00+00:00"
+  },
+  {
+   "id": "09705c94df1eea80",
+   "title": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
+   "summary": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+   "date": "2026-12-14T23:27:39+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Julia Demaree Nikhinson/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=700&quality=85&auto=format&fit=max&s=1ac85aede7b9d0898f4e880e3c2d5856",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T11:16:27+00:00"
+  },
+  {
    "id": "02aa7df24157e871",
    "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
    "summary": "The court turned away cases arguing laws in Louisiana and Texas violated the US Constitution.",
@@ -182,48 +241,8 @@
     "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3adf/live/bb6cc4d0-f7f2-11f1-955c-975520b26ff2.jpg",
     "w": 1200
    },
-   "breaking": true,
+   "breaking": false,
    "addedAt": "2026-12-14T23:26:55+00:00"
-  },
-  {
-   "id": "3d50ffe28969c39e",
-   "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
-   "summary": "The court denied a request to review the Texas cases, despite a 1980 supreme court ruling that struck down a similar law in Kentucky US supreme court won’t hear case on Ten Commandments in public schools",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
-   "date": "2026-12-14T22:57:31+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Emily Curiel/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/dae90b724e11b2cb4a3fcca2c3ca329135fb6014/1033_182_6452_5164/master/6452.jpg?width=700&quality=85&auto=format&fit=max&s=65e15b28bd278924ba1d5bb98a27170b",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T13:54:00+00:00"
-  },
-  {
-   "id": "09705c94df1eea80",
-   "title": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
-   "summary": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-   "date": "2026-12-14T22:56:24+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Julia Demaree Nikhinson/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=700&quality=85&auto=format&fit=max&s=1ac85aede7b9d0898f4e880e3c2d5856",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T11:16:27+00:00"
   },
   {
    "id": "8d340e50a2ed9d8c",

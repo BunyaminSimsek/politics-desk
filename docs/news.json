@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T00:15:03+00:00",
+ "generatedAt": "2026-12-14T00:24:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -177,13 +177,36 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1a61fb94-1796891131.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1a61fb94-1796891131.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1a61fb94-1796891131.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1a61fb94-1796891131.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-14T00:15:03+00:00"
+  },
+  {
+   "id": "8a9d5de375503a9d",
+   "title": "Paul Martin, Canada’s 21st prime minister, dies at 88",
+   "summary": "Paul Martin, the 21st prime minister of Canada, has died. “Together, we said our goodbyes as a family alongside our mother Sheila, his loved and loving wife of 61 years,” Martin’s son wrote in a news release. “She was his steady calm and constant harbour.”",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/paul-martin-canadas-21st-prime-minister-dies-at-88-223073",
+   "date": "2026-12-14T00:00:06+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "elections",
+    "economy"
+   ],
+   "kind": "analysis",
+   "image": {
+    "url": "https://images.theconversation.com/files/640429/original/file-20250102-17-x1evgb.jpg?ixlib=rb-4.1.1&rect=0%2C350%2C3436%2C1715&q=45&auto=format&h=668&w=1200&fit=clip",
+    "w": 1200,
+    "h": 599,
+    "small": "https://images.theconversation.com/files/640429/original/file-20250102-17-x1evgb.jpg?ixlib=rb-4.1.1&rect=0%2C350%2C3436%2C1715&q=45&auto=format&h=668&w=640&fit=clip"
+   },
+   "breaking": true,
+   "addedAt": "2026-12-14T00:24:09+00:00"
   },
   {
    "id": "35b1b956a9b017a0",
@@ -199,10 +222,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2BK6G9__v1__HighRes__IranUsIsraelWarDailyLife-1797205605.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2BK6G9__v1__HighRes__IranUsIsraelWarDailyLife-1797205605.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2BK6G9__v1__HighRes__IranUsIsraelWarDailyLife-1797205605.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2BK6G9__v1__HighRes__IranUsIsraelWarDailyLife-1797205605.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-14T00:15:03+00:00"
@@ -219,12 +242,12 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/eb/3eb66b09-4bbf-5b68-9abb-516623db4993/6b1f3181408c7.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 723,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/eb/3eb66b09-4bbf-5b68-9abb-516623db4993/6b1f3181408c7.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/eb/3eb66b09-4bbf-5b68-9abb-516623db4993/6b1f3181408c7.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/eb/3eb66b09-4bbf-5b68-9abb-516623db4993/6b1f3181408c7.image.jpg?resize=1200%2C",
+    "w": 1200
    },
-   "breaking": true,
+   "breaking": false,
    "addedAt": "2026-12-14T00:15:03+00:00"
   },
   {
@@ -239,10 +262,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/d777b0de7b69ce5d0e0d3d21dab09cc9370b2ad6/0_0_4945_3956/master/4945.jpg?width=700&quality=85&auto=format&fit=max&s=f8aa177a6b8a073009d494b4ec013bfe",
-    "w": 700,
+    "credit": "Photograph: Matt Rourke/AP",
     "h": 560,
-    "credit": "Photograph: Matt Rourke/AP"
+    "url": "https://i.guim.co.uk/img/media/d777b0de7b69ce5d0e0d3d21dab09cc9370b2ad6/0_0_4945_3956/master/4945.jpg?width=700&quality=85&auto=format&fit=max&s=f8aa177a6b8a073009d494b4ec013bfe",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-14T00:15:03+00:00"
@@ -279,10 +302,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7656/live/54248350-f741-11f1-9e3f-41890290fd3d.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7656/live/54248350-f741-11f1-9e3f-41890290fd3d.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7656/live/54248350-f741-11f1-9e3f-41890290fd3d.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7656/live/54248350-f741-11f1-9e3f-41890290fd3d.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-14T00:15:03+00:00"
@@ -400,10 +423,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/77/3770fa16-7bd5-515d-9e03-3816da5f9de3/6b1f2d521564d.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 799,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/77/3770fa16-7bd5-515d-9e03-3816da5f9de3/6b1f2d521564d.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/77/3770fa16-7bd5-515d-9e03-3816da5f9de3/6b1f2d521564d.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/77/3770fa16-7bd5-515d-9e03-3816da5f9de3/6b1f2d521564d.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-13T23:37:25+00:00"
@@ -1407,10 +1430,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/a1/aa199026-7f7a-4e55-98b1-40d630543a97/6b1f32bb6c531.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 789,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/a1/aa199026-7f7a-4e55-98b1-40d630543a97/6b1f32bb6c531.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/a1/aa199026-7f7a-4e55-98b1-40d630543a97/6b1f32bb6c531.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/a1/aa199026-7f7a-4e55-98b1-40d630543a97/6b1f32bb6c531.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-13T11:17:48+00:00"

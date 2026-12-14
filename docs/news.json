@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T22:21:52+00:00",
+ "generatedAt": "2026-12-14T22:31:02+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -65,13 +65,13 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "25f4ec22a26a56cc",
+   "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered",
+   "summary": "As one of Australia’s two biggest supermarkets remains offline following a cyber-attack that has so far cost it $180m, and reports of breaches continue to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
+   "date": "2026-12-14T22:20:13+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/5c5e3f40a9237863f873724d062230c647ab393a/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=81247c58d81db62a8bf54b2de50c1fb0",
+    "w": 700,
+    "h": 560,
+    "credit": "Composite: Ellen Smith"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T22:31:02+00:00"
+  },
+  {
    "id": "eb1c696c1bbda9f1",
    "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
    "summary": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
@@ -197,13 +217,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2023/10/2023-10-07T074912Z_828133362_RC2JN3A3WSM8_RTRMADP_3_ISRAEL-PALESTINIANS-1696667095.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2023/10/2023-10-07T074912Z_828133362_RC2JN3A3WSM8_RTRMADP_3_ISRAEL-PALESTINIANS-1696667095.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2023/10/2023-10-07T074912Z_828133362_RC2JN3A3WSM8_RTRMADP_3_ISRAEL-PALESTINIANS-1696667095.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2023/10/2023-10-07T074912Z_828133362_RC2JN3A3WSM8_RTRMADP_3_ISRAEL-PALESTINIANS-1696667095.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-14T22:21:52+00:00"
+  },
+  {
+   "id": "09705c94df1eea80",
+   "title": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
+   "summary": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+   "date": "2026-12-14T22:12:54+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Julia Demaree Nikhinson/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=700&quality=85&auto=format&fit=max&s=1ac85aede7b9d0898f4e880e3c2d5856",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T11:16:27+00:00"
   },
   {
    "id": "a00be672bc721c80",
@@ -217,10 +257,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/ef021d07f7a4dc5e3c70262b7862bfb66dd3d254/1079_936_3458_2766/master/3458.jpg?width=700&quality=85&auto=format&fit=max&s=63d80a7f93fc46cc64a2e33ee48a7941",
-    "w": 700,
+    "credit": "Photograph: Brendan Smialowski/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Brendan Smialowski/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/ef021d07f7a4dc5e3c70262b7862bfb66dd3d254/1079_936_3458_2766/master/3458.jpg?width=700&quality=85&auto=format&fit=max&s=63d80a7f93fc46cc64a2e33ee48a7941",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-14T22:21:52+00:00"
@@ -298,10 +338,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/198326b50b6fb3bfd88857e6650be6458ab9d057/343_0_3417_2735/master/3417.jpg?width=700&quality=85&auto=format&fit=max&s=f09038b7b57b02b3c416c05faa3fd2cb",
-    "w": 700,
+    "credit": "Photograph: Reuters",
     "h": 560,
-    "credit": "Photograph: Reuters"
+    "url": "https://i.guim.co.uk/img/media/198326b50b6fb3bfd88857e6650be6458ab9d057/343_0_3417_2735/master/3417.jpg?width=700&quality=85&auto=format&fit=max&s=f09038b7b57b02b3c416c05faa3fd2cb",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-14T22:21:52+00:00"
@@ -325,26 +365,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T13:54:00+00:00"
-  },
-  {
-   "id": "09705c94df1eea80",
-   "title": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
-   "summary": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-   "date": "2026-12-14T21:54:38+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Julia Demaree Nikhinson/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=700&quality=85&auto=format&fit=max&s=1ac85aede7b9d0898f4e880e3c2d5856",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T11:16:27+00:00"
   },
   {
    "id": "e080e96b16ed687d",
@@ -6187,26 +6207,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T23:20:34+00:00"
-  },
-  {
-   "id": "384ec852deaed53e",
-   "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-   "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-11T22:21:56+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T13:39:44+00:00"
   }
  ]
 }

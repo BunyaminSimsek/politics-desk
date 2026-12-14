@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T00:33:23+00:00",
+ "generatedAt": "2026-12-14T00:42:32+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "25f3b3ff2ba1af6a",
+   "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+   "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T00:37:28+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7656/live/54248350-f741-11f1-9e3f-41890290fd3d.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7656/live/54248350-f741-11f1-9e3f-41890290fd3d.jpg",
+    "w": 1200
+   },
+   "breaking": true,
+   "addedAt": "2026-12-14T00:15:03+00:00"
+  },
+  {
    "id": "0942d5a6373c680d",
    "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
    "summary": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
@@ -205,8 +225,31 @@
     "url": "https://images.theconversation.com/files/640429/original/file-20250102-17-x1evgb.jpg?ixlib=rb-4.1.1&rect=0%2C350%2C3436%2C1715&q=45&auto=format&h=668&w=1200&fit=clip",
     "w": 1200
    },
-   "breaking": true,
+   "breaking": false,
    "addedAt": "2026-12-14T00:24:09+00:00"
+  },
+  {
+   "id": "21dcbe053e9220b9",
+   "title": "Paul Martin, Canada’s 21st prime minister and the ‘father of the G20,’ dies at 88",
+   "summary": "Paul Martin, the 21st prime minister of Canada, has died. “Together, we said our goodbyes as a family alongside our mother Sheila, his loved and loving wife of 61 years,” Martin’s son wrote in a news release. “She was his steady calm and constant harbour.”",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/paul-martin-canadas-21st-prime-minister-and-the-father-of-the-g20-dies-at-88-223073",
+   "date": "2026-12-14T00:00:06+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "elections",
+    "economy"
+   ],
+   "kind": "analysis",
+   "image": {
+    "url": "https://images.theconversation.com/files/640429/original/file-20250102-17-x1evgb.jpg?ixlib=rb-4.1.1&rect=0%2C350%2C3436%2C1715&q=45&auto=format&h=668&w=1200&fit=clip",
+    "w": 1200,
+    "h": 599,
+    "small": "https://images.theconversation.com/files/640429/original/file-20250102-17-x1evgb.jpg?ixlib=rb-4.1.1&rect=0%2C350%2C3436%2C1715&q=45&auto=format&h=668&w=640&fit=clip"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T00:42:32+00:00"
   },
   {
    "id": "35b1b956a9b017a0",
@@ -234,7 +277,7 @@
    "summary": "The death of Paul Martin, Canada's 21st prime minister, was announced on Sunday. Here is what some family and political leaders are saying following his death at the age of 88:",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/news/canada/what-people-are-saying-following-the-death-of-former-prime-minister-paul-martin/article_2bdfc781-1483-5601-9673-cef6066b17e1.html",
-   "date": "2026-12-13T23:58:09+00:00",
+   "date": "2026-12-13T23:58:00+00:00",
    "topic": "federal",
    "region": "local",
    "tags": [],
@@ -287,26 +330,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-13T23:28:18+00:00"
-  },
-  {
-   "id": "25f3b3ff2ba1af6a",
-   "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-   "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-13T23:00:50+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7656/live/54248350-f741-11f1-9e3f-41890290fd3d.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7656/live/54248350-f741-11f1-9e3f-41890290fd3d.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T00:15:03+00:00"
   },
   {
    "id": "fdc20ea286ac1890",
@@ -6156,46 +6179,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T01:37:52+00:00"
-  },
-  {
-   "id": "c46ba3425b5fa302",
-   "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-   "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-11T00:42:04+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 673,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T05:03:14+00:00"
-  },
-  {
-   "id": "a774066c2450036d",
-   "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
-   "summary": "Global leaders welcome new prime minister following Israel's international isolation under Netanyahu.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
-   "date": "2026-12-11T00:38:41+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1b21d30664-1796940243.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1b21d30664-1796940243.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T01:00:33+00:00"
   }
  ]
 }

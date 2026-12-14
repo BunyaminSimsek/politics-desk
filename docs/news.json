@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T01:00:59+00:00",
+ "generatedAt": "2026-12-14T01:10:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "25f3b3ff2ba1af6a",
+   "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+   "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T01:08:02+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/0443/live/49752f90-f75a-11f1-b627-5d0a472f14c5.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0443/live/49752f90-f75a-11f1-b627-5d0a472f14c5.jpg"
+   },
+   "breaking": true,
+   "addedAt": "2026-12-14T00:15:03+00:00"
+  },
+  {
+   "id": "8d0e212b1246205f",
+   "title": "Democrats announce Philadelphia as pick for 2028 presidential convention",
+   "summary": "The Democratic National Committee said the 'diverse city' would represent the 'broad coalition' it hopes to build.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention?traffic_source=rss",
+   "date": "2026-12-14T00:50:50+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26049031885989-1797209335.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26049031885989-1797209335.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T01:10:09+00:00"
+  },
+  {
    "id": "ccea47bfff4b4da6",
    "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
    "summary": "Raman, a progressive, says her priorities will be California city’s homelessness crisis, housing costs and public safety Nithya Raman , the progressive city councilor who beat out incumbent Democrat Karen Bass, was sworn in on Sunday as the 44th mayor of Los…",
@@ -186,26 +226,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-13T22:23:35+00:00"
-  },
-  {
-   "id": "25f3b3ff2ba1af6a",
-   "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-   "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-14T00:37:28+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7656/live/54248350-f741-11f1-9e3f-41890290fd3d.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7656/live/54248350-f741-11f1-9e3f-41890290fd3d.jpg",
-    "w": 1200
-   },
-   "breaking": true,
-   "addedAt": "2026-12-14T00:15:03+00:00"
   },
   {
    "id": "0942d5a6373c680d",
@@ -365,9 +385,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/c9bd22e0-7f7f-4a87-b4f0-c1905e4a59a0,1797201374112/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C148%2C3412%2C1919%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/c9bd22e0-7f7f-4a87-b4f0-c1905e4a59a0,1797201374112/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C148%2C3412%2C1919%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-13T23:09:09+00:00"

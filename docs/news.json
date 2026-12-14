@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T19:13:36+00:00",
+ "generatedAt": "2026-12-14T19:23:08+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,12 +177,32 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/cbb35747-dedd-42b7-b7bf-84820d8affb1,1797273374497/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C151%2C2960%2C1665%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/cbb35747-dedd-42b7-b7bf-84820d8affb1,1797273374497/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C151%2C2960%2C1665%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-14T19:13:36+00:00"
+  },
+  {
+   "id": "09705c94df1eea80",
+   "title": "G20 live updates: Putin denies Ukraine invasion in remote remarks as Trump hosts world leaders in Florida",
+   "summary": "Putin says no peace deal can be achieved without a Ukrainian election during his remote speech; Trump says he hopes discussions will be ‘mostly peace’ UK prime minister Andy Burnham begins push for G20 deal on AI but says getting US and China onboard will be…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+   "date": "2026-12-14T19:08:48+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Jonathan Ernst/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/0dd8aaf0955419a5304f7cc4aa7bcdf9d56a8d20/345_0_3320_2656/master/3320.jpg?width=700&quality=85&auto=format&fit=max&s=228e1e546de6b71cd5ce5e137c4df033",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T11:16:27+00:00"
   },
   {
    "id": "3d50ffe28969c39e",
@@ -243,26 +263,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T18:54:40+00:00"
-  },
-  {
-   "id": "09705c94df1eea80",
-   "title": "G20 live updates: Putin denies Ukraine invasion in remote remarks as Trump hosts world leaders in Florida",
-   "summary": "Putin says no peace deal can be achieved without a Ukrainian election during his remote speech; Trump says he hopes discussions will be ‘mostly peace’ UK prime minister Andy Burnham begins push for G20 deal on AI but says getting US and China onboard will be…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-   "date": "2026-12-14T18:50:24+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jonathan Ernst/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/0dd8aaf0955419a5304f7cc4aa7bcdf9d56a8d20/345_0_3320_2656/master/3320.jpg?width=700&quality=85&auto=format&fit=max&s=228e1e546de6b71cd5ce5e137c4df033",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T11:16:27+00:00"
   },
   {
    "id": "45e795fa2ab1b59f",
@@ -518,9 +518,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/c4d8dbab-4feb-4909-abf4-db8fc9fbf9fb,1797263407936/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5000%2C2812%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/c4d8dbab-4feb-4909-abf4-db8fc9fbf9fb,1797263407936/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5000%2C2812%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-14T17:10:58+00:00"
@@ -844,7 +844,7 @@
   {
    "id": "11ade33775f54350",
    "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
-   "summary": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a national inquiry into the Hamas-led attacks of 7 October 2023, meeting a key campaign promise of the prime minister, Gadi Eisenkot.",
+   "summary": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a state commission of inquiry into the Hamas-led attacks of 7 October 2023, meeting a longstanding demand of survivors and the…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
    "date": "2026-12-14T14:07:45+00:00",
@@ -997,9 +997,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/f52f466e-c26f-43c9-9088-8b3573620b1f,1797256840911/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/f52f466e-c26f-43c9-9088-8b3573620b1f,1797256840911/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-14T15:17:58+00:00"
@@ -1799,9 +1799,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/57b5bcb0-4dd4-4dda-84ad-5917fa6fd37c,1796940307233/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C4994%2C2809%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/57b5bcb0-4dd4-4dda-84ad-5917fa6fd37c,1796940307233/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C4994%2C2809%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-14T15:17:58+00:00"

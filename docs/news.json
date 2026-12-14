@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T22:03:00+00:00",
+ "generatedAt": "2026-12-14T22:12:13+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,67 @@
  ],
  "items": [
   {
+   "id": "5c3d7c31545532a0",
+   "title": "As CSIS expands to spy abroad, its watchdog seeks the funding to keep up",
+   "summary": "As Canada's spy agency prepares for an injection of funding and new foreign missions, its watchdog says it also needs more resources to make sure those spies aren't breaking the law.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/csis-spying-watchdog-9.7461321?cmp=rss",
+   "date": "2026-12-14T22:05:11+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/b135b856-903e-42a0-bf6b-e04679a1de85,1797281868792/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C264%2C3699%2C2080%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T22:12:13+00:00"
+  },
+  {
+   "id": "eb1c696c1bbda9f1",
+   "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+   "summary": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T22:02:58+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b984/live/eefe1f70-f797-11f1-b408-ad166cb0a6eb.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b984/live/eefe1f70-f797-11f1-b408-ad166cb0a6eb.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T10:58:07+00:00"
+  },
+  {
+   "id": "5d57ca6c7bfc765f",
+   "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+   "summary": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+   "date": "2026-12-14T22:01:23+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F50%2F1db79b904a8cbf987c760a9ae2fb%2Fgettyimages-2308858961.jpg",
+    "w": 1200,
+    "h": 800,
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F50%2F1db79b904a8cbf987c760a9ae2fb%2Fgettyimages-2308858961.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T22:12:13+00:00"
+  },
+  {
    "id": "f3ed1bef1beae2d1",
    "title": "Six ways Canada could tax the ultra-wealthy more fairly",
    "summary": "(French version available here.) The debate over taxing the ultra-wealthy is often framed as a binary choice: introduce a new wealth tax or maintain the status quo.",
@@ -177,10 +238,10 @@
    "tags": [],
    "kind": "analysis",
    "image": {
-    "url": "https://policyoptions.irpp.org/wp-content/uploads/2026/11/Alepin-EN-table.png?resize=1200%2C800",
-    "w": 1536,
     "h": 1024,
-    "small": "https://policyoptions.irpp.org/wp-content/uploads/2026/11/Alepin-EN-table.png?resize=640%2C427"
+    "small": "https://policyoptions.irpp.org/wp-content/uploads/2026/11/Alepin-EN-table.png?resize=640%2C427",
+    "url": "https://policyoptions.irpp.org/wp-content/uploads/2026/11/Alepin-EN-table.png?resize=1200%2C800",
+    "w": 1536
    },
    "breaking": false,
    "addedAt": "2026-12-14T22:03:00+00:00"
@@ -197,13 +258,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=700&quality=85&auto=format&fit=max&s=1ac85aede7b9d0898f4e880e3c2d5856",
-    "w": 700,
+    "credit": "Photograph: Julia Demaree Nikhinson/AP",
     "h": 560,
-    "credit": "Photograph: Julia Demaree Nikhinson/AP"
+    "url": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=700&quality=85&auto=format&fit=max&s=1ac85aede7b9d0898f4e880e3c2d5856",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-14T11:16:27+00:00"
+  },
+  {
+   "id": "3d50ffe28969c39e",
+   "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
+   "summary": "The court denied a request to review the Texas cases, despite a 1980 supreme court ruling that struck down a similar law in Kentucky US supreme court won’t hear case on Ten Commandments in public schools",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+   "date": "2026-12-14T21:54:28+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Emily Curiel/EPA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/dae90b724e11b2cb4a3fcca2c3ca329135fb6014/1033_182_6452_5164/master/6452.jpg?width=700&quality=85&auto=format&fit=max&s=65e15b28bd278924ba1d5bb98a27170b",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T13:54:00+00:00"
   },
   {
    "id": "e080e96b16ed687d",
@@ -219,10 +300,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b205bd6e750-1797282774.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b205bd6e750-1797282774.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b205bd6e750-1797282774.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b205bd6e750-1797282774.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-14T22:03:00+00:00"
@@ -247,24 +328,27 @@
    "addedAt": "2026-12-14T21:53:21+00:00"
   },
   {
-   "id": "3d50ffe28969c39e",
-   "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
-   "summary": "The court denied a request to review the Texas cases, despite a 1980 supreme court ruling that struck down a similar law in Kentucky US supreme court won’t hear case on Ten Commandments in public schools",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
-   "date": "2026-12-14T21:41:22+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
+   "id": "472e46da36070344",
+   "title": "National security watchdog has budget cut as Canada's spies get greater powers",
+   "summary": "The National Security and Intelligence Review Agency says it is probing fewer of cases after its $19.5-million budget was cut by $5.8 million over the next three years.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/national-security-watchdog-has-budget-cut-as-canada-s-spies-get-greater-powers/article_cea014d3-85b6-4963-9f31-721535bdd026.html",
+   "date": "2026-12-14T21:45:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "economy",
+    "defence"
+   ],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Emily Curiel/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/dae90b724e11b2cb4a3fcca2c3ca329135fb6014/1033_182_6452_5164/master/6452.jpg?width=700&quality=85&auto=format&fit=max&s=65e15b28bd278924ba1d5bb98a27170b",
-    "w": 700
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/11/811329fc-2142-57ef-bc64-59576f736540/6b20322527324.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 846,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/11/811329fc-2142-57ef-bc64-59576f736540/6b20322527324.image.jpg?resize=640%2C"
    },
    "breaking": false,
-   "addedAt": "2026-12-14T13:54:00+00:00"
+   "addedAt": "2026-12-14T22:12:13+00:00"
   },
   {
    "id": "95fcbd870549f899",
@@ -1766,28 +1850,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T11:16:27+00:00"
-  },
-  {
-   "id": "eb1c696c1bbda9f1",
-   "title": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
-   "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-14T10:55:44+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b984/live/eefe1f70-f797-11f1-b408-ad166cb0a6eb.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b984/live/eefe1f70-f797-11f1-b408-ad166cb0a6eb.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T10:58:07+00:00"
   },
   {
    "id": "030c16b27f1ad7a9",

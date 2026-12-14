@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T23:17:18+00:00",
+ "generatedAt": "2026-12-14T23:26:55+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "02aa7df24157e871",
+   "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
+   "summary": "The court turned away cases arguing laws in Louisiana and Texas violated the US Constitution.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T23:16:22+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3adf/live/bb6cc4d0-f7f2-11f1-955c-975520b26ff2.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3adf/live/bb6cc4d0-f7f2-11f1-955c-975520b26ff2.jpg"
+   },
+   "breaking": true,
+   "addedAt": "2026-12-14T23:26:55+00:00"
+  },
   {
    "id": "3d50ffe28969c39e",
    "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
@@ -257,10 +277,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2014e50d11f-1797264613.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2014e50d11f-1797264613.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2014e50d11f-1797264613.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2014e50d11f-1797264613.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-14T23:17:18+00:00"
@@ -604,9 +624,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/1d700237-0bf1-4147-87a7-6de05f31d0d4,1797280836229/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C2580%2C1451%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/1d700237-0bf1-4147-87a7-6de05f31d0d4,1797280836229/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C2580%2C1451%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-14T21:25:13+00:00"
@@ -907,9 +927,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/cbb35747-dedd-42b7-b7bf-84820d8affb1,1797273374497/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C151%2C2960%2C1665%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/cbb35747-dedd-42b7-b7bf-84820d8affb1,1797273374497/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C151%2C2960%2C1665%29%3B"
    },
    "breaking": true,
    "addedAt": "2026-12-14T19:13:36+00:00"

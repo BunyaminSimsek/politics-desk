@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T09:45:00+00:00",
+ "generatedAt": "2026-12-14T09:54:05+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -59,7 +59,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
    "ok": true,
-   "kept": 13
+   "kept": 14
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,17 +166,35 @@
  ],
  "items": [
   {
+   "id": "8f43d572051f16b6",
+   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T09:52:37+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c46c/live/7ddf72e0-f7a0-11f1-a11e-7d1d67700488.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c46c/live/7ddf72e0-f7a0-11f1-a11e-7d1d67700488.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T09:54:05+00:00"
+  },
+  {
    "id": "a6f25709faaeff61",
    "title": "Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live",
-   "summary": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June Here is the Press Association’s summary of what today’s report from the All-Party Parliamentary Group on Rearmament says about the UK not being…",
+   "summary": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June A cross-party group of MPs has written to Shabana Mahmood, the home secretary, calling for an urgent review into security for the Duke of Sussex…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
-   "date": "2026-12-14T09:32:05+00:00",
+   "date": "2026-12-14T09:47:05+00:00",
    "topic": "europe",
    "region": "world",
-   "tags": [
-    "defence"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
     "credit": "Photograph: Andrew Grayson/BRITISH ARMY/AFP/Getty Images",

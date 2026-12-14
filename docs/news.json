@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T07:44:52+00:00",
+ "generatedAt": "2026-12-14T07:54:08+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 19
+   "kept": 20
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "8ff3cf494e0193d3",
+   "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+   "summary": "Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fear UK accuses Russia of launching major cyber-attack on energy sector It has become one of Russia’s bleakest tactics in its war with Ukraine: knocking out power…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
+   "date": "2026-12-14T07:41:12+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/5f1cc3f560be6e6da24d4935c62727d4e5a47c5d/1070_1542_2919_2335/master/2919.jpg?width=700&quality=85&auto=format&fit=max&s=700a63841cd6f34dda6c1bd0496ed15f",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Alishia Abodunde/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T07:54:08+00:00"
+  },
   {
    "id": "bd544a50f4e9cb71",
    "title": "Is the Trump administration abandoning Lebanon?",

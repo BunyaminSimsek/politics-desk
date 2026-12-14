@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T19:32:51+00:00",
+ "generatedAt": "2026-12-14T19:42:03+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "BBC News",
@@ -53,7 +53,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
    "ok": true,
-   "kept": 15
+   "kept": 16
   },
   {
    "source": "BBC News",
@@ -118,14 +118,14 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "source": "BBC News",
@@ -166,6 +166,88 @@
  ],
  "items": [
   {
+   "id": "d2bd733742ca84cc",
+   "title": "Ottawa residents pick Brooklyn Avenue to rename Trump Avenue",
+   "summary": "Days are numbered for Ottawa street signs bearing the name of U.S. President Donald Trump as local residents have chosen to rename the street to Brooklyn Avenue.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12192112/trump-avenue-ottawa-rename/",
+   "date": "2026-12-14T19:41:19+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/trump-avenue.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/trump-avenue.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T19:42:03+00:00"
+  },
+  {
+   "id": "a5e7c3e7d3caf0e4",
+   "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+   "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T19:37:42+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f81c/live/ecbb4c00-f7f2-11f1-a177-cdd300155b36.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f81c/live/ecbb4c00-f7f2-11f1-a177-cdd300155b36.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T12:49:03+00:00"
+  },
+  {
+   "id": "7934801b961f4058",
+   "title": "Flags and funerals: What is the protocol when a former prime minister dies?",
+   "summary": "Paul Martin, Canada's 21st prime minister, is being remembered in death as a statesman with a sharp fiscal eye and a generous heart.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12192122/paul-martin-funeral-protocol/",
+   "date": "2026-12-14T19:36:51+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Paul-Martin-funeral-protocol.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Paul-Martin-funeral-protocol.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T19:42:03+00:00"
+  },
+  {
+   "id": "64b884e7edda97cf",
+   "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+   "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T19:35:45+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T18:54:40+00:00"
+  },
+  {
    "id": "3d50ffe28969c39e",
    "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
    "summary": "The court denied a request to review the Texas cases, despite a 1980 supreme court ruling that struck down a similar law in Kentucky US supreme court won’t hear case on Ten Commandments in public schools",
@@ -197,10 +279,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b202e55db36-1797271125.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b202e55db36-1797271125.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b202e55db36-1797271125.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b202e55db36-1797271125.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-14T19:32:51+00:00"
@@ -323,26 +405,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T18:26:31+00:00"
-  },
-  {
-   "id": "64b884e7edda97cf",
-   "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-   "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-14T18:17:42+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T18:54:40+00:00"
   },
   {
    "id": "9380da492ecd34de",
@@ -736,9 +798,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/3cb8d9d5-ae8d-49d6-b38b-5990968663d7,1797259341748/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/3cb8d9d5-ae8d-49d6-b38b-5990968663d7,1797259341748/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-14T15:37:04+00:00"
@@ -1103,28 +1165,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T12:39:57+00:00"
-  },
-  {
-   "id": "a5e7c3e7d3caf0e4",
-   "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-   "summary": "Sir Richard Knighton tells the BBC the UK faces increased threats from Russia but it is \"very clear\" Putin wants to avoid a war with Nato.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-14T12:36:25+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a5a7/live/8c261930-f7be-11f1-8195-9b194497d3ab.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a5a7/live/8c261930-f7be-11f1-8195-9b194497d3ab.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T12:49:03+00:00"
   },
   {
    "id": "cc3ed3a3b3bd0f31",

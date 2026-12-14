@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T00:05:25+00:00",
+ "generatedAt": "2026-12-14T00:15:03+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,88 @@
  ],
  "items": [
   {
+   "id": "0942d5a6373c680d",
+   "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+   "summary": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
+   "date": "2026-12-14T00:05:57+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1a61fb94-1796891131.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1a61fb94-1796891131.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T00:15:03+00:00"
+  },
+  {
+   "id": "35b1b956a9b017a0",
+   "title": "Iran war live: Araghchi urges talks; Houthis fire four missiles at Marib",
+   "summary": "Top diplomat says 'there is no military solution' to disputes as fighting rages in Yemen and Israel kills nine in Gaza.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+   "date": "2026-12-14T00:00:00+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2BK6G9__v1__HighRes__IranUsIsraelWarDailyLife-1797205605.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2BK6G9__v1__HighRes__IranUsIsraelWarDailyLife-1797205605.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T00:15:03+00:00"
+  },
+  {
+   "id": "90d1301396526915",
+   "title": "What people are saying following the death of former prime minister Paul Martin",
+   "summary": "The death of Paul Martin, Canada's 21st prime minister, was announced on Sunday. Here is what some family and political leaders are saying following his death at the age of 88:",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/news/canada/what-people-are-saying-following-the-death-of-former-prime-minister-paul-martin/article_2bdfc781-1483-5601-9673-cef6066b17e1.html",
+   "date": "2026-12-13T23:58:09+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/eb/3eb66b09-4bbf-5b68-9abb-516623db4993/6b1f3181408c7.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 723,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/eb/3eb66b09-4bbf-5b68-9abb-516623db4993/6b1f3181408c7.image.jpg?resize=640%2C"
+   },
+   "breaking": true,
+   "addedAt": "2026-12-14T00:15:03+00:00"
+  },
+  {
+   "id": "495627aa45e2ad3f",
+   "title": "Democrats choose Philadelphia to host the party's 2028 national convention",
+   "summary": "Democratic presidential pick will accept official nomination in city known as birthplace of American independence Philadelphia will host the 2028 Democratic national convention, the Democratic National Committee announced on Sunday.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028",
+   "date": "2026-12-13T23:55:24+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/d777b0de7b69ce5d0e0d3d21dab09cc9370b2ad6/0_0_4945_3956/master/4945.jpg?width=700&quality=85&auto=format&fit=max&s=f8aa177a6b8a073009d494b4ec013bfe",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Matt Rourke/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T00:15:03+00:00"
+  },
+  {
    "id": "79e3270d5b0deebd",
    "title": "CIA expected Trudeau to ask for help during ‘Freedom Convoy’ protests: memo",
    "summary": "The demonstrations drew people upset with COVID-19 health restrictions, as well as others with a variety of grievances against Trudeau and his government.",
@@ -186,8 +268,28 @@
    "addedAt": "2026-12-13T23:28:18+00:00"
   },
   {
+   "id": "25f3b3ff2ba1af6a",
+   "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+   "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T23:00:50+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7656/live/54248350-f741-11f1-9e3f-41890290fd3d.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7656/live/54248350-f741-11f1-9e3f-41890290fd3d.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T00:15:03+00:00"
+  },
+  {
    "id": "fdc20ea286ac1890",
-   "title": "Canada's leaders react to death of former prime minister Paul Martin",
+   "title": "Carney to speak about the death of former prime minister Paul Martin",
    "summary": "",
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/livestory/paul-martin-death-reaction-9.7460110?cmp=rss",
@@ -298,10 +400,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "h": 851,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/5e/75e60314-a374-537f-a856-f40cd8661cac/6471cd4327811.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/5e/75e60314-a374-537f-a856-f40cd8661cac/6471cd4327811.image.jpg?resize=1200%2C",
-    "w": 1200
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/77/3770fa16-7bd5-515d-9e03-3816da5f9de3/6b1f2d521564d.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 799,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/77/3770fa16-7bd5-515d-9e03-3816da5f9de3/6b1f2d521564d.image.jpg?resize=640%2C"
    },
    "breaking": false,
    "addedAt": "2026-12-13T23:37:25+00:00"
@@ -1305,10 +1407,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "h": 939,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/27/d27c7b20-d259-5f64-8aa1-190a1977ff46/6b1e7bdda95e2.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/27/d27c7b20-d259-5f64-8aa1-190a1977ff46/6b1e7bdda95e2.image.jpg?resize=1200%2C",
-    "w": 1200
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/a1/aa199026-7f7a-4e55-98b1-40d630543a97/6b1f32bb6c531.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 789,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/a1/aa199026-7f7a-4e55-98b1-40d630543a97/6b1f32bb6c531.image.jpg?resize=640%2C"
    },
    "breaking": false,
    "addedAt": "2026-12-13T11:17:48+00:00"
@@ -6073,26 +6175,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T01:00:33+00:00"
-  },
-  {
-   "id": "16576b2773649e94",
-   "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-   "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-11T00:12:22+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1b0c/live/f9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1b0c/live/f9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T02:06:25+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T22:49:27+00:00",
+ "generatedAt": "2026-12-14T22:58:46+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,66 @@
   }
  ],
  "items": [
+  {
+   "id": "8d340e50a2ed9d8c",
+   "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+   "summary": "PM hopes to finalise deal on set of international safeguards when UK hosts G20 meeting next year G20 summit – live updates Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+   "date": "2026-12-14T22:54:36+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/ac80e77fe692b36fdb8713cf588d6bad60547c8b/368_0_4040_3233/master/4040.jpg?width=700&quality=85&auto=format&fit=max&s=62e04a67dfc86481fbae8e1d69cf7763",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T17:10:58+00:00"
+  },
+  {
+   "id": "5a466527d7d88795",
+   "title": "Morocco appoints first ambassador to Israel to deepen ties",
+   "summary": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+   "date": "2026-12-14T22:54:23+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/c278db3fac13f8e6ff9f0460a8bee23c1564c5e0/531_0_4764_3814/master/4764.jpg?width=700&quality=85&auto=format&fit=max&s=eff19b18f841120057b8ca8cbd326a34",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Jack Guez/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T22:58:46+00:00"
+  },
+  {
+   "id": "25f4ec22a26a56cc",
+   "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered",
+   "summary": "As one of Australia’s two biggest supermarkets remains offline following a cyber-attack that has so far cost it $180m, and reports of breaches continue to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
+   "date": "2026-12-14T22:52:44+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Composite: Ellen Smith",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/5c5e3f40a9237863f873724d062230c647ab393a/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=81247c58d81db62a8bf54b2de50c1fb0",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T22:31:02+00:00"
+  },
   {
    "id": "09705c94df1eea80",
    "title": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
@@ -226,26 +286,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T22:40:16+00:00"
-  },
-  {
-   "id": "25f4ec22a26a56cc",
-   "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered",
-   "summary": "As one of Australia’s two biggest supermarkets remains offline following a cyber-attack that has so far cost it $180m, and reports of breaches continue to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
-   "date": "2026-12-14T22:20:13+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Composite: Ellen Smith",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/5c5e3f40a9237863f873724d062230c647ab393a/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=81247c58d81db62a8bf54b2de50c1fb0",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T22:31:02+00:00"
   },
   {
    "id": "eb1c696c1bbda9f1",
@@ -670,26 +710,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T20:19:38+00:00"
-  },
-  {
-   "id": "8d340e50a2ed9d8c",
-   "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
-   "summary": "PM hopes to finalise deal on set of international safeguards when UK hosts G20 meeting next year G20 summit – live updates Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-   "date": "2026-12-14T19:52:58+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ac80e77fe692b36fdb8713cf588d6bad60547c8b/368_0_4040_3233/master/4040.jpg?width=700&quality=85&auto=format&fit=max&s=62e04a67dfc86481fbae8e1d69cf7763",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T17:10:58+00:00"
   },
   {
    "id": "b665a74f8990f247",

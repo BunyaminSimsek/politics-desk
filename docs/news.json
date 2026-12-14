@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T09:26:22+00:00",
+ "generatedAt": "2026-12-14T09:35:40+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,21 @@
   }
  ],
  "items": [
+  {
+   "id": "52ca4b3c3bfbdea4",
+   "title": "White House to hold 'hearing' on charges against Lisa Cook",
+   "summary": "The latest push in President Trump's effort to bend the Federal Reserve to his will comes today when the White House holds an unusual \"hearing\" to weigh charges against a sitting Fed governor.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6073526/white-house-to-hold-hearing-on-charges-against-lisa-cook",
+   "date": "2026-12-14T09:18:59+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-14T09:35:40+00:00"
+  },
   {
    "id": "d4997e620bda711b",
    "title": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live",
@@ -250,10 +265,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/3493b504b8cf24b66539ea501d91d0b12bc4da4f/520_178_2778_2223/master/2778.jpg?width=700&quality=85&auto=format&fit=max&s=43fc3adbc0248989675689bbe212cc57",
-    "w": 700,
+    "credit": "Photograph: Andrew Grayson/BRITISH ARMY/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Andrew Grayson/BRITISH ARMY/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/3493b504b8cf24b66539ea501d91d0b12bc4da4f/520_178_2778_2223/master/2778.jpg?width=700&quality=85&auto=format&fit=max&s=43fc3adbc0248989675689bbe212cc57",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-14T09:26:22+00:00"
@@ -272,10 +287,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261204__D9H87JM__v1__HighRes__AutoPrixF1UaePractice-1797233905.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261204__D9H87JM__v1__HighRes__AutoPrixF1UaePractice-1797233905.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261204__D9H87JM__v1__HighRes__AutoPrixF1UaePractice-1797233905.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261204__D9H87JM__v1__HighRes__AutoPrixF1UaePractice-1797233905.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-14T09:26:22+00:00"

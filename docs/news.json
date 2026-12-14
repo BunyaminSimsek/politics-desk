@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T09:17:00+00:00",
+ "generatedAt": "2026-12-14T09:26:22+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 20
+   "kept": 21
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "d4997e620bda711b",
+   "title": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live",
+   "summary": "Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia Sweden’s new foreign minister Ebba Busch said that EU leaders should essentially do whatever is the opposite of what Russia’s Vladimir Putin wants them to do.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+   "date": "2026-12-14T09:17:09+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Nicolas Tucat/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/f45777c64bcba4be991175dc4a95ff93075c98cf/620_0_4588_3669/master/4588.jpg?width=700&quality=85&auto=format&fit=max&s=a37562eda07b240350eff27fb8437df2",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T08:58:23+00:00"
+  },
+  {
    "id": "b49512be582ca4da",
    "title": "Burnham will call out Putin if he joins G20 via video",
    "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
@@ -184,6 +204,81 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T02:24:15+00:00"
+  },
+  {
+   "id": "58bd495920a71626",
+   "title": "Sen. Tim Kaine, D-Va. on Congress to-do list",
+   "summary": "",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6073174/sen-tim-kaine-d-va-on-congress-to-do-list",
+   "date": "2026-12-14T09:12:50+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-14T09:26:22+00:00"
+  },
+  {
+   "id": "40461c89df896d75",
+   "title": "Congress' unfinished business",
+   "summary": "There is a single week left on the legislative calendar for Republicans. How will they make use of their final hours?",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6073190/congress-unfinished-business",
+   "date": "2026-12-14T09:12:22+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-14T09:26:22+00:00"
+  },
+  {
+   "id": "a6f25709faaeff61",
+   "title": "Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live",
+   "summary": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June Good morning.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
+   "date": "2026-12-14T09:10:31+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "economy",
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/3493b504b8cf24b66539ea501d91d0b12bc4da4f/520_178_2778_2223/master/2778.jpg?width=700&quality=85&auto=format&fit=max&s=43fc3adbc0248989675689bbe212cc57",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Andrew Grayson/BRITISH ARMY/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T09:26:22+00:00"
+  },
+  {
+   "id": "c573588052e4b2dd",
+   "title": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+   "summary": "Several Aston Martin staff members reportedly quit in protest after being asked to promote Ondas.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss",
+   "date": "2026-12-14T09:07:40+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261204__D9H87JM__v1__HighRes__AutoPrixF1UaePractice-1797233905.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261204__D9H87JM__v1__HighRes__AutoPrixF1UaePractice-1797233905.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T09:26:22+00:00"
   },
   {
    "id": "2aff3747cc4a018f",
@@ -212,10 +307,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/91/1917dd3c-08ca-58e2-b6f5-f961abce4fc3/6b1fb13e8b1f0.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 761,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/91/1917dd3c-08ca-58e2-b6f5-f961abce4fc3/6b1fb13e8b1f0.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/91/1917dd3c-08ca-58e2-b6f5-f961abce4fc3/6b1fb13e8b1f0.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/91/1917dd3c-08ca-58e2-b6f5-f961abce4fc3/6b1fb13e8b1f0.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-14T09:17:00+00:00"
@@ -232,10 +327,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/d9/ed93fdb5-aeea-5860-9509-e5a107e5e017/6b1fb13d4fe62.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 819,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/d9/ed93fdb5-aeea-5860-9509-e5a107e5e017/6b1fb13d4fe62.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/d9/ed93fdb5-aeea-5860-9509-e5a107e5e017/6b1fb13d4fe62.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/d9/ed93fdb5-aeea-5860-9509-e5a107e5e017/6b1fb13d4fe62.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-14T09:17:00+00:00"
@@ -296,26 +391,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T09:07:31+00:00"
-  },
-  {
-   "id": "d4997e620bda711b",
-   "title": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live",
-   "summary": "Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia Germany’s foreign minister Johann Wadephul has warned that the EU needs to demonstrate its “full, complete and unreserved” support for Ukraine ahead of what…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-   "date": "2026-12-14T08:59:08+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Nicolas Tucat/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/f45777c64bcba4be991175dc4a95ff93075c98cf/620_0_4588_3669/master/4588.jpg?width=700&quality=85&auto=format&fit=max&s=a37562eda07b240350eff27fb8437df2",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T08:58:23+00:00"
   },
   {
    "id": "e01ac647f4f3180e",

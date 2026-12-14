@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T13:25:33+00:00",
+ "generatedAt": "2026-12-14T13:35:15+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "9a4f97b986fa3d65",
+   "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+   "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+   "date": "2026-12-14T13:33:39+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Luis Tato/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/941097716aec0d13622772ab9fe5f7488c8d9c6e/417_0_4167_3333/master/4167.jpg?width=700&quality=85&auto=format&fit=max&s=ad823678f1021169995e8d10f05f9984",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T06:04:19+00:00"
+  },
+  {
    "id": "d4997e620bda711b",
    "title": "Finland and Norway call for Russian tourist visa bans as EU meets to discuss sanctions – Europe live",
    "summary": "EU foreign ministers meet in Brussels to finalise 22nd sanctions package as G20 summit begins in US without Ukraine Our special live blog covering the G20 summit in Miami is now live, so you can follow for the latest updates here: I am now catching up with…",
@@ -199,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/8b6c3daf16f4212c7c35a14bf5d0c4317c3bd010/0_0_2000_1600/master/2000.jpg?width=700&quality=85&auto=format&fit=max&s=9bc06c791032cf529845815f10af7fe9",
-    "w": 700,
+    "credit": "Composite: The Guardian",
     "h": 560,
-    "credit": "Composite: The Guardian"
+    "url": "https://i.guim.co.uk/img/media/8b6c3daf16f4212c7c35a14bf5d0c4317c3bd010/0_0_2000_1600/master/2000.jpg?width=700&quality=85&auto=format&fit=max&s=9bc06c791032cf529845815f10af7fe9",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-14T13:25:33+00:00"
@@ -964,9 +984,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/26590354-4e1e-467f-a7da-f929b7185316,1797191212775/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4686%2C2635%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/26590354-4e1e-467f-a7da-f929b7185316,1797191212775/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4686%2C2635%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-14T09:07:31+00:00"
@@ -983,9 +1003,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/ce379734-b3d0-46e7-8433-9ab3b58cb0a6,1797017181485/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C56%2C3776%2C2124%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/ce379734-b3d0-46e7-8433-9ab3b58cb0a6,1797017181485/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C56%2C3776%2C2124%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-14T09:07:31+00:00"
@@ -1002,9 +1022,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/8934ae2a-fde9-4d0f-9aa5-47d7faeae7fd,1797010933902/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C206%2C7788%2C4380%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/8934ae2a-fde9-4d0f-9aa5-47d7faeae7fd,1797010933902/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C206%2C7788%2C4380%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-14T09:07:31+00:00"
@@ -1125,26 +1145,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T07:26:44+00:00"
-  },
-  {
-   "id": "9a4f97b986fa3d65",
-   "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-   "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-   "date": "2026-12-14T06:00:27+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Luis Tato/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/941097716aec0d13622772ab9fe5f7488c8d9c6e/417_0_4167_3333/master/4167.jpg?width=700&quality=85&auto=format&fit=max&s=ad823678f1021169995e8d10f05f9984",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T06:04:19+00:00"
   },
   {
    "id": "8994ff55052e512b",

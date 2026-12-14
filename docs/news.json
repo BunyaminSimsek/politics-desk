@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T01:56:54+00:00",
+ "generatedAt": "2026-12-14T02:06:08+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -239,10 +239,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-14T01:56:54+00:00"
@@ -6140,26 +6140,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T02:53:32+00:00"
-  },
-  {
-   "id": "6fea7ec2433921b5",
-   "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
-   "summary": "US and South Korea agree to revive stalled nuclear talks, six months after the first round of negotiations in Seoul.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
-   "date": "2026-12-11T02:04:58+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP23332207130090-1796950606.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP23332207130090-1796950606.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T02:25:23+00:00"
   }
  ]
 }

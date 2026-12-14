@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T18:26:31+00:00",
+ "generatedAt": "2026-12-14T18:35:43+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,13 +177,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/e3fdac4ba8f95ea1376d3e6563fa1e2c164ea3162032350364cea30d6d7e386d_d13ffd.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/e3fdac4ba8f95ea1376d3e6563fa1e2c164ea3162032350364cea30d6d7e386d_d13ffd.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/e3fdac4ba8f95ea1376d3e6563fa1e2c164ea3162032350364cea30d6d7e386d_d13ffd.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/e3fdac4ba8f95ea1376d3e6563fa1e2c164ea3162032350364cea30d6d7e386d_d13ffd.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-12-14T18:26:31+00:00"
+  },
+  {
+   "id": "3d50ffe28969c39e",
+   "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
+   "summary": "The court denied a request to review the Texas cases, despite a 1980 supreme court ruling that struck down a similar law in Kentucky US supreme court won’t hear case on Ten Commandments in public schools",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+   "date": "2026-12-14T18:18:05+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Emily Curiel/EPA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/dae90b724e11b2cb4a3fcca2c3ca329135fb6014/1033_182_6452_5164/master/6452.jpg?width=700&quality=85&auto=format&fit=max&s=65e15b28bd278924ba1d5bb98a27170b",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T13:54:00+00:00"
   },
   {
    "id": "9380da492ecd34de",
@@ -237,10 +257,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/96713ba432c220a7add22c0ec6f7620f34b4f20a/0_0_5871_4699/master/5871.jpg?width=700&quality=85&auto=format&fit=max&s=ce0d22b6aaad2d344a586d62021a5585",
-    "w": 700,
+    "credit": "Photograph: Kirill Kudryavtsev/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Kirill Kudryavtsev/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/96713ba432c220a7add22c0ec6f7620f34b4f20a/0_0_5871_4699/master/5871.jpg?width=700&quality=85&auto=format&fit=max&s=ce0d22b6aaad2d344a586d62021a5585",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-14T18:26:31+00:00"
@@ -259,10 +279,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/11/811329fc-2142-57ef-bc64-59576f736540/6b20322527324.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 846,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/11/811329fc-2142-57ef-bc64-59576f736540/6b20322527324.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/11/811329fc-2142-57ef-bc64-59576f736540/6b20322527324.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/11/811329fc-2142-57ef-bc64-59576f736540/6b20322527324.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-14T18:26:31+00:00"
@@ -308,26 +328,6 @@
    "addedAt": "2026-12-14T01:56:54+00:00"
   },
   {
-   "id": "3d50ffe28969c39e",
-   "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
-   "summary": "The court denied a request to review the Texas cases, despite a 1980 supreme court ruling that struck down a similar law in Kentucky",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
-   "date": "2026-12-14T17:53:25+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Emily Curiel/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/dae90b724e11b2cb4a3fcca2c3ca329135fb6014/1033_182_6452_5164/master/6452.jpg?width=700&quality=85&auto=format&fit=max&s=65e15b28bd278924ba1d5bb98a27170b",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T13:54:00+00:00"
-  },
-  {
    "id": "a6f25709faaeff61",
    "title": "Badenoch claims Burnham not being transparent about dealings with Man City – UK politics live",
    "summary": "Conservative leader claims without evidence ‘clearly something being hidden’ after documents released on PM’s meetings with football club Kemi Badenoch is speaking at her press conference now. She starts by thanking everyone for waiting.",
@@ -349,8 +349,8 @@
   },
   {
    "id": "96a18fafdebbc25c",
-   "title": "White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
-   "summary": "White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal Donald Trump’s battle to oust US Federal Reserve governor Lisa Cook from her seat is continuing Monday, with White House officials conducting a…",
+   "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+   "summary": "White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal Donald Trump’s battle to oust the US Federal Reserve governor Lisa Cook from her seat continued on Monday, with White House officials conducting a…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
    "date": "2026-12-14T17:21:14+00:00",
@@ -5961,26 +5961,6 @@
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/5b68776fcac2fe47004f94d146159b4869daf3d3/529_0_4200_3360/master/4200.jpg?width=700&quality=85&auto=format&fit=max&s=314606b195b692c4ecd92bc65704f0ad",
     "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T18:58:47+00:00"
-  },
-  {
-   "id": "0f48cd49f681d38b",
-   "title": "US House passes a 5-year farm bill with rare buy-in from both parties",
-   "summary": "The bill has to be passed in the Senate for it to become law and the Senate adjourns end of next week.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss",
-   "date": "2026-12-11T18:31:54+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1c3b609329-1797012320.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1c3b609329-1797012320.jpg?resize=1200%2C800",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-11T18:58:47+00:00"

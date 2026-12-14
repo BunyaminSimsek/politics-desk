@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T20:19:38+00:00",
+ "generatedAt": "2026-12-14T20:28:50+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 21
+   "kept": 22
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,32 +166,12 @@
  ],
  "items": [
   {
-   "id": "5b4d016e6d013a11",
-   "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
-   "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
-   "date": "2026-12-14T20:12:46+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://i.guim.co.uk/img/media/bb212c36759f77a79b80dbb24c13a071c44633af/0_0_6240_4994/master/6240.jpg?width=700&quality=85&auto=format&fit=max&s=8369efdf1f3e87aba4f5412c8e51bfbf",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: Joel Saget/AFP/Getty Images"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T20:19:38+00:00"
-  },
-  {
    "id": "09705c94df1eea80",
    "title": "G20 live updates: Putin denies Ukraine invasion in remote remarks as Trump hosts world leaders in Florida",
    "summary": "Putin says no peace deal can be achieved without a Ukrainian election during his remote speech; Trump says he hopes discussions will be ‘mostly peace’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at the…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-   "date": "2026-12-14T20:05:12+00:00",
+   "date": "2026-12-14T20:13:24+00:00",
    "topic": "ukraine",
    "region": "world",
    "tags": [],
@@ -204,6 +184,46 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T11:16:27+00:00"
+  },
+  {
+   "id": "5b4d016e6d013a11",
+   "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+   "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+   "date": "2026-12-14T20:12:46+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Joel Saget/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/bb212c36759f77a79b80dbb24c13a071c44633af/0_0_6240_4994/master/6240.jpg?width=700&quality=85&auto=format&fit=max&s=8369efdf1f3e87aba4f5412c8e51bfbf",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T20:19:38+00:00"
+  },
+  {
+   "id": "3d50ffe28969c39e",
+   "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
+   "summary": "The court denied a request to review the Texas cases, despite a 1980 supreme court ruling that struck down a similar law in Kentucky US supreme court won’t hear case on Ten Commandments in public schools",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+   "date": "2026-12-14T20:03:05+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Emily Curiel/EPA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/dae90b724e11b2cb4a3fcca2c3ca329135fb6014/1033_182_6452_5164/master/6452.jpg?width=700&quality=85&auto=format&fit=max&s=65e15b28bd278924ba1d5bb98a27170b",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T13:54:00+00:00"
   },
   {
    "id": "8d340e50a2ed9d8c",
@@ -239,10 +259,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/55714c0633f4e0d33b60e0718d4d36568c7463e5/177_0_4578_3662/master/4578.jpg?width=700&quality=85&auto=format&fit=max&s=d9a8e3c41e136dc02e75a7b8f1f64b8a",
-    "w": 700,
+    "credit": "Photograph: Andrei Pungovschi/Getty Images",
     "h": 560,
-    "credit": "Photograph: Andrei Pungovschi/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/55714c0633f4e0d33b60e0718d4d36568c7463e5/177_0_4578_3662/master/4578.jpg?width=700&quality=85&auto=format&fit=max&s=d9a8e3c41e136dc02e75a7b8f1f64b8a",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-14T20:19:38+00:00"
@@ -368,26 +388,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T18:54:40+00:00"
-  },
-  {
-   "id": "3d50ffe28969c39e",
-   "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
-   "summary": "The court denied a request to review the Texas cases, despite a 1980 supreme court ruling that struck down a similar law in Kentucky US supreme court won’t hear case on Ten Commandments in public schools",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
-   "date": "2026-12-14T19:32:58+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Emily Curiel/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/dae90b724e11b2cb4a3fcca2c3ca329135fb6014/1033_182_6452_5164/master/6452.jpg?width=700&quality=85&auto=format&fit=max&s=65e15b28bd278924ba1d5bb98a27170b",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T13:54:00+00:00"
   },
   {
    "id": "e0d87547a43ff926",
@@ -6000,26 +6000,6 @@
     "h": 800,
     "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797018376.jpg?quality=80&resize=640%2C427",
     "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797018376.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T20:42:51+00:00"
-  },
-  {
-   "id": "811934fd1eed69f6",
-   "title": "UK PM Burnham details 54 Man City events after criticism of links to club",
-   "summary": "Andy Burnham details 54 events with Manchester City figures after criticism of support for Premier League club's owners.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss",
-   "date": "2026-12-11T20:23:05+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-1233094524-1797017593.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-1233094524-1797017593.jpg?resize=1200%2C800",
     "w": 1200
    },
    "breaking": false,

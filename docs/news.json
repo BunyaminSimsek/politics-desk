@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T20:28:50+00:00",
+ "generatedAt": "2026-12-14T20:38:00+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "fb47576543c4b59a",
+   "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+   "summary": "Fighting around the city of Taiz, besieged by the Houthis, remains intense.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
+   "date": "2026-12-14T20:17:31+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1cf41bb1a9-1797059611.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1cf41bb1a9-1797059611.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T20:38:00+00:00"
+  },
   {
    "id": "09705c94df1eea80",
    "title": "G20 live updates: Putin denies Ukraine invasion in remote remarks as Trump hosts world leaders in Florida",
@@ -5984,26 +6004,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-11T21:01:29+00:00"
-  },
-  {
-   "id": "d36e9c490d1923aa",
-   "title": "Can Gadi Eisenkot deliver political change in Israel?",
-   "summary": "New Israeli prime minister is leading a politically disparate coalition government.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
-   "date": "2026-12-11T20:31:19+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797018376.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797018376.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T20:42:51+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T14:59:35+00:00",
+ "generatedAt": "2026-12-14T15:08:50+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "3d50ffe28969c39e",
+   "title": "House expected to vote on legislation to ‘fix problems’ in farm bill, says Mike Johnson – US politics live",
+   "summary": "Republican House speaker set to hold votes on Monday or Tuesday on provision to bar Chinese entities from buying US farmland Elizabeth Warren, the Democratic senator from Massachusetts, is leading a bipartisan group of senators to call on commerce secretary…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+   "date": "2026-12-14T14:51:18+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Alan Look/ZUMA Press Wire/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/e25d1e6090106a071107cbd4170e380e97c599c8/456_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=43a25c6aa4c78386e12dd62b6352dd08",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T13:54:00+00:00"
+  },
   {
    "id": "d4997e620bda711b",
    "title": "EU split over Russian tourism ban – Europe live",
@@ -302,26 +322,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T13:25:33+00:00"
-  },
-  {
-   "id": "3d50ffe28969c39e",
-   "title": "House expected to vote on legislation to ‘fix problems’ in farm bill, says Mike Johnson – US politics live",
-   "summary": "Republican House speaker set to hold votes on Monday or Tuesday on provision to bar Chinese entities from buying US farmland Lisa Cook, the Federal Reserve governor who Trump has targeted since his return to the White House, is not under an active Department…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
-   "date": "2026-12-14T14:15:35+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Alan Look/ZUMA Press Wire/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e25d1e6090106a071107cbd4170e380e97c599c8/456_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=43a25c6aa4c78386e12dd62b6352dd08",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T13:54:00+00:00"
   },
   {
    "id": "8f43d572051f16b6",
@@ -482,7 +482,7 @@
     "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-14T130530Z_159502925_RC2O7PAGBV8R_RTRMADP_3_G20-SUMMIT-1797256098.jpg?resize=1200%2C800",
     "w": 1200
    },
-   "breaking": true,
+   "breaking": false,
    "addedAt": "2026-12-14T14:21:48+00:00"
   },
   {
@@ -6273,47 +6273,6 @@
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/ed0e50738796d5bd49db1e8f0d6f54f7a2157590/0_0_1500_1200/master/1500.jpg?width=700&quality=85&auto=format&fit=max&s=df821b7b4bfb777ec6c1a86daee11808",
     "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T15:31:57+00:00"
-  },
-  {
-   "id": "5d13ed2abca22922",
-   "title": "Car bomb in central Kyiv kills senior Ukrainian military commander and 3 others",
-   "summary": "A car bomb killed a decorated Ukrainian commander and three other people in central Kyiv on Friday, in an attack lauded in Russia as an overdue response to the assassinations of senior figures in that country since the start of the war.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252?cmp=rss",
-   "date": "2026-12-11T15:06:23+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/997af946-317a-4254-8962-27cf87e92568,1796999068136/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C235%2C4500%2C2531%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T15:21:34+00:00"
-  },
-  {
-   "id": "b30e973bbb17095c",
-   "title": "Al Jazeera reports from scene of suspected Kyiv car bomb",
-   "summary": "Reports from Ukraine say three senior military figures were among four people killed in an explosion that struck Kyiv",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss",
-   "date": "2026-12-11T15:03:03+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797001373.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797001373.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-11T15:31:57+00:00"

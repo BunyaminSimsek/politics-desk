@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T17:31:35+00:00",
+ "generatedAt": "2026-12-15T17:40:47+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -143,7 +143,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/americas/rss",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -166,12 +166,54 @@
  ],
  "items": [
   {
+   "id": "4cde3c77ce64791f",
+   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-15T17:38:11+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d612/live/3f78d8a0-f8a6-11f1-a11e-7d1d67700488.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d612/live/3f78d8a0-f8a6-11f1-a11e-7d1d67700488.jpg",
+    "w": 1200
+   },
+   "breaking": true,
+   "addedAt": "2026-12-15T13:28:19+00:00"
+  },
+  {
+   "id": "b82a32b01c9f1bb7",
+   "title": "Uganda arrests former army commander for 'subversive activities'",
+   "summary": "Gregory Mugisha Muntu came fourth in this year's presidential election with 0.5% of the vote.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6zxvj0npl0go?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-15T17:32:59+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4e19/live/b82738b0-f8a0-11f1-bf9a-b5a2f62eb40e.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4e19/live/b82738b0-f8a0-11f1-bf9a-b5a2f62eb40e.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T17:40:47+00:00"
+  },
+  {
    "id": "cc7a801355dc2267",
    "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
    "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T17:30:13+00:00",
+   "date": "2026-12-15T17:31:51+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -197,10 +239,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Trump-Xi-G20-AI.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Trump-Xi-G20-AI.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Trump-Xi-G20-AI.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Trump-Xi-G20-AI.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T17:31:35+00:00"
@@ -676,7 +718,7 @@
   {
    "id": "def8e6b9a17630e1",
    "title": "Carney says he won't sign a bad trade deal just to help U.S. auto industry",
-   "summary": "Canada will not accept a trade deal designed to help the United States' auto industry at Canada's expense, Prime Minister Mark Carney said on Tuesday.",
+   "summary": "Canada will not accept a trade deal designed to help the U.S. auto industry at Canada's expense, Prime Minister Mark Carney said on Tuesday.",
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/carney-trade-deal-trump-autos-9.7462175?cmp=rss",
    "date": "2026-12-15T15:38:40+00:00",
@@ -713,26 +755,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T13:25:33+00:00"
-  },
-  {
-   "id": "4cde3c77ce64791f",
-   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-   "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T15:28:02+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d612/live/3f78d8a0-f8a6-11f1-a11e-7d1d67700488.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d612/live/3f78d8a0-f8a6-11f1-a11e-7d1d67700488.jpg",
-    "w": 1200
-   },
-   "breaking": true,
-   "addedAt": "2026-12-15T13:28:19+00:00"
   },
   {
    "id": "bcc9df44ef22d225",
@@ -777,7 +799,7 @@
   {
    "id": "d6ff4c89db9d30e2",
    "title": "Ottawa failed to get billions in planned spending out the door: budget watchdog",
-   "summary": "OTTAWA - Ottawa's budget watchdog says the federal government failed to get billions of dollars in planned spending out the door in its last fiscal year.",
+   "summary": "OTTAWA - The federal government failed to get billions of dollars in planned spending out the door in its last fiscal year, Ottawa's budget watchdog reported in a new analysis published Tuesday.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/ottawa-failed-to-get-billions-in-planned-spending-out-the-door-budget-watchdog/article_7727899b-c4e5-587c-9eb3-67b62ba3ac4f.html",
    "date": "2026-12-15T14:53:44+00:00",

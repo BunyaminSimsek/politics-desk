@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T18:46:49+00:00",
+ "generatedAt": "2026-12-15T18:56:28+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -199,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/cb734471b645c5d05190a2303ef21ee16c3c53d4/106_0_3621_2897/master/3621.jpg?width=700&quality=85&auto=format&fit=max&s=5324698a69522f9c1f90e4238fde0f02",
-    "w": 700,
+    "credit": "Photograph: Andrew Harnik/Getty Images",
     "h": 560,
-    "credit": "Photograph: Andrew Harnik/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/cb734471b645c5d05190a2303ef21ee16c3c53d4/106_0_3621_2897/master/3621.jpg?width=700&quality=85&auto=format&fit=max&s=5324698a69522f9c1f90e4238fde0f02",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-15T18:46:49+00:00"
@@ -725,10 +725,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/97f0620f6e5d53fd8ec86baebc72b139f8767f72/780_0_4680_3744/master/4680.jpg?width=700&quality=85&auto=format&fit=max&s=11a5b155dc076259905e9d29004a665e",
-    "w": 700,
+    "credit": "Photograph: Andrew Harnik/Getty Images",
     "h": 560,
-    "credit": "Photograph: Andrew Harnik/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/97f0620f6e5d53fd8ec86baebc72b139f8767f72/780_0_4680_3744/master/4680.jpg?width=700&quality=85&auto=format&fit=max&s=11a5b155dc076259905e9d29004a665e",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-15T15:47:22+00:00"
@@ -1154,9 +1154,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/1e193371-d22a-448c-be8e-e0f8b557053f,1797343493125/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C35%2C7682%2C4321%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/1e193371-d22a-448c-be8e-e0f8b557053f,1797343493125/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C35%2C7682%2C4321%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-15T16:53:36+00:00"
@@ -1185,7 +1185,7 @@
   },
   {
    "id": "3f2642a041e30269",
-   "title": "Canada and Brazil have ‘accelerated’ free trade deal talks, Carney says",
+   "title": "Canada and Brazil launch negotiations on free trade agreement",
    "summary": "The discussions between G20 leaders on the opening day of the summit were 'broadly' focused on the state of the global economy, Prime Minister Mark Carney said.",
    "source": "Global News",
    "url": "https://globalnews.ca/news/12193083/mark-carney-g20-summit-miami/",

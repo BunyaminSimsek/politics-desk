@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T10:32:52+00:00",
+ "generatedAt": "2026-12-15T10:41:56+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "d3d5cc00a97e4390",
+   "title": "Palestine Action barrister appeals UK contempt of court charges",
+   "summary": "Menon is accused of violating a judge’s order when delivering a closing speech on behalf of a Palestine Action client.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/15/palestine-action-barrister-appeals-uk-contempt-of-court-charges?traffic_source=rss",
+   "date": "2026-12-15T10:28:24+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2287376545-1797327508.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2287376545-1797327508.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T10:41:56+00:00"
+  },
+  {
    "id": "19f1128f246711b4",
    "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
    "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/570c/live/53248050-f871-11f1-aaf2-df08abe20933.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/570c/live/53248050-f871-11f1-aaf2-df08abe20933.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/570c/live/53248050-f871-11f1-aaf2-df08abe20933.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/570c/live/53248050-f871-11f1-aaf2-df08abe20933.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T10:32:52+00:00"
@@ -239,10 +259,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg",
-    "w": 1200,
     "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T10:32:52+00:00"

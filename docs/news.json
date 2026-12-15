@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T16:34:21+00:00",
+ "generatedAt": "2026-12-15T16:43:49+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -186,6 +186,26 @@
    "addedAt": "2026-12-15T11:37:29+00:00"
   },
   {
+   "id": "e2576ae5fcaa4c58",
+   "title": "Russia and Ukraine conduct largest prisoner swap of war",
+   "summary": "The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+   "date": "2026-12-15T16:18:17+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b21604f84555-1797349455.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b21604f84555-1797349455.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T16:43:49+00:00"
+  },
+  {
    "id": "282dfed47f229d98",
    "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
    "summary": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state Saxony-Anhalt’s far-right government moves to exit public broadcaster Rise of the far right in Germany – Kate Connolly and Philip Oltermann…",
@@ -204,6 +224,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T09:00:23+00:00"
+  },
+  {
+   "id": "03b581da4c4ac0fd",
+   "title": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
+   "summary": "Israel's foreign minister says the Eisenkot government will change policy towards the occupied West Bank.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
+   "date": "2026-12-15T16:12:40+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2156df-1797347039.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2156df-1797347039.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T16:43:49+00:00"
   },
   {
    "id": "2d30707f2fab7a16",
@@ -250,7 +290,7 @@
   {
    "id": "599d582f493e99da",
    "title": "The EPA is shuttering its web archive – a critical tool in fighting the climate crisis and pollution",
-   "summary": "Researchers, historians and activists are calling on the agency to reverse its decision, saying it will make it more difficult to fight for environmental justice The US Environmental Protection Agency (EPA) is planning to shut down a massive public archive of…",
+   "summary": "Researchers, historians and activists are calling on the agency to reverse its decision, saying it will make it more difficult to fight for environmental justice The US Environmental Protection Agency (EPA) is planning to shut down a huge public archive of…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
    "date": "2026-12-15T16:00:01+00:00",
@@ -407,7 +447,7 @@
     "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/58d3/live/d626e000-f89a-11f1-bf9a-b5a2f62eb40e.jpg",
     "w": 1200
    },
-   "breaking": false,
+   "breaking": true,
    "addedAt": "2026-12-15T13:28:19+00:00"
   },
   {

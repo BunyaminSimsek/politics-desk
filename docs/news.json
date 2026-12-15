@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T20:31:27+00:00",
+ "generatedAt": "2026-12-15T20:41:00+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,25 @@
  ],
  "items": [
   {
+   "id": "c279197c2ca928a5",
+   "title": "Transport Canada loosens rules for northern airlines, allowing longer shifts for pilots",
+   "summary": "Some northern airlines say the change is important for people who live in remote communities where flights can be the only way to get food, medication or other essentials.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/canada/north/transport-canada-loosens-rules-for-northern-airlines-allowing-longer-shifts-for-pilots-9.7462759?cmp=rss",
+   "date": "2026-12-15T20:25:03+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/1.6163251,1637889730000/full/max/0/default.jpg?im=Crop%2Crect%3D%28235%2C316%2C933%2C524%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T20:41:00+00:00"
+  },
+  {
    "id": "85cbf9941794cde8",
    "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
    "summary": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war",
@@ -197,9 +216,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/4403993e-59bc-4f1d-bf49-e903d0daf388,1779988871416/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/4403993e-59bc-4f1d-bf49-e903d0daf388,1779988871416/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T20:31:27+00:00"
@@ -257,10 +276,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/8a/68a843c4-2423-5207-97dd-b08f95b0ffdc/6b2192e39a713.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 827,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/8a/68a843c4-2423-5207-97dd-b08f95b0ffdc/6b2192e39a713.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/8a/68a843c4-2423-5207-97dd-b08f95b0ffdc/6b2192e39a713.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/8a/68a843c4-2423-5207-97dd-b08f95b0ffdc/6b2192e39a713.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T20:31:27+00:00"
@@ -297,10 +316,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/18/61873d36-4849-52a3-adb8-a03afbc3b207/6aacf0b28ba2e.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 839,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/18/61873d36-4849-52a3-adb8-a03afbc3b207/6aacf0b28ba2e.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/18/61873d36-4849-52a3-adb8-a03afbc3b207/6aacf0b28ba2e.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/18/61873d36-4849-52a3-adb8-a03afbc3b207/6aacf0b28ba2e.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T20:31:27+00:00"
@@ -803,9 +822,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/9d168412-79bb-497e-9593-a6c107004db1,1797356067696/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/9d168412-79bb-497e-9593-a6c107004db1,1797356067696/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T18:27:48+00:00"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T03:19:57+00:00",
+ "generatedAt": "2026-12-15T03:28:56+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 14
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/4f8d87629d53235fc670a3802542b00f373adcbc/1349_67_6242_4996/master/6242.jpg?width=700&quality=85&auto=format&fit=max&s=d877888fc618e63e2694c9389c44c9fa",
-    "w": 700,
+    "credit": "Photograph: Charly Triballeau/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Charly Triballeau/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/4f8d87629d53235fc670a3802542b00f373adcbc/1349_67_6242_4996/master/6242.jpg?width=700&quality=85&auto=format&fit=max&s=d877888fc618e63e2694c9389c44c9fa",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-15T03:19:57+00:00"
@@ -6278,26 +6278,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-12T04:26:47+00:00"
-  },
-  {
-   "id": "035b81dd1d332d58",
-   "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
-   "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-12T03:26:49+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b2cc/live/35fe7b60-f27d-11f1-8165-b54a730d8d42.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b2cc/live/35fe7b60-f27d-11f1-8165-b54a730d8d42.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-12T07:49:01+00:00"
   }
  ]
 }

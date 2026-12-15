@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T19:43:46+00:00",
+ "generatedAt": "2026-12-15T19:53:30+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "Global News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,10 +166,30 @@
  ],
  "items": [
   {
+   "id": "47e870f64ca9d1b9",
+   "title": "US House Democrats lay out plan to renew Epstein investigation next year",
+   "summary": "The 'roadmap' outlines how Congress might obtain and release roughly 2.5 million pages of unreleased Epstein files.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss",
+   "date": "2026-12-15T19:47:40+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T165939Z_1143447196_RC2RZOA64TWH_RTRMADP_3_USA-CONGRESS-EPSTEIN-1797358490.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T165939Z_1143447196_RC2RZOA64TWH_RTRMADP_3_USA-CONGRESS-EPSTEIN-1797358490.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T19:53:30+00:00"
+  },
+  {
    "id": "0d9fad7cd4ce5f47",
    "title": "Carney joins Brazil and Mexico to take on Trump's trade aggression",
    "summary": "Prime Minister Mark Carney announced a new partnership with Brazil and Mexico on Tuesday as leading countries in the hemisphere band together against American aggression.",
-   "source": "CBC News",
+   "source": "CBC World",
    "url": "https://www.cbc.ca/news/politics/carney-canada-brazil-mexico-g20-9.7462546?cmp=rss",
    "date": "2026-12-15T19:35:49+00:00",
    "topic": "federal",
@@ -177,9 +197,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/02e8b600-8940-4f18-9144-5fd31653cc86,1797362826130/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C239%2C7963%2C4479%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/02e8b600-8940-4f18-9144-5fd31653cc86,1797362826130/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C239%2C7963%2C4479%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T19:43:46+00:00"
@@ -198,12 +218,32 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/7eff24b4-0e41-4a35-bd01-2a8ba6feadcd,1797361635912/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3872%2C2178%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/7eff24b4-0e41-4a35-bd01-2a8ba6feadcd,1797361635912/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3872%2C2178%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T19:43:46+00:00"
+  },
+  {
+   "id": "85cbf9941794cde8",
+   "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
+   "summary": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+   "date": "2026-12-15T19:29:54+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Jonathan Ernst/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/cb55937d868bee643213509b6850d982087bca4b/377_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=09c4bd6803f35ae53681fc30c7d9fb8e",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T11:37:29+00:00"
   },
   {
    "id": "05bb90f6d70ea14c",
@@ -245,26 +285,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T19:34:20+00:00"
-  },
-  {
-   "id": "85cbf9941794cde8",
-   "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
-   "summary": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-   "date": "2026-12-15T19:22:28+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jonathan Ernst/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/cb55937d868bee643213509b6850d982087bca4b/377_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=09c4bd6803f35ae53681fc30c7d9fb8e",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T11:37:29+00:00"
   },
   {
    "id": "1f8a09de448ba710",
@@ -572,7 +592,7 @@
   },
   {
    "id": "2d30707f2fab7a16",
-   "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
+   "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – as it happened",
    "summary": "No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’ Andy Burnham met Xi Jinping , the Chinese president, at the G20 summit last night.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
@@ -1254,9 +1274,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/3be64b8f-fa4a-4528-a0b3-f1b5b4c46475,1797347161479/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C456%2C8433%2C4743%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/3be64b8f-fa4a-4528-a0b3-f1b5b4c46475,1797347161479/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C456%2C8433%2C4743%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-15T15:47:22+00:00"

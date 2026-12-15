@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T23:03:14+00:00",
+ "generatedAt": "2026-12-15T23:12:51+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -177,9 +177,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/bc969d1c-6ef6-446e-b916-98ac6ef6547f,1797374951068/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C94%2C1802%2C1013%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/bc969d1c-6ef6-446e-b916-98ac6ef6547f,1797374951068/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C94%2C1802%2C1013%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T23:03:14+00:00"
@@ -265,7 +265,7 @@
   {
    "id": "5a4da07047365f1f",
    "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
-   "summary": "The U.S. House has passed a bi-partisan Farm Bill that will fund everything from crop insurance to range conservation. But its fate in the Senate before the lame duck Congress adjourns is uncertain",
+   "summary": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms.",
    "source": "NPR",
    "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
    "date": "2026-12-15T22:06:56+00:00",
@@ -275,9 +275,36 @@
     "trade"
    ],
    "kind": "news",
-   "image": null,
+   "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff5%2F8d%2F94867f794b6c8c17f3ddda227a03%2Ffarm-pic.jpg",
+    "w": 1200,
+    "h": 900,
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff5%2F8d%2F94867f794b6c8c17f3ddda227a03%2Ffarm-pic.jpg"
+   },
    "breaking": false,
    "addedAt": "2026-12-15T22:15:47+00:00"
+  },
+  {
+   "id": "6f96099cda7f4368",
+   "title": "Keep cash on hand, government urges, as Canada’s cyber spy agency predicts rash of attacks",
+   "summary": "Canadian 'adversaries' like China and Russia are 'preparing to use offensive cyber operations in conflict,' a new report says.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/keep-cash-on-hand-government-urges-as-canada-s-cyber-spy-agency-predicts-rash-of-attacks/article_d63e9e6b-b913-427b-b561-5b8f847ea954.html",
+   "date": "2026-12-15T22:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/50/c508ce78-6948-565f-8ff1-e87138e3c755/6b21a25d91a24.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/50/c508ce78-6948-565f-8ff1-e87138e3c755/6b21a25d91a24.image.jpg?resize=1200%2C",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T20:50:35+00:00"
   },
   {
    "id": "e3b6af42b810e2a5",
@@ -416,28 +443,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T21:37:52+00:00"
-  },
-  {
-   "id": "6f96099cda7f4368",
-   "title": "Keep cash on hand, government urges, as Canada’s cyber spy agency predicts rash of attacks",
-   "summary": "Canadian 'adversaries' like China and Russia are 'preparing to use offensive cyber operations in conflict,' a new report says.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/keep-cash-on-hand-government-urges-as-canada-s-cyber-spy-agency-predicts-rash-of-attacks/article_d63e9e6b-b913-427b-b561-5b8f847ea954.html",
-   "date": "2026-12-15T21:15:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/50/c508ce78-6948-565f-8ff1-e87138e3c755/6b21a25d91a24.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/50/c508ce78-6948-565f-8ff1-e87138e3c755/6b21a25d91a24.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T20:50:35+00:00"
   },
   {
    "id": "1f8a09de448ba710",
@@ -7993,26 +7998,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-12T23:47:17+00:00"
-  },
-  {
-   "id": "488ea6923a2317f5",
-   "title": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
-   "summary": "Israel’s ex-National Security Minister Ben-Gvir was sprayed by a water cannon at protests against Eisenkot’s government.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss",
-   "date": "2026-12-12T23:06:57+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-ben-gvir-1212-1797116768.png?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-ben-gvir-1212-1797116768.png?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-12T23:29:04+00:00"
   }
  ]
 }

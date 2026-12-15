@@ -1,23 +1,23 @@
 {
- "generatedAt": "2026-12-15T07:37:53+00:00",
+ "generatedAt": "2026-12-15T07:47:01+00:00",
  "feeds": [
   {
    "source": "CBC News",
    "url": "https://www.cbc.ca/webfeed/rss/rss-politics",
    "ok": true,
-   "kept": 0
+   "kept": 20
   },
   {
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 0
+   "kept": 5
   },
   {
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 0
+   "kept": 8
   },
   {
    "source": "Global News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 11
+   "kept": 8
   },
   {
    "source": "BBC News",
@@ -177,13 +177,55 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f2ba/live/c1821410-f847-11f1-ac72-554f3b5b645a.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f2ba/live/c1821410-f847-11f1-ac72-554f3b5b645a.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f2ba/live/c1821410-f847-11f1-ac72-554f3b5b645a.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f2ba/live/c1821410-f847-11f1-ac72-554f3b5b645a.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T07:37:53+00:00"
+  },
+  {
+   "id": "a37d98de63fe5c6b",
+   "title": "Burnham plans to embed AI across UK public services and economy",
+   "summary": "NHS, schools and councils would use technology more widely under proposals that also seek to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ AI must be embedded in every part of the UK’s…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+   "date": "2026-12-15T07:33:37+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/41e566c2989d63a34bb98f7ddc7a50d69bfc144c/479_0_4793_3834/master/4793.jpg?width=700&quality=85&auto=format&fit=max&s=b03f415b62bb559c7b99e0f36114afb0",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Chris Rout/Alamy"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T07:47:01+00:00"
+  },
+  {
+   "id": "8d4732a2a801982a",
+   "title": "Venezuelan political prisoners freed after mass pardon",
+   "summary": "There have been emotional reunions in Venezuela after the government freed hundreds of political detainees.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss",
+   "date": "2026-12-15T07:29:30+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797319686.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797319686.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T07:47:01+00:00"
   },
   {
    "id": "663c282c9af12730",

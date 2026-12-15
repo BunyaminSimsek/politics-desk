@@ -1,23 +1,23 @@
 {
- "generatedAt": "2026-12-15T07:28:41+00:00",
+ "generatedAt": "2026-12-15T07:37:53+00:00",
  "feeds": [
   {
    "source": "CBC News",
    "url": "https://www.cbc.ca/webfeed/rss/rss-politics",
    "ok": true,
-   "kept": 20
+   "kept": 0
   },
   {
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 5
+   "kept": 0
   },
   {
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 8
+   "kept": 0
   },
   {
    "source": "Global News",
@@ -53,7 +53,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
    "ok": true,
-   "kept": 16
+   "kept": 9
   },
   {
    "source": "BBC News",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "f748468908b2b098",
+   "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+   "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-15T07:34:59+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f2ba/live/c1821410-f847-11f1-ac72-554f3b5b645a.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f2ba/live/c1821410-f847-11f1-ac72-554f3b5b645a.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T07:37:53+00:00"
+  },
+  {
    "id": "663c282c9af12730",
    "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
    "summary": "The Russian president says sanctions on Moscow have brought 'deindustrialisation to Europe'.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b20d7f72417-1797314551_24bc18-1797315603.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b20d7f72417-1797314551_24bc18-1797315603.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b20d7f72417-1797314551_24bc18-1797315603.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b20d7f72417-1797314551_24bc18-1797315603.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T07:28:41+00:00"

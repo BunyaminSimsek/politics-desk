@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T10:23:40+00:00",
+ "generatedAt": "2026-12-15T10:32:52+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -166,15 +166,57 @@
  ],
  "items": [
   {
-   "id": "2d30707f2fab7a16",
-   "title": "Burnham defends his ‘firm line’ on Russia as Wallace joins in with Johnson’s attacks – UK politics live",
-   "summary": "Former Tory defence secretary accuses PM of ‘saying two things at once’ after his comment that the UK did not seek Russia’s ‘strategic defeat’ Here is Emine Sinmaz ’s story on Andy Burnham’s response to the row about his comment saying the UK does not seek…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-   "date": "2026-12-15T10:08:48+00:00",
+   "id": "19f1128f246711b4",
+   "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+   "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-15T10:27:15+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/570c/live/53248050-f871-11f1-aaf2-df08abe20933.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/570c/live/53248050-f871-11f1-aaf2-df08abe20933.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T10:32:52+00:00"
+  },
+  {
+   "id": "9cfe54e076a7c60c",
+   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+   "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-15T10:24:52+00:00",
    "topic": "ukraine",
    "region": "world",
    "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T04:25:00+00:00"
+  },
+  {
+   "id": "2d30707f2fab7a16",
+   "title": "Burnham rejects Johnson’s claim of ‘catastrophic U-turn’ over Russia – UK politics live",
+   "summary": "PM says he was the first person at the G20 to raise the invasion of Ukraine and ‘I took a firm line in calling it out’ Talking about his AI ambitions at the G20 summit yesterday, Andy Burnham said the world could be just weeks away from a dangerous event.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+   "date": "2026-12-15T10:21:12+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
    "kind": "news",
    "image": {
     "credit": "Photograph: Anna Moneymaker/Getty Images",
@@ -186,12 +228,32 @@
    "addedAt": "2026-12-15T09:37:44+00:00"
   },
   {
+   "id": "7b66539569151fed",
+   "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+   "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+   "date": "2026-12-15T10:16:20+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg",
+    "w": 1200,
+    "h": 800,
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T10:32:52+00:00"
+  },
+  {
    "id": "282dfed47f229d98",
-   "title": "Far-right leader to present his plans for Saxony-Anhalt – Europe live",
-   "summary": "AfD’s Ulrich Siegmund expected to push for further normalisation of its relationship with other parties following victory in German state Siegmund moves on to his manifesto, saying his campaign of finding efficiencies within the government is already under…",
+   "title": "AfD leader pledges funding cuts for ‘far-left’ NGOs as he outlines plans for Saxony-Anhalt – Europe live",
+   "summary": "Ulrich Siegmund also says he will start withdrawing state from Germany’s public broadcaster Saxony-Anhalt’s far-right government moves to exit public broadcaster Siegmund then moves on to his plans to introduce “mandatory work requirement” for all asylum…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
-   "date": "2026-12-15T10:02:49+00:00",
+   "date": "2026-12-15T10:15:16+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
@@ -483,26 +545,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T08:51:14+00:00"
-  },
-  {
-   "id": "9cfe54e076a7c60c",
-   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T08:08:27+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T04:25:00+00:00"
   },
   {
    "id": "05434deb61bcbd84",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T22:15:47+00:00",
+ "generatedAt": "2026-12-15T22:25:21+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -183,32 +183,12 @@
    "addedAt": "2026-12-15T22:15:47+00:00"
   },
   {
-   "id": "e3b6af42b810e2a5",
-   "title": "New York governor pledges $350m for subway gates after Jacky Jie Cai Liang killing",
-   "summary": "Kathy Hochul announces investment in additional gates, after three teenagers entered subway illegally before attack Kathy Hochul has pledged $350m towards additional fare gates across New York City’s subway stations amid growing public safety concerns…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang",
-   "date": "2026-12-15T21:58:49+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://i.guim.co.uk/img/media/c4337bbba3a10bdc16c7ed64db43c7f79e1091c6/333_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=8cfff30a2e3c3f2963927bb7ee92adba",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: Julius Constantine Motal/The Guardian"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T22:15:47+00:00"
-  },
-  {
    "id": "85cbf9941794cde8",
    "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
    "summary": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-   "date": "2026-12-15T21:52:07+00:00",
+   "date": "2026-12-15T22:06:50+00:00",
    "topic": "ukraine",
    "region": "world",
    "tags": [],
@@ -223,6 +203,26 @@
    "addedAt": "2026-12-15T11:37:29+00:00"
   },
   {
+   "id": "e3b6af42b810e2a5",
+   "title": "New York governor pledges $350m for subway gates after Jacky Jie Cai Liang killing",
+   "summary": "Kathy Hochul announces investment in additional gates, after three teenagers entered subway illegally before attack Kathy Hochul has pledged $350m towards additional fare gates across New York City’s subway stations amid growing public safety concerns…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang",
+   "date": "2026-12-15T21:58:49+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Julius Constantine Motal/The Guardian",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/c4337bbba3a10bdc16c7ed64db43c7f79e1091c6/333_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=8cfff30a2e3c3f2963927bb7ee92adba",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T22:15:47+00:00"
+  },
+  {
    "id": "5dc53b6cf2c96b0c",
    "title": "Cruelty toward wild animals exposes power struggles and political motives",
    "summary": "The horrific details of an investigation into the torture and killing of dozens of black bears in North Carolina — along with the disruption of a bear-poaching ring in the state — are the latest in a long line of incidents demonstrating the expansive nature…",
@@ -234,10 +234,10 @@
    "tags": [],
    "kind": "analysis",
    "image": {
-    "url": "https://images.theconversation.com/files/778251/original/file-20261214-62-rcbpwe.jpg?ixlib=rb-4.1.1&rect=0%2C442%2C4266%2C2133&q=45&auto=format&h=668&w=1200&fit=clip",
-    "w": 1200,
     "h": 600,
-    "small": "https://images.theconversation.com/files/778251/original/file-20261214-62-rcbpwe.jpg?ixlib=rb-4.1.1&rect=0%2C442%2C4266%2C2133&q=45&auto=format&h=668&w=640&fit=clip"
+    "small": "https://images.theconversation.com/files/778251/original/file-20261214-62-rcbpwe.jpg?ixlib=rb-4.1.1&rect=0%2C442%2C4266%2C2133&q=45&auto=format&h=668&w=640&fit=clip",
+    "url": "https://images.theconversation.com/files/778251/original/file-20261214-62-rcbpwe.jpg?ixlib=rb-4.1.1&rect=0%2C442%2C4266%2C2133&q=45&auto=format&h=668&w=1200&fit=clip",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T22:15:47+00:00"
@@ -254,10 +254,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797371119.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797371119.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797371119.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797371119.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T22:15:47+00:00"
@@ -385,7 +385,7 @@
   {
    "id": "b360c7ef9e8e170f",
    "title": "Trump administration claims lives would be put at risk without DC arch",
-   "summary": "Lawyers asked federal appeals court to continue building the 250ft structure that they believe is essential to protecting the capital The Trump administration asked a federal appeals court on Monday to allow it to continue building the president’s triumphal…",
+   "summary": "Lawyers asked federal appeals court to continue building 250ft structure they say is essential to protecting US capital The Trump administration asked a federal appeals court on Monday to allow it to continue building the president’s triumphal arch , claiming…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-arch-dc-court-filing",
    "date": "2026-12-15T20:54:57+00:00",
@@ -472,9 +472,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/ab0211b7-d372-4d0d-bee0-c6443b0dd92a,1797364753860/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C456%2C4943%2C2780%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/ab0211b7-d372-4d0d-bee0-c6443b0dd92a,1797364753860/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C456%2C4943%2C2780%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T20:12:28+00:00"
@@ -998,17 +998,17 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1.7060714,1752254914000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1144%2C3024%2C1701%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1.7060714,1752254914000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1144%2C3024%2C1701%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T18:09:03+00:00"
   },
   {
    "id": "25aedcd41b3b4b7d",
-   "title": "China, Russia plan to use offensive online operations in conflicts, report warns",
-   "summary": "OTTAWA - Adversaries of Canada such as China and Russia are preparing to use offensive online operations during conflicts, says a new federal cyberthreat assessment.",
+   "title": "Feds offer analog advice to prepare for digital disruption as cyberthreats grow",
+   "summary": "OTTAWA - The federal government is giving Canadians some old-school advice to deal with the threat of disruptions to digital services they use every day.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/ottawa-to-outline-cyberdefence-measures-just-weeks-after-attack-on-federal-systems/article_26ba0551-6016-5b89-acb7-9c784c5f3936.html",
    "date": "2026-12-15T18:01:26+00:00",

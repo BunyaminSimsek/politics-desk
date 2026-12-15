@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T18:09:03+00:00",
+ "generatedAt": "2026-12-15T18:18:38+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "cc7a801355dc2267",
+   "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+   "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-15T18:12:59+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T17:21:53+00:00"
+  },
+  {
    "id": "62a0e3080e1ef357",
    "title": "Ottawa vows $31.5M for Algoma Steel: ‘We cannot depend on foreign steel’",
    "summary": "The funding will come through Ottawa's Strategic Response Fund, which was launched last year to help support Canada's key industries impacted by U.S. tariffs.",
@@ -177,13 +197,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/CP174803135-e1797354829700.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1120,
     "h": 747,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/CP174803135-e1797354829700.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/CP174803135-e1797354829700.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/CP174803135-e1797354829700.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1120
    },
    "breaking": false,
    "addedAt": "2026-12-15T18:09:03+00:00"
+  },
+  {
+   "id": "2d30707f2fab7a16",
+   "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
+   "summary": "No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’ Andy Burnham met Xi Jinping , the Chinese president, at the G20 summit last night.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+   "date": "2026-12-15T18:03:22+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Simon Dawson/No 10 Downing Street",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/25703d535f0e897959d374adb7b82cf0bbe377a8/2312_1614_3061_2449/master/3061.jpg?width=700&quality=85&auto=format&fit=max&s=c5e129db81152fcef9608ee7177cbee3",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T09:37:44+00:00"
   },
   {
    "id": "cba7583c14bf7953",
@@ -197,29 +239,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1.7060714,1752254914000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1144%2C3024%2C1701%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T18:09:03+00:00"
-  },
-  {
-   "id": "25aedcd41b3b4b7d",
-   "title": "Ottawa to outline cyberdefence measures just weeks after attack on federal systems",
-   "summary": "OTTAWA - Federal cabinet ministers plan to make an announcement today about Canada's cyberdefences, just weeks after a digital attack on government networks.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/ottawa-to-outline-cyberdefence-measures-just-weeks-after-attack-on-federal-systems/article_26ba0551-6016-5b89-acb7-9c784c5f3936.html",
-   "date": "2026-12-15T18:01:26+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/8e/18e15afd-8cf3-5f50-ba01-a41400d44f0b/6b17d1a131115.image.jpg?resize=1200%2C",
-    "w": 1200,
-    "h": 784,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/8e/18e15afd-8cf3-5f50-ba01-a41400d44f0b/6b17d1a131115.image.jpg?resize=640%2C"
+    "url": "https://i.cbc.ca/ais/1.7060714,1752254914000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1144%2C3024%2C1701%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T18:09:03+00:00"
@@ -230,7 +252,7 @@
    "summary": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-   "date": "2026-12-15T17:52:34+00:00",
+   "date": "2026-12-15T18:01:50+00:00",
    "topic": "ukraine",
    "region": "world",
    "tags": [],
@@ -245,24 +267,24 @@
    "addedAt": "2026-12-15T11:37:29+00:00"
   },
   {
-   "id": "cc7a801355dc2267",
-   "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-   "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T17:45:32+00:00",
-   "topic": "us",
-   "region": "world",
+   "id": "25aedcd41b3b4b7d",
+   "title": "Ottawa to outline cyberdefence measures just weeks after attack on federal systems",
+   "summary": "OTTAWA - Federal cabinet ministers plan to make an announcement today about Canada's cyberdefences, just weeks after a digital attack on government networks.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/ottawa-to-outline-cyberdefence-measures-just-weeks-after-attack-on-federal-systems/article_26ba0551-6016-5b89-acb7-9c784c5f3936.html",
+   "date": "2026-12-15T18:01:26+00:00",
+   "topic": "federal",
+   "region": "local",
    "tags": [],
    "kind": "news",
    "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg",
+    "h": 784,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/8e/18e15afd-8cf3-5f50-ba01-a41400d44f0b/6b17d1a131115.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/8e/18e15afd-8cf3-5f50-ba01-a41400d44f0b/6b17d1a131115.image.jpg?resize=1200%2C",
     "w": 1200
    },
    "breaking": false,
-   "addedAt": "2026-12-15T17:21:53+00:00"
+   "addedAt": "2026-12-15T18:09:03+00:00"
   },
   {
    "id": "4c9affce39ccfb0c",
@@ -409,28 +431,6 @@
    "addedAt": "2026-12-15T17:31:35+00:00"
   },
   {
-   "id": "2d30707f2fab7a16",
-   "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
-   "summary": "No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’ Andy Burnham met Xi Jinping , the Chinese president, at the G20 summit last night.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-   "date": "2026-12-15T17:22:10+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Simon Dawson/No 10 Downing Street",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/25703d535f0e897959d374adb7b82cf0bbe377a8/2312_1614_3061_2449/master/3061.jpg?width=700&quality=85&auto=format&fit=max&s=c5e129db81152fcef9608ee7177cbee3",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T09:37:44+00:00"
-  },
-  {
    "id": "b167540e3ff0b900",
    "title": "French MP decries inaction over babies dying from cold in Gaza",
    "summary": "French MP Marianne Maximi has demanded the immediate entry of aid into Gaza, as two infants die from hypothermia.",
@@ -453,7 +453,7 @@
   {
    "id": "1e0fc9153737144e",
    "title": "New Israeli foreign minister says settler violence in West Bank ‘brings shame on us’",
-   "summary": "Yair Lapid hopes to rebuild relations with EU and says Netanyahu government did not do enough to stop attacks Israel’s new foreign minister promised to crack down on militant Israeli extremists, as he sought to rebuild relations with the EU, but did not…",
+   "summary": "Yair Lapid hopes to rebuild relations with EU and says Netanyahu government did not do enough to stop attacks Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
    "date": "2026-12-15T17:13:39+00:00",
@@ -564,10 +564,10 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5878x3918+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2Fe6%2Fe9b6b71d4094bcc3ef3f4dfd4a3b%2Fgettyimages-2310033668.jpg",
+    "w": 1200,
     "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4825x3217+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0f%2F83%2F6824a2b14a53beee869fbbee35cc%2Fgettyimages-2309759840.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4825x3217+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0f%2F83%2F6824a2b14a53beee869fbbee35cc%2Fgettyimages-2309759840.jpg",
-    "w": 1200
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5878x3918+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2Fe6%2Fe9b6b71d4094bcc3ef3f4dfd4a3b%2Fgettyimages-2310033668.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-15T17:12:49+00:00"

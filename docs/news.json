@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T09:00:23+00:00",
+ "generatedAt": "2026-12-15T09:09:31+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "6ff7b8c707aca2c3",
+   "title": "Much remains unclear about the Canada-India trade deal",
+   "summary": "Experts say they are mostly unable to give a final verdict on the trade deal signed between Canada and India over the weekend, owing to a lack of detail about proposed tariff rates and quotas.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/politics/modi-carney-trade-deal-details-9.7461395?cmp=rss",
+   "date": "2026-12-15T09:00:00+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "trade"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/6eb4e522-b2bb-400c-9fbd-acb961268bde,1797297163967/full/max/0/default.jpg?im=Crop%2Crect%3D%2822%2C90%2C3999%2C2249%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T09:09:31+00:00"
+  },
+  {
+   "id": "1942f514f214ea4c",
+   "title": "Delays, backlogs mark 1st anniversary of citizenship law changes",
+   "summary": "Thousands of people from around the world have been recognized as Canadians under citizenship by descent legislation that went into effect one year ago. During that first year, however, the processing backlog for citizenship certificates has soared.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/c3-citizenship-descent-first-year-9.7461522?cmp=rss",
+   "date": "2026-12-15T09:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/b712a1db-e944-46a8-9b46-42dab58006bd,1797298554694/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C10%2C1892%2C1064%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T09:09:31+00:00"
+  },
+  {
    "id": "282dfed47f229d98",
    "title": "Far-right leader to present his plans for Saxony-Anhalt – Europe live",
    "summary": "AfD’s Ulrich Siegmund expected to push for further normalisation of its relationship with other parties following victory in German state Germany’s new AfD premier in Saxony Anhalt, Ulrich Siegmund, is set to present his government’s plan today , days after…",
@@ -177,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/f8021167dc386f08393af954cc1cf0a61882fbec/197_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=ffbcd6eee5f378e06df77a9e715595c3",
-    "w": 700,
+    "credit": "Photograph: Hannibal Hanschke/EPA",
     "h": 560,
-    "credit": "Photograph: Hannibal Hanschke/EPA"
+    "url": "https://i.guim.co.uk/img/media/f8021167dc386f08393af954cc1cf0a61882fbec/197_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=ffbcd6eee5f378e06df77a9e715595c3",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-15T09:00:23+00:00"

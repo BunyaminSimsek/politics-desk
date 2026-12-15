@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T02:43:18+00:00",
+ "generatedAt": "2026-12-15T02:52:26+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "25f4ec22a26a56cc",
+   "title": "‘Will building datacentres make us safer?’ Our technology and politics reporters answered your questions about cybersecurity in Australia",
+   "summary": "As one of Australia’s two biggest supermarkets remained offline following a cyber-attack that has so far cost it $180m, and reports of breaches continued to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
+   "date": "2026-12-15T02:33:11+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Composite: Ellen Smith",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/5c5e3f40a9237863f873724d062230c647ab393a/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=81247c58d81db62a8bf54b2de50c1fb0",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T22:31:02+00:00"
+  },
+  {
    "id": "09705c94df1eea80",
    "title": "G20 live updates: world leaders gather at Trump’s Mar-a-lago resort after Ukraine war tensions dominate summit’s opening",
    "summary": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at…",
@@ -186,24 +206,24 @@
    "addedAt": "2026-12-14T11:16:27+00:00"
   },
   {
-   "id": "25f4ec22a26a56cc",
-   "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered live",
-   "summary": "As one of Australia’s two biggest supermarkets remains offline following a cyber-attack that has so far cost it $180m, and reports of breaches continue to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
-   "date": "2026-12-15T02:21:01+00:00",
-   "topic": "asia",
+   "id": "c9044a0f6275bf3a",
+   "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+   "summary": "The Israeli military claims the strikes aimed to halt weapons production in eastern Lebanon.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+   "date": "2026-12-15T02:22:15+00:00",
+   "topic": "mideast",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Composite: Ellen Smith",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/5c5e3f40a9237863f873724d062230c647ab393a/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=81247c58d81db62a8bf54b2de50c1fb0",
-    "w": 700
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261214__E2G99VV__v1__HighRes__IsraelPalestinianConflictPolitics-1797295351.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261214__E2G99VV__v1__HighRes__IsraelPalestinianConflictPolitics-1797295351.jpg?resize=640%2C427"
    },
    "breaking": false,
-   "addedAt": "2026-12-14T22:31:02+00:00"
+   "addedAt": "2026-12-15T02:52:26+00:00"
   },
   {
    "id": "548175c4a371148f",

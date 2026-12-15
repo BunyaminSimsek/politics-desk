@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T06:24:21+00:00",
+ "generatedAt": "2026-12-15T06:33:33+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "e76b829a960307df",
+   "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
+   "summary": "Colombia President Abelardo de la Espriella has formally severed diplomatic relations with Cuba and Nicaragua.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss",
+   "date": "2026-12-15T06:15:15+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797315176.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797315176.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T06:33:33+00:00"
+  },
+  {
    "id": "09705c94df1eea80",
    "title": "World leaders gather at Trump’s Mar-a-lago resort – as it happened",
    "summary": "This blog is now closed. See our latest full report: European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida.",
@@ -208,7 +228,7 @@
   {
    "id": "9c0f8e6e24674ecc",
    "title": "Bruised at home, a Trump-branded G20 keeps the president front and centre on the world stage",
-   "summary": "With world leaders spread across two Trump resorts in Miami, the president has been keen to leave his mark on this years summit As if anyone needed reminding of just whose G20 this was.",
+   "summary": "With world leaders spread across two Trump resorts in Miami, the president has been keen to leave his mark on this year’s summit As if anyone needed reminding of just whose G20 this was.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-branded-g20-summit-miami-resorts",
    "date": "2026-12-15T06:00:15+00:00",
@@ -278,10 +298,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b20d376e718-1797313398.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b20d376e718-1797313398.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b20d376e718-1797313398.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b20d376e718-1797313398.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T06:24:21+00:00"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T21:18:55+00:00",
+ "generatedAt": "2026-12-15T21:28:32+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 15
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "4cde3c77ce64791f",
+   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-15T21:20:37+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T13:28:19+00:00"
+  },
+  {
+   "id": "6f96099cda7f4368",
+   "title": "Keep cash on hand, government urges, as Canada’s cyber spy agency predicts rash of attacks",
+   "summary": "Canadian 'adversaries' like China and Russia are 'preparing to use offensive cyber operations in conflict,' a new report says.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/keep-cash-on-hand-government-urges-as-canada-s-cyber-spy-agency-predicts-rash-of-attacks/article_d63e9e6b-b913-427b-b561-5b8f847ea954.html",
+   "date": "2026-12-15T21:15:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/50/c508ce78-6948-565f-8ff1-e87138e3c755/6b21a25d91a24.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/50/c508ce78-6948-565f-8ff1-e87138e3c755/6b21a25d91a24.image.jpg?resize=1200%2C",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T20:50:35+00:00"
+  },
+  {
    "id": "1f8a09de448ba710",
    "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
    "summary": "White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticisms The White House has published a 3,000-word declaration from the G20 leaders summit which made no mention of Ukraine, or…",
@@ -197,10 +239,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/0fa6f98e9dfef4351c2520893f9c00be7d212139/682_0_6810_5449/master/6810.jpg?width=700&quality=85&auto=format&fit=max&s=9d36c6c79f0cda53031f3da1c60f48ab",
-    "w": 700,
+    "credit": "Photograph: Julia Demaree Nikhinson/AP",
     "h": 560,
-    "credit": "Photograph: Julia Demaree Nikhinson/AP"
+    "url": "https://i.guim.co.uk/img/media/0fa6f98e9dfef4351c2520893f9c00be7d212139/682_0_6810_5449/master/6810.jpg?width=700&quality=85&auto=format&fit=max&s=9d36c6c79f0cda53031f3da1c60f48ab",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-15T21:18:55+00:00"
@@ -244,28 +286,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T13:18:53+00:00"
-  },
-  {
-   "id": "6f96099cda7f4368",
-   "title": "Keep cash on hand, government urges, as Canada’s cyber spy agency predicts rash of attacks",
-   "summary": "Canadian 'adversaries' like China and Russia are 'preparing to use offensive cyber operations in conflict,' a new report says.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/keep-cash-on-hand-government-urges-as-canada-s-cyber-spy-agency-predicts-rash-of-attacks/article_d63e9e6b-b913-427b-b561-5b8f847ea954.html",
-   "date": "2026-12-15T20:30:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/50/c508ce78-6948-565f-8ff1-e87138e3c755/6b21a25d91a24.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/50/c508ce78-6948-565f-8ff1-e87138e3c755/6b21a25d91a24.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T20:50:35+00:00"
   },
   {
    "id": "c279197c2ca928a5",
@@ -583,9 +603,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/a2db5346-4583-497c-a883-676992c1fa80,1797360035907/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C314%2C5981%2C3364%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/a2db5346-4583-497c-a883-676992c1fa80,1797360035907/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C314%2C5981%2C3364%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T19:15:40+00:00"
@@ -602,9 +622,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/267c70c8-14c7-4732-82ba-ff41f034b89f,1778774284430/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C150%2C3018%2C1697%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/267c70c8-14c7-4732-82ba-ff41f034b89f,1778774284430/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C150%2C3018%2C1697%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T19:15:40+00:00"
@@ -952,26 +972,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T17:59:44+00:00"
-  },
-  {
-   "id": "4cde3c77ce64791f",
-   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-   "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T17:38:11+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T13:28:19+00:00"
   },
   {
    "id": "d85c45e8de16ab67",
@@ -7898,26 +7898,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-12T21:46:05+00:00"
-  },
-  {
-   "id": "3d5dde3481044f06",
-   "title": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
-   "summary": "Hundreds of people welcomed former Catalan President Carles Puigdemont following his return to Spain.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss",
-   "date": "2026-12-12T21:24:37+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797110665.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797110665.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-12T21:36:51+00:00"
   }
  ]
 }

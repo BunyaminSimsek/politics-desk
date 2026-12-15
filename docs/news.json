@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T23:54:58+00:00",
+ "generatedAt": "2026-12-15T00:04:29+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,25 @@
  ],
  "items": [
   {
+   "id": "d56247edae41405c",
+   "title": "Carney tells Trump about all the trade deals he's signed with other partners",
+   "summary": "Prime Minister Mark Carney used the three minutes U.S. President Donald Trump gave him for his opening remarks at the G20 summit to recite some of the trade deals Canada has signed since their bilateral trading relationship went sideways.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/politics/carney-trump-trade-deals-9.7461619?cmp=rss",
+   "date": "2026-12-14T23:59:08+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/2648f554-7810-4851-9aa5-c1ace73f2c70,1797290943590/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C109%2C5104%2C2871%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T00:04:29+00:00"
+  },
+  {
    "id": "089f924c12f4fc5d",
    "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
    "summary": "The White House held an extraordinary \"hearing\" to weigh mortgage fraud allegations against Fed Governor Lisa Cook. She didn't participate in the hearing, which critics have dubbed a \"kangaroo court.\"",
@@ -181,6 +200,26 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-14T23:54:58+00:00"
+  },
+  {
+   "id": "09705c94df1eea80",
+   "title": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
+   "summary": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+   "date": "2026-12-14T23:40:25+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Julia Demaree Nikhinson/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=700&quality=85&auto=format&fit=max&s=1ac85aede7b9d0898f4e880e3c2d5856",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T11:16:27+00:00"
   },
   {
    "id": "d5694b6aadf69264",
@@ -202,6 +241,26 @@
    "addedAt": "2026-12-14T23:45:27+00:00"
   },
   {
+   "id": "c2b260f1f9148039",
+   "title": "Ontario prepared to use notwithstanding clause to override decision on supervised drug use sites",
+   "summary": "Closing sites within 200 metres of schools, daycares will mean \"more overdoses, with real risk of death,\" judge writes.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/provincial/ontario-prepared-to-use-notwithstanding-clause-to-override-decision-on-supervised-drug-use-sites/article_5a977979-b81a-4c7e-95c3-dd9a1c95822e.html",
+   "date": "2026-12-14T23:35:00+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/25/c2585e46-dc5e-54a6-b7cc-a79cb1d95a67/6b207a568d99b.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/25/c2585e46-dc5e-54a6-b7cc-a79cb1d95a67/6b207a568d99b.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T16:14:01+00:00"
+  },
+  {
    "id": "3d50ffe28969c39e",
    "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
    "summary": "The court denied a request to review the Texas cases, despite a 1980 supreme court ruling that struck down a similar law in Kentucky US supreme court won’t hear case on Ten Commandments in public schools",
@@ -220,26 +279,6 @@
    },
    "breaking": true,
    "addedAt": "2026-12-14T13:54:00+00:00"
-  },
-  {
-   "id": "09705c94df1eea80",
-   "title": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
-   "summary": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-   "date": "2026-12-14T23:27:39+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Julia Demaree Nikhinson/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=700&quality=85&auto=format&fit=max&s=1ac85aede7b9d0898f4e880e3c2d5856",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T11:16:27+00:00"
   },
   {
    "id": "02aa7df24157e871",
@@ -273,10 +312,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/08b0/live/3645bc60-e89f-11f1-88cb-d14f0511e6fd.png",
-    "w": 1200,
     "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/08b0/live/3645bc60-e89f-11f1-88cb-d14f0511e6fd.png"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/08b0/live/3645bc60-e89f-11f1-88cb-d14f0511e6fd.png",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/08b0/live/3645bc60-e89f-11f1-88cb-d14f0511e6fd.png",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-14T23:54:58+00:00"
@@ -578,9 +617,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/f628cbfc-007b-4e2c-af8c-29b869a9da02,1795811585869/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/f628cbfc-007b-4e2c-af8c-29b869a9da02,1795811585869/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-14T21:53:21+00:00"
@@ -828,26 +867,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T20:19:38+00:00"
-  },
-  {
-   "id": "c2b260f1f9148039",
-   "title": "Ontario prepared to use notwithstanding clause to override decision on supervised drug use sites",
-   "summary": "Health minister says 'all options are on the table' after ban on drug consumption sites within 200 metres of schools, daycares ruled unconstitutional.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/provincial/ontario-prepared-to-use-notwithstanding-clause-to-override-decision-on-supervised-drug-use-sites/article_5a977979-b81a-4c7e-95c3-dd9a1c95822e.html",
-   "date": "2026-12-14T19:45:00+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/1c/11cca64b-2311-5b09-9d4b-bf7eecdce667/6b200c2e2ecbb.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/1c/11cca64b-2311-5b09-9d4b-bf7eecdce667/6b200c2e2ecbb.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T16:14:01+00:00"
   },
   {
    "id": "d2bd733742ca84cc",
@@ -6241,70 +6260,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-12T00:25:07+00:00"
-  },
-  {
-   "id": "d6b0d91c18437adb",
-   "title": "The key questions about Andy Burnham’s meetings with Manchester City officials",
-   "summary": "The prime minister had more than 5o encounters, including with the club’s chair, and public interest is mounting about what was discussed Andy Burnham has released a long-awaited list of his meetings and engagements with officials at Manchester City from his…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
-   "date": "2026-12-12T00:01:12+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jeff Overs/BBC/PA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/c337bf640cb67ec1c96c0a482fa7cba9c94bb4ab/45_16_2217_1774/master/2217.jpg?width=700&quality=85&auto=format&fit=max&s=fea1c88c383e407ee959bee8b7cc7bd2",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-12T00:16:00+00:00"
-  },
-  {
-   "id": "a3597c279f5dc17e",
-   "title": "Iran war live: Fierce fighting around Taiz as Houthi missiles target Riyadh",
-   "summary": "Houthis tighten pressure on besieged Taiz city as Saudi coalition says ballistic missiles are downed near Riyadh.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
-   "date": "2026-12-12T00:00:00+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091652Z_984486472_RC264PACWLOF_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797026434.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091652Z_984486472_RC264PACWLOF_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797026434.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-12T00:06:49+00:00"
-  },
-  {
-   "id": "ad5efaef34e8937e",
-   "title": "Former spy chiefs warn Mark Carney to tread carefully with new foreign spy service",
-   "summary": "Questions being floated include: What kind of information is Canada looking for? What countries are we prepared to target?",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/former-spy-chiefs-warn-carney-to-tread-carefully-with-new-foreign-spy-service/article_9add579e-5310-4176-9a59-653809265e5e.html",
-   "date": "2026-12-12T00:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 810,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/aa/6aa723e0-7912-5a43-92ed-4049e4d03b40/6b1c5fe007c44.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/aa/6aa723e0-7912-5a43-92ed-4049e4d03b40/6b1c5fe007c44.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T21:10:56+00:00"
   }
  ]
 }

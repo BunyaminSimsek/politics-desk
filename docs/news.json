@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T08:05:25+00:00",
+ "generatedAt": "2026-12-15T08:14:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "9cfe54e076a7c60c",
+   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+   "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miam.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-15T08:08:27+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T04:25:00+00:00"
+  },
+  {
    "id": "57ad7ea6535b2949",
    "title": "African Union says South Africa’s absence hurts G20 bloc",
    "summary": "The African Union expressed dismay that South Africa, a founding member, was excluded from the G20 summit.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797321503.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797321503.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797321503.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797321503.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T08:05:25+00:00"
@@ -527,26 +547,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T04:43:22+00:00"
-  },
-  {
-   "id": "9cfe54e076a7c60c",
-   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T04:15:13+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T04:25:00+00:00"
   },
   {
    "id": "4714de01aa19e077",
@@ -1472,7 +1472,7 @@
   },
   {
    "id": "b665a74f8990f247",
-   "title": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
+   "title": "UK prepares new war plan in event of Russian attack",
    "summary": "Sir Rich Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network Britain’s military has developed fresh war plans to defend the country and Nato from a Russian attack, the head of the armed…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",

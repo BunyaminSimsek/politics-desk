@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T20:59:40+00:00",
+ "generatedAt": "2026-12-15T21:09:16+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 15
+   "kept": 14
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 25
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -166,9 +166,29 @@
  ],
  "items": [
   {
+   "id": "85cbf9941794cde8",
+   "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
+   "summary": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+   "date": "2026-12-15T20:53:57+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Jonathan Ernst/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/cb55937d868bee643213509b6850d982087bca4b/377_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=09c4bd6803f35ae53681fc30c7d9fb8e",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T11:37:29+00:00"
+  },
+  {
    "id": "1e0fc9153737144e",
-   "title": "New Israeli foreign minister promises to crack down on militant Israeli extremists",
-   "summary": "Yair Lapid hopes to rebuild relations with EU even as new government continues to back settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with…",
+   "title": "New Israeli foreign minister promises to crack down on settler violence",
+   "summary": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
    "date": "2026-12-15T20:31:46+00:00",
@@ -225,26 +245,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T20:41:00+00:00"
-  },
-  {
-   "id": "85cbf9941794cde8",
-   "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
-   "summary": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-   "date": "2026-12-15T20:23:54+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jonathan Ernst/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/cb55937d868bee643213509b6850d982087bca4b/377_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=09c4bd6803f35ae53681fc30c7d9fb8e",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T11:37:29+00:00"
   },
   {
    "id": "c8c65a75e6775797",
@@ -1578,9 +1578,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1e193371-d22a-448c-be8e-e0f8b557053f,1797343493125/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C35%2C7682%2C4321%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1e193371-d22a-448c-be8e-e0f8b557053f,1797343493125/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C35%2C7682%2C4321%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T16:53:36+00:00"
@@ -1711,7 +1711,7 @@
   },
   {
    "id": "f8b15502f1b5ca27",
-   "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+   "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
    "summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
@@ -3484,9 +3484,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/1.3146251,1436533699000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C30%2C5000%2C2812%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/1.3146251,1436533699000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C30%2C5000%2C2812%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-15T17:03:13+00:00"
@@ -7898,25 +7898,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-12T21:36:51+00:00"
-  },
-  {
-   "id": "2199d77af4bb8569",
-   "title": "Carney, India's Modi to deliver remarks after bilateral meeting",
-   "summary": "Prime Minister Mark Carney and India's Prime Minister Narendra Modi will deliver a joint statement following their meeting in Ottawa on Saturday. Modi is in Canada for a two-day visit as the two countries continue trade talks.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/player/play/9.7459215?cmp=rss",
-   "date": "2026-12-12T21:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/70d8039e-92a0-46f1-a4d6-17b639d3e50d,1797107179715/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C100%2C1920%2C1080%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-12T20:41:02+00:00"
   }
  ]
 }

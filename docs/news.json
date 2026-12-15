@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T02:52:26+00:00",
+ "generatedAt": "2026-12-15T03:01:43+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "09705c94df1eea80",
+   "title": "G20 live updates: world leaders gather at Trump’s Mar-a-lago resort after Ukraine war tensions dominate summit’s opening",
+   "summary": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+   "date": "2026-12-15T02:42:13+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Jonathan Ernst/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/49ed7d3950c8faacca552b63f44071a70077aa78/178_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=1ce510547ff7a5a95a10fe49df9e5c01",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-14T11:16:27+00:00"
+  },
+  {
    "id": "25f4ec22a26a56cc",
    "title": "‘Will building datacentres make us safer?’ Our technology and politics reporters answered your questions about cybersecurity in Australia",
    "summary": "As one of Australia’s two biggest supermarkets remained offline following a cyber-attack that has so far cost it $180m, and reports of breaches continued to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political…",
@@ -186,26 +206,6 @@
    "addedAt": "2026-12-14T22:31:02+00:00"
   },
   {
-   "id": "09705c94df1eea80",
-   "title": "G20 live updates: world leaders gather at Trump’s Mar-a-lago resort after Ukraine war tensions dominate summit’s opening",
-   "summary": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-   "date": "2026-12-15T02:23:24+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jonathan Ernst/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/49ed7d3950c8faacca552b63f44071a70077aa78/178_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=1ce510547ff7a5a95a10fe49df9e5c01",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T11:16:27+00:00"
-  },
-  {
    "id": "c9044a0f6275bf3a",
    "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
    "summary": "The Israeli military claims the strikes aimed to halt weapons production in eastern Lebanon.",
@@ -217,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261214__E2G99VV__v1__HighRes__IsraelPalestinianConflictPolitics-1797295351.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261214__E2G99VV__v1__HighRes__IsraelPalestinianConflictPolitics-1797295351.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261214__E2G99VV__v1__HighRes__IsraelPalestinianConflictPolitics-1797295351.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261214__E2G99VV__v1__HighRes__IsraelPalestinianConflictPolitics-1797295351.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T02:52:26+00:00"
@@ -6298,28 +6298,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-11T21:29:19+00:00"
-  },
-  {
-   "id": "3fa350ced0cee7eb",
-   "title": "Senate passes short-term spending bill to avert government shutdown – as it happened",
-   "summary": "This live blog is now closed. US Senate passes short-term measure to avoid government shutdown",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-   "date": "2026-12-12T02:59:35+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: J Scott Applewhite/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/16a8413977cac8d83457d9d79af027f63c217c73/226_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=4b6170c84e09e90635f79bf49462318e",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-11T11:11:40+00:00"
   }
  ]
 }

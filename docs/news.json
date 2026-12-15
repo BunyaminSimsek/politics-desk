@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T22:06:35+00:00",
+ "generatedAt": "2026-12-15T22:15:47+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 15
+   "kept": 14
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 21
+   "kept": 20
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,43 @@
  ],
  "items": [
   {
+   "id": "5a4da07047365f1f",
+   "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
+   "summary": "The U.S. House has passed a bi-partisan Farm Bill that will fund everything from crop insurance to range conservation. But its fate in the Senate before the lame duck Congress adjourns is uncertain",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+   "date": "2026-12-15T22:06:56+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "trade"
+   ],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-15T22:15:47+00:00"
+  },
+  {
+   "id": "e3b6af42b810e2a5",
+   "title": "New York governor pledges $350m for subway gates after Jacky Jie Cai Liang killing",
+   "summary": "Kathy Hochul announces investment in additional gates, after three teenagers entered subway illegally before attack Kathy Hochul has pledged $350m towards additional fare gates across New York City’s subway stations amid growing public safety concerns…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang",
+   "date": "2026-12-15T21:58:49+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/c4337bbba3a10bdc16c7ed64db43c7f79e1091c6/333_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=8cfff30a2e3c3f2963927bb7ee92adba",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Julius Constantine Motal/The Guardian"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T22:15:47+00:00"
+  },
+  {
    "id": "85cbf9941794cde8",
    "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
    "summary": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war",
@@ -184,6 +221,46 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T11:37:29+00:00"
+  },
+  {
+   "id": "5dc53b6cf2c96b0c",
+   "title": "Cruelty toward wild animals exposes power struggles and political motives",
+   "summary": "The horrific details of an investigation into the torture and killing of dozens of black bears in North Carolina — along with the disruption of a bear-poaching ring in the state — are the latest in a long line of incidents demonstrating the expansive nature…",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/cruelty-toward-wild-animals-exposes-power-struggles-and-political-motives-298458",
+   "date": "2026-12-15T21:50:32+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "analysis",
+   "image": {
+    "url": "https://images.theconversation.com/files/778251/original/file-20261214-62-rcbpwe.jpg?ixlib=rb-4.1.1&rect=0%2C442%2C4266%2C2133&q=45&auto=format&h=668&w=1200&fit=clip",
+    "w": 1200,
+    "h": 600,
+    "small": "https://images.theconversation.com/files/778251/original/file-20261214-62-rcbpwe.jpg?ixlib=rb-4.1.1&rect=0%2C442%2C4266%2C2133&q=45&auto=format&h=668&w=640&fit=clip"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T22:15:47+00:00"
+  },
+  {
+   "id": "8b67ae7033f5f188",
+   "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
+   "summary": "German Chancellor Friedrich Merz sharply criticised Russian President Vladimir Putin at the G20 summit in Miami.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
+   "date": "2026-12-15T21:45:45+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797371119.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797371119.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T22:15:47+00:00"
   },
   {
    "id": "970b7473a0114071",
@@ -395,9 +472,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/ab0211b7-d372-4d0d-bee0-c6443b0dd92a,1797364753860/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C456%2C4943%2C2780%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/ab0211b7-d372-4d0d-bee0-c6443b0dd92a,1797364753860/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C456%2C4943%2C2780%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-15T20:12:28+00:00"
@@ -921,9 +998,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/1.7060714,1752254914000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1144%2C3024%2C1701%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/1.7060714,1752254914000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1144%2C3024%2C1701%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-15T18:09:03+00:00"
@@ -1012,7 +1089,7 @@
   {
    "id": "15de15d8dcd0731d",
    "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
-   "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Downing Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russia…",
+   "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Burnham will be shocked by ‘strategic defeat’ row about Russia.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
    "date": "2026-12-15T17:42:51+00:00",

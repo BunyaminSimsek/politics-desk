@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T20:22:12+00:00",
+ "generatedAt": "2026-12-15T20:31:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,10 +166,49 @@
  ],
  "items": [
   {
+   "id": "85cbf9941794cde8",
+   "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
+   "summary": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+   "date": "2026-12-15T20:23:54+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Jonathan Ernst/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/cb55937d868bee643213509b6850d982087bca4b/377_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=09c4bd6803f35ae53681fc30c7d9fb8e",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T11:37:29+00:00"
+  },
+  {
+   "id": "c8c65a75e6775797",
+   "title": "Epstein survivor wants more files released to 'connect all of these dots' around powerful abusers",
+   "summary": "Epstein survivor Sharlene Rochard wants to see more files related to the late sex offender. But a new bill that could force that release is awaiting U.S. President Donald Trump's signature — or his veto.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/radio/thecurrent/sharlene-rochard-epstein-files-release-9.7462722?cmp=rss",
+   "date": "2026-12-15T20:20:00+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/4403993e-59bc-4f1d-bf49-e903d0daf388,1779988871416/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T20:31:27+00:00"
+  },
+  {
    "id": "169bedab9d3cd741",
    "title": "Prepare for major cyberattacks with strong passwords, offline backups, cash on hand, says federal government",
    "summary": "The federal government says while Canadians may not be able to prevent a digital disruption, they can prepare for one.",
-   "source": "CBC News",
+   "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/politics/cyberattack-checklist-canada-9.7462735?cmp=rss",
    "date": "2026-12-15T20:06:24+00:00",
    "topic": "federal",
@@ -196,13 +235,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2051fa215d-1797280250.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2051fa215d-1797280250.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2051fa215d-1797280250.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2051fa215d-1797280250.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T20:22:12+00:00"
+  },
+  {
+   "id": "8abbcb04ce3b4cb6",
+   "title": "Homelessness 'takes you piece by piece,' former MPP warns",
+   "summary": "Lorenzo Berardinetti hopes the spotlight on his period of homelessness will encourage governments to do more to help the most vulnerable people in society.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/provincial/homelessness-takes-you-piece-by-piece-former-mpp-warns/article_9c3f7b41-8fc3-4ada-9f77-43c441b71c32.html",
+   "date": "2026-12-15T20:00:00+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [
+    "housing"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/8a/68a843c4-2423-5207-97dd-b08f95b0ffdc/6b2192e39a713.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 827,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/8a/68a843c4-2423-5207-97dd-b08f95b0ffdc/6b2192e39a713.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T20:31:27+00:00"
   },
   {
    "id": "7dd0d514cca41b73",
@@ -216,13 +277,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797364680.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797364680.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797364680.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797364680.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T20:22:12+00:00"
+  },
+  {
+   "id": "8c309a952f6f09b3",
+   "title": "Number of people who received MAID rose 8 per cent in 2025",
+   "summary": "OTTAWA - The number of people who received medical assistance in dying grew more than eight per cent last year, an annual government report shows.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/number-of-people-who-received-maid-rose-8-per-cent-in-2025/article_5a44cd75-2f56-5652-870b-162138822b2d.html",
+   "date": "2026-12-15T19:47:41+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/18/61873d36-4849-52a3-adb8-a03afbc3b207/6aacf0b28ba2e.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 839,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/18/61873d36-4849-52a3-adb8-a03afbc3b207/6aacf0b28ba2e.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T20:31:27+00:00"
   },
   {
    "id": "47e870f64ca9d1b9",
@@ -243,26 +324,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T19:53:30+00:00"
-  },
-  {
-   "id": "85cbf9941794cde8",
-   "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
-   "summary": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-   "date": "2026-12-15T19:43:48+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jonathan Ernst/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/cb55937d868bee643213509b6850d982087bca4b/377_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=09c4bd6803f35ae53681fc30c7d9fb8e",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T11:37:29+00:00"
   },
   {
    "id": "0d9fad7cd4ce5f47",
@@ -712,8 +773,8 @@
   },
   {
    "id": "25aedcd41b3b4b7d",
-   "title": "China, Russia plan to use offensive cyberoperations in conflicts, report warns",
-   "summary": "OTTAWA - A new federal cyberthreat assessment says Canada's adversaries, including China and Russia, are preparing to use offensive online operations during hostilities.",
+   "title": "China, Russia plan to use offensive online operations in conflicts, report warns",
+   "summary": "OTTAWA - Adversaries of Canada such as China and Russia are preparing to use offensive online operations during conflicts, says a new federal cyberthreat assessment.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/ottawa-to-outline-cyberdefence-measures-just-weeks-after-attack-on-federal-systems/article_26ba0551-6016-5b89-acb7-9c784c5f3936.html",
    "date": "2026-12-15T18:01:26+00:00",
@@ -742,9 +803,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/9d168412-79bb-497e-9593-a6c107004db1,1797356067696/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/9d168412-79bb-497e-9593-a6c107004db1,1797356067696/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-15T18:27:48+00:00"
@@ -1038,7 +1099,7 @@
   {
    "id": "992f27a577777b73",
    "title": "Trump’s ‘friendship’ with Putin blocking Ukraine progress, UK ambassador told Burnham",
-   "summary": "In leaked memo to prime minister, Christian Turner said US president would be ‘angry bird’ rather than lame duck after midterms defeat UK politics live – latest updates Andy Burnham found himself facing an awkward diplomatic row at the G20 on Tuesday over a…",
+   "summary": "In leaked memo to prime minister, Christian Turner said US president would be ‘angry bird’ rather than lame duck after midterms defeat Andy Burnham found himself facing an awkward diplomatic row at the G20 on Tuesday over a leaked private memo from his…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-friendship-putin-ukraine-uk-ambassador",
    "date": "2026-12-15T17:00:36+00:00",

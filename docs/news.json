@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T18:56:28+00:00",
+ "generatedAt": "2026-12-15T19:05:56+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,12 +166,32 @@
  ],
  "items": [
   {
+   "id": "34a23a775dc47462",
+   "title": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
+   "summary": "US President Donald Trump has confirmed he’ll host newly elected Israeli Prime Minister Gadi Eisenkot in the coming week",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
+   "date": "2026-12-15T18:51:59+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-18.24.31-1797359221.png?resize=1200%2C800",
+    "w": 1199,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-18.24.31-1797359221.png?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T19:05:56+00:00"
+  },
+  {
    "id": "85cbf9941794cde8",
    "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
    "summary": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-   "date": "2026-12-15T18:35:21+00:00",
+   "date": "2026-12-15T18:46:09+00:00",
    "topic": "ukraine",
    "region": "world",
    "tags": [],
@@ -184,6 +204,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T11:37:29+00:00"
+  },
+  {
+   "id": "8d45148da52e297a",
+   "title": "SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
+   "summary": "Exclusive: Proposals hang in the balance as they need approval from devolved governments to take effect Andy Burnham’s plans to cut the UK’s electric vehicle targets have been left in the balance after the Scottish government decided to oppose them, putting…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
+   "date": "2026-12-15T18:40:27+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Murdo MacLeod/The Guardian",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/dbb7c75c69105b223bd99aa13edb870d1b657827/734_0_4840_3872/master/4840.jpg?width=700&quality=85&auto=format&fit=max&s=73f3355be756e50b0183bc30a5c8485a",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T14:15:09+00:00"
   },
   {
    "id": "4cc6ac67421f8fae",
@@ -1154,9 +1194,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1e193371-d22a-448c-be8e-e0f8b557053f,1797343493125/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C35%2C7682%2C4321%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1e193371-d22a-448c-be8e-e0f8b557053f,1797343493125/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C35%2C7682%2C4321%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T16:53:36+00:00"
@@ -1221,26 +1261,6 @@
     "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2160764000-1797337740.jpg?resize=640%2C427",
     "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2160764000-1797337740.jpg?resize=1200%2C800",
     "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T14:15:09+00:00"
-  },
-  {
-   "id": "8d45148da52e297a",
-   "title": "Scotland to oppose Burnham’s plans to cut UK electric vehicle targets",
-   "summary": "Exclusive: Prime minister’s proposals hang in balance as they need approval of Scottish and Welsh governments UK politics live – latest updates Andy Burnham’s plans to cut the UK’s electric vehicle targets have been left in the balance after the Scottish…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
-   "date": "2026-12-15T13:59:24+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Murdo MacLeod/The Guardian",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/dbb7c75c69105b223bd99aa13edb870d1b657827/734_0_4840_3872/master/4840.jpg?width=700&quality=85&auto=format&fit=max&s=73f3355be756e50b0183bc30a5c8485a",
-    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-15T14:15:09+00:00"
@@ -3080,9 +3100,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/1.3146251,1436533699000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C30%2C5000%2C2812%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/1.3146251,1436533699000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C30%2C5000%2C2812%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-15T17:03:13+00:00"
@@ -7655,48 +7675,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-12T19:26:40+00:00"
-  },
-  {
-   "id": "7f0b6e7073ea69ca",
-   "title": "Belgium's prime minister resigns after failed budget negotiations",
-   "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-12T19:03:04+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-12T19:35:52+00:00"
-  },
-  {
-   "id": "1ea0fa93dd3bbc79",
-   "title": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
-   "summary": "Employer responds to anti-abortion campaigner’s legal action accusing it of humiliating her and damaging her reputation Get our breaking news email , free app or daily news podcast The anti-abortion campaigner and academic Joanna Howe has been accused by…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb",
-   "date": "2026-12-12T19:00:44+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Matt Turner/AAP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/8bff5eec48074faa039a4c0ef16ce316bb2c07a4/261_0_3505_2805/master/3505.jpg?width=700&quality=85&auto=format&fit=max&s=b20204c419277026294a35d0623a00da",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-12T19:08:22+00:00"
   }
  ]
 }

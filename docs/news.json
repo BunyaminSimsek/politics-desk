@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T23:41:20+00:00",
+ "generatedAt": "2026-12-15T23:50:54+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -65,13 +65,13 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "85cbf9941794cde8",
+   "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
+   "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+   "date": "2026-12-15T23:38:32+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Chandan Khanna/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=114907b3428568b46d97bada449647d4",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T11:37:29+00:00"
+  },
+  {
    "id": "3d9138728acdcde8",
    "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
    "summary": "Ukraine was a focus of the G20 summit despite being excluded from the two-day meeting of global leaders in Miami.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b21a570-1797367152.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b21a570-1797367152.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b21a570-1797367152.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b21a570-1797367152.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T23:41:20+00:00"
@@ -229,26 +249,6 @@
    "addedAt": "2026-12-15T23:31:40+00:00"
   },
   {
-   "id": "85cbf9941794cde8",
-   "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
-   "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-   "date": "2026-12-15T23:11:12+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Chandan Khanna/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=114907b3428568b46d97bada449647d4",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T11:37:29+00:00"
-  },
-  {
    "id": "a21f530a598b22fb",
    "title": "Trump woos world leaders at his Miami hotel – Decoding America video",
    "summary": "In their last episode of the year, Reged Ahmad and Jonathan Yerushalmy take a call from senior Guardian reporter Ben Doherty , who is at the heart of the G20 in Florida.",
@@ -267,6 +267,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T23:22:05+00:00"
+  },
+  {
+   "id": "7b455ec50af0692e",
+   "title": "Watch: Trying out South Korea's free official AI chatbot",
+   "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-15T23:08:57+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7d3c/live/27cf21c0-f8ae-11f1-a177-cdd300155b36.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7d3c/live/27cf21c0-f8ae-11f1-a177-cdd300155b36.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T23:50:54+00:00"
   },
   {
    "id": "f544487ff3900450",
@@ -461,9 +481,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/1.3916837,1797370543017/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C52%2C799%2C449%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/1.3916837,1797370543017/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C52%2C799%2C449%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-15T21:47:41+00:00"
@@ -480,9 +500,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/e2480a28-54eb-43ef-b18c-48acece7ee18,1797368565623/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C52%2C2730%2C1535%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/e2480a28-54eb-43ef-b18c-48acece7ee18,1797368565623/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C52%2C2730%2C1535%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T21:37:52+00:00"
@@ -758,9 +778,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/02e8b600-8940-4f18-9144-5fd31653cc86,1797362826130/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C239%2C7963%2C4479%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/02e8b600-8940-4f18-9144-5fd31653cc86,1797362826130/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C239%2C7963%2C4479%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-15T19:43:46+00:00"
@@ -779,9 +799,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/7eff24b4-0e41-4a35-bd01-2a8ba6feadcd,1797361635912/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3872%2C2178%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/7eff24b4-0e41-4a35-bd01-2a8ba6feadcd,1797361635912/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3872%2C2178%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-15T19:43:46+00:00"
@@ -800,9 +820,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/20133fa0-0fff-4cfa-9e3f-cc85b99d5611,1797351491800/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C374%2C7177%2C4037%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/20133fa0-0fff-4cfa-9e3f-cc85b99d5611,1797351491800/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C374%2C7177%2C4037%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T19:34:20+00:00"
@@ -1415,7 +1435,7 @@
   },
   {
    "id": "85e21b23d1fe9db1",
-   "title": "Trump puts himself at the center of G20 in Miami",
+   "title": "Takeaways from the Trump-hosted G20 summit",
    "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
    "source": "NPR",
    "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",

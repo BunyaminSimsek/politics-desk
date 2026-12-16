@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T03:08:03+00:00",
+ "generatedAt": "2026-12-16T03:17:36+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "85cbf9941794cde8",
+   "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
+   "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+   "date": "2026-12-16T02:59:30+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Chandan Khanna/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=114907b3428568b46d97bada449647d4",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T11:37:29+00:00"
+  },
+  {
    "id": "52fe0ba0affd0ebb",
    "title": "Ontario urged to reopen supervised consumption sites after ban ruled unconstitutional",
    "summary": "A community organization that took Ontario to court and succeeded in getting the province’s supervised consumption site ban overturned is calling on the government to reopen and once again fund the facilities that allow people to use drugs in the presence of…",
@@ -177,9 +197,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/68a07615-8bc0-488d-950e-e38632fa6a16,1797389110326/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C832%2C7992%2C4495%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/68a07615-8bc0-488d-950e-e38632fa6a16,1797389110326/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C832%2C7992%2C4495%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-16T03:08:03+00:00"
@@ -203,26 +223,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T02:49:06+00:00"
-  },
-  {
-   "id": "85cbf9941794cde8",
-   "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
-   "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-   "date": "2026-12-16T02:31:06+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Chandan Khanna/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=114907b3428568b46d97bada449647d4",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T11:37:29+00:00"
   },
   {
    "id": "e97f1c4f07be9ce5",
@@ -336,9 +336,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/80a54b80-2c05-4ecc-ba03-d773f3b327b4,1797376477705/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C1278%2C718%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/80a54b80-2c05-4ecc-ba03-d773f3b327b4,1797376477705/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C1278%2C718%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-16T01:15:37+00:00"
@@ -578,9 +578,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/bc969d1c-6ef6-446e-b916-98ac6ef6547f,1797374951068/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C94%2C1802%2C1013%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/bc969d1c-6ef6-446e-b916-98ac6ef6547f,1797374951068/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C94%2C1802%2C1013%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T23:03:14+00:00"

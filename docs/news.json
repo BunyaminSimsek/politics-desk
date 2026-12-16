@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T04:41:19+00:00",
+ "generatedAt": "2026-12-16T04:50:31+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "e4dc0e06a92228a7",
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T04:49:00+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T02:49:06+00:00"
+  },
   {
    "id": "083899ef779fd8db",
    "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
@@ -245,26 +265,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T03:08:03+00:00"
-  },
-  {
-   "id": "e4dc0e06a92228a7",
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-16T02:34:59+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T02:49:06+00:00"
   },
   {
    "id": "e97f1c4f07be9ce5",

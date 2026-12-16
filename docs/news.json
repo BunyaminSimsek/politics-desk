@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T21:21:17+00:00",
+ "generatedAt": "2026-12-16T21:30:33+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 6
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "50ec4f4d024fe49a",
+   "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T21:25:11+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T15:12:00+00:00"
+  },
+  {
+   "id": "ceb1ef7e4708e5ff",
+   "title": "AI regulations recently discussed with Anthropic and OpenAI, Carney says",
+   "summary": "Carney says the discussions focused on how current AI models are able to improve their own capabilities 'at an exponential rate,' and contribute to more frequent cyber threats.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12195277/mark-carney-ai-regulations-anthropic-openai/",
+   "date": "2026-12-16T21:24:01+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/CP177455683-e1797455020899.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1120,
+    "h": 768,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/CP177455683-e1797455020899.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T21:30:33+00:00"
+  },
+  {
    "id": "50a799db543a158c",
    "title": "Group of senators assembles new 'centrist coalition' in the upper chamber",
    "summary": "OTTAWA - Some 32 senators are coming together to form a new caucus of moderates in the upper chamber.",
@@ -177,13 +217,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/2a/12a0d6bc-8f7d-59b2-8b8c-2c57b703897c/6a5366d1675f3.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/2a/12a0d6bc-8f7d-59b2-8b8c-2c57b703897c/6a5366d1675f3.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/2a/12a0d6bc-8f7d-59b2-8b8c-2c57b703897c/6a5366d1675f3.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/2a/12a0d6bc-8f7d-59b2-8b8c-2c57b703897c/6a5366d1675f3.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-16T21:21:17+00:00"
+  },
+  {
+   "id": "1fd47f13da5838f0",
+   "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+   "summary": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+   "date": "2026-12-16T21:04:10+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image2-1-1-1797450490.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image2-1-1-1797450490.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T21:30:33+00:00"
   },
   {
    "id": "563411193e5de6e0",
@@ -236,10 +298,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/65/a65e1365-9d8e-5f89-911a-f963205a8878/6af5f1bf33d8d.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 779,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/65/a65e1365-9d8e-5f89-911a-f963205a8878/6af5f1bf33d8d.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/65/a65e1365-9d8e-5f89-911a-f963205a8878/6af5f1bf33d8d.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/65/a65e1365-9d8e-5f89-911a-f963205a8878/6af5f1bf33d8d.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-16T21:21:17+00:00"
@@ -263,6 +325,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T21:11:41+00:00"
+  },
+  {
+   "id": "9d53c417f220e26c",
+   "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+   "summary": "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+   "date": "2026-12-16T20:59:38+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b22e452a2a0-1797448786.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b22e452a2a0-1797448786.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T21:30:33+00:00"
   },
   {
    "id": "14809ebff02bfeb8",
@@ -948,26 +1030,6 @@
    "addedAt": "2026-12-16T17:23:48+00:00"
   },
   {
-   "id": "50ec4f4d024fe49a",
-   "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-16T16:54:50+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T15:12:00+00:00"
-  },
-  {
    "id": "369b4f9f74517a6b",
    "title": "Montreal-made game South of Midnight to get TV adaptation by the Obamas' media company",
    "summary": "A critically acclaimed Canadian-made video game is getting a live-action TV adaptation, thanks in part to the production company founded by former U.S. president Barack Obama and his wife, Michelle.",
@@ -979,9 +1041,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/056feea9-d645-4299-b090-f94f04fdebef,1783094140378/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/056feea9-d645-4299-b090-f94f04fdebef,1783094140378/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-16T17:23:48+00:00"
@@ -8100,66 +8162,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T10:58:07+00:00"
-  },
-  {
-   "id": "2bdd0f1734223091",
-   "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-   "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-   "date": "2026-12-14T09:57:54+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Hassan Ali Elmi/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/8c1378114a6fcda31427c319936026d6d1ee2539/816_65_2381_1904/master/2381.jpg?width=700&quality=85&auto=format&fit=max&s=49c20a470ddd6e07b0e32938f8ae4d68",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T10:03:08+00:00"
-  },
-  {
-   "id": "ba3822cf3f2f5c78",
-   "title": "UK accuses Russia of cyberattack on energy sector this summer",
-   "summary": "London sanctions a unit of Russia's intelligence service that is dedicated to cyber-operations in response.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
-   "date": "2026-12-14T09:54:45+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1fb26c-1797239404.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1fb26c-1797239404.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T10:21:40+00:00"
-  },
-  {
-   "id": "1d056a477838dc1b",
-   "title": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
-   "summary": "Al Jazeera maps 54 foreign arrangements in 18 countries signed since the 2023 start of the genocidal war on Gaza.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
-   "date": "2026-12-14T09:46:51+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1aa97d6877-1796909437.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1aa97d6877-1796909437.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T10:03:08+00:00"
   }
  ]
 }

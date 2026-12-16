@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T19:26:57+00:00",
+ "generatedAt": "2026-12-16T19:36:49+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 17
+   "kept": 18
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,32 +166,12 @@
  ],
  "items": [
   {
-   "id": "2ebf4e5b55e0b069",
-   "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
-   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-16T19:24:43+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
-    "w": 1200,
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T16:55:39+00:00"
-  },
-  {
    "id": "14809ebff02bfeb8",
    "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
    "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-   "date": "2026-12-16T19:05:49+00:00",
+   "date": "2026-12-16T19:34:10+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -204,6 +184,86 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T11:39:02+00:00"
+  },
+  {
+   "id": "2ebf4e5b55e0b069",
+   "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T19:24:43+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T16:55:39+00:00"
+  },
+  {
+   "id": "0869e1ac01207b0a",
+   "title": "Epstein Files Transparency Act II to become law at midnight unless Trump vetoes it",
+   "summary": "Bill, which passed House and Senate, would strengthen enforcement and disclosure requirements of original act A bill that would accelerate the release of additional files held by the Trump administration related to the late convicted sex offender Jeffrey…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto",
+   "date": "2026-12-16T19:23:47+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/29cf7de3a24512e8d11ca84988bd052f63f8e706/760_0_4895_3917/master/4895.jpg?width=700&quality=85&auto=format&fit=max&s=755db921aa57de604409d2a06e0aa839",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Finn Gomez/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T19:36:49+00:00"
+  },
+  {
+   "id": "22b03685735f145e",
+   "title": "Israel approves new settlement expansion in occupied West Bank",
+   "summary": "Eisenkot administration welcomes plan for construction of thousands of homes as council grants official status to three ‘outposts’ Israel approved construction of thousands of new homes in the occupied West Bank on Wednesday and gave official status to three…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+   "date": "2026-12-16T19:23:40+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/55d911f9e8f2de2d60cd7a84dcc83535d444aea3/731_181_6439_5152/master/6439.jpg?width=700&quality=85&auto=format&fit=max&s=ef9848bfbd2f824b2c49d0aabd5c6ca7",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Ilia Yefimovich/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T19:36:49+00:00"
+  },
+  {
+   "id": "b264c521e4fade78",
+   "title": "Congress urged to grill Musk over surge in hate speech on X after mosque attack",
+   "summary": "Gunman who killed one person in Milwaukee mosque hailed as ‘hero’, ‘patriot’ and ‘saint’ after assault, study says Elon Musk should be called before Congress to explain anti-Muslim incitement on X, a study has concluded, after the platform was flooded with…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/musk-anti-muslim-posts-x",
+   "date": "2026-12-16T19:15:24+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/dba9c674f5677ef582124b2af9a9f842152446a4/319_0_6829_5464/master/6829.jpg?width=700&quality=85&auto=format&fit=max&s=8d48b757b01e47b11cca42ca01992363",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Emily Curiel/EPA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T19:36:49+00:00"
   },
   {
    "id": "1bf204a1ee8d6430",
@@ -599,9 +659,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/056feea9-d645-4299-b090-f94f04fdebef,1783094140378/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/056feea9-d645-4299-b090-f94f04fdebef,1783094140378/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-16T17:23:48+00:00"
@@ -905,7 +965,7 @@
   },
   {
    "id": "c3769e8766c71341",
-   "title": "At least two peacekeepers killed as Israeli fire hits UN post in Syria",
+   "title": "Four peacekeepers killed as Israeli fire hits UN post in Syria",
    "summary": "Israeli military says an artillery shell “inadvertently” struck the UN facility in southern Syria.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
@@ -8079,61 +8139,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T15:17:58+00:00"
-  },
-  {
-   "id": "e01ac647f4f3180e",
-   "title": "Can you guess how oil, gold and the dollar moved in 2026?",
-   "summary": "Economists predicted cheap oil, cooling inflation and rate cuts, but the US-Israel war on Iran delivered the opposite.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
-   "date": "2026-12-14T08:44:45+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-14T09:07:31+00:00"
-  },
-  {
-   "id": "98c22f977fb02b49",
-   "title": "Group of MPs urge Mahmood to review Prince Harry security arrangements",
-   "summary": "Home secretary asked to intervene after Duke of Sussex is told he and family do not qualify for police protection A cross-party group of MPs has written to Shabana Mahmood, the home secretary, calling for an urgent review into security for the Duke of Sussex…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/14/prince-harry-security-mps-shabana-mahmood",
-   "date": "2026-12-14T08:32:41+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Pool/SH/WireImage",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/f4a07b87c1e0763d24304b5e0ba77846dd732eac/114_0_2040_1632/master/2040.jpg?width=700&quality=85&auto=format&fit=max&s=1aa9603d697a6d25df8d8301dbab8d4f",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T08:40:04+00:00"
-  },
-  {
-   "id": "b3df49464b516369",
-   "title": "UK accuses Russia of launching major cyber-attack on energy sector",
-   "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK Russia launched a major cyber-attack on British energy systems, the UK has said…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-   "date": "2026-12-14T08:05:06+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: WPA/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/9aec3a7ea223ddfacdf3009f408f7c1ed6829fec/1034_73_4390_3512/master/4390.jpg?width=700&quality=85&auto=format&fit=max&s=4185ce4080ed6e0d4e4b04ab04d2f231",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T07:08:29+00:00"
   }
  ]
 }

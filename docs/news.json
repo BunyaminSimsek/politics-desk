@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T17:05:03+00:00",
+ "generatedAt": "2026-12-16T17:14:11+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,25 @@
   }
  ],
  "items": [
+  {
+   "id": "710bf7941ea7481c",
+   "title": "Prime Minister Mark Carney to hold year-end news conference",
+   "summary": "Prime Minister Mark Carney will speak to the media on Wednesday for a year-end news conference, as Parliament wraps for its extended Christmas break.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/carney-year-end-news-conference-9.7464001?cmp=rss",
+   "date": "2026-12-16T17:06:30+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/f7ac2d18-d0ad-40df-b72e-484d5e0d115d,1797439477179/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C222%2C4268%2C2400%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T17:14:11+00:00"
+  },
   {
    "id": "50ec4f4d024fe49a",
    "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
@@ -712,7 +731,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html",
    "date": "2026-12-16T14:00:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -8122,29 +8141,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T00:24:09+00:00"
-  },
-  {
-   "id": "21dcbe053e9220b9",
-   "title": "Paul Martin, Canada’s 21st prime minister and the ‘father of the G20,’ dies at 88",
-   "summary": "Paul Martin, the 21st prime minister of Canada, has died. “Together, we said our goodbyes as a family alongside our mother Sheila, his loved and loving wife of 61 years,” Martin’s sons wrote in a news release. “She was his steady calm and constant harbour.”",
-   "source": "The Conversation",
-   "url": "https://theconversation.com/paul-martin-canadas-21st-prime-minister-and-the-father-of-the-g20-dies-at-88-223073",
-   "date": "2026-12-14T00:00:06+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections",
-    "economy"
-   ],
-   "kind": "analysis",
-   "image": {
-    "h": 599,
-    "small": "https://images.theconversation.com/files/640429/original/file-20250102-17-x1evgb.jpg?ixlib=rb-4.1.1&rect=0%2C350%2C3436%2C1715&q=45&auto=format&h=668&w=640&fit=clip",
-    "url": "https://images.theconversation.com/files/640429/original/file-20250102-17-x1evgb.jpg?ixlib=rb-4.1.1&rect=0%2C350%2C3436%2C1715&q=45&auto=format&h=668&w=1200&fit=clip",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T00:42:32+00:00"
   }
  ]
 }

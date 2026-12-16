@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T13:01:47+00:00",
+ "generatedAt": "2026-12-16T13:11:03+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -197,13 +197,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/ea787149fb12a4e0cd0aaff83dfe26697712344d/896_0_4700_3760/master/4700.jpg?width=700&quality=85&auto=format&fit=max&s=3588906d53a35b754ed0a18141d5925a",
-    "w": 700,
+    "credit": "Photograph: DA Varela/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: DA Varela/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/ea787149fb12a4e0cd0aaff83dfe26697712344d/896_0_4700_3760/master/4700.jpg?width=700&quality=85&auto=format&fit=max&s=3588906d53a35b754ed0a18141d5925a",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-16T13:01:47+00:00"
+  },
+  {
+   "id": "14809ebff02bfeb8",
+   "title": "Trump ends G20 saying Putin wants peace deal and that US open to agreeing AI guardrails if China does too – US politics live",
+   "summary": "Trump accused Zelenskyy of shunning a peace deal and defended his relationship with Putin",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+   "date": "2026-12-16T12:50:03+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Anna Moneymaker/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/9461c787f534c274dd8cf0001c929cb37490086b/575_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=a72149b0054c2c182c7c75593e339304",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T11:39:02+00:00"
   },
   {
    "id": "5837c5ab20f9ab3c",
@@ -279,26 +299,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-16T12:25:09+00:00"
-  },
-  {
-   "id": "14809ebff02bfeb8",
-   "title": "Trump ends G20 saying Putin wants peace deal and that US open to agreeing AI guardrails if China does too – US politics live",
-   "summary": "Trump accused Zelenskyy of shunning a peace deal and defended his relationship with Putin",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-   "date": "2026-12-16T12:21:07+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Anna Moneymaker/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/9461c787f534c274dd8cf0001c929cb37490086b/575_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=a72149b0054c2c182c7c75593e339304",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T11:39:02+00:00"
   },
   {
    "id": "a161ca11aad53f2e",
@@ -799,9 +799,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/17adf79b-33c7-4111-a81b-8d53b3881b92,1797378613857/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C72%2C3120%2C1755%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/17adf79b-33c7-4111-a81b-8d53b3881b92,1797378613857/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C72%2C3120%2C1755%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-16T09:10:23+00:00"

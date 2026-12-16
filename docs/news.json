@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T17:52:03+00:00",
+ "generatedAt": "2026-12-16T18:01:47+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 10
+   "kept": 8
   },
   {
    "source": "Global News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 20
+   "kept": 19
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,9 +166,29 @@
  ],
  "items": [
   {
+   "id": "14809ebff02bfeb8",
+   "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
+   "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+   "date": "2026-12-16T17:52:31+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Jonathan Ernst/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/f95b4125b38f37401b70b31114f16295a5c61049/0_174_3552_2840/master/3552.jpg?width=700&quality=85&auto=format&fit=max&s=a98e17d68c9d26120df035579a4e74c4",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T11:39:02+00:00"
+  },
+  {
    "id": "7114ad17085d30e4",
    "title": "Senate passes Carney's major projects bill without amendments",
-   "summary": "The Senate passed Bill C-39 on Wednesday, paving the way for Prime Minister Mark Carney's signature major projects legislation to become law before the end of the year.",
+   "summary": "The Senate passed Bill C-39 on Wednesday, paving the way for Prime Minister Mark Carney's signature major projects bill to become law before the end of the year.",
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/senate-passes-bill-c39-9.7464126?cmp=rss",
    "date": "2026-12-16T17:45:43+00:00",
@@ -177,32 +197,12 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/adaf6cb3-ebec-4e7a-8018-19ceb0cca4f9,1797442738533/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C660%2C7709%2C4336%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/adaf6cb3-ebec-4e7a-8018-19ceb0cca4f9,1797442738533/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C660%2C7709%2C4336%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-16T17:52:03+00:00"
-  },
-  {
-   "id": "14809ebff02bfeb8",
-   "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-   "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-   "date": "2026-12-16T17:45:38+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://i.guim.co.uk/img/media/f95b4125b38f37401b70b31114f16295a5c61049/0_174_3552_2840/master/3552.jpg?width=700&quality=85&auto=format&fit=max&s=a98e17d68c9d26120df035579a4e74c4",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: Jonathan Ernst/Reuters"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T11:39:02+00:00"
   },
   {
    "id": "a124ec0bf9c7643c",
@@ -216,17 +216,17 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-16T17:52:03+00:00"
   },
   {
    "id": "3bd2221eb7cb4d66",
-   "title": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
+   "title": "UK politics: New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – as it happened",
    "summary": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
@@ -256,10 +256,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/ad/8ad4e3b8-b86f-501b-9d32-bc0bf32242ff/6b22c96d1d8f7.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/ad/8ad4e3b8-b86f-501b-9d32-bc0bf32242ff/6b22c96d1d8f7.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/ad/8ad4e3b8-b86f-501b-9d32-bc0bf32242ff/6b22c96d1d8f7.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/ad/8ad4e3b8-b86f-501b-9d32-bc0bf32242ff/6b22c96d1d8f7.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-16T17:52:03+00:00"
@@ -4857,11 +4857,11 @@
    "id": "6ff7b8c707aca2c3",
    "title": "Much remains unclear about the Canada-India trade deal",
    "summary": "Experts say they are mostly unable to give a final verdict on the trade deal signed between Canada and India over the weekend, owing to a lack of detail about proposed tariff rates and quotas.",
-   "source": "CBC World",
+   "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/modi-carney-trade-deal-details-9.7461395?cmp=rss",
    "date": "2026-12-15T09:00:00+00:00",
-   "topic": "asia",
-   "region": "world",
+   "topic": "federal",
+   "region": "local",
    "tags": [
     "trade"
    ],

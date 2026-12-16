@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T23:04:51+00:00",
+ "generatedAt": "2026-12-16T23:14:25+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -65,7 +65,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "Al Jazeera",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "b03359c2803c0102",
+   "title": "Sara Duterte's impeachment trial comes to a nail-biting end - will she survive?",
+   "summary": "Vice-President Sara Duterte's hopes of becoming president will end if she is convicted.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw24e0pzply8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T23:02:05+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/0bba/live/7c0d5970-f839-11f1-9b27-a536e19b45b0.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0bba/live/7c0d5970-f839-11f1-9b27-a536e19b45b0.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T23:14:25+00:00"
+  },
+  {
+   "id": "d214c2197c8ffdde",
+   "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ and says it is not urging UK-style stockpile of food and esssentials",
+   "summary": "A wave of cyber-attacks has targeted more than 30 Australian organisations, government departments and agencies in recent weeks Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+   "date": "2026-12-16T22:58:59+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Mick Tsikas/AAP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/0660632697ba201a27cafc7d122c67d016cce957/538_0_6073_4861/master/6073.jpg?width=700&quality=85&auto=format&fit=max&s=f8d7fc713cb1b5180dbae2ed84b28cd1",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T21:49:18+00:00"
+  },
+  {
    "id": "d1d82e395f979240",
    "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
    "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages.",
@@ -177,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7139x4760+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2F21%2F73a9fa3a461ba29b21c5aa18d2e9%2Fap24310816226718.jpg",
-    "w": 1200,
     "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7139x4760+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2F21%2F73a9fa3a461ba29b21c5aa18d2e9%2Fap24310816226718.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7139x4760+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2F21%2F73a9fa3a461ba29b21c5aa18d2e9%2Fap24310816226718.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7139x4760+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2F21%2F73a9fa3a461ba29b21c5aa18d2e9%2Fap24310816226718.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-16T23:04:51+00:00"
@@ -197,13 +237,55 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7560x5043+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2F2e%2F5056be2740cb80eeaf497ca8c061%2Fgettyimages-2283286829.jpg",
-    "w": 1200,
     "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7560x5043+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2F2e%2F5056be2740cb80eeaf497ca8c061%2Fgettyimages-2283286829.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7560x5043+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2F2e%2F5056be2740cb80eeaf497ca8c061%2Fgettyimages-2283286829.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7560x5043+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2F2e%2F5056be2740cb80eeaf497ca8c061%2Fgettyimages-2283286829.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-16T23:04:51+00:00"
+  },
+  {
+   "id": "52d78c96d5d5732d",
+   "title": "Final Victorian election results show Coalition to rely on One Nation, Greens or Labor to pass legislation",
+   "summary": "Liberals and Nationals fall short of 21 seats needed for upper house majority as results for Legislative Council declared Victorian election results: map and seat counts See all our Victoria state election coverage The Victorian Coalition government will need…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-election-results-final-upper-house-coalition-one-nation-greens-labor-ntwnfb",
+   "date": "2026-12-16T22:50:11+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/8c8c835f7f4cb20444a4a928ad006a2cfbdcc387/460_0_4595_3677/master/4595.jpg?width=700&quality=85&auto=format&fit=max&s=1048cc711a52977e0d01ef04ce3bb8f9",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Con Chronis/AAP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T23:14:25+00:00"
+  },
+  {
+   "id": "b3e7108fc28197fa",
+   "title": "Elementary teachers union a step closer to strike by seeking conciliation in talks",
+   "summary": "The union president cites the need to \"move things along\" in negotiations with the Ford government.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/provincial/elementary-teachers-union-applies-for-conciliation-amid-slow-pace-of-bargaining-talks-with-ford-government/article_0d3e97b1-f077-43f4-87d8-83dcdab01e5c.html",
+   "date": "2026-12-16T22:47:00+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/67/467016e9-680d-5051-bc4b-36856d7ae932/6a99d7a422e61.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/67/467016e9-680d-5051-bc4b-36856d7ae932/6a99d7a422e61.image.jpg?resize=1200%2C",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T15:02:55+00:00"
   },
   {
    "id": "fd9fe18cde84a697",
@@ -288,26 +370,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T22:45:58+00:00"
-  },
-  {
-   "id": "d214c2197c8ffdde",
-   "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ and says it is not urging UK-style stockpile of food and esssentials",
-   "summary": "A wave of cyber-attacks has targeted more than 30 Australian organisations, government departments and agencies in recent weeks Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-   "date": "2026-12-16T22:29:15+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mick Tsikas/AAP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/0660632697ba201a27cafc7d122c67d016cce957/538_0_6073_4861/master/6073.jpg?width=700&quality=85&auto=format&fit=max&s=f8d7fc713cb1b5180dbae2ed84b28cd1",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T21:49:18+00:00"
   },
   {
    "id": "354a7dcc48628f45",
@@ -528,9 +590,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/914c8056-4e66-4dc9-b43f-a1e565164587,1797451751095/full/max/0/default.jpg?im=Crop%2Crect%3D%28575%2C694%2C715%2C402%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/914c8056-4e66-4dc9-b43f-a1e565164587,1797451751095/full/max/0/default.jpg?im=Crop%2Crect%3D%28575%2C694%2C715%2C402%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-16T21:11:41+00:00"
@@ -669,9 +731,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/4bfc5476-4f01-4d52-b22a-8e054acdff30,1797448960862/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C261%2C5013%2C2819%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/4bfc5476-4f01-4d52-b22a-8e054acdff30,1797448960862/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C261%2C5013%2C2819%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-16T21:02:03+00:00"
@@ -1633,26 +1695,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T08:33:20+00:00"
-  },
-  {
-   "id": "b3e7108fc28197fa",
-   "title": "Elementary teachers’ union takes step closer to strike by seeking conciliation in talks with Ford government",
-   "summary": "Ontario's elementary teachers has applied for the help of a conciliator in bargaining with the provincial government given what it calls the \"slow pace\" of talks.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/provincial/elementary-teachers-union-applies-for-conciliation-amid-slow-pace-of-bargaining-talks-with-ford-government/article_0d3e97b1-f077-43f4-87d8-83dcdab01e5c.html",
-   "date": "2026-12-16T14:30:00+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/67/467016e9-680d-5051-bc4b-36856d7ae932/6a99d7a422e61.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/67/467016e9-680d-5051-bc4b-36856d7ae932/6a99d7a422e61.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T15:02:55+00:00"
   },
   {
    "id": "b8e1746a99ed3b30",
@@ -8112,41 +8154,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T12:21:34+00:00"
-  },
-  {
-   "id": "8eb2df5802c66474",
-   "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
-   "summary": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
-   "date": "2026-12-14T12:02:02+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-14T12:12:14+00:00"
-  },
-  {
-   "id": "6a752d016cc5a9d0",
-   "title": "‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes",
-   "summary": "The 45-year-old has recently joined lawmakers on Capitol Hill to urge Congress to pass bipartisan Defiance Act More than two decades after a former boyfriend leaked an intimate video of her online without her consent, Paris Hilton is now at the forefront of…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
-   "date": "2026-12-14T12:00:52+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Emily Curiel/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/738dd16c9266bb194bf1e8b35aea5a7739cfd36c/228_0_5908_4727/master/5908.jpg?width=700&quality=85&auto=format&fit=max&s=7bcef8a66db4eb3005d7786addf77e1f",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T12:12:14+00:00"
   }
  ]
 }

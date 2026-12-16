@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T00:00:29+00:00",
+ "generatedAt": "2026-12-16T00:09:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/0631ddd3b2ed282013f109f7a835197fd8991bb2/314_0_4439_3550/master/4439.jpg?width=700&quality=85&auto=format&fit=max&s=1b3e25e82f18c8effbc1898b93833e9c",
-    "w": 700,
+    "credit": "Photograph: Carolyn Kaster/AP",
     "h": 560,
-    "credit": "Photograph: Carolyn Kaster/AP"
+    "url": "https://i.guim.co.uk/img/media/0631ddd3b2ed282013f109f7a835197fd8991bb2/314_0_4439_3550/master/4439.jpg?width=700&quality=85&auto=format&fit=max&s=1b3e25e82f18c8effbc1898b93833e9c",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-16T00:00:29+00:00"
@@ -1717,14 +1717,16 @@
   },
   {
    "id": "3f64eebcceb5eb7a",
-   "title": "Cyberattacks up 'tenfold' in recent months, Mark Carney says",
+   "title": "Mark Carney and Donald Trump at odds over AI, climate at G20 as trade tensions persist",
    "summary": "The number of cyberattacks has gone up \"tenfold\" in recent months, Carney said as Canada tries to rally allies to oversee AI development.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/cyberattacks-up-tenfold-in-recent-months-mark-carney-says/article_a419a72d-880d-4942-9b3a-34c4d14de719.html",
    "date": "2026-12-15T15:45:00+00:00",
    "topic": "federal",
    "region": "local",
-   "tags": [],
+   "tags": [
+    "climate"
+   ],
    "kind": "news",
    "image": {
     "h": 775,

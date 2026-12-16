@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T06:41:32+00:00",
+ "generatedAt": "2026-12-16T06:50:42+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 21
+   "kept": 22
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "451e6194bcac6cfb",
+   "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+   "summary": "Prime Minister Anthony Albanese calls a virtual meeting of state and federal leaders next week to discuss the breaches.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+   "date": "2026-12-16T06:40:21+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b222a22-1797401122.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b222a22-1797401122.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T06:50:42+00:00"
+  },
+  {
    "id": "d8126c34f097930e",
    "title": "Displaced families returning to Iraq’s al-Awja find solidarity and struggle",
    "summary": "In the post-war ruins, al-Awja residents hope to rebuild their homes, reclaim memories, and restore their town.",
@@ -177,13 +197,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/87087-1797071400-1797250121.jpeg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/87087-1797071400-1797250121.jpeg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/87087-1797071400-1797250121.jpeg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/87087-1797071400-1797250121.jpeg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-16T06:41:32+00:00"
+  },
+  {
+   "id": "ec0d1688f1061621",
+   "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+   "summary": "Who and what has been hacked, and how many companies have been affected?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+   "date": "2026-12-16T06:22:27+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/6b961e4f8c3531e975953297286215ec3918a213/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=2db1e261ff3f41acd6356e4510715091",
+    "w": 700,
+    "h": 560,
+    "credit": "Composite: Guardian Design/AAP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T06:50:42+00:00"
   },
   {
    "id": "4e9ce4a36c0a5d7a",

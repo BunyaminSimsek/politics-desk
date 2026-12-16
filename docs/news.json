@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T22:17:41+00:00",
+ "generatedAt": "2026-12-16T22:27:23+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/8779d38e777a9e95301f881b1bbb0de9e46780414a4c1a6f18804716fcce254f.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/8779d38e777a9e95301f881b1bbb0de9e46780414a4c1a6f18804716fcce254f.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/8779d38e777a9e95301f881b1bbb0de9e46780414a4c1a6f18804716fcce254f.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/8779d38e777a9e95301f881b1bbb0de9e46780414a4c1a6f18804716fcce254f.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-12-16T22:17:41+00:00"
@@ -191,7 +191,7 @@
    "summary": "A wave of cyber-attacks has targeted more than 30 Australian organisations, government departments and agencies in recent weeks Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-   "date": "2026-12-16T21:59:34+00:00",
+   "date": "2026-12-16T22:04:16+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
@@ -403,7 +403,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html",
    "date": "2026-12-16T21:00:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -670,9 +670,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/2cff35f4-8e35-4a33-bece-3b5ea4e31a6d,1797450790751/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C461%2C4431%2C2492%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/2cff35f4-8e35-4a33-bece-3b5ea4e31a6d,1797450790751/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C461%2C4431%2C2492%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-16T20:14:30+00:00"
@@ -851,9 +851,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/390919ce-b164-4631-bc08-38494ab18327,1797448406855/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C388%2C7441%2C4185%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/390919ce-b164-4631-bc08-38494ab18327,1797448406855/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C388%2C7441%2C4185%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-16T18:49:22+00:00"
@@ -902,7 +902,7 @@
   {
    "id": "dcc854600ec424c9",
    "title": "CSIS director links Toronto synagogue, U.S. consulate shootings to Iran",
-   "summary": "OTTAWA - Recent shootings targeting synagogues, Jewish businesses and the U.S. consulate in Toronto \"bear the hallmarks of Iranian tradecraft,\" Canadian Security Intelligence Service director Dan Rogers says.",
+   "summary": "OTTAWA - Recent shootings targeting synagogues, Jewish businesses and the U.S. consulate in Toronto \"bear the hallmarks of Iranian tradecraft,\" says Canadian Security Intelligence Service director Dan Rogers.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/cp-newsalert-csis-director-links-toronto-synagogue-u-s-consulate-shootings-to-iran/article_e491b7a1-f652-52c5-b190-b55f4a6e6b69.html",
    "date": "2026-12-16T18:30:02+00:00",
@@ -1001,8 +1001,8 @@
   },
   {
    "id": "7114ad17085d30e4",
-   "title": "Senate passes Carney's major projects bill without amendments",
-   "summary": "Prime Minister Mark Carney's signature bill to quicken the pace of major projects in Canada passed the Senate on Wednesday and is expected to become law before the end of the year.",
+   "title": "Major projects bill becomes law after passage in Senate without amendments",
+   "summary": "Prime Minister Mark Carney's signature bill to quicken the pace of major projects in Canada is now law.",
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/senate-passes-bill-c39-9.7464126?cmp=rss",
    "date": "2026-12-16T17:45:43+00:00",

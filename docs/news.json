@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T23:50:54+00:00",
+ "generatedAt": "2026-12-16T00:00:29+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "aec1b53ea1b1e70b",
+   "title": "Federal grand jury declined to indict James Comey over alleged leak",
+   "summary": "Decision came days before federal judge dismissed charge ex-FBI director authorized disclosure of classified material A federal grand jury declined to return an indictment last week against former FBI director James Comey, a prosecutor told a judge on Tuesday.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury",
+   "date": "2026-12-15T23:40:41+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/0631ddd3b2ed282013f109f7a835197fd8991bb2/314_0_4439_3550/master/4439.jpg?width=700&quality=85&auto=format&fit=max&s=1b3e25e82f18c8effbc1898b93833e9c",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Carolyn Kaster/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T00:00:29+00:00"
+  },
   {
    "id": "85cbf9941794cde8",
    "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
@@ -280,10 +300,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7d3c/live/27cf21c0-f8ae-11f1-a177-cdd300155b36.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7d3c/live/27cf21c0-f8ae-11f1-a177-cdd300155b36.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7d3c/live/27cf21c0-f8ae-11f1-a177-cdd300155b36.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7d3c/live/27cf21c0-f8ae-11f1-a177-cdd300155b36.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T23:50:54+00:00"
@@ -481,9 +501,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1.3916837,1797370543017/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C52%2C799%2C449%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1.3916837,1797370543017/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C52%2C799%2C449%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T21:47:41+00:00"
@@ -778,9 +798,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/02e8b600-8940-4f18-9144-5fd31653cc86,1797362826130/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C239%2C7963%2C4479%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/02e8b600-8940-4f18-9144-5fd31653cc86,1797362826130/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C239%2C7963%2C4479%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T19:43:46+00:00"
@@ -799,9 +819,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/7eff24b4-0e41-4a35-bd01-2a8ba6feadcd,1797361635912/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3872%2C2178%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/7eff24b4-0e41-4a35-bd01-2a8ba6feadcd,1797361635912/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3872%2C2178%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T19:43:46+00:00"
@@ -1206,28 +1226,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T18:27:48+00:00"
-  },
-  {
-   "id": "4c9affce39ccfb0c",
-   "title": "Trump official who revoked visas charged with stealing passport database information",
-   "summary": "Joe Rittenhouse served as senior adviser at consular affairs bureau of state department and allegedly stole records A Trump administration US state department official whose duties include revoking immigration visas has been charged with stealing information…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/15/state-department-joe-rittenhouse-charges-stealing",
-   "date": "2026-12-15T17:45:26+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Oliver Contreras/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/9280c8cfc7c593dc9f933b16d30bd0c47406b288/418_0_4170_3335/master/4170.jpg?width=700&quality=85&auto=format&fit=max&s=03b86d2be3df973d0acd060ce35fe89b",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T17:59:44+00:00"
   },
   {
    "id": "dfa8494f6c54ec30",
@@ -7997,68 +7995,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-13T01:02:31+00:00"
-  },
-  {
-   "id": "17a9a36fcf4d8619",
-   "title": "Iran war live: More tankers hit mines; Houthi drone downed near Riyadh",
-   "summary": "Fighting rages in Yemen with two people killed in Houthi-held Hodeidah and four killed in government-held Aden.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
-   "date": "2026-12-13T00:00:00+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T164728Z_294923593_RC2ORNAJ8CJC_RTRMADP_3_IRAN-CRISIS-KHAMENEI-1797119561.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T164728Z_294923593_RC2ORNAJ8CJC_RTRMADP_3_IRAN-CRISIS-KHAMENEI-1797119561.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-13T00:24:50+00:00"
-  },
-  {
-   "id": "b4a5819477591663",
-   "title": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
-   "summary": "Israel’s ex-National Security Minister Itamar Ben-Gvir was sprayed by a water cannon at anti-Eisenkot protests.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss",
-   "date": "2026-12-12T23:54:21+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-ben-gvir-1212-1797116768.png?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-ben-gvir-1212-1797116768.png?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-13T00:06:33+00:00"
-  },
-  {
-   "id": "695e7ee7460edb31",
-   "title": "Ontario’s consumption site buffer deemed unconstitutional, province to appeal",
-   "summary": "An Ontario judge has declared the province’s ban on supervised consumption sites that are within 200 metres of schools and daycares to be unconstitutional.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12190523/ontario-supervised-consumption-sites/",
-   "date": "2026-12-12T23:52:19+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/consumption-site-e1797119400853.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/consumption-site-e1797119400853.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-12T23:56:58+00:00"
   }
  ]
 }

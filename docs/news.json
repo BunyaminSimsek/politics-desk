@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T08:14:22+00:00",
+ "generatedAt": "2026-12-16T08:23:34+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -186,6 +186,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T08:05:08+00:00"
+  },
+  {
+   "id": "5618314489d91aeb",
+   "title": "How Europe’s Palestine allies have moved to normalise ties with Israel",
+   "summary": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
+   "date": "2026-12-16T07:52:47+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2024-06-15T152839Z_27668890_RC2NB8AAIU8I_RTRMADP_3_ISRAEL-PALESTINIANS-IRELAND-1718501344-1797403503.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2024-06-15T152839Z_27668890_RC2NB8AAIU8I_RTRMADP_3_ISRAEL-PALESTINIANS-IRELAND-1718501344-1797403503.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T08:23:34+00:00"
   },
   {
    "id": "752a3756cea6d2d8",
@@ -8152,28 +8172,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-13T10:40:54+00:00"
-  },
-  {
-   "id": "23f1a4f24f3c2270",
-   "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
-   "summary": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you will have lots of opportunity.\"",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
-   "date": "2026-12-13T10:00:00+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 901,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2252+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2F10%2F317b447244dc807b41dd57dd8691%2F20261119-afghanwheelchairbasketball-cl-58.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2252+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2F10%2F317b447244dc807b41dd57dd8691%2F20261119-afghanwheelchairbasketball-cl-58.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-13T10:12:44+00:00"
   }
  ]
 }

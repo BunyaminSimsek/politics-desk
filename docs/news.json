@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T09:47:29+00:00",
+ "generatedAt": "2026-12-16T09:56:38+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,24 +166,44 @@
  ],
  "items": [
   {
-   "id": "5837c5ab20f9ab3c",
-   "title": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
-   "summary": "The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit But the ⁠Kremlin said that there ⁠are no ⁠plans for Kushner and Witkoff to come to ⁠Moscow after ​a ‌large-scale…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-   "date": "2026-12-16T09:45:02+00:00",
+   "id": "e4dc0e06a92228a7",
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T09:49:23+00:00",
    "topic": "ukraine",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Michel Euler/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/3ca6dc7b4272ca132103022fdb7b25acc09e3581/0_0_4526_3623/master/4526.jpg?width=700&quality=85&auto=format&fit=max&s=74445cee825a5fcbe3cdb39915b38260",
-    "w": 700
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1c6c/live/f1524de0-f932-11f1-a177-cdd300155b36.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1c6c/live/f1524de0-f932-11f1-a177-cdd300155b36.jpg"
    },
    "breaking": false,
-   "addedAt": "2026-12-16T09:01:07+00:00"
+   "addedAt": "2026-12-16T02:49:06+00:00"
+  },
+  {
+   "id": "8a5ac03a1dda1732",
+   "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+   "summary": "Prime Minister Andy Burnham has promised a 'robust' response to the cyberattack, allegedly carried out by Russia.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+   "date": "2026-12-16T09:48:44+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b223f8128780-1797406593_210dca-1797411585.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b223f8128780-1797406593_210dca-1797411585.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T09:56:38+00:00"
   },
   {
    "id": "fe1aa8c8e296bda1",
@@ -197,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-05T145939Z_1416486545_RC2QHOAOK5VJ_RTRMADP_3_IRAN-CRISIS-RUSSIA-REZAEI-1797412770.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-05T145939Z_1416486545_RC2QHOAOK5VJ_RTRMADP_3_IRAN-CRISIS-RUSSIA-REZAEI-1797412770.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-05T145939Z_1416486545_RC2QHOAOK5VJ_RTRMADP_3_IRAN-CRISIS-RUSSIA-REZAEI-1797412770.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-05T145939Z_1416486545_RC2QHOAOK5VJ_RTRMADP_3_IRAN-CRISIS-RUSSIA-REZAEI-1797412770.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-16T09:47:29+00:00"
@@ -226,6 +246,26 @@
    },
    "breaking": true,
    "addedAt": "2026-12-16T08:51:40+00:00"
+  },
+  {
+   "id": "5837c5ab20f9ab3c",
+   "title": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
+   "summary": "The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a “great breakthrough” as he and Steve Witkoff…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+   "date": "2026-12-16T09:21:51+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Michel Euler/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/3ca6dc7b4272ca132103022fdb7b25acc09e3581/0_0_4526_3623/master/4526.jpg?width=700&quality=85&auto=format&fit=max&s=74445cee825a5fcbe3cdb39915b38260",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T09:01:07+00:00"
   },
   {
    "id": "15b4e03b092ec112",
@@ -675,26 +715,6 @@
    "addedAt": "2026-12-16T08:33:20+00:00"
   },
   {
-   "id": "e4dc0e06a92228a7",
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-16T05:53:15+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T02:49:06+00:00"
-  },
-  {
    "id": "7f1f859526acaf58",
    "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
    "summary": "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
@@ -816,6 +836,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T03:08:03+00:00"
+  },
+  {
+   "id": "e85c4589267c87ee",
+   "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+   "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T02:42:29+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/549c/live/f0b6fa10-f8f7-11f1-8fc1-71aec3919f46.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/549c/live/f0b6fa10-f8f7-11f1-8fc1-71aec3919f46.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T09:56:38+00:00"
   },
   {
    "id": "4f699259b3c03806",
@@ -8125,48 +8165,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-13T13:53:49+00:00"
-  },
-  {
-   "id": "f922d07255911c4a",
-   "title": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
-   "summary": "Hezbollah is worried the referral of the case is 'existential', analysts say.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
-   "date": "2026-12-13T13:04:15+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1e844ab70f-1797162058.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1e844ab70f-1797162058.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-13T13:16:46+00:00"
-  },
-  {
-   "id": "14ba56b8e12dfd6a",
-   "title": "How war is reshaping business, trade and the economy in Sudan",
-   "summary": "Companies in Sudan are struggling to do business in a country divided by war.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
-   "date": "2026-12-13T12:37:55+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/4U0A3062-copy-1797154258.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/4U0A3062-copy-1797154258.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-13T13:16:46+00:00"
   }
  ]
 }

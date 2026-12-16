@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T11:29:45+00:00",
+ "generatedAt": "2026-12-16T11:39:02+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,26 +166,24 @@
  ],
  "items": [
   {
-   "id": "370342bd4803f6eb",
-   "title": "AI-driven stock market boom powers consumer spending amid stubborn inflation",
-   "summary": "WASHINGTON (AP) — Gas prices are substantially higher than a year ago, \"affordability” is the top buzzword in politics, and inflation is rising faster than most Americans' paychecks.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/ai-driven-stock-market-boom-powers-consumer-spending-amid-stubborn-inflation/article_e50c2756-20ad-5835-85a4-3b9757f8e9cb.html",
-   "date": "2026-12-16T11:17:30+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "economy"
-   ],
+   "id": "5837c5ab20f9ab3c",
+   "title": "Zelenskyy arrives in Paris for Ukraine talks and G20 debrief with Macron – Europe live",
+   "summary": "The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit Earlier today, another wave of strikes hit the Ukrainian city of Zaporizhzhia , with at least one person killed and 18…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+   "date": "2026-12-16T11:27:22+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/bc/7bcb5b57-23ff-5af4-bd23-2890846748a2/6b2273e12fb34.image.jpg?resize=1200%2C",
-    "w": 1200,
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/bc/7bcb5b57-23ff-5af4-bd23-2890846748a2/6b2273e12fb34.image.jpg?resize=640%2C"
+    "credit": "Photograph: Simon Wohlfahrt/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/a9a30109893704ba038a7640c7280bc2992857e7/497_0_3737_2990/master/3737.jpg?width=700&quality=85&auto=format&fit=max&s=180d3ff35e36eb6c00f606249a9c72b8",
+    "w": 700
    },
    "breaking": false,
-   "addedAt": "2026-12-16T11:29:45+00:00"
+   "addedAt": "2026-12-16T09:01:07+00:00"
   },
   {
    "id": "3bd2221eb7cb4d66",
@@ -193,7 +191,7 @@
    "summary": "Burnham says people will face ‘significant sanctions’ if they do not pay new, universal BBC licence fee Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
-   "date": "2026-12-16T11:10:47+00:00",
+   "date": "2026-12-16T11:23:03+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [
@@ -210,24 +208,68 @@
    "addedAt": "2026-12-16T08:51:40+00:00"
   },
   {
-   "id": "5837c5ab20f9ab3c",
-   "title": "Zelenskyy arrives in Paris for Ukraine talks and G20 debrief with Macron – Europe live",
-   "summary": "The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit As a rather sombre-looking Zelenskyy walks up towards the Élysée Palace, Macron meets him halfway and welcomes him with a…",
+   "id": "14809ebff02bfeb8",
+   "title": "Trump ends G20 saying Putin wants peace deal and that US open to agreeing AI guardrails if China does too – US politics live",
+   "summary": "Trump accused Zelenskyy of shunning a peace deal and defended his relationship with Putin Hello and welcome to the US politics live blog.",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-   "date": "2026-12-16T11:02:52+00:00",
-   "topic": "ukraine",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+   "date": "2026-12-16T11:19:51+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/7a9de34c008f70156ed50a0c873a3bee63679078/885_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=d75b2358ed538fb76520827e9d0d2fdd",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Chandan Khanna/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T11:39:02+00:00"
+  },
+  {
+   "id": "7e40d0f89950089d",
+   "title": "Jailing of former People’s party minister puts Spain’s likely PM on back foot",
+   "summary": "Jorge Fernández Díaz’s 12-year sentence for role in illegal police operation will embarrass party that has repeatedly accused outgoing PM of corruption A damning, high-level corruption case has resurfaced to embarrass Spain’s conservative People’s party (PP)…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/16/jailing-of-former-peoples-party-minister-puts-spains-likely-pm-on-back-foot",
+   "date": "2026-12-16T11:18:18+00:00",
+   "topic": "europe",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Simon Wohlfahrt/AFP/Getty Images",
+    "url": "https://i.guim.co.uk/img/media/3c745c304beed89d10951d88d7cff5b44f8e3ef0/0_61_2667_2133/master/2667.jpg?width=700&quality=85&auto=format&fit=max&s=a8f7eec240f34414255b234f87f8f1a2",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/a9a30109893704ba038a7640c7280bc2992857e7/497_0_3737_2990/master/3737.jpg?width=700&quality=85&auto=format&fit=max&s=180d3ff35e36eb6c00f606249a9c72b8",
-    "w": 700
+    "credit": "Photograph: Jesus Briones/GTRES/Shutterstock"
    },
    "breaking": false,
-   "addedAt": "2026-12-16T09:01:07+00:00"
+   "addedAt": "2026-12-16T11:39:02+00:00"
+  },
+  {
+   "id": "370342bd4803f6eb",
+   "title": "AI-driven stock market boom powers consumer spending amid stubborn inflation",
+   "summary": "WASHINGTON (AP) — Gas prices are substantially higher than a year ago, \"affordability” is the top buzzword in politics, and inflation is rising faster than most Americans' paychecks.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/ai-driven-stock-market-boom-powers-consumer-spending-amid-stubborn-inflation/article_e50c2756-20ad-5835-85a4-3b9757f8e9cb.html",
+   "date": "2026-12-16T11:17:30+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/bc/7bcb5b57-23ff-5af4-bd23-2890846748a2/6b2273e12fb34.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/bc/7bcb5b57-23ff-5af4-bd23-2890846748a2/6b2273e12fb34.image.jpg?resize=1200%2C",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T11:29:45+00:00"
   },
   {
    "id": "ca3978ef5d2572c6",
@@ -8130,46 +8172,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-13T12:12:25+00:00"
-  },
-  {
-   "id": "892a9c7ca9afe82f",
-   "title": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
-   "summary": "FCC approved SpaceX Starmind network with no environmental review because space is not US territory Advocates say the decision by the Trump administration ’s Federal Communications Commission (FCC) to approve the permit request for SpaceX ’s Starmind network…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
-   "date": "2026-12-13T15:54:09+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Steve Nesius/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/c73e8082de267e924dff4cc25ce35251dec32145/394_0_3035_2429/master/3035.jpg?width=700&quality=85&auto=format&fit=max&s=ecc0ad07e272e705f5976f75ca5fcb97",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-13T13:16:46+00:00"
-  },
-  {
-   "id": "b101f7c002d84a71",
-   "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
-   "summary": "Israel’s new PM puts Gaza strikes on military autopilot as creeping berms lock 65 percent of Gaza Strip off limits.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
-   "date": "2026-12-13T15:35:31+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T122212Z_1993212038_RC286PADNPUZ_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1797111397.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T122212Z_1993212038_RC286PADNPUZ_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1797111397.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-13T15:44:13+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T00:28:17+00:00",
+ "generatedAt": "2026-12-16T00:37:25+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "38eaedfb999145a9",
+   "title": "Could regional rivalries widen Sudan’s war?",
+   "summary": "Military tensions along Sudan’s border with Ethiopia are testing Cairo’s red line.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
+   "date": "2026-12-16T00:11:02+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/1000289121-1794657366.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/1000289121-1794657366.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T00:37:25+00:00"
+  },
+  {
+   "id": "7f0db9e43fd141ca",
+   "title": "Apartment evictions spark violent clashes in Berlin",
+   "summary": "German police clashed with hundreds of protesters in Berlin following a court-ordered eviction.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
+   "date": "2026-12-16T00:02:33+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797379328.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797379328.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T00:37:25+00:00"
+  },
+  {
    "id": "85cbf9941794cde8",
    "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
    "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’",
@@ -184,6 +224,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T11:37:29+00:00"
+  },
+  {
+   "id": "8148e98df70f0466",
+   "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
+   "summary": "Iran's security chief Mohsen Rezaei says steps to break the US blockade are underway alongside efforts to neutralise it.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+   "date": "2026-12-16T00:00:00+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261215__E2KP3HA__v2__HighRes__TopshotIranUsIsraelWar-1797372511.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261215__E2KP3HA__v2__HighRes__TopshotIranUsIsraelWar-1797372511.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T00:37:25+00:00"
   },
   {
    "id": "aec1b53ea1b1e70b",
@@ -590,7 +650,7 @@
   {
    "id": "b360c7ef9e8e170f",
    "title": "Trump administration claims lives would be put at risk without DC arch",
-   "summary": "Lawyers asked federal appeals court to continue building 250ft structure they say is essential to protecting US capital The Trump administration asked a federal appeals court on Monday to allow it to continue building the president’s triumphal arch , claiming…",
+   "summary": "Filing argues ‘more than 59’ other cities have one and that DC is ‘totally vulnerable to attack’ without 250ft arch The Trump administration asked a federal appeals court on Monday to allow it to continue building the president’s triumphal arch , claiming…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-arch-dc-court-filing",
    "date": "2026-12-15T20:54:57+00:00",
@@ -658,9 +718,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/4403993e-59bc-4f1d-bf49-e903d0daf388,1779988871416/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/4403993e-59bc-4f1d-bf49-e903d0daf388,1779988871416/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-15T20:31:27+00:00"
@@ -7977,26 +8037,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-12T19:26:40+00:00"
-  },
-  {
-   "id": "0d6e77c293d92f8b",
-   "title": "Israelis hold rallies for and against Eisenkot’s new government",
-   "summary": "Thousands-strong demonstrations take place at the end of Gadi Eisenkot's second full day as Israel's prime minister.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
-   "date": "2026-12-13T00:28:53+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1dd6bf-1797117631.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1dd6bf-1797117631.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-13T01:02:31+00:00"
   }
  ]
 }

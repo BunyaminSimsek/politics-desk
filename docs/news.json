@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T17:23:48+00:00",
+ "generatedAt": "2026-12-16T17:33:29+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 20
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,32 +166,12 @@
  ],
  "items": [
   {
-   "id": "3bd2221eb7cb4d66",
-   "title": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
-   "summary": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
-   "date": "2026-12-16T17:09:46+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: House of Commons/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/a0fd76d99354071a2608c1b4eff13550d86946c6/817_635_3556_2844/master/3556.jpg?width=700&quality=85&auto=format&fit=max&s=77ed4663bb4e4ec9080bd1a01d6656fb",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T08:51:40+00:00"
-  },
-  {
    "id": "14809ebff02bfeb8",
    "title": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
    "summary": "High court takes up DoJ’s appeal of a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-   "date": "2026-12-16T17:07:45+00:00",
+   "date": "2026-12-16T17:29:12+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -204,6 +184,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T11:39:02+00:00"
+  },
+  {
+   "id": "3bd2221eb7cb4d66",
+   "title": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
+   "summary": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
+   "date": "2026-12-16T17:18:21+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: House of Commons/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/a0fd76d99354071a2608c1b4eff13550d86946c6/817_635_3556_2844/master/3556.jpg?width=700&quality=85&auto=format&fit=max&s=77ed4663bb4e4ec9080bd1a01d6656fb",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T08:51:40+00:00"
   },
   {
    "id": "710bf7941ea7481c",
@@ -238,10 +238,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/6cfc405237f2a3882ca7e6e3cf185ba9eb41e95a/1154_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=80560efae8a6bd8d21a2f24dba971da0",
-    "w": 700,
+    "credit": "Photograph: Oli Scarff/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Oli Scarff/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/6cfc405237f2a3882ca7e6e3cf185ba9eb41e95a/1154_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=80560efae8a6bd8d21a2f24dba971da0",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-16T17:23:48+00:00"
@@ -249,7 +249,7 @@
   {
    "id": "1095e6566eacb5aa",
    "title": "Israel ‘inadvertently’ kills two UN peacekeepers in strike in southern Syria",
-   "summary": "The Syrian government condemned the strike, calling it a ‘blatant attack’ on the UN site The Israeli military has killed two Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria.",
+   "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed two Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
    "date": "2026-12-16T16:58:54+00:00",
@@ -260,10 +260,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/186a6d99225e05ef302212335d6f963b5290187c/150_0_5144_4115/master/5144.jpg?width=700&quality=85&auto=format&fit=max&s=1e65c882546c1788948b2e5b456d5bf8",
-    "w": 700,
+    "credit": "Photograph: Jalaa Marey/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Jalaa Marey/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/186a6d99225e05ef302212335d6f963b5290187c/150_0_5144_4115/master/5144.jpg?width=700&quality=85&auto=format&fit=max&s=1e65c882546c1788948b2e5b456d5bf8",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-16T17:23:48+00:00"
@@ -300,9 +300,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/056feea9-d645-4299-b090-f94f04fdebef,1783094140378/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/056feea9-d645-4299-b090-f94f04fdebef,1783094140378/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-16T17:23:48+00:00"
@@ -626,7 +626,7 @@
   },
   {
    "id": "c3769e8766c71341",
-   "title": "Israeli fire hits UN post in Syria, UN sources say two killed",
+   "title": "At least two peacekeepers killed as Israeli fire hits UN post in Syria",
    "summary": "Israeli military says an artillery shell “inadvertently” struck the UN facility in southern Syria.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",

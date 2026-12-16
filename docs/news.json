@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T16:46:11+00:00",
+ "generatedAt": "2026-12-16T16:55:39+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "BBC News",
@@ -59,7 +59,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
    "ok": true,
-   "kept": 17
+   "kept": 19
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "50ec4f4d024fe49a",
+   "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T16:54:50+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T15:12:00+00:00"
+  },
+  {
+   "id": "2ebf4e5b55e0b069",
+   "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T16:46:13+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T16:55:39+00:00"
+  },
+  {
    "id": "5cc869ec8c790d55",
    "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
    "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy majorities.",
@@ -199,26 +239,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T08:51:40+00:00"
-  },
-  {
-   "id": "50ec4f4d024fe49a",
-   "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-16T16:40:10+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T15:12:00+00:00"
   },
   {
    "id": "9c5d8e62c09c6777",
@@ -8125,26 +8145,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T00:42:32+00:00"
-  },
-  {
-   "id": "35b1b956a9b017a0",
-   "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
-   "summary": "IRGC claims attack on Kuwait airbase, says it targeted a US drone centre supporting 'oil smuggling' in Hormuz Strait.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
-   "date": "2026-12-14T00:00:00+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2BK6G9__v1__HighRes__IranUsIsraelWarDailyLife-1797205605.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2BK6G9__v1__HighRes__IranUsIsraelWarDailyLife-1797205605.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T00:15:03+00:00"
   }
  ]
 }

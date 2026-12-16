@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T06:59:54+00:00",
+ "generatedAt": "2026-12-16T07:09:16+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -65,13 +65,13 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -421,9 +421,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/68a07615-8bc0-488d-950e-e38632fa6a16,1797389110326/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C832%2C7992%2C4495%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/68a07615-8bc0-488d-950e-e38632fa6a16,1797389110326/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C832%2C7992%2C4495%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-16T03:08:03+00:00"
@@ -566,6 +566,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T01:06:03+00:00"
+  },
+  {
+   "id": "0d17a5a2dd5dda90",
+   "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
+   "summary": "India and the US announce a $500bn trade deal, but key details on tariffs, market access and benefits remain unclear.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T00:42:39+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "trade"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9fd3/live/f128f0a0-f845-11f1-ac72-554f3b5b645a.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9fd3/live/f128f0a0-f845-11f1-ac72-554f3b5b645a.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T07:09:16+00:00"
   },
   {
    "id": "f3faf5df99e52200",

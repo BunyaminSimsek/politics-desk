@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T20:14:30+00:00",
+ "generatedAt": "2026-12-16T20:24:11+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,31 +166,12 @@
  ],
  "items": [
   {
-   "id": "639e5c9c89d3f8a1",
-   "title": "Canada's population grew 0.1% in 3rd quarter — the second-lowest rate ever for that time frame",
-   "summary": "Slow population growth in the third quarter of this year came second only to the same time period in 2020 during the COVID-19 pandemic, when population fell.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/business/canada-population-growth-second-slowest-9.7464244?cmp=rss",
-   "date": "2026-12-16T20:04:41+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://i.cbc.ca/ais/2cff35f4-8e35-4a33-bece-3b5ea4e31a6d,1797450790751/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C461%2C4431%2C2492%29%3B",
-    "credit": "",
-    "caption": ""
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T20:14:30+00:00"
-  },
-  {
    "id": "14809ebff02bfeb8",
    "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
    "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-   "date": "2026-12-16T20:00:24+00:00",
+   "date": "2026-12-16T20:14:20+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -203,6 +184,25 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T11:39:02+00:00"
+  },
+  {
+   "id": "639e5c9c89d3f8a1",
+   "title": "Canada's population grew 0.1% in 3rd quarter — the second-lowest rate ever for that time frame",
+   "summary": "Slow population growth in the third quarter of this year came second only to the same time period in 2020 during the COVID-19 pandemic, when population fell.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/business/canada-population-growth-second-slowest-9.7464244?cmp=rss",
+   "date": "2026-12-16T20:04:41+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "caption": "",
+    "credit": "",
+    "url": "https://i.cbc.ca/ais/2cff35f4-8e35-4a33-bece-3b5ea4e31a6d,1797450790751/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C461%2C4431%2C2492%29%3B"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T20:14:30+00:00"
   },
   {
    "id": "1354bcaebd13ef49",
@@ -266,7 +266,7 @@
   },
   {
    "id": "0970f3df7a1bafff",
-   "title": "CP NewsAlert: Improving health care a government priority in 2027, PM Carney says",
+   "title": "Improving health care will be a government priority in 2027, Carney says",
    "summary": "OTTAWA - Prime Minister Mark Carney says ensuring equal access to health care will be a primary focus of his government next year.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/cp-newsalert-improving-health-care-a-government-priority-in-2027-pm-carney-says/article_d7c83f60-d708-5635-aabc-f63c2afe5561.html",
@@ -418,9 +418,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/390919ce-b164-4631-bc08-38494ab18327,1797448406855/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C388%2C7441%2C4185%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/390919ce-b164-4631-bc08-38494ab18327,1797448406855/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C388%2C7441%2C4185%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-16T18:49:22+00:00"
@@ -1214,7 +1214,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html",
    "date": "2026-12-16T14:00:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

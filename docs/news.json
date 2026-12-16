@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T15:12:00+00:00",
+ "generatedAt": "2026-12-16T15:21:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -29,7 +29,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/toronto/feed/",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "source": "CTV News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "3bd2221eb7cb4d66",
+   "title": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
+   "summary": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
+   "date": "2026-12-16T15:07:17+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: House of Commons/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/a0fd76d99354071a2608c1b4eff13550d86946c6/817_635_3556_2844/master/3556.jpg?width=700&quality=85&auto=format&fit=max&s=77ed4663bb4e4ec9080bd1a01d6656fb",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T08:51:40+00:00"
+  },
+  {
    "id": "50ec4f4d024fe49a",
    "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
    "summary": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
@@ -177,33 +197,13 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-16T15:12:00+00:00"
-  },
-  {
-   "id": "14809ebff02bfeb8",
-   "title": "US supreme Court will hear Trump’s bid to toss $83 million verdict won by writer E Jean Carroll – live",
-   "summary": "Justices agree to hear US president’s appeal to throw out an $83.3m verdict against him that writer E Jean Carroll won in a defamation lawsuit",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-   "date": "2026-12-16T14:59:37+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://i.guim.co.uk/img/media/532a0c3dc148fb27435ecea760ab3f8f9a8457db/437_0_3948_3160/master/3948.jpg?width=700&quality=85&auto=format&fit=max&s=8adb5297fb48638dc6ed158bdf3c6941",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: Adam Gray/Reuters"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T11:39:02+00:00"
   },
   {
    "id": "5837c5ab20f9ab3c",
@@ -211,7 +211,7 @@
    "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-   "date": "2026-12-16T14:53:17+00:00",
+   "date": "2026-12-16T15:05:32+00:00",
    "topic": "ukraine",
    "region": "world",
    "tags": [],
@@ -224,6 +224,88 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T09:01:07+00:00"
+  },
+  {
+   "id": "9da5eeb04d548556",
+   "title": "BBC will die without licence fee overhaul, says Lisa Nandy",
+   "summary": "Culture secretary confirms every household in UK will have to pay new cheaper TV licence fee UK politics live – latest updates The BBC will die without an overhaul of its funding, the culture secretary has said, as she confirmed every household in the UK…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/media/2026/dec/16/bbc-hq-to-move-out-of-london-as-part-of-major-overhaul-of-corporation",
+   "date": "2026-12-16T15:02:01+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/3d3f84eb0911b7277407ea242cf2e347e24ddbb8/135_0_6154_4921/master/6154.jpg?width=700&quality=85&auto=format&fit=max&s=4f5f18224c53ab661b0782906227dcc9",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Mark Thomas/Alamy Stock Photo/Alamy Live News."
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T15:21:09+00:00"
+  },
+  {
+   "id": "14809ebff02bfeb8",
+   "title": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
+   "summary": "Justices agree to hear US president’s appeal to throw out an $83.3m verdict against him that writer E Jean Carroll won in a defamation lawsuit",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+   "date": "2026-12-16T14:59:37+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Adam Gray/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/532a0c3dc148fb27435ecea760ab3f8f9a8457db/437_0_3948_3160/master/3948.jpg?width=700&quality=85&auto=format&fit=max&s=8adb5297fb48638dc6ed158bdf3c6941",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T11:39:02+00:00"
+  },
+  {
+   "id": "1f4aa6bdfcc6cc38",
+   "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
+   "summary": "A British court sentenced Robinson, whose real name is Stephen Yaxley-Lennon, for harassing two journalists.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
+   "date": "2026-12-16T14:58:11+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2296cfaf64-1797428943.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2296cfaf64-1797428943.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T15:21:09+00:00"
+  },
+  {
+   "id": "c3769e8766c71341",
+   "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+   "summary": "UN sources says two people killed and others injured after UNDOF site was targeted.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
+   "date": "2026-12-16T14:53:16+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2020/09/breaking-news%402x.png?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2020/09/breaking-news%402x.png?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T15:21:09+00:00"
   },
   {
    "id": "650c4195ac8c39ea",
@@ -264,26 +346,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T14:53:39+00:00"
-  },
-  {
-   "id": "3bd2221eb7cb4d66",
-   "title": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
-   "summary": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
-   "date": "2026-12-16T14:38:42+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: House of Commons/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/a0fd76d99354071a2608c1b4eff13550d86946c6/817_635_3556_2844/master/3556.jpg?width=700&quality=85&auto=format&fit=max&s=77ed4663bb4e4ec9080bd1a01d6656fb",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T08:51:40+00:00"
   },
   {
    "id": "107786b0f1e0599d",
@@ -347,14 +409,16 @@
   },
   {
    "id": "4e4104ca86469aa2",
-   "title": "Erdogan says political will growing for Turkiye rejoining F-35 programme",
-   "summary": "This is a breaking news story.",
+   "title": "Turkiye in talks with Indonesia over S-400 systems, says Erdogan",
+   "summary": "Turkish President says Ankara has held talks with Indonesia over selling its Russian-made S-400 missile defence systems.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
    "date": "2026-12-16T14:16:44+00:00",
    "topic": "turkey",
    "region": "world",
-   "tags": [],
+   "tags": [
+    "defence"
+   ],
    "kind": "news",
    "image": {
     "h": 800,
@@ -8085,70 +8149,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-13T21:37:22+00:00"
-  },
-  {
-   "id": "fd87b62935d9f403",
-   "title": "Former PM Paul Martin, who balanced federal budget as finance minister, dead at 88",
-   "summary": "Paul Martin, Canada’s 21st prime minister and one of the most important finance ministers in the country’s history, has died at the age of 88.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/paul-martin-former-prime-minister-dead-88-years-old-9.7460070?cmp=rss",
-   "date": "2026-12-13T21:33:18+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/4c4df57f-01ac-4085-a96e-a90fdb0ff1b6,1797197067466/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C69%2C4214%2C2370%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-13T21:37:22+00:00"
-  },
-  {
-   "id": "e584e85c74f8fe82",
-   "title": "New Israeli government approves official inquiry into Oct. 7 security failures. Here's what it could mean",
-   "summary": "Israel's new government voted on Monday to launch an independent state investigation into the failures that led to one of the country's worst security breaches three years ago, a step resisted by Benjamin Netanyahu's cabinet in power at the time.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/inquiry-oct-7-security-failures-eisenkot-9.7460055?cmp=rss",
-   "date": "2026-12-13T21:26:02+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/57ed2df3-0a18-4937-b673-67d1fd4119cb,1797196299669/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C382%2C4364%2C2454%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-13T21:37:22+00:00"
-  },
-  {
-   "id": "4287848c9aa595be",
-   "title": "Canada’s ‘trusted partner’ reset with India risks sidelining security and democratic values",
-   "summary": "The warm and open-armed reception the Canadian government gave Indian Prime Minister Narendra Modi during his first bilateral visit to Canada in more than a decade would have seemed impossible only two years ago.",
-   "source": "The Conversation",
-   "url": "https://theconversation.com/canadas-trusted-partner-reset-with-india-risks-sidelining-security-and-democratic-values-298847",
-   "date": "2026-12-13T20:45:08+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "trade",
-    "economy",
-    "defence"
-   ],
-   "kind": "analysis",
-   "image": {
-    "h": 600,
-    "small": "https://images.theconversation.com/files/778168/original/file-20261213-62-dtybvo.JPG?ixlib=rb-4.1.1&rect=0%2C126%2C4244%2C2122&q=45&auto=format&h=668&w=640&fit=clip",
-    "url": "https://images.theconversation.com/files/778168/original/file-20261213-62-dtybvo.JPG?ixlib=rb-4.1.1&rect=0%2C126%2C4244%2C2122&q=45&auto=format&h=668&w=1200&fit=clip",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-13T20:58:27+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T01:06:03+00:00",
+ "generatedAt": "2026-12-16T01:15:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,25 @@
  ],
  "items": [
   {
+   "id": "fbc5a9629e862b87",
+   "title": "Report finds nearly 18,000 people received MAID in 2025, annual number may be stabilizing",
+   "summary": "Almost 18,000 people received medical assistance in dying in 2025, according to a new federal report. But as the annual number of MAID cases continues to grow, Ottawa sees evidence that figure may also be starting to level off.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/medical-assistance-in-dying-canada-numbers-report-health-canada-9.7463181?cmp=rss",
+   "date": "2026-12-16T01:05:34+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/80a54b80-2c05-4ecc-ba03-d773f3b327b4,1797376477705/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C1278%2C718%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T01:15:37+00:00"
+  },
+  {
    "id": "0fdd283a3b4f294c",
    "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
    "summary": "Mahdawi, a Columbia University student, faces the 2nd US Circuit Court of Appeals as he fights deportation under Trump.",
@@ -177,10 +196,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-22.47.32-1797353228.jpeg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-22.47.32-1797353228.jpeg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-22.47.32-1797353228.jpeg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-22.47.32-1797353228.jpeg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-16T01:06:03+00:00"
@@ -420,9 +439,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/bc969d1c-6ef6-446e-b916-98ac6ef6547f,1797374951068/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C94%2C1802%2C1013%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/bc969d1c-6ef6-446e-b916-98ac6ef6547f,1797374951068/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C94%2C1802%2C1013%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T23:03:14+00:00"
@@ -8055,28 +8074,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-13T03:02:40+00:00"
-  },
-  {
-   "id": "c844ccbd39d2fe0a",
-   "title": "JD Vance warns CEOs that growing economic inequality will lead to US socialism",
-   "summary": "US vice-president makes speech to executives from IBM, Anthropic and JPMorgan Chase before G20 summit in Florida JD Vance called on corporate executives Saturday to “share in the prosperity” by offering workers “good wages, good paychecks and an opportunity…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
-   "date": "2026-12-13T01:07:39+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Chandan Khanna/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/f3d038243ef1229d2824cce722f903303a4721f9/328_0_3250_2600/master/3250.jpg?width=700&quality=85&auto=format&fit=max&s=67880abf3dc2c73451e80b4cd96e7b2d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-12T19:26:40+00:00"
   }
  ]
 }

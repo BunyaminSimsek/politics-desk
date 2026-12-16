@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T07:19:03+00:00",
+ "generatedAt": "2026-12-16T07:28:14+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/bad66a75bc074a7c1fcf90ed9ec6b22133e86872/297_0_2914_2332/master/2914.jpg?width=700&quality=85&auto=format&fit=max&s=4614ada8cf006aac66788ae7f9dad8fa",
-    "w": 700,
+    "credit": "Photograph: Olivier Hoslet/EPA",
     "h": 560,
-    "credit": "Photograph: Olivier Hoslet/EPA"
+    "url": "https://i.guim.co.uk/img/media/bad66a75bc074a7c1fcf90ed9ec6b22133e86872/297_0_2914_2332/master/2914.jpg?width=700&quality=85&auto=format&fit=max&s=4614ada8cf006aac66788ae7f9dad8fa",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-16T07:19:03+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/ec0fd7735dc4224d79e2e63d257aa88ef2901472/658_0_3940_3152/master/3940.jpg?width=700&quality=85&auto=format&fit=max&s=6e3c79b6939fb776c077ed400bc4f949",
-    "w": 700,
+    "credit": "Photograph: Abir Sultan/EPA",
     "h": 560,
-    "credit": "Photograph: Abir Sultan/EPA"
+    "url": "https://i.guim.co.uk/img/media/ec0fd7735dc4224d79e2e63d257aa88ef2901472/658_0_3940_3152/master/3940.jpg?width=700&quality=85&auto=format&fit=max&s=6e3c79b6939fb776c077ed400bc4f949",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-16T07:19:03+00:00"
@@ -217,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/f7d37e34cb66cc7ad62712fb0056ea8166451de3/126_0_3780_3024/master/3780.jpg?width=700&quality=85&auto=format&fit=max&s=c304af7060baab8dcea2b1e2256753ec",
-    "w": 700,
+    "credit": "Photograph: Peter Dazeley",
     "h": 560,
-    "credit": "Photograph: Peter Dazeley"
+    "url": "https://i.guim.co.uk/img/media/f7d37e34cb66cc7ad62712fb0056ea8166451de3/126_0_3780_3024/master/3780.jpg?width=700&quality=85&auto=format&fit=max&s=c304af7060baab8dcea2b1e2256753ec",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-16T07:19:03+00:00"
@@ -237,10 +237,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/6fe891da65afc988293acca601cda193a4f9e8ce/615_0_3744_2995/master/3744.jpg?width=700&quality=85&auto=format&fit=max&s=88e69268b9eb4e57507d396a9febf8e0",
-    "w": 700,
+    "credit": "Photograph: Maureen McLean/REX/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Maureen McLean/REX/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/6fe891da65afc988293acca601cda193a4f9e8ce/615_0_3744_2995/master/3744.jpg?width=700&quality=85&auto=format&fit=max&s=88e69268b9eb4e57507d396a9febf8e0",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-16T07:19:03+00:00"
@@ -864,10 +864,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a46e/live/04846050-f920-11f1-a177-cdd300155b36.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a46e/live/04846050-f920-11f1-a177-cdd300155b36.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a46e/live/04846050-f920-11f1-a177-cdd300155b36.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a46e/live/04846050-f920-11f1-a177-cdd300155b36.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T23:50:54+00:00"

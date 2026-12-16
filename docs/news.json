@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T01:34:20+00:00",
+ "generatedAt": "2026-12-16T01:44:02+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -65,7 +65,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "Al Jazeera",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -380,9 +380,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/81c47d4c-01d2-4c75-977e-23063bde52a4,1797375455740/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C404%2C7762%2C4366%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/81c47d4c-01d2-4c75-977e-23063bde52a4,1797375455740/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C404%2C7762%2C4366%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-15T23:31:40+00:00"
@@ -639,9 +639,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/e2480a28-54eb-43ef-b18c-48acece7ee18,1797368565623/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C52%2C2730%2C1535%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/e2480a28-54eb-43ef-b18c-48acece7ee18,1797368565623/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C52%2C2730%2C1535%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-15T21:37:52+00:00"
@@ -826,7 +826,7 @@
   {
    "id": "8abbcb04ce3b4cb6",
    "title": "Homelessness 'takes you piece by piece,' former MPP warns",
-   "summary": "Lorenzo Berardinetti hopes the spotlight on his period of homelessness will encourage governments to do more to help the most vulnerable people in society.",
+   "summary": "Lorenzo Berardinetti hopes the spotlight on his period of homelessness will encourage governments to do more to help society's most vulnerable people.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/homelessness-takes-you-piece-by-piece-former-mpp-warns/article_9c3f7b41-8fc3-4ada-9f77-43c441b71c32.html",
    "date": "2026-12-15T20:00:00+00:00",
@@ -1837,7 +1837,7 @@
   {
    "id": "3f64eebcceb5eb7a",
    "title": "Mark Carney and Donald Trump at odds over AI, climate at G20 as trade tensions persist",
-   "summary": "The number of cyberattacks has gone up \"tenfold\" in recent months, Carney said as Canada tries to rally allies to oversee AI development.",
+   "summary": "The number of cyberattacks has gone up \"tenfold\" in recent months, Carney said, as Canada tries to rally allies to oversee AI development.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/cyberattacks-up-tenfold-in-recent-months-mark-carney-says/article_a419a72d-880d-4942-9b3a-34c4d14de719.html",
    "date": "2026-12-15T15:45:00+00:00",
@@ -1848,10 +1848,10 @@
    ],
    "kind": "news",
    "image": {
-    "h": 775,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/06/d06a78ae-7c54-402c-8771-a5d5ee77af43/6b215e74cebfe.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/06/d06a78ae-7c54-402c-8771-a5d5ee77af43/6b215e74cebfe.image.jpg?resize=1200%2C",
-    "w": 1200
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/07/8071fb14-3883-50f5-9f2e-9965cdf32e95/6b21e0b274d48.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 801,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/07/8071fb14-3883-50f5-9f2e-9965cdf32e95/6b21e0b274d48.image.jpg?resize=640%2C"
    },
    "breaking": false,
    "addedAt": "2026-12-15T16:06:48+00:00"

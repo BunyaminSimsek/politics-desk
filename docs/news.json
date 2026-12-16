@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T12:43:29+00:00",
+ "generatedAt": "2026-12-16T12:52:32+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 21
+   "kept": 20
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,66 @@
  ],
  "items": [
   {
+   "id": "b8e1746a99ed3b30",
+   "title": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
+   "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T12:45:48+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T11:48:21+00:00"
+  },
+  {
+   "id": "3bd2221eb7cb4d66",
+   "title": "Lisa Nandy addresses MPs setting out the full details of Burnham’s mandatory £150 BBC licence fee – UK politics live",
+   "summary": "The culture secretary tells MPs BBC ‘will die’ over next decade without licence fee reform Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
+   "date": "2026-12-16T12:44:56+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/583656d05838d457f38c3fa388ace431a9c62a50/449_0_4910_3928/master/4910.jpg?width=700&quality=85&auto=format&fit=max&s=03f66713324b26fd43a4cbe661d89c27",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Henry Nicholls/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T08:51:40+00:00"
+  },
+  {
+   "id": "5837c5ab20f9ab3c",
+   "title": "Zelenskyy arrives in Paris for Ukraine talks with Macron – Europe live",
+   "summary": "US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a ‘great breakthrough’ Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+   "date": "2026-12-16T12:40:47+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Simon Wohlfahrt/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/684aa950f8b453d219ed34dbc60c58c8455ba2a4/467_0_3975_3180/master/3975.jpg?width=700&quality=85&auto=format&fit=max&s=ec3107be2152bd59aecc0f253bf37ff2",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T09:01:07+00:00"
+  },
+  {
    "id": "f9be3853aba23510",
    "title": "US soldier tells court he thought bets on Maduro operation were legal",
    "summary": "Lawyers for Gannon Ken Van Dyke, who is accused of insider trading, say he based his bets on public media reports.",
@@ -177,53 +237,13 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9cd5/live/944036e0-f8c8-11f1-9351-197085b2fea2.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9cd5/live/944036e0-f8c8-11f1-9351-197085b2fea2.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9cd5/live/944036e0-f8c8-11f1-9351-197085b2fea2.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9cd5/live/944036e0-f8c8-11f1-9351-197085b2fea2.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-16T12:43:29+00:00"
-  },
-  {
-   "id": "3bd2221eb7cb4d66",
-   "title": "Haigh and Burghart clash over the government’s BBC licence fee policy at PMQs – UK politics live",
-   "summary": "Culture secretary Lisa Nandy is due to set out the full details of Burnham’s mandatory BBC licence fee after PMQs Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
-   "date": "2026-12-16T12:29:30+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Parliament Live",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/38e25771f4b7cadd3cf7f7c5a691688c8ab2008f/0_0_1667_1333/master/1667.jpg?width=700&quality=85&auto=format&fit=max&s=967f3e2dc88f8eabd3525c839b56875e",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T08:51:40+00:00"
-  },
-  {
-   "id": "5837c5ab20f9ab3c",
-   "title": "Zelenskyy arrives in Paris for Ukraine talks with Macron – Europe live",
-   "summary": "US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a ‘great breakthrough’ Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-   "date": "2026-12-16T12:24:15+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://i.guim.co.uk/img/media/684aa950f8b453d219ed34dbc60c58c8455ba2a4/467_0_3975_3180/master/3975.jpg?width=700&quality=85&auto=format&fit=max&s=ec3107be2152bd59aecc0f253bf37ff2",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: Simon Wohlfahrt/AFP/Getty Images"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T09:01:07+00:00"
   },
   {
    "id": "3a4d88ca5c6b923f",
@@ -252,10 +272,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/9461c787f534c274dd8cf0001c929cb37490086b/575_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=a72149b0054c2c182c7c75593e339304",
-    "w": 700,
+    "credit": "Photograph: Anna Moneymaker/Getty Images",
     "h": 560,
-    "credit": "Photograph: Anna Moneymaker/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/9461c787f534c274dd8cf0001c929cb37490086b/575_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=a72149b0054c2c182c7c75593e339304",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-16T11:39:02+00:00"
@@ -379,26 +399,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T12:25:09+00:00"
-  },
-  {
-   "id": "b8e1746a99ed3b30",
-   "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
-   "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-16T11:36:02+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6f6d/live/a586e1b0-f931-11f1-a6e4-e9bb739c70df.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6f6d/live/a586e1b0-f931-11f1-a6e4-e9bb739c70df.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T11:48:21+00:00"
   },
   {
    "id": "7e40d0f89950089d",
@@ -729,6 +729,21 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-16T09:10:23+00:00"
+  },
+  {
+   "id": "6d0b6720692b5830",
+   "title": "Speaker Mike Johnson delivers farewell speech",
+   "summary": "Mike Johnson delivered his final floor speech as speaker of the House, using the occasion to reflect on an extraordinary three years in which he held the role.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech",
+   "date": "2026-12-16T09:04:12+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-16T12:52:32+00:00"
   },
   {
    "id": "91680ce970b4da35",
@@ -8141,26 +8156,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-13T17:35:36+00:00"
-  },
-  {
-   "id": "8e1dae08a0eeb29c",
-   "title": "Asian communities grapple with what ‘justice for Jacky’ actually looks like",
-   "summary": "Some are calling for more police, while others are urging community investment to tackle the root of anti-Asian hate In many ways, the past two weekends of protests have been reminiscent of weekends during the Covid-19 pandemic .",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/13/justice-for-jacky-jie-cai-liang-asian-hate",
-   "date": "2026-12-13T17:04:11+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Julius Constantine Motal/The Guardian",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/7c6f62b7d5630ff7c8438d50ea45e504bb8a9a79/323_0_3334_2667/master/3334.jpg?width=700&quality=85&auto=format&fit=max&s=4a1226040406c7cceb88375a6bcc6bd9",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-13T12:12:25+00:00"
   }
  ]
 }

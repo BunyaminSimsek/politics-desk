@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T22:45:58+00:00",
+ "generatedAt": "2026-12-16T22:55:34+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,13 +11,13 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "Global News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 19
+   "kept": 21
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,70 @@
  ],
  "items": [
   {
+   "id": "fd9fe18cde84a697",
+   "title": "Democrats release report that denounces US immigration court system and calls for its overhaul",
+   "summary": "Senate report condemns Trump immigration policy and calls immigration court system a ‘deportation machine’ Leading Democrats have denounced what they call the “breakdown” of the US immigration courts under the second Trump administration , in a new report…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/democratic-lawmakers-immigration-court-system-overhaul",
+   "date": "2026-12-16T22:44:23+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/f2e09fde5a622b146f8e97b62fa94a254dcf7354/1000_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=6e9b229f165251440ed2da41b475e758",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Michael M Santiago/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T22:55:34+00:00"
+  },
+  {
+   "id": "b961a13ed710a44a",
+   "title": "Burnham admits he will cut public spending to fund 10-year plan",
+   "summary": "PM says Plan for Britain will involve ‘reprioritisation’, with measures expected to include social care and AI reform Andy Burnham has admitted he will cut public spending to fund his 10-year plan, but described the policy blueprint that will define his…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/16/burnham-admits-he-will-cut-public-spending-to-fund-10-year-plan",
+   "date": "2026-12-16T22:30:56+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/6d8ab8bf1b5b5510dee702656ea48789b30ad824/0_0_4753_3802/master/4753.jpg?width=700&quality=85&auto=format&fit=max&s=87236067fb2553b75e0fded7dcedb097",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Henry Nicholls/Pool AFP/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T22:55:34+00:00"
+  },
+  {
+   "id": "8a4e83d57d12c88c",
+   "title": "What to expect in Andy Burnham’s 10-year plan",
+   "summary": "The prime minister will unveil his long-awaited blueprint, and is expected to have plans for housing, energy, AI and ties with Europe Andy Burnham’s 10-year plan is coming, and just before Christmas as promised.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan",
+   "date": "2026-12-16T22:30:56+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/d6d9b54566390d42f4d00eb728ab7cdbd2726a3b/161_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=c0721ea0ed9a5db1ff165813bfbe2807",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: WPA/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T22:55:34+00:00"
+  },
+  {
    "id": "fc3b27a86f4dbcce",
    "title": "Ethics commissioner fines Mark Carney $100 for delayed disclosure",
    "summary": "The federal ethics watchdog fined the prime minister over a delay disclosing his friendship with the head of a company that got a $2.3 billion government contract.",
@@ -177,10 +241,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/65/d654b883-3afe-5921-b500-fc5a208ac24e/6b22e7e609673.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 836,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/65/d654b883-3afe-5921-b500-fc5a208ac24e/6b22e7e609673.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/65/d654b883-3afe-5921-b500-fc5a208ac24e/6b22e7e609673.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/65/d654b883-3afe-5921-b500-fc5a208ac24e/6b22e7e609673.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-16T22:45:58+00:00"
@@ -584,9 +648,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/4528a4ec-983f-4293-97b7-e4bf4fab3333,1797451789355/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C137%2C5941%2C3341%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/4528a4ec-983f-4293-97b7-e4bf4fab3333,1797451789355/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C137%2C5941%2C3341%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-16T20:43:02+00:00"
@@ -927,9 +991,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/0db67704-170e-45da-bd8f-b198c19f2e92,1797445479480/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C589%2C5655%2C3180%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/0db67704-170e-45da-bd8f-b198c19f2e92,1797445479480/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C589%2C5655%2C3180%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-16T18:39:43+00:00"
@@ -8083,68 +8147,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T14:30:58+00:00"
-  },
-  {
-   "id": "70ae7301b2b86db6",
-   "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
-   "summary": "Judge Tarek Bitar has issued summonses for ex-prime minister Hassan Diab and others.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
-   "date": "2026-12-14T11:58:35+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-1227913048-1797244899.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-1227913048-1797244899.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T12:21:34+00:00"
-  },
-  {
-   "id": "f4c69120e0486502",
-   "title": "From dawn to dusk, survivors and families find light after darkness of Bondi terror attack",
-   "summary": "Around 1,000 people gather at the site of the massacre, while a new Sefer Torah is dedicated to victims at Sydney’s Great Synagogue Get our breaking news email , free app or daily news podcast At 6:42pm on Bondi Beach, with the evening sun overhead, close to…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/14/from-dawn-to-dusk-survivors-and-families-find-light-after-darkness-of-bondi-terror-attack-ntwnfb",
-   "date": "2026-12-14T11:44:39+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Dean Lewins/AAP/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/d0682d3de4664df2bd2529997ba4ab58e9188077/741_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=07338528c907aeee6250a22ea37a2396",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T12:03:05+00:00"
-  },
-  {
-   "id": "eb6d0f0582700e71",
-   "title": "Israeli activist takes a stand against occupation by refusing army service",
-   "summary": "Israeli activist Bar Zvirin said he refused to join the Israeli military due to the ongoing occupation in Palestine.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-activist-takes-a-stand-against-occupation-by-refusing-army-service?traffic_source=rss",
-   "date": "2026-12-14T11:43:37+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797248588.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797248588.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T12:03:05+00:00"
   }
  ]
 }

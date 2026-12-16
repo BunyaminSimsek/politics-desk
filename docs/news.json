@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T02:12:18+00:00",
+ "generatedAt": "2026-12-16T02:21:32+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "f1720fc716ef51f8",
+   "title": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
+   "summary": "Kataib Hezbollah-linked fighters given 72 hours to move to designated camps and report to government security unit.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss",
+   "date": "2026-12-16T02:07:14+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T060019Z_2095918883_RC2NROAMHO9O_RTRMADP_3_IRAQ-ZAIDI-MILITIA-1797375341.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T060019Z_2095918883_RC2NROAMHO9O_RTRMADP_3_IRAQ-ZAIDI-MILITIA-1797375341.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T02:21:32+00:00"
+  },
+  {
+   "id": "85cbf9941794cde8",
+   "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
+   "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+   "date": "2026-12-16T02:04:54+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Chandan Khanna/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=114907b3428568b46d97bada449647d4",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-15T11:37:29+00:00"
+  },
+  {
    "id": "87523e24da4f9579",
    "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
    "summary": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity.",
@@ -177,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F6b%2Fa0%2F3343770c48138d851c965adcce0c%2Fgettyimages-2299615542.jpg",
-    "w": 1024,
     "h": 683,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F6b%2Fa0%2F3343770c48138d851c965adcce0c%2Fgettyimages-2299615542.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F6b%2Fa0%2F3343770c48138d851c965adcce0c%2Fgettyimages-2299615542.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F6b%2Fa0%2F3343770c48138d851c965adcce0c%2Fgettyimages-2299615542.jpg",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-12-16T02:12:18+00:00"
@@ -224,26 +264,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T01:53:33+00:00"
-  },
-  {
-   "id": "85cbf9941794cde8",
-   "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
-   "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-   "date": "2026-12-16T01:12:37+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Chandan Khanna/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=114907b3428568b46d97bada449647d4",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T11:37:29+00:00"
   },
   {
    "id": "fbc5a9629e862b87",

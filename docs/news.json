@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T14:34:55+00:00",
+ "generatedAt": "2026-12-16T14:44:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -211,16 +211,16 @@
    "summary": "The lawsuit filed by Kentucky, New Mexico, New ⁠Hampshire, and Rhode Island targets OpenAI, Anthropic, Alphabet’s Google, Meta, SpaceX and Chinese rivals including Alibaba and DeepSeek",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-   "date": "2026-12-16T14:25:33+00:00",
+   "date": "2026-12-16T14:24:53+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/314baf56623687b07bb396591b0dfe06777f8d2f/392_0_3342_2675/master/3342.jpg?width=700&quality=85&auto=format&fit=max&s=59383470bb9b365cd31b0d356da0069c",
-    "w": 700,
+    "credit": "Photograph: Kevin Dietsch/Getty Images",
     "h": 560,
-    "credit": "Photograph: Kevin Dietsch/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/314baf56623687b07bb396591b0dfe06777f8d2f/392_0_3342_2675/master/3342.jpg?width=700&quality=85&auto=format&fit=max&s=59383470bb9b365cd31b0d356da0069c",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-16T11:39:02+00:00"
@@ -246,6 +246,26 @@
    "addedAt": "2026-12-16T11:48:21+00:00"
   },
   {
+   "id": "4e4104ca86469aa2",
+   "title": "Erdogan says political will growing for Turkiye rejoining F-35 programme",
+   "summary": "This is a breaking news story.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
+   "date": "2026-12-16T14:16:44+00:00",
+   "topic": "turkey",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261215__E2JF2T3__v4__HighRes__TopshotUsPoliticsDiplomacyG20-1-1797354682.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261215__E2JF2T3__v4__HighRes__TopshotUsPoliticsDiplomacyG20-1-1797354682.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T14:44:27+00:00"
+  },
+  {
    "id": "f2ee2ebf8c189342",
    "title": "Ford pushes Carney for stronger home invasion self-defence rules in letter",
    "summary": "Ontario Premier Doug Ford is urging Prime Minister Mark Carney to amend the Criminal Code to provide stronger protections for residents who defend themselves using force during a home invasion.",
@@ -267,13 +287,33 @@
    "addedAt": "2026-12-16T14:25:22+00:00"
   },
   {
+   "id": "1152ed5b94006304",
+   "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+   "summary": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
+   "date": "2026-12-16T14:04:07+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b227514-1797420308.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b227514-1797420308.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T14:44:27+00:00"
+  },
+  {
    "id": "008658464c51a43f",
    "title": "Doug Ford demands Mark Carney beef up Criminal Code to target home invasions",
    "summary": "Ford says forced entry and the presence of children should be considered in determining the reasonableness of defensive actions in a home invasion.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html",
    "date": "2026-12-16T14:00:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -656,9 +696,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/265af121-6a20-4783-857b-af8c4884e3ec,1797384304198/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C229%2C3000%2C1687%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/265af121-6a20-4783-857b-af8c4884e3ec,1797384304198/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C229%2C3000%2C1687%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-16T14:34:55+00:00"
@@ -8109,48 +8149,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-13T20:13:46+00:00"
-  },
-  {
-   "id": "168d0f30ed2e0d51",
-   "title": "Rebranding Israel: The myth of ‘moderate’ Eisenkot",
-   "summary": "Incoming Prime Minister Gadi Eisenkot is being cast as Israel's redemption.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss",
-   "date": "2026-12-13T19:30:00+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797176693.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797176693.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-13T19:45:28+00:00"
-  },
-  {
-   "id": "3035f7c9861b8bdb",
-   "title": "Woman killed by off-duty US border patrol officer was a paraeducator and mother",
-   "summary": "Olivia Kim Quinn remembered as ‘valued member’ of San Francisco schools after reported road-rage shooting by off-duty agent The woman fatally shot by an off-duty Customs and Border Protection (CBP) officer in San Francisco on Friday was Olivia Kim Quinn, 50…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/13/woman-killed-off-duty-border-patrol-officer-san-francisco",
-   "date": "2026-12-13T19:17:55+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Stephen Lam/San Francisco Chronicle/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/c9ff1a5c10d9a1445c395364904b4ca047f2dcf3/1891_609_4055_3244/master/4055.jpg?width=700&quality=85&auto=format&fit=max&s=d888363530642af33372212439f02f2d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-13T19:45:28+00:00"
   }
  ]
 }

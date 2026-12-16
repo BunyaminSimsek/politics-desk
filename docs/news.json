@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T22:08:04+00:00",
+ "generatedAt": "2026-12-16T22:17:41+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,46 @@
   }
  ],
  "items": [
+  {
+   "id": "a14663ab6a52f89f",
+   "title": "Some personal info accessed in Alberta government cybersecurity breach",
+   "summary": "Technology Minister Nate Glubish, in a statement posted online Wednesday, didn't say how many people have been affected or provide details on the information accessed.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12195530/alberta-government-cyberattack/",
+   "date": "2026-12-16T22:08:18+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/8779d38e777a9e95301f881b1bbb0de9e46780414a4c1a6f18804716fcce254f.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024,
+    "h": 682,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/8779d38e777a9e95301f881b1bbb0de9e46780414a4c1a6f18804716fcce254f.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T22:17:41+00:00"
+  },
+  {
+   "id": "d214c2197c8ffdde",
+   "title": "Australian cyber-attacks: Labor tells Australians to ‘shop normally’ and says it is not urging UK-style stockpile of food and esssentials",
+   "summary": "A wave of cyber-attacks has targeted more than 30 Australian organisations, government departments and agencies in recent weeks Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+   "date": "2026-12-16T21:59:34+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Mick Tsikas/AAP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/0660632697ba201a27cafc7d122c67d016cce957/538_0_6073_4861/master/6073.jpg?width=700&quality=85&auto=format&fit=max&s=f8d7fc713cb1b5180dbae2ed84b28cd1",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T21:49:18+00:00"
+  },
   {
    "id": "3892135b7f26d812",
    "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
@@ -254,26 +294,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T18:29:55+00:00"
-  },
-  {
-   "id": "d214c2197c8ffdde",
-   "title": "Australian cyber-attacks: Labor tells Australians to ‘shop normally’ and says it is not urging UK-style stockpile of food and esssentials",
-   "summary": "A wave of cyber-attacks has targeted more than 30 Australian organisations, government departments and agencies in recent weeks Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator, Dave Sharma , who is the deputy chair…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-   "date": "2026-12-16T21:44:22+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mick Tsikas/AAP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/0660632697ba201a27cafc7d122c67d016cce957/538_0_6073_4861/master/6073.jpg?width=700&quality=85&auto=format&fit=max&s=f8d7fc713cb1b5180dbae2ed84b28cd1",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T21:49:18+00:00"
   },
   {
    "id": "4f9e43c20892aa17",
@@ -615,7 +635,7 @@
     "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T173708Z_1154510504_RC249PA63NDW_RTRMADP_3_SYRIA-SECURITY-ISRAEL-UN-1797442876.jpg?resize=1200%2C800",
     "w": 1200
    },
-   "breaking": true,
+   "breaking": false,
    "addedAt": "2026-12-16T20:33:28+00:00"
   },
   {
@@ -650,9 +670,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/2cff35f4-8e35-4a33-bece-3b5ea4e31a6d,1797450790751/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C461%2C4431%2C2492%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/2cff35f4-8e35-4a33-bece-3b5ea4e31a6d,1797450790751/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C461%2C4431%2C2492%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-16T20:14:30+00:00"
@@ -831,9 +851,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/390919ce-b164-4631-bc08-38494ab18327,1797448406855/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C388%2C7441%2C4185%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/390919ce-b164-4631-bc08-38494ab18327,1797448406855/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C388%2C7441%2C4185%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-16T18:49:22+00:00"
@@ -8130,26 +8150,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T11:35:19+00:00"
-  },
-  {
-   "id": "1c87051add180265",
-   "title": "Ford government faces increasing pressure to extend home buyers HST rebate beyond April",
-   "summary": "The uptick in sales – 16,000 since the program began, doubling the number from 2025 – is driving up calls for an extension to keep the bottom from falling out in 2027 and beyond.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12190805/ford-government-faces-increasing-pressure-to-extend-home-buyers-hst-rebate-beyond-april/",
-   "date": "2026-12-14T11:00:25+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2024/09/IMG_8613.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2024/09/IMG_8613.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T11:07:18+00:00"
   }
  ]
 }

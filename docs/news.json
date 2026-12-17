@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T14:42:44+00:00",
+ "generatedAt": "2026-12-17T14:51:51+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "eb75ac07df8727e0",
+   "title": "Trump doubles down on his last-minute veto of Epstein bill as House moves toward override vote – live",
+   "summary": "President calls his last-minute veto ‘courageous’; Republican House speaker to call vote to override it House to vote on overriding Trump veto of Epstein bill",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+   "date": "2026-12-17T14:42:03+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Kevin Lamarque/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/cdf37d950016407d737ca39198bf61da1c38cdf9/986_0_6604_5282/master/6604.jpg?width=700&quality=85&auto=format&fit=max&s=4eac54cb16bdc360512af7cc7676b26c",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T11:07:25+00:00"
+  },
+  {
    "id": "18d6d131a75116e9",
    "title": "Singapore set to open high commission office in Canada",
    "summary": "Singapore's Prime Minister Lawrence Wong announced the opening of the office during a meeting with Prime Minister Mark Carney on Wednesday.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/a4ebda4e664167a49542a63b5dbf08f433c349aeb89ef7d4fb267aab3961c8de_d38c1b.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/a4ebda4e664167a49542a63b5dbf08f433c349aeb89ef7d4fb267aab3961c8de_d38c1b.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/a4ebda4e664167a49542a63b5dbf08f433c349aeb89ef7d4fb267aab3961c8de_d38c1b.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/a4ebda4e664167a49542a63b5dbf08f433c349aeb89ef7d4fb267aab3961c8de_d38c1b.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-12-17T14:42:44+00:00"
@@ -197,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/cellphone-5-e1797518061973.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/cellphone-5-e1797518061973.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/cellphone-5-e1797518061973.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/cellphone-5-e1797518061973.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-17T14:42:44+00:00"
@@ -217,10 +237,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/e636ac45c4ffc9e412ce2faa3be6ea40162326d9/178_0_3857_3085/master/3857.jpg?width=700&quality=85&auto=format&fit=max&s=dd213a2c048d98b677defcea12a4c14b",
-    "w": 700,
+    "credit": "Photograph: WPA/Getty Images",
     "h": 560,
-    "credit": "Photograph: WPA/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/e636ac45c4ffc9e412ce2faa3be6ea40162326d9/178_0_3857_3085/master/3857.jpg?width=700&quality=85&auto=format&fit=max&s=dd213a2c048d98b677defcea12a4c14b",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-17T08:21:41+00:00"
@@ -257,33 +277,13 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b23e412-1797514258.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b23e412-1797514258.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b23e412-1797514258.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b23e412-1797514258.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-17T14:42:44+00:00"
-  },
-  {
-   "id": "eb75ac07df8727e0",
-   "title": "Trump doubles down on his last-minute veto of Epstein bill as House moves toward override vote – live",
-   "summary": "President calls his last-minute veto ‘courageous’; Republican House speaker to call vote to override it",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "date": "2026-12-17T14:21:39+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kevin Lamarque/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/cdf37d950016407d737ca39198bf61da1c38cdf9/986_0_6604_5282/master/6604.jpg?width=700&quality=85&auto=format&fit=max&s=4eac54cb16bdc360512af7cc7676b26c",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T11:07:25+00:00"
   },
   {
    "id": "28e11ba5287752c4",
@@ -408,7 +408,7 @@
   },
   {
    "id": "de626f2fc420a818",
-   "title": "LIVE: Congress to vote as Trump pledges repeated vetoes of Epstein bills",
+   "title": "LIVE: US Congress debates overruling Trump veto against Epstein bill",
    "summary": "Amid controversy, Trump opposes Epstein records bill, saying it won't enhance public transparency as intended.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T16:15:51+00:00",
+ "generatedAt": "2026-12-17T16:25:18+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 27
+   "kept": 29
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,68 @@
  ],
  "items": [
   {
+   "id": "4010a9edc5a95ab7",
+   "title": "Bank of England leaves interest rates on hold at 4%",
+   "summary": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy Business live – latest updates The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+   "date": "2026-12-17T16:19:44+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Thomas Krych/ZUMA Press Wire/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/aa200c01fe952f79c219cafd9b1c79cfde58ce2b/143_252_6183_4950/master/6183.jpg?width=700&quality=85&auto=format&fit=max&s=dfc4163643647af6dd351009f530bd25",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T12:13:15+00:00"
+  },
+  {
+   "id": "ff9b599f1e3a4b0c",
+   "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
+   "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+   "date": "2026-12-17T16:16:07+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/ec19a0baf9d42ef73e023488dd877b680687b5cf/382_0_3154_2524/master/3154.jpg?width=700&quality=85&auto=format&fit=max&s=5d52bcf79082f728e98c7cb1e14e3f31",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Chris Jackson/PA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T08:21:41+00:00"
+  },
+  {
+   "id": "21bed021720df454",
+   "title": "Macron condemns antisemitism and lauds Holocaust survivor at tribute attended by National Rally",
+   "summary": "French president says Ginette Kolinka, who died last week aged 101, was a ‘voice against oblivion’ Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a state tribute to one of France’s last…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
+   "date": "2026-12-17T16:09:50+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/e1902564e026d63268efdfbca127b6394f00715d/491_0_4911_3929/master/4911.jpg?width=700&quality=85&auto=format&fit=max&s=90b5a258f43e18589134c927d91ab491",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Raphaël Lafargue/ABACA/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T16:25:18+00:00"
+  },
+  {
    "id": "5259b40fc02bb705",
    "title": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation",
    "summary": "NPR speaks with Dani Bensky, a survivor of Jeffrey Epstein's abuse, about President Trump's late night veto of Epstein transparency legislation.",
@@ -197,7 +259,7 @@
     "url": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=3bc7cec4fc4ddbfc839ae20e43a994b1",
     "w": 700
    },
-   "breaking": false,
+   "breaking": true,
    "addedAt": "2026-12-17T11:07:25+00:00"
   },
   {
@@ -239,26 +301,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T14:33:30+00:00"
-  },
-  {
-   "id": "ff9b599f1e3a4b0c",
-   "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
-   "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-   "date": "2026-12-17T15:55:19+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: House of Commons/PA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/7d308b126d214c0c4debd27e859ee7caf1d85ab6/0_0_6165_4932/master/6165.jpg?width=700&quality=85&auto=format&fit=max&s=4c33231f5a1ea6a2af777f6965d1ef74",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T08:21:41+00:00"
   },
   {
    "id": "b60da68bb8265363",
@@ -424,14 +466,16 @@
   },
   {
    "id": "dc4d4192a8d0db79",
-   "title": "Executive Alice Huang expected to be indicted over Nvidia scandal, Lutnick says",
+   "title": "Suspected Chinese spy expected to be indicted over Nvidia scandal, Lutnick says",
    "summary": "US commerce secretary accused of boosting Nvidia at contentious hearing before Senate banking committee Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, told senators on Thursday…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
    "date": "2026-12-17T15:03:56+00:00",
-   "topic": "us",
+   "topic": "asia",
    "region": "world",
-   "tags": [],
+   "tags": [
+    "defence"
+   ],
    "kind": "news",
    "image": {
     "credit": "Photograph: Brendan Smialowski/AFP/Getty Images",
@@ -594,9 +638,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/0c1dab0c-9339-4f5b-acda-90225580a662,1797515385524/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C75%2C5901%2C3319%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/0c1dab0c-9339-4f5b-acda-90225580a662,1797515385524/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C75%2C5901%2C3319%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-17T14:23:39+00:00"
@@ -638,7 +682,7 @@
     "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
     "w": 1200
    },
-   "breaking": true,
+   "breaking": false,
    "addedAt": "2026-12-17T05:17:52+00:00"
   },
   {
@@ -744,28 +788,6 @@
    "addedAt": "2026-12-17T13:27:30+00:00"
   },
   {
-   "id": "4010a9edc5a95ab7",
-   "title": "Bank of England leaves interest rates on hold at 4%",
-   "summary": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy Business live – latest updates The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-   "date": "2026-12-17T13:03:21+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Thomas Krych/ZUMA Press Wire/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/aa200c01fe952f79c219cafd9b1c79cfde58ce2b/143_252_6183_4950/master/6183.jpg?width=700&quality=85&auto=format&fit=max&s=dfc4163643647af6dd351009f530bd25",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T12:13:15+00:00"
-  },
-  {
    "id": "8b072b20060abf0c",
    "title": "A mother battles Louisiana’s eviction maze to stay in her home – photo essay",
    "summary": "Raven Celestine faced an eviction from her subsidized apartment after being accused of violating her lease – the Guardian followed her fight for justice Continue reading...",
@@ -847,8 +869,8 @@
   },
   {
    "id": "2adc11867e96da97",
-   "title": "Donald Trump vetoes Epstein files bill, daring Congress to override",
-   "summary": "President Donald Trump on Wednesday vetoed a bill that had sought to compel his administration to release more records on Jeffrey Epstein.",
+   "title": "U.S. House of Representatives votes to override Trump’s Epstein files veto",
+   "summary": "U.S. President Donald Trump on Wednesday vetoed a bill that had sought to compel his administration to release more records on Jeffrey Epstein.",
    "source": "Global News",
    "url": "https://globalnews.ca/news/12196204/epstein-files-bill-veto-trump/",
    "date": "2026-12-17T12:28:05+00:00",
@@ -857,10 +879,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "h": 768,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/86fef8da230299de6ca60c324b67010e58d513834609a523ea0ec4cb083a736a.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/86fef8da230299de6ca60c324b67010e58d513834609a523ea0ec4cb083a736a.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 908
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Trump-veto-Epstein-files.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Trump-veto-Epstein-files.jpg?w=640&h=427&crop=1&quality=70&strip=all"
    },
    "breaking": false,
    "addedAt": "2026-12-17T12:31:47+00:00"
@@ -8118,26 +8140,6 @@
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/14a0bc5728a24a6595d6b404a758bfbbd6e62067/492_0_4917_3933/master/4917.jpg?width=700&quality=85&auto=format&fit=max&s=a4a14a1ef1d20e305fc036ae491a8c8a",
     "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T11:09:22+00:00"
-  },
-  {
-   "id": "db81e7b6d2d5dffe",
-   "title": "Palestine Weekly: Eisenkot takes office, but few changes on the ground",
-   "summary": "Israel's new government has promised a break from the Netanyahu regime, but killings in Gaza continue.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground?traffic_source=rss",
-   "date": "2026-12-15T10:47:38+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b20dc79-1797315705.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b20dc79-1797315705.jpg?resize=1200%2C800",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-15T11:09:22+00:00"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T18:36:22+00:00",
+ "generatedAt": "2026-12-17T18:45:30+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg",
-    "w": 1200,
     "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-17T18:36:22+00:00"
@@ -257,10 +257,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a9b5/live/209fff80-fa45-11f1-857b-116d6e26972c.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a9b5/live/209fff80-fa45-11f1-857b-116d6e26972c.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a9b5/live/209fff80-fa45-11f1-857b-116d6e26972c.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a9b5/live/209fff80-fa45-11f1-857b-116d6e26972c.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-17T18:36:22+00:00"

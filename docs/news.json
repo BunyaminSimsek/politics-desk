@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T16:44:04+00:00",
+ "generatedAt": "2026-12-17T16:53:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,32 +166,12 @@
  ],
  "items": [
   {
-   "id": "2e4e500de1abd52e",
-   "title": "Mark Carney fined $100 for failing to disclose friendship with Telesat CEO",
-   "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
-   "date": "2026-12-17T16:38:44+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://i.guim.co.uk/img/media/3a24769b0834d2309a4b7e69709e5d154b732765/625_0_6251_5004/master/6251.jpg?width=700&quality=85&auto=format&fit=max&s=4d11e062e88a9642637ba0e6b5c85f77",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: Canadian Press/Shutterstock"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T16:44:04+00:00"
-  },
-  {
    "id": "ff9b599f1e3a4b0c",
    "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
    "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-   "date": "2026-12-17T16:30:04+00:00",
+   "date": "2026-12-17T16:44:37+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
@@ -204,6 +184,48 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T08:21:41+00:00"
+  },
+  {
+   "id": "2e4e500de1abd52e",
+   "title": "Mark Carney fined $100 for failing to disclose friendship with Telesat CEO",
+   "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
+   "date": "2026-12-17T16:38:44+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Canadian Press/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/3a24769b0834d2309a4b7e69709e5d154b732765/625_0_6251_5004/master/6251.jpg?width=700&quality=85&auto=format&fit=max&s=4d11e062e88a9642637ba0e6b5c85f77",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T16:44:04+00:00"
+  },
+  {
+   "id": "dc4d4192a8d0db79",
+   "title": "Suspected Chinese spy expected to be indicted over Nvidia scandal, Lutnick says",
+   "summary": "US commerce secretary accused of boosting Nvidia at contentious hearing before Senate banking committee Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, told senators on Thursday…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+   "date": "2026-12-17T16:36:45+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Brendan Smialowski/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=700&quality=85&auto=format&fit=max&s=5c82d381d91787fe2108ec23236ecbe9",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T11:07:25+00:00"
   },
   {
    "id": "b1f7efaa36595651",
@@ -525,28 +547,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T09:45:01+00:00"
-  },
-  {
-   "id": "dc4d4192a8d0db79",
-   "title": "Suspected Chinese spy expected to be indicted over Nvidia scandal, Lutnick says",
-   "summary": "US commerce secretary accused of boosting Nvidia at contentious hearing before Senate banking committee Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, told senators on Thursday…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-   "date": "2026-12-17T15:03:56+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Brendan Smialowski/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=700&quality=85&auto=format&fit=max&s=5c82d381d91787fe2108ec23236ecbe9",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T11:07:25+00:00"
   },
   {
    "id": "baf8652ce2098e68",

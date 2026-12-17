@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T15:19:40+00:00",
+ "generatedAt": "2026-12-17T15:28:54+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -199,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/4f497c13980804a7f54ab89edb0c2b2efec1a4dd/1001_0_7282_5825/master/7282.jpg?width=700&quality=85&auto=format&fit=max&s=82c2ea0759b0354c6b3990a89e817cdf",
-    "w": 700,
+    "credit": "Photograph: mauritius images GmbH/Alamy",
     "h": 560,
-    "credit": "Photograph: mauritius images GmbH/Alamy"
+    "url": "https://i.guim.co.uk/img/media/4f497c13980804a7f54ab89edb0c2b2efec1a4dd/1001_0_7282_5825/master/7282.jpg?width=700&quality=85&auto=format&fit=max&s=82c2ea0759b0354c6b3990a89e817cdf",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-17T15:19:40+00:00"
@@ -219,13 +219,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/7d308b126d214c0c4debd27e859ee7caf1d85ab6/0_0_6165_4932/master/6165.jpg?width=700&quality=85&auto=format&fit=max&s=4c33231f5a1ea6a2af777f6965d1ef74",
-    "w": 700,
+    "credit": "Photograph: House of Commons/PA",
     "h": 560,
-    "credit": "Photograph: House of Commons/PA"
+    "url": "https://i.guim.co.uk/img/media/7d308b126d214c0c4debd27e859ee7caf1d85ab6/0_0_6165_4932/master/6165.jpg?width=700&quality=85&auto=format&fit=max&s=4c33231f5a1ea6a2af777f6965d1ef74",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-17T08:21:41+00:00"
+  },
+  {
+   "id": "d5243893d8dfc500",
+   "title": "Jobs Minister Patty Hajdu says she understands unions' anxiety over C-39",
+   "summary": "OTTAWA - Jobs Minister Patty Hajdu says she understands the fear and anxiety some unions are feeling over newly passed legislation affecting the labour landscape in Canada.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/jobs-minister-patty-hajdu-says-she-understands-unions-anxiety-over-c-39/article_2379012c-a6ef-5c26-a780-18b166eb1d67.html",
+   "date": "2026-12-17T15:09:51+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/1f/51f0fb5a-02bf-5f65-9fcb-df7bd8001165/6b23fc751aa9e.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 858,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/1f/51f0fb5a-02bf-5f65-9fcb-df7bd8001165/6b23fc751aa9e.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T15:28:54+00:00"
   },
   {
    "id": "3205ee5120369ac2",
@@ -270,7 +290,7 @@
   {
    "id": "dc4d4192a8d0db79",
    "title": "Executive Alice Huang expected to be indicted over Nvidia scandal, Lutnick says",
-   "summary": "US commerce secretary accused of boosting Nvidia at contentious hearing before Senate banking committee Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, told senators on Thursday that he expected Alice Huang, the Chinese executive at…",
+   "summary": "US commerce secretary accused of boosting Nvidia at contentious hearing before Senate banking committee Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, told senators on Thursday…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
    "date": "2026-12-17T15:03:56+00:00",
@@ -279,10 +299,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=700&quality=85&auto=format&fit=max&s=5c82d381d91787fe2108ec23236ecbe9",
-    "w": 700,
+    "credit": "Photograph: Brendan Smialowski/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Brendan Smialowski/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=700&quality=85&auto=format&fit=max&s=5c82d381d91787fe2108ec23236ecbe9",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-17T11:07:25+00:00"
@@ -600,10 +620,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-17T14:33:30+00:00"
@@ -8128,26 +8148,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T10:14:28+00:00"
-  },
-  {
-   "id": "7b8fc20b469e3d84",
-   "title": "Doug Ford's Christmas gift to himself? An extended holiday from democracy",
-   "summary": "This is the new normal, but it’s still abnormal, Martin Regg Cohn writes.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/political-opinion/doug-ford-s-christmas-gift-to-himself-an-extended-holiday-from-democracy/article_49cf7b4d-aaeb-469d-bd22-02ade73231d3.html",
-   "date": "2026-12-15T10:00:00+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/e8/0e8c5a9a-af23-513a-a98c-b71fbb4897cc/6b2060ca7228a.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/e8/0e8c5a9a-af23-513a-a98c-b71fbb4897cc/6b2060ca7228a.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T10:05:17+00:00"
   }
  ]
 }

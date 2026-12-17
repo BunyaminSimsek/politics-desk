@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T07:45:05+00:00",
+ "generatedAt": "2026-12-17T07:54:11+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,13 +11,13 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 0
+   "kept": 8
   },
   {
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 0
+   "kept": 8
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -168,7 +168,7 @@
   {
    "id": "173b696c59b59b86",
    "title": "Trump vetoes Epstein files bill minutes before deadline",
-   "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+   "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-17T07:32:21+00:00",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
+    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
-    "w": 1200
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg"
    },
    "breaking": true,
    "addedAt": "2026-12-17T05:17:52+00:00"
@@ -1533,7 +1533,7 @@
    "id": "563411193e5de6e0",
    "title": "No Victoria Cross for Canada's Afghan war heroes, review concludes",
    "summary": "An independent review panel has rejected upgrading any of the 20 Stars of Military Valour awarded to Canadian soldiers during the Afghanistan war to the Victoria Cross. The decision follows a grassroots campaign to recognize the late Pte. Jess Larochelle.",
-   "source": "CBC News",
+   "source": "CBC World",
    "url": "https://www.cbc.ca/news/politics/war-medals-review-victoria-cross-canada-9.7464346?cmp=rss",
    "date": "2026-12-16T21:00:00+00:00",
    "topic": "federal",
@@ -1555,7 +1555,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html",
    "date": "2026-12-16T21:00:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -2309,7 +2309,7 @@
    "id": "d482e5bef17e3def",
    "title": "Airport privatization closer to reality after Ottawa tables new oversight measures",
    "summary": "The federal government is taking the next step toward airport privatization, expanding cabinet powers over airport authorities as part of a massive omnibus bill.",
-   "source": "CBC News",
+   "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/politics/airport-privatization-oversight-measures-9.7463854?cmp=rss",
    "date": "2026-12-16T16:21:12+00:00",
    "topic": "federal",
@@ -2673,7 +2673,7 @@
    "id": "f2ee2ebf8c189342",
    "title": "Ford pushes Carney for stronger home invasion self-defence rules in letter",
    "summary": "Ontario Premier Doug Ford is urging Prime Minister Mark Carney to amend the Criminal Code to provide stronger protections for residents who defend themselves using force during a home invasion.",
-   "source": "CBC News",
+   "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ford-carney-letter-self-defence-home-invasions-9.7463587?cmp=rss",
    "date": "2026-12-16T14:16:41+00:00",
    "topic": "federal",
@@ -3294,11 +3294,11 @@
    "id": "88531f7f7bc43d86",
    "title": "G20 leaders put differences with Trump on full display at summit",
    "summary": "Perhaps U.S. President Donald Trump thought that hosting the G20 summit at one of his Florida golf courses, then wining and dining the invited leaders at his Mar-a-Lago resort would persuade world leaders to say only nice things out loud. It did not.",
-   "source": "CBC News",
+   "source": "CBC World",
    "url": "https://www.cbc.ca/news/world/trump-g20-summit-9.7462239?cmp=rss",
    "date": "2026-12-16T09:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
+   "topic": "us",
+   "region": "world",
    "tags": [],
    "kind": "news",
    "image": {

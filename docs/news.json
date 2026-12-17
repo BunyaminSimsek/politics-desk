@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T17:02:17+00:00",
+ "generatedAt": "2026-12-17T17:11:53+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 30
+   "kept": 29
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -177,13 +177,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/08/CP176714442.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/08/CP176714442.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/08/CP176714442.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/08/CP176714442.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-17T17:02:17+00:00"
+  },
+  {
+   "id": "ff9b599f1e3a4b0c",
+   "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
+   "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+   "date": "2026-12-17T16:52:54+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Chris Jackson/PA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/ec19a0baf9d42ef73e023488dd877b680687b5cf/382_0_3154_2524/master/3154.jpg?width=700&quality=85&auto=format&fit=max&s=5d52bcf79082f728e98c7cb1e14e3f31",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T08:21:41+00:00"
   },
   {
    "id": "eb75ac07df8727e0",
@@ -217,33 +237,13 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2406a3-1797523107.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2406a3-1797523107.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2406a3-1797523107.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2406a3-1797523107.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-17T17:02:17+00:00"
-  },
-  {
-   "id": "ff9b599f1e3a4b0c",
-   "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
-   "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-   "date": "2026-12-17T16:44:37+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Chris Jackson/PA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ec19a0baf9d42ef73e023488dd877b680687b5cf/382_0_3154_2524/master/3154.jpg?width=700&quality=85&auto=format&fit=max&s=5d52bcf79082f728e98c7cb1e14e3f31",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T08:21:41+00:00"
   },
   {
    "id": "cff3a604f49e46ac",
@@ -257,16 +257,16 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/c8c2cf03-0de0-4c70-838a-a4f71b75b9a8,1797523172119/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4927%2C2771%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/c8c2cf03-0de0-4c70-838a-a4f71b75b9a8,1797523172119/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4927%2C2771%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-17T17:02:17+00:00"
   },
   {
    "id": "2e4e500de1abd52e",
-   "title": "Mark Carney fined $100 for failing to disclose friendship with Telesat CEO",
+   "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
    "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
@@ -305,6 +305,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T11:07:25+00:00"
+  },
+  {
+   "id": "146dda2748c670b6",
+   "title": "Ex-bank employee who viewed PM Carney's data sentenced to six months in jail",
+   "summary": "OTTAWA - A former bank employee who admitted to opening fraudulent accounts and viewing Prime Minister Mark Carney's personal information has been sentenced to six months in jail.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/ex-bank-employee-who-viewed-pm-carney-s-data-sentenced-to-six-months-in-jail/article_a8a89058-7dce-5730-854d-d0c68b8208d7.html",
+   "date": "2026-12-17T16:34:49+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/7c/47ca5835-b657-5eb3-b6ee-1c2f6b17bd1d/67cf090fc9e13.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 734,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/7c/47ca5835-b657-5eb3-b6ee-1c2f6b17bd1d/67cf090fc9e13.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T17:11:53+00:00"
   },
   {
    "id": "b1f7efaa36595651",
@@ -360,10 +380,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797524845.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797524845.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797524845.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797524845.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-17T17:02:17+00:00"
@@ -392,8 +412,8 @@
   },
   {
    "id": "21bed021720df454",
-   "title": "Macron condemns antisemitism and lauds Holocaust survivor at tribute attended by National Rally",
-   "summary": "French president says Ginette Kolinka, who died last week aged 101, was a ‘voice against oblivion’ Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a state tribute to one of France’s last…",
+   "title": "Macron condemns Holocaust remarks of Le Pen’s father at ceremony for survivor",
+   "summary": "Ginette Kolinka, who died aged 101, was a ‘voice against oblivion’, French president tells tribute attended by National Rally Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a state…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
    "date": "2026-12-17T16:09:50+00:00",
@@ -589,8 +609,8 @@
   },
   {
    "id": "d5243893d8dfc500",
-   "title": "Jobs Minister Patty Hajdu says she understands unions' anxiety over C-39",
-   "summary": "OTTAWA - Jobs Minister Patty Hajdu says she understands the fear and anxiety some unions are feeling over newly passed legislation affecting the labour landscape in Canada.",
+   "title": "Hajdu says she understands unions' C-39 'fear' but expects it to fade over time",
+   "summary": "OTTAWA - Jobs Minister Patty Hajdu says that while she understands the anxiety some unions are feeling about newly passed legislation affecting the labour landscape in Canada, she stands by the government's approach.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/jobs-minister-patty-hajdu-says-she-understands-unions-anxiety-over-c-39/article_2379012c-a6ef-5c26-a780-18b166eb1d67.html",
    "date": "2026-12-17T15:09:51+00:00",
@@ -3400,7 +3420,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html",
    "date": "2026-12-16T21:00:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -8118,26 +8138,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T11:46:41+00:00"
-  },
-  {
-   "id": "2921c93b6110529c",
-   "title": "Venezuela pardons more than 1,000 people detained over political protests",
-   "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T11:21:45+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e087/live/97c2eb10-f872-11f1-a11e-7d1d67700488.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e087/live/97c2eb10-f872-11f1-a11e-7d1d67700488.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T11:37:29+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T19:23:19+00:00",
+ "generatedAt": "2026-12-17T19:32:35+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "BBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 30
+   "kept": 29
   },
   {
    "source": "The Guardian",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/dab6e6b50126053aa674795b479e15264c9785e0/772_0_3658_2926/master/3658.jpg?width=700&quality=85&auto=format&fit=max&s=60d213736f8c960453431f89a1c77a2b",
-    "w": 700,
+    "credit": "Photograph: Ronaldo Schemidt/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Ronaldo Schemidt/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/dab6e6b50126053aa674795b479e15264c9785e0/772_0_3658_2926/master/3658.jpg?width=700&quality=85&auto=format&fit=max&s=60d213736f8c960453431f89a1c77a2b",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-17T19:23:19+00:00"
@@ -191,7 +191,7 @@
    "summary": "Epstein files bill automatically becomes law despite president’s veto after Senate and House pass measure by significantly higher margins than the two-thirds required",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "date": "2026-12-17T19:10:31+00:00",
+   "date": "2026-12-17T19:20:17+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -200,6 +200,26 @@
     "credit": "Photograph: Aaron Schwartz/Reuters",
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=3bc7cec4fc4ddbfc839ae20e43a994b1",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T11:07:25+00:00"
+  },
+  {
+   "id": "dc4d4192a8d0db79",
+   "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+   "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faced a furious…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+   "date": "2026-12-17T19:15:50+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Brendan Smialowski/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=700&quality=85&auto=format&fit=max&s=5c82d381d91787fe2108ec23236ecbe9",
     "w": 700
    },
    "breaking": false,
@@ -465,28 +485,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T18:36:22+00:00"
-  },
-  {
-   "id": "dc4d4192a8d0db79",
-   "title": "Suspected Chinese spy expected to be indicted over Nvidia scandal, Lutnick says",
-   "summary": "Commerce secretary adds Nvidia CEO should not face criminal charges during combative Senate banking hearing Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, told senators on…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-   "date": "2026-12-17T18:12:02+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Brendan Smialowski/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=700&quality=85&auto=format&fit=max&s=5c82d381d91787fe2108ec23236ecbe9",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T11:07:25+00:00"
   },
   {
    "id": "0a82a53f3007fd9d",
@@ -834,8 +832,8 @@
   },
   {
    "id": "cff3a604f49e46ac",
-   "title": "House of Representatives overrides Trump veto on new Epstein bill",
-   "summary": "The Republican-controlled House of Representatives voted overwhelmingly on Thursday to override U.S. President Donald Trump's veto of new legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein.",
+   "title": "Republican Congress quickly overrides Trump veto on new Epstein bill",
+   "summary": "The Republican-controlled Congress voted overwhelmingly on Thursday to override President Donald Trump's veto of legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein, in a dramatic sign of his…",
    "source": "CBC World",
    "url": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463?cmp=rss",
    "date": "2026-12-17T16:42:54+00:00",
@@ -1413,8 +1411,8 @@
   },
   {
    "id": "de626f2fc420a818",
-   "title": "LIVE: US Senate votes on whether to override Trump veto of Epstein bill",
-   "summary": "The House voted 415-5 to override Trump's veto of bill seeking to force the release of more records on Jeffrey Epstein.",
+   "title": "LIVE: US Congress overrides Trump’s veto; Epstein files bill becomes law",
+   "summary": "Congress overrides Trump's veto of legislation forcing ⁠⁠⁠⁠administration to release more ⁠⁠⁠⁠files related to Epstein.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
    "date": "2026-12-17T14:00:16+00:00",
@@ -1543,10 +1541,10 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/U.S.-Congress-Trump-Epstein.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Trump-veto-Epstein-files.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Trump-veto-Epstein-files.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/U.S.-Congress-Trump-Epstein.jpg?w=640&h=427&crop=1&quality=70&strip=all"
    },
    "breaking": false,
    "addedAt": "2026-12-17T12:31:47+00:00"
@@ -2264,7 +2262,7 @@
   },
   {
    "id": "59d53dd8a1afd8bc",
-   "title": "Former U.S.trade official discusses Lutnick's role in Nvidia and export controls",
+   "title": "Former U.S. trade official discusses Lutnick's role in Nvidia and export controls",
    "summary": "NPR's Michel Martin speaks with former Deputy Assistant U.S. Trade Representative Emily Kilcrease about Commerce Secretary Howard Lutnick and Nvidia AI chips that wound up in China.",
    "source": "NPR",
    "url": "https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls",
@@ -3923,7 +3921,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html",
    "date": "2026-12-16T21:00:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -4934,6 +4932,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T15:21:09+00:00"
+  },
+  {
+   "id": "f523f3406c517617",
+   "title": "A year after a man died in ICE custody, his family is still fighting for answers",
+   "summary": "Jean Wilson Brutus, a Haitian asylum seeker, died hours after he was taken to Delaney Hall. His family has spent the year fighting – but remains in the dark Marie Belony was praying at church on a Friday evening last December when her phone rang.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/haitian-ice-custudy-death-delaney-hall",
+   "date": "2026-12-16T15:00:41+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/69a59034522a0a25f78eb5ae446cb3fccd617e83/0_24_3000_2401/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=6a86e91451dc1db3059db81e01826a9a",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Philip-Daniel Ducasse/The Guardian"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T19:32:35+00:00"
   },
   {
    "id": "1f4aa6bdfcc6cc38",
@@ -8118,28 +8138,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T16:53:36+00:00"
-  },
-  {
-   "id": "9f16523ae9925f88",
-   "title": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new | Patrick Wintour",
-   "summary": "The PM’s line at the G20 was reassurance on western goals, in terms already used by the head of MI6 and Nato Andy Burnham had intended to arrive at the G20 in Miami having landed a tough message blaming Russia for a cyber-attack on the UK energy sector in…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
-   "date": "2026-12-15T14:31:26+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Oli Scraff/PA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/1f6248a900ebe97aa7c531ffa24eac51d4c79008/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=f1689b7cde684ff83e831c81a36ec2b2",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T14:52:09+00:00"
   }
  ]
 }

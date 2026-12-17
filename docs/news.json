@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T07:54:11+00:00",
+ "generatedAt": "2026-12-17T08:03:15+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 13
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "55761a120cdd8f18",
+   "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+   "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T07:52:54+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/0ba5/live/a2b803d0-f9ed-11f1-857b-116d6e26972c.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0ba5/live/a2b803d0-f9ed-11f1-857b-116d6e26972c.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T08:03:15+00:00"
+  },
+  {
    "id": "173b696c59b59b86",
    "title": "Trump vetoes Epstein files bill minutes before deadline",
    "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
+    "w": 1200
    },
    "breaking": true,
    "addedAt": "2026-12-17T05:17:52+00:00"
@@ -8144,28 +8164,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T19:51:46+00:00"
-  },
-  {
-   "id": "a5e7c3e7d3caf0e4",
-   "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-   "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-14T19:37:42+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/79e8/live/8b0c12e0-f85c-11f1-a11e-7d1d67700488.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/79e8/live/8b0c12e0-f85c-11f1-a11e-7d1d67700488.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T12:49:03+00:00"
   }
  ]
 }

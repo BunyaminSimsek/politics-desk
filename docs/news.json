@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T12:31:47+00:00",
+ "generatedAt": "2026-12-17T12:41:05+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 15
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 28
+   "kept": 27
   },
   {
    "source": "The Guardian",
@@ -166,33 +166,53 @@
  ],
  "items": [
   {
-   "id": "2adc11867e96da97",
-   "title": "Donald Trump vetoes Epstein files bill, daring Congress to override",
-   "summary": "President Donald Trump on Wednesday vetoed a bill that had sought to compel his administration to release more records on Jeffrey Epstein.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12196204/epstein-files-bill-veto-trump/",
-   "date": "2026-12-17T12:28:05+00:00",
-   "topic": "federal",
-   "region": "local",
+   "id": "ca13d1f55ca5e050",
+   "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+   "summary": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+   "date": "2026-12-17T12:30:24+00:00",
+   "topic": "ukraine",
+   "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/86fef8da230299de6ca60c324b67010e58d513834609a523ea0ec4cb083a736a.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 908,
-    "h": 768,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/86fef8da230299de6ca60c324b67010e58d513834609a523ea0ec4cb083a736a.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b23c5823857-1797506434.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b23c5823857-1797506434.jpg?resize=640%2C427"
    },
-   "breaking": true,
-   "addedAt": "2026-12-17T12:31:47+00:00"
+   "breaking": false,
+   "addedAt": "2026-12-17T12:41:05+00:00"
+  },
+  {
+   "id": "eb75ac07df8727e0",
+   "title": "Trump faces congressional showdown as House moves to override veto on Epstein bill – US politics live",
+   "summary": "The US president vetoed the bill minutes before it was set to pass into law",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+   "date": "2026-12-17T12:29:28+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Saul Loeb/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/d4edba91b59b9fa4e78c5122456a1f85410591c0/723_0_6611_5289/master/6611.jpg?width=700&quality=85&auto=format&fit=max&s=5a7d76bccad2a0f3245e6a7c4be0bf3d",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T11:07:25+00:00"
   },
   {
    "id": "ff9b599f1e3a4b0c",
-   "title": "10-year plan will give ‘new hope for Britain’, Burnham tells MPs – UK politics live",
-   "summary": "Prime minister addresses Commons after laying out policies including free bus travel for 16- and 17-year-olds, train fare caps and council housing investment Another care worker follows Sam.",
+   "title": "House of Lords to be replaced by an elected senate, Burnham tells MPs as he sets out his 10-year plan – UK politics live",
+   "summary": "Prime minister addresses Commons on his 10-year plan and says an elected senate of the nations and regions will replace the upper chamber Another care worker follows Sam.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-   "date": "2026-12-17T12:13:25+00:00",
-   "topic": "europe",
+   "date": "2026-12-17T12:29:09+00:00",
+   "topic": "us",
    "region": "world",
    "tags": [],
    "kind": "news",
@@ -204,6 +224,106 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T08:21:41+00:00"
+  },
+  {
+   "id": "2adc11867e96da97",
+   "title": "Donald Trump vetoes Epstein files bill, daring Congress to override",
+   "summary": "President Donald Trump on Wednesday vetoed a bill that had sought to compel his administration to release more records on Jeffrey Epstein.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12196204/epstein-files-bill-veto-trump/",
+   "date": "2026-12-17T12:28:05+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 768,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/86fef8da230299de6ca60c324b67010e58d513834609a523ea0ec4cb083a736a.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/86fef8da230299de6ca60c324b67010e58d513834609a523ea0ec4cb083a736a.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 908
+   },
+   "breaking": true,
+   "addedAt": "2026-12-17T12:31:47+00:00"
+  },
+  {
+   "id": "e40a2597604baa75",
+   "title": "‘Streets on fire’: Political violence grips Israel for another night",
+   "summary": "Critics claim Israel's history of racial policies fuels the ongoing protests and tensions within its society.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
+   "date": "2026-12-17T12:27:16+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b20eea91026-1797320361.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b20eea91026-1797320361.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T12:41:05+00:00"
+  },
+  {
+   "id": "b93313f0affb00dd",
+   "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
+   "summary": "A group of NGOs has filed a complaint in Brussels over alleged misappropriation ‌of ⁠mining revenues and resources.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
+   "date": "2026-12-17T12:25:37+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b23c21049-1797505552_c294db-1797506391.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b23c21049-1797505552_c294db-1797506391.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T12:41:05+00:00"
+  },
+  {
+   "id": "d90eec1984291c1d",
+   "title": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
+   "summary": "A Cold War survivor confronts former East German Stasi officers to uncover why his brother became an informant.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss",
+   "date": "2026-12-17T12:23:30+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Witness-Thumbnail-1796886752.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/Witness-Thumbnail-1796886752.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T12:41:05+00:00"
+  },
+  {
+   "id": "f78c652db6a46b37",
+   "title": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
+   "summary": "UK lawyers cautioned then-PM Blair about the legality of war in Afghanistan, newly released government documents reveal.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss",
+   "date": "2026-12-17T12:20:40+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/01/reuters_696aba95-1768602261.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/01/reuters_696aba95-1768602261.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T12:41:05+00:00"
   },
   {
    "id": "0977c9c5ad6c8af5",
@@ -264,7 +384,7 @@
   },
   {
    "id": "7bc2de889cb4f662",
-   "title": "First Thing: Congress looks set to overturn Trump’s veto on more Epstein disclosures",
+   "title": "Congress looks set to overturn Trump’s veto on more Epstein disclosures | First Thing",
    "summary": "Two-thirds majority in House and Senate would pass bill without Trump’s signature. Plus, a stunning interactive look at spectacular new Nasa images Good morning.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/17/first-thing-congress-looks-set-to-overturn-trumps-veto-on-more-epstein-disclosures",
@@ -363,28 +483,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T12:22:22+00:00"
-  },
-  {
-   "id": "eb75ac07df8727e0",
-   "title": "Trump faces congressional showdown as House moves to override veto on Epstein bill – US politics live",
-   "summary": "The US president vetoed the bill minutes before it was set to pass into law",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "date": "2026-12-17T11:53:15+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Saul Loeb/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/d4edba91b59b9fa4e78c5122456a1f85410591c0/723_0_6611_5289/master/6611.jpg?width=700&quality=85&auto=format&fit=max&s=5a7d76bccad2a0f3245e6a7c4be0bf3d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T11:07:25+00:00"
   },
   {
    "id": "8e0f78b45dc3ad0d",
@@ -1094,7 +1192,7 @@
   },
   {
    "id": "c4f372a5acd9e463",
-   "title": "Philippine Senate votes to impeach VP Sarah Duterte",
+   "title": "Philippine Senate votes to impeach VP Sara Duterte",
    "summary": "Fifteen of 20 senators vote to remove Vice President Duterte from office.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
@@ -2703,7 +2801,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html",
    "date": "2026-12-16T21:00:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -8028,106 +8126,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T07:47:01+00:00"
-  },
-  {
-   "id": "8d4732a2a801982a",
-   "title": "Venezuelan political prisoners freed after mass pardon",
-   "summary": "There have been emotional reunions in Venezuela after the government freed hundreds of political detainees.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss",
-   "date": "2026-12-15T07:29:30+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797319686.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797319686.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T07:47:01+00:00"
-  },
-  {
-   "id": "663c282c9af12730",
-   "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
-   "summary": "The Russian president says sanctions on Moscow have brought 'deindustrialisation to Europe'.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss",
-   "date": "2026-12-15T07:03:02+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b20d7f72417-1797314551_24bc18-1797315603.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b20d7f72417-1797314551_24bc18-1797315603.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T07:28:41+00:00"
-  },
-  {
-   "id": "65334930d61d72ad",
-   "title": "Mamdani vows justice after not guilty plea in subway killing",
-   "summary": "New York Mayor Zohran Mamdani has pledged to pursue justice for the Chinese migrant who was beaten to death on a subway.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mamdani-vows-justice-after-not-guilty-plea-in-subway-killing?traffic_source=rss",
-   "date": "2026-12-15T06:25:39+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797315930.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797315930.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T06:42:46+00:00"
-  },
-  {
-   "id": "e76b829a960307df",
-   "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
-   "summary": "Colombia President Abelardo de la Espriella has formally severed diplomatic relations with Cuba and Nicaragua.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss",
-   "date": "2026-12-15T06:15:15+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797315176.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797315176.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T06:33:33+00:00"
-  },
-  {
-   "id": "09705c94df1eea80",
-   "title": "World leaders gather at Trump’s Mar-a-lago resort – as it happened",
-   "summary": "This blog is now closed. See our latest full report: European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-   "date": "2026-12-15T06:07:03+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jonathan Ernst/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/49ed7d3950c8faacca552b63f44071a70077aa78/178_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=1ce510547ff7a5a95a10fe49df9e5c01",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T11:16:27+00:00"
   }
  ]
 }

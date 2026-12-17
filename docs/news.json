@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T21:46:33+00:00",
+ "generatedAt": "2026-12-17T21:56:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "dc30265060b8295b",
+   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T21:51:52+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
+   },
+   "breaking": true,
+   "addedAt": "2026-12-17T21:46:33+00:00"
+  },
+  {
    "id": "9153dd3d1ef7cb29",
    "title": "Social insurance, health-care numbers breached in Alberta government cyberattack",
    "summary": "The Alberta government said the breach happened Saturday and involved a government testing system that contained both real and fake personal information of Albertans.",
@@ -198,25 +218,6 @@
    "kind": "news",
    "image": null,
    "breaking": false,
-   "addedAt": "2026-12-17T21:46:33+00:00"
-  },
-  {
-   "id": "dc30265060b8295b",
-   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T21:29:58+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://static.files.bbci.co.uk/core/website/assets/static/news/images/metadata/poster-1024x576.5f404a8b8b.png",
-    "w": 1024,
-    "h": 576
-   },
-   "breaking": true,
    "addedAt": "2026-12-17T21:46:33+00:00"
   },
   {
@@ -553,10 +554,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b2d3/live/14b02860-fa51-11f1-83aa-1be806eb3ef7.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b2d3/live/14b02860-fa51-11f1-83aa-1be806eb3ef7.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b2d3/live/14b02860-fa51-11f1-83aa-1be806eb3ef7.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b2d3/live/14b02860-fa51-11f1-83aa-1be806eb3ef7.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-17T21:46:33+00:00"
@@ -1080,9 +1081,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/2bd7d89d-ac72-4a76-b366-da5353f328cb,1797525831741/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C153%2C2952%2C1660%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/2bd7d89d-ac72-4a76-b366-da5353f328cb,1797525831741/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C153%2C2952%2C1660%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-17T17:39:19+00:00"
@@ -1179,9 +1180,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/45946272-6bcf-446c-a94a-85a3fb103070,1797524546827/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C227%2C5055%2C2843%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/45946272-6bcf-446c-a94a-85a3fb103070,1797524546827/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C227%2C5055%2C2843%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-17T17:39:19+00:00"

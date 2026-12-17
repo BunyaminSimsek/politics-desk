@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T20:01:40+00:00",
+ "generatedAt": "2026-12-17T20:11:22+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 27
+   "kept": 28
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,68 @@
  ],
  "items": [
   {
+   "id": "56049eaef06adb62",
+   "title": "Conservative MP who sought $900K after Parliament Hill fall is a 'terrific guy,' Pierre Poilievre says",
+   "summary": "The Conservative leader is defending an MPs who threatened to sue the House of Commons after he fell outside Parliament in 2021.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/conservative-mp-who-sought-900k-after-parliament-hill-fall-is-a-terrific-guy-pierre-poilievre-says/article_711e53ff-aecb-47fc-9e16-4d99d0a52b07.html",
+   "date": "2026-12-17T20:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/a5/6a53e189-6b83-5784-8d08-4de5908ff864/6b243877c7f5d.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 782,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/a5/6a53e189-6b83-5784-8d08-4de5908ff864/6b243877c7f5d.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T20:11:22+00:00"
+  },
+  {
+   "id": "eb75ac07df8727e0",
+   "title": "Epstein files bill becomes US law after both chambers of Congress override Trump’s veto in back-to-back votes – live",
+   "summary": "Epstein files bill automatically becomes law despite president’s veto after Senate and House pass measure by significantly higher margins than the two-thirds required",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+   "date": "2026-12-17T19:59:34+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Aaron Schwartz/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=3bc7cec4fc4ddbfc839ae20e43a994b1",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T11:07:25+00:00"
+  },
+  {
+   "id": "6c9cd24994e193c7",
+   "title": "Trump’s Epstein veto was political masochism – and Republicans are no longer joining",
+   "summary": "Instead of quietly letting it pass, US president set himself up for historic override by both House and Senate US politics – live Some of Donald Trump’s decisions are on brand. Others defy conventional wisdom and turn out to be ahead of the game.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
+   "date": "2026-12-17T19:53:47+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/7ccdeb5d6fd969918abc1e3a5985a1164063f01b/138_0_3334_2667/master/3334.jpg?width=700&quality=85&auto=format&fit=max&s=eded9070a82f96421d3c070d74802c82",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Eric Lee/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T20:11:22+00:00"
+  },
+  {
    "id": "dcc80bb811ea470d",
    "title": "Iran attacks most tankers in single day since start of war",
    "summary": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
@@ -186,24 +248,24 @@
    "addedAt": "2026-12-17T19:52:27+00:00"
   },
   {
-   "id": "eb75ac07df8727e0",
-   "title": "Epstein files bill becomes US law after both chambers of Congress override Trump’s veto in back-to-back votes – live",
-   "summary": "Epstein files bill automatically becomes law despite president’s veto after Senate and House pass measure by significantly higher margins than the two-thirds required",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "date": "2026-12-17T19:42:06+00:00",
-   "topic": "us",
-   "region": "world",
+   "id": "4cc3cf1d7030090a",
+   "title": "Poilievre calls for hike to conflict of interest penalties after Carney fined $100",
+   "summary": "OTTAWA - Conservative Leader Pierre Poilievre says the $100 fine Prime Minister Mark Carney was hit with for violating the Conflict of Interest Act was far too low.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/poilievre-calls-for-hike-to-conflict-of-interest-penalties-after-carney-fined-100/article_0d137de0-a47e-510a-901b-9390f726d679.html",
+   "date": "2026-12-17T19:38:00+00:00",
+   "topic": "federal",
+   "region": "local",
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Aaron Schwartz/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=3bc7cec4fc4ddbfc839ae20e43a994b1",
-    "w": 700
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/2c/72ca29c6-9eaa-51c4-8461-2aac410d2fb8/6b243a910d11d.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 782,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/2c/72ca29c6-9eaa-51c4-8461-2aac410d2fb8/6b243a910d11d.image.jpg?resize=640%2C"
    },
    "breaking": false,
-   "addedAt": "2026-12-17T11:07:25+00:00"
+   "addedAt": "2026-12-17T20:11:22+00:00"
   },
   {
    "id": "ff9b599f1e3a4b0c",
@@ -228,7 +290,7 @@
   {
    "id": "736b0697b28dd714",
    "title": "Higher benefits will go to people who have paid into system under Burnham’s plan",
-   "summary": "Prime minister says those who lose jobs will get more than people who have never been in work in welfare shake-up People who lose their jobs will get higher benefits compared with those who have never been in work, the prime minister has said, as he used his…",
+   "summary": "Prime minister says those who lose jobs will get more than people who have never been in work in welfare shake-up People who lose their jobs will get higher benefits compared with those who have never been in work, Andy Burnham has said as he used his 10-year…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
    "date": "2026-12-17T19:31:24+00:00",
@@ -237,10 +299,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Kirsty Wigglesworth/PA",
+    "url": "https://i.guim.co.uk/img/media/b036ac6b988cfff6a6071fb794cd19a0676ec04e/0_0_3405_2724/master/3405.jpg?width=700&quality=85&auto=format&fit=max&s=b20a6231e7c63ed5ffbf247425d6127c",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/860b5a9535cfcf834db49bf2a07988a7b4b0ed12/954_0_5404_4323/master/5404.jpg?width=700&quality=85&auto=format&fit=max&s=f92f0769739ed4979c0ee554ddad094e",
-    "w": 700
+    "credit": "Photograph: Philip Toscano/PA"
    },
    "breaking": false,
    "addedAt": "2026-12-17T19:42:53+00:00"
@@ -663,9 +725,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/41c6e73d-d594-4a59-bae0-113a2325483b,1797526780809/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C202%2C3550%2C1996%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/41c6e73d-d594-4a59-bae0-113a2325483b,1797526780809/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C202%2C3550%2C1996%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-17T17:58:05+00:00"
@@ -3981,7 +4043,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html",
    "date": "2026-12-16T21:00:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -8075,68 +8137,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T13:25:33+00:00"
-  },
-  {
-   "id": "bcc9df44ef22d225",
-   "title": "Israeli FM tells EU settler violence should be stopped",
-   "summary": "Israel’s foreign minister said that the outgoing government “did not do enough to eradicate” settler violence.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-fm-tells-eu-settler-violence-should-be-stopped?traffic_source=rss",
-   "date": "2026-12-15T15:06:34+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/Israeli-FM-1797347119.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Israeli-FM-1797347119.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T15:38:09+00:00"
-  },
-  {
-   "id": "18531e9a6ba71cb5",
-   "title": "California court indicates it may block commutation of more than 500 death sentences",
-   "summary": "Chief justice gives governor Gavin Newsom until Friday to submit additional details as proposal is one vote short California’s supreme court indicated on Monday evening that the governor, Gavin Newsom , is one vote short of being granted the authority to…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/15/california-supreme-court-death-sentence-commutations",
-   "date": "2026-12-15T14:58:05+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jeff Chiu/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/f3720055adf9037aa50366aba619457a8828d34b/607_0_6055_4845/master/6055.jpg?width=700&quality=85&auto=format&fit=max&s=535c32760d9852848e267eca4ec946d3",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T15:19:48+00:00"
-  },
-  {
-   "id": "d6ff4c89db9d30e2",
-   "title": "Ottawa failed to get billions in planned spending out the door: budget watchdog",
-   "summary": "OTTAWA - The federal government failed to get billions of dollars in planned spending out the door in its last fiscal year, Ottawa's budget watchdog reported in a new analysis published Tuesday.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/ottawa-failed-to-get-billions-in-planned-spending-out-the-door-budget-watchdog/article_7727899b-c4e5-587c-9eb3-67b62ba3ac4f.html",
-   "date": "2026-12-15T14:53:44+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 756,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/8f/78fbca07-d357-5778-9384-0cbac475d0a7/6b2154c51785a.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/8f/78fbca07-d357-5778-9384-0cbac475d0a7/6b2154c51785a.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T15:01:16+00:00"
   }
  ]
 }

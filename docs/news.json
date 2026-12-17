@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T21:37:21+00:00",
+ "generatedAt": "2026-12-17T21:46:33+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,13 +41,13 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "BBC News",
@@ -125,7 +125,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "BBC News",
@@ -177,13 +177,47 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2014/04/social-insurance-number-e1461629022756.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 720,
     "h": 480,
-    "small": "https://globalnews.ca/wp-content/uploads/2014/04/social-insurance-number-e1461629022756.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2014/04/social-insurance-number-e1461629022756.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2014/04/social-insurance-number-e1461629022756.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 720
    },
    "breaking": false,
    "addedAt": "2026-12-17T21:37:21+00:00"
+  },
+  {
+   "id": "468f181c114abc29",
+   "title": "Sen. Cortez-Masto says Commerce Secretary Lutnick failed to enforce U.S. export laws",
+   "summary": "NPR's Ailsa Chang talks with Sen. Catherine Cortez-Masto, D-Nev., about her biggest takeaways from Secretary of Commerce Howard Lutnick's testimony to the Senate Banking Committee.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6080219/sen-cortez-masto-says-commerce-secretary-lutnick-failed-to-enforce-u-s-export-laws",
+   "date": "2026-12-17T21:30:46+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-17T21:46:33+00:00"
+  },
+  {
+   "id": "dc30265060b8295b",
+   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T21:29:58+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://static.files.bbci.co.uk/core/website/assets/static/news/images/metadata/poster-1024x576.5f404a8b8b.png",
+    "w": 1024,
+    "h": 576
+   },
+   "breaking": true,
+   "addedAt": "2026-12-17T21:46:33+00:00"
   },
   {
    "id": "eb75ac07df8727e0",
@@ -361,7 +395,7 @@
     "url": "https://i.guim.co.uk/img/media/d34949610bc7f87adbc31beabebce97e29ff33fb/0_0_4165_3333/master/4165.jpg?width=700&quality=85&auto=format&fit=max&s=b2f63b6a8615b458fe8ea4b509e4bcbe",
     "w": 700
    },
-   "breaking": true,
+   "breaking": false,
    "addedAt": "2026-12-17T14:23:39+00:00"
   },
   {
@@ -506,6 +540,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T19:52:27+00:00"
+  },
+  {
+   "id": "46a1bb6e8d8fa8ea",
+   "title": "Moment Senate votes to override Trump's veto of Epstein files bill",
+   "summary": "The Epstein Files Transparency Act II has become law after the US Senate voted 98-1 to override President Donald Trump's veto.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c6jreez4ln7ro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T19:41:17+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b2d3/live/14b02860-fa51-11f1-83aa-1be806eb3ef7.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b2d3/live/14b02860-fa51-11f1-83aa-1be806eb3ef7.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T21:46:33+00:00"
   },
   {
    "id": "4cc3cf1d7030090a",
@@ -1026,9 +1080,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/2bd7d89d-ac72-4a76-b366-da5353f328cb,1797525831741/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C153%2C2952%2C1660%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/2bd7d89d-ac72-4a76-b366-da5353f328cb,1797525831741/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C153%2C2952%2C1660%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-17T17:39:19+00:00"
@@ -1125,9 +1179,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/45946272-6bcf-446c-a94a-85a3fb103070,1797524546827/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C227%2C5055%2C2843%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/45946272-6bcf-446c-a94a-85a3fb103070,1797524546827/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C227%2C5055%2C2843%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-17T17:39:19+00:00"
@@ -4243,7 +4297,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html",
    "date": "2026-12-16T21:00:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -8070,68 +8124,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T17:21:53+00:00"
-  },
-  {
-   "id": "36922cc80be7a46f",
-   "title": "Belgium confirms raids on houses linked to DR Congo president",
-   "summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T16:49:17+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/fd7a/live/8323bca0-f89c-11f1-bf9a-b5a2f62eb40e.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/fd7a/live/8323bca0-f89c-11f1-bf9a-b5a2f62eb40e.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T16:53:36+00:00"
-  },
-  {
-   "id": "ef881f80d46e9057",
-   "title": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
-   "summary": "Canada, Mexico and Brazil also launch new cooperation framework, as regional powers seek to diversify from US.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
-   "date": "2026-12-15T16:43:49+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [
-    "trade"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b203abd95e0-1797274301.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b203abd95e0-1797274301.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T17:21:53+00:00"
-  },
-  {
-   "id": "e2576ae5fcaa4c58",
-   "title": "Russia and Ukraine conduct largest prisoner swap of war",
-   "summary": "The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
-   "date": "2026-12-15T16:18:17+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b21604f84555-1797349455.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b21604f84555-1797349455.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T16:43:49+00:00"
   }
  ]
 }

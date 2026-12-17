@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T08:49:09+00:00",
+ "generatedAt": "2026-12-17T08:58:22+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 11
   },
   {
    "source": "BBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 6
+   "kept": 8
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 28
+   "kept": 29
   },
   {
    "source": "The Guardian",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,48 @@
   }
  ],
  "items": [
+  {
+   "id": "ff9b599f1e3a4b0c",
+   "title": "Burnham pledges his 10-year plan will ‘represent biggest change to running Britain in our lifetimes’ – UK politics live",
+   "summary": "The 200-page document will contain long-term priorities and strategic aims along with plans for ‘reprioritisation’ Under the plans announced today, the government is going to ditch plans to invest around £20bn in carbon capture and storage (CCS) technology…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+   "date": "2026-12-17T08:49:24+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "climate"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Henry Nicholls/Pool AFP/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/6d8ab8bf1b5b5510dee702656ea48789b30ad824/0_0_4753_3802/master/4753.jpg?width=700&quality=85&auto=format&fit=max&s=87236067fb2553b75e0fded7dcedb097",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T08:21:41+00:00"
+  },
+  {
+   "id": "8e995923290c93b3",
+   "title": "Zelenskyy visits Brussels to discuss continued financial support for Ukraine – Europe live",
+   "summary": "Ukrainian president to sign memo on ‘strategic industrial partnership’ as he looks for aid as relationship with US falters Separately, during his visit to Brussels Zelenskyy is also expected to meet with Nato’s secretary general Mark Rutte later today.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+   "date": "2026-12-17T08:45:39+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/73baa001e23fd488936e3f81fc6eca44d622a00b/774_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=23fe73f6864a53a83b5448dc26a5b9e3",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Nicolas Tucat/Pool AFP/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T08:58:22+00:00"
+  },
   {
    "id": "173b696c59b59b86",
    "title": "Trump vetoes Epstein files bill minutes before deadline",
@@ -206,26 +248,66 @@
    "addedAt": "2026-12-17T08:30:48+00:00"
   },
   {
-   "id": "ff9b599f1e3a4b0c",
-   "title": "Burnham pledges his 10-year plan will ‘represent biggest change to running Britain in our lifetimes’ – UK politics live",
-   "summary": "The 200-page document will contain long-term priorities and strategic aims along with plans for ‘reprioritisation’ Andy Burnham is also due to publish a detailed plan for devolving power out of Westminster to mayors and other branches of local government in…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-   "date": "2026-12-17T08:29:55+00:00",
-   "topic": "europe",
+   "id": "73eae1ad75a0bec8",
+   "title": "Trump defends decision to veto Epstein bill",
+   "summary": "US President Donald Trump has vetoed a bill mandating the release of more Jeffrey Epstein files.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
+   "date": "2026-12-17T08:37:10+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-TRUMP-1712-1797496551.png?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-TRUMP-1712-1797496551.png?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T08:58:22+00:00"
+  },
+  {
+   "id": "613201706839609a",
+   "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+   "summary": "Israeli strike that killed four peacekeepers raises new questions about the role of UN troops.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+   "date": "2026-12-17T08:35:06+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b238d163585d-1797491990.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b238d163585d-1797491990.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T08:58:22+00:00"
+  },
+  {
+   "id": "f2bacec45bb9853f",
+   "title": "US House rejects $1.15 trillion defence bill for third time",
+   "summary": "Row over US-Iran war funding could block passage of the bill for the first time in 65 years.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
+   "date": "2026-12-17T08:28:33+00:00",
+   "topic": "mideast",
    "region": "world",
    "tags": [
-    "housing"
+    "defence"
    ],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Henry Nicholls/Pool AFP/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/6d8ab8bf1b5b5510dee702656ea48789b30ad824/0_0_4753_3802/master/4753.jpg?width=700&quality=85&auto=format&fit=max&s=87236067fb2553b75e0fded7dcedb097",
-    "w": 700
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/03/afp_69c449f1e7ff-1774471665.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/03/afp_69c449f1e7ff-1774471665.jpg?resize=640%2C427"
    },
    "breaking": false,
-   "addedAt": "2026-12-17T08:21:41+00:00"
+   "addedAt": "2026-12-17T08:58:22+00:00"
   },
   {
    "id": "3625304090603f13",
@@ -756,6 +838,26 @@
    "addedAt": "2026-12-17T03:54:47+00:00"
   },
   {
+   "id": "b7862217bd52fba4",
+   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T03:28:01+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T08:58:22+00:00"
+  },
+  {
    "id": "14809ebff02bfeb8",
    "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
    "summary": "This live blog is now closed.",
@@ -836,6 +938,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T01:26:38+00:00"
+  },
+  {
+   "id": "4bf670505172699a",
+   "title": "US plans to end deportation protections for Sudanese nationals",
+   "summary": "The decision, which takes effect in February, comes despite an ongoing civil war and humanitarian crisis in Sudan.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwe899ypnm4qo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T02:00:21+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c100/live/e250b130-f9b2-11f1-9458-2702334792c4.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c100/live/e250b130-f9b2-11f1-9458-2702334792c4.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T08:58:22+00:00"
   },
   {
    "id": "7ca1ee97bd652072",
@@ -1590,6 +1714,26 @@
    "addedAt": "2026-12-16T21:40:00+00:00"
   },
   {
+   "id": "e165b0c5ece27ca5",
+   "title": "Canada links Iran to shootings at Toronto synagogues and US consulate",
+   "summary": "In his year-end remarks, Prime Minister Mark Carney vowed to hold Iran accountable and praised his government's handling of challenges to Canada's sovereignty, including US tariffs.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6lyw0ye0e1do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T21:26:27+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/27f2/live/c50bae80-f990-11f1-ba92-a32f1d1e953b.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/27f2/live/c50bae80-f990-11f1-ba92-a32f1d1e953b.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T08:58:22+00:00"
+  },
+  {
    "id": "ceb1ef7e4708e5ff",
    "title": "AI regulations recently discussed with Anthropic and OpenAI, Carney says",
    "summary": "Carney says the discussions focused on how current AI models are able to improve their own capabilities 'at an exponential rate,' and contribute to more frequent cyber threats.",
@@ -1970,6 +2114,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T19:36:49+00:00"
+  },
+  {
+   "id": "0957a592549589b6",
+   "title": "Falling ceiling panel at G20 interrupts Australia prime minister's press conference",
+   "summary": "The ceiling panel came loose during an event on Tuesday hosted by Prime Minister Anthony Albanese at Trump National Doral Miami.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c5742p47dg9po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T19:39:48+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a15d/live/d5b13e20-f987-11f1-857b-116d6e26972c.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a15d/live/d5b13e20-f987-11f1-857b-116d6e26972c.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T08:58:22+00:00"
   },
   {
    "id": "0970f3df7a1bafff",
@@ -8005,165 +8169,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T22:12:13+00:00"
-  },
-  {
-   "id": "95fcbd870549f899",
-   "title": "Diplomacy and Trump branding collide at G20 summit",
-   "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-14T21:38:18+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/46bb/live/232d91f0-f805-11f1-a11e-7d1d67700488.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/46bb/live/232d91f0-f805-11f1-a11e-7d1d67700488.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T21:53:21+00:00"
-  },
-  {
-   "id": "f095d582f643ff3e",
-   "title": "EU’s Kallas headed to Israel for talks with new gov’t on potential reset",
-   "summary": "EU's chief diplomat calls first signs from new Israeli government on Gaza and occupied West Bank 'positive'.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss",
-   "date": "2026-12-14T21:27:46+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2049fd0e46-1797278205.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2049fd0e46-1797278205.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T21:34:44+00:00"
-  },
-  {
-   "id": "484daa8f61e80043",
-   "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
-   "summary": "Australian prime minister also welcomes Christmas ceasefire announcement but says ‘we want this to be permanent’ Get our breaking news email , free app or daily news podcast Anthony Albanese has joined a chorus of G20 leaders demanding Vladimir Putin “end his…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
-   "date": "2026-12-14T21:23:43+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Lukas Coch/AAP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/4d2c03cfa5d0f5bb06de68f3d6776ced5df7abf6/1689_32_6329_5063/master/6329.jpg?width=700&quality=85&auto=format&fit=max&s=a4e963197fefb9d30a422c0dff12f4e2",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T20:47:15+00:00"
-  },
-  {
-   "id": "30fc159fd9391c5d",
-   "title": "U.S. federal judge throws out charges against James Comey related to alleged classified leak",
-   "summary": "A federal judge has rejected the U.S. Justice Department's attempt to prosecute former FBI director James Comey over an alleged leak of classified information in 2016, potentially dooming the latest case against a longtime antagonist of President Donald Trump.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/james-comey-charges-thrown-out-classified-info-leak-9.7461339?cmp=rss",
-   "date": "2026-12-14T21:18:27+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/1d700237-0bf1-4147-87a7-6de05f31d0d4,1797280836229/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C2580%2C1451%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T21:25:13+00:00"
-  },
-  {
-   "id": "fef668616b8d1ccf",
-   "title": "Russia-Ukraine war dominates discussions at G20 summit",
-   "summary": "Russia’s war on Ukraine dominated heated discussions at the G20 summit in Miami.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss",
-   "date": "2026-12-14T21:05:35+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797282270.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797282270.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T21:25:13+00:00"
-  },
-  {
-   "id": "917f603ec308767b",
-   "title": "Trump faces criticism over ‘absurd’ decision to host G20 summit at his own resorts",
-   "summary": "World leaders and their entourages are staying at Trump’s National Doral Resort and he hosted a dinner at Mar-a-Lago While any political gain for Donald Trump’s hosting of the G20 summit has yet to be calculated, in purely financial terms the US president is…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/14/trump-host-g20-at-his-own-resort",
-   "date": "2026-12-14T20:56:03+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Dogukan Keskinkilic/Anadolu/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/55981dc40299300938aaed3a0197d5892d8f7b0e/254_0_3360_2688/master/3360.jpg?width=700&quality=85&auto=format&fit=max&s=25dbca733bc0a44feabf845ada334a6d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T21:15:36+00:00"
-  },
-  {
-   "id": "b55299ae70e38dfb",
-   "title": "Trump is driving up our legal costs",
-   "summary": "I’m the Guardian’s chief US lawyer. In 2026, our legal expenses ballooned As the Guardian’s chief US legal counsel, I make sure our reporting is defensible – and I defend press freedom in court. In 2026, our legal expenses have ballooned.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/14/trump-is-driving-up-our-legal-costs",
-   "date": "2026-12-14T20:40:35+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Aaron Schwartz/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/0c077a9fa44d63afb1a710fb114df25655273d5e/1052_0_5241_4195/master/5241.jpg?width=700&quality=85&auto=format&fit=max&s=3d7c87f35225fe8853d22cc10eb91c2e",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T20:56:56+00:00"
-  },
-  {
-   "id": "806e9b9d61f669a4",
-   "title": "Judge rules that 17-year-old charged in New York City subway killing will be tried in adult court",
-   "summary": "Naizaya Gaddist pleads not guilty to charges arising from deadly attack on Jacky Jie Cai Liang A 17-year-old charged with murder in the fatal beating of a Chinese immigrant in the New York City subway will be tried in adult court after a prosecutor described…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/14/new-york-subway-killing-17-year-old-tried-adult",
-   "date": "2026-12-14T20:29:22+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Julius Constantine Motal/The Guardian",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/0c90f28c32989e24f4051985e4198ef5e7f12316/333_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=7ef48791714708c02bb24ab9a49d0464",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T20:47:15+00:00"
   }
  ]
 }

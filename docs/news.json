@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T01:07:31+00:00",
+ "generatedAt": "2026-12-17T01:17:04+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "14809ebff02bfeb8",
+   "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
+   "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+   "date": "2026-12-17T01:03:40+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Saul Loeb/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=700&quality=85&auto=format&fit=max&s=eb7376e5be4ba6dcac3ccdf829c327bf",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T11:39:02+00:00"
+  },
   {
    "id": "2ebf4e5b55e0b069",
    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
@@ -224,26 +244,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T06:50:42+00:00"
-  },
-  {
-   "id": "14809ebff02bfeb8",
-   "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-   "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-   "date": "2026-12-17T00:46:33+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Saul Loeb/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=700&quality=85&auto=format&fit=max&s=eb7376e5be4ba6dcac3ccdf829c327bf",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T11:39:02+00:00"
   },
   {
    "id": "952fa7539a457273",
@@ -407,8 +407,8 @@
   },
   {
    "id": "66ea9f266021bb60",
-   "title": "Philippine Senate set to vote in impeachment trial of VP Sara Duterte",
-   "summary": "Sara Duterte is accused of amassing unexplained wealth, and a conviction could end her hopes of becoming president.",
+   "title": "Philippine Senate set to vote in impeachment trial of Sarah Duterte",
+   "summary": "The vice president is accused of amassing unexplained wealth, and a conviction could end her presidential ambitions.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
    "date": "2026-12-16T23:58:38+00:00",
@@ -948,9 +948,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/914c8056-4e66-4dc9-b43f-a1e565164587,1797451751095/full/max/0/default.jpg?im=Crop%2Crect%3D%28575%2C694%2C715%2C402%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/914c8056-4e66-4dc9-b43f-a1e565164587,1797451751095/full/max/0/default.jpg?im=Crop%2Crect%3D%28575%2C694%2C715%2C402%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-16T21:11:41+00:00"
@@ -967,10 +967,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/f7/0f7e4eab-1b2d-564f-958f-2f5a4d5f87a5/6b23333792526.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/f7/0f7e4eab-1b2d-564f-958f-2f5a4d5f87a5/6b23333792526.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/f7/0f7e4eab-1b2d-564f-958f-2f5a4d5f87a5/6b23333792526.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/f7/0f7e4eab-1b2d-564f-958f-2f5a4d5f87a5/6b23333792526.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-16T14:16:17+00:00"
@@ -1069,9 +1069,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/4bfc5476-4f01-4d52-b22a-8e054acdff30,1797448960862/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C261%2C5013%2C2819%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/4bfc5476-4f01-4d52-b22a-8e054acdff30,1797448960862/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C261%2C5013%2C2819%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-16T21:02:03+00:00"

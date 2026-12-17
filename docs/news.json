@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T11:07:25+00:00",
+ "generatedAt": "2026-12-17T11:16:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/bccfb1c1783199b68f78b48c6dc2a7c5178c3d3f/251_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=cc5330b6432df54b85898242e735c8bc",
-    "w": 700,
+    "credit": "Photograph: Piroschka Van De Wouw/Reuters",
     "h": 560,
-    "credit": "Photograph: Piroschka Van De Wouw/Reuters"
+    "url": "https://i.guim.co.uk/img/media/bccfb1c1783199b68f78b48c6dc2a7c5178c3d3f/251_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=cc5330b6432df54b85898242e735c8bc",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-17T11:07:25+00:00"
@@ -217,13 +217,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/d4f46454073277c4254867586d56ed9fd6bdcb8a/0_0_1500_1200/master/1500.jpg?width=700&quality=85&auto=format&fit=max&s=101600788df08c32efeeba45f9e4827d",
-    "w": 700,
+    "credit": "Composite: AP",
     "h": 560,
-    "credit": "Composite: AP"
+    "url": "https://i.guim.co.uk/img/media/d4f46454073277c4254867586d56ed9fd6bdcb8a/0_0_1500_1200/master/1500.jpg?width=700&quality=85&auto=format&fit=max&s=101600788df08c32efeeba45f9e4827d",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-17T11:07:25+00:00"
+  },
+  {
+   "id": "33831c36c2c25878",
+   "title": "Meet the man trying to fight Trump’s corruption – Stateside with Kai and Carter",
+   "summary": "Donald Trump has spent his entire presidency being accused of corruption – but those allegations are now hitting new heights.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/video/2026/dec/16/meet-the-man-trying-to-fight-trumps-corruption-stateside-with-kai-and-carter",
+   "date": "2026-12-17T11:00:39+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/7774a869de8049f1a80cb8d33744311be97654cb/0_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=23826b1531aaf3c2669bed482e595fd6",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Grid"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T11:16:27+00:00"
   },
   {
    "id": "619ef733a5301fd9",
@@ -237,10 +257,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/053f/live/9edc31c0-fa04-11f1-b462-6bbda1ac84cb.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/053f/live/9edc31c0-fa04-11f1-b462-6bbda1ac84cb.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/053f/live/9edc31c0-fa04-11f1-b462-6bbda1ac84cb.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/053f/live/9edc31c0-fa04-11f1-b462-6bbda1ac84cb.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-17T11:07:25+00:00"
@@ -277,10 +297,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b23b8005d0e-1797502976.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b23b8005d0e-1797502976.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b23b8005d0e-1797502976.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b23b8005d0e-1797502976.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-17T11:07:25+00:00"
@@ -337,10 +357,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/d4edba91b59b9fa4e78c5122456a1f85410591c0/723_0_6611_5289/master/6611.jpg?width=700&quality=85&auto=format&fit=max&s=5a7d76bccad2a0f3245e6a7c4be0bf3d",
-    "w": 700,
+    "credit": "Photograph: Saul Loeb/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Saul Loeb/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/d4edba91b59b9fa4e78c5122456a1f85410591c0/723_0_6611_5289/master/6611.jpg?width=700&quality=85&auto=format&fit=max&s=5a7d76bccad2a0f3245e6a7c4be0bf3d",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-17T11:07:25+00:00"
@@ -357,10 +377,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2021/09/2021-05-18T202102Z_1197973976_RC2JIN9J0K3S_RTRMADP_3_FRANCE-AFRICA-SUMMIT.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2021/09/2021-05-18T202102Z_1197973976_RC2JIN9J0K3S_RTRMADP_3_FRANCE-AFRICA-SUMMIT.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2021/09/2021-05-18T202102Z_1197973976_RC2JIN9J0K3S_RTRMADP_3_FRANCE-AFRICA-SUMMIT.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2021/09/2021-05-18T202102Z_1197973976_RC2JIN9J0K3S_RTRMADP_3_FRANCE-AFRICA-SUMMIT.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-17T11:07:25+00:00"
@@ -844,9 +864,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/261a2279-561a-45bf-a76b-74ce4b36bedb,1797374791337/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C330%2C3000%2C1687%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/261a2279-561a-45bf-a76b-74ce4b36bedb,1797374791337/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C330%2C3000%2C1687%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-17T09:07:33+00:00"
@@ -863,9 +883,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/55a68020-dc85-4603-be5e-a3ad339890be,1797473755385/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C195%2C4032%2C2268%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/55a68020-dc85-4603-be5e-a3ad339890be,1797473755385/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C195%2C4032%2C2268%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-17T09:07:33+00:00"
@@ -882,9 +902,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/3ade3aa7-61e5-4f8b-8b13-85fc86715e3c,1797447746223/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C89%2C5306%2C2984%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/3ade3aa7-61e5-4f8b-8b13-85fc86715e3c,1797447746223/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C89%2C5306%2C2984%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-17T09:07:33+00:00"
@@ -901,9 +921,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/1c9505cc-0113-4838-96c9-fc186c06be6a,1797469258360/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/1c9505cc-0113-4838-96c9-fc186c06be6a,1797469258360/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-17T09:07:33+00:00"
@@ -920,9 +940,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/9e1cbb0a-a7be-4351-9079-ace0f16a3fb2,1797442361231/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C92%2C8060%2C4533%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/9e1cbb0a-a7be-4351-9079-ace0f16a3fb2,1797442361231/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C92%2C8060%2C4533%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-17T09:07:33+00:00"
@@ -8109,26 +8129,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T22:31:02+00:00"
-  },
-  {
-   "id": "c9044a0f6275bf3a",
-   "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
-   "summary": "The Israeli military claims the strikes aimed to halt weapons production in eastern Lebanon.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
-   "date": "2026-12-15T02:22:15+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261214__E2G99VV__v1__HighRes__IsraelPalestinianConflictPolitics-1797295351.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261214__E2G99VV__v1__HighRes__IsraelPalestinianConflictPolitics-1797295351.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T02:52:26+00:00"
   }
  ]
 }

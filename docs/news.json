@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T01:17:04+00:00",
+ "generatedAt": "2026-12-17T01:26:38+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,67 @@
  ],
  "items": [
   {
+   "id": "4b767af42ea86e39",
+   "title": "Trump administration ending deportation protection for Sudanese nationals in U.S.",
+   "summary": "The Trump administration has announced plans to end a temporary status that protects about 1,800 Sudanese nationals in the U.S. from being deported to their home country, which remains in the grips of a deadly, years-long civil war.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/trump-administration-tps-sudan-9.7464914?cmp=rss",
+   "date": "2026-12-17T01:19:40+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/a5f1061b-6ece-4456-ae3c-853eb621c3cc,1797469177386/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5500%2C3093%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T01:26:38+00:00"
+  },
+  {
+   "id": "d214c2197c8ffdde",
+   "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ as Woolworths CEO hopes online shopping back ‘well before Easter’",
+   "summary": "With Woolworths online shopping down until 2027 after cyber-attacks, follow the latest news about data breaches today Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+   "date": "2026-12-17T01:18:47+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Patrick Hamilton/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/884e1cb6065da54206dee322939347c03b949852/684_0_4916_3933/master/4916.jpg?width=700&quality=85&auto=format&fit=max&s=07a3111501356ef4b198be1e816c4b9d",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-16T21:49:18+00:00"
+  },
+  {
+   "id": "eabc1dcdc9c48429",
+   "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+   "summary": "Duggan, accused by the US of illegally training Chinese military pilots, is ‘on his way to the US’ according to his wife Daniel Duggan has been extradited from Australia to the US, his wife said in a statement on Thursday.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+   "date": "2026-12-17T01:11:31+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/fe484715492f218ccb5ce8bee6eec0a36165254b/217_0_2169_1735/master/2169.jpg?width=700&quality=85&auto=format&fit=max&s=6aa95e7c97cc67db7f7545ba6112c95a",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T01:26:38+00:00"
+  },
+  {
    "id": "14809ebff02bfeb8",
    "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
    "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’",
@@ -204,26 +265,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T16:55:39+00:00"
-  },
-  {
-   "id": "d214c2197c8ffdde",
-   "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ as Woolworths CEO hopes online shopping back ‘well before Easter’",
-   "summary": "With Woolworths online shopping down until 2027 after cyber-attacks, follow the latest news about data breaches today Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-   "date": "2026-12-17T00:59:29+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Patrick Hamilton/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/884e1cb6065da54206dee322939347c03b949852/684_0_4916_3933/master/4916.jpg?width=700&quality=85&auto=format&fit=max&s=07a3111501356ef4b198be1e816c4b9d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T21:49:18+00:00"
   },
   {
    "id": "ec0d1688f1061621",
@@ -516,9 +557,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/c01740b1-f642-42e2-97fa-8bffca65a0a3,1797462482924/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C661%2C7433%2C4181%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/c01740b1-f642-42e2-97fa-8bffca65a0a3,1797462482924/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C661%2C7433%2C4181%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-16T23:23:57+00:00"
@@ -948,9 +989,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/914c8056-4e66-4dc9-b43f-a1e565164587,1797451751095/full/max/0/default.jpg?im=Crop%2Crect%3D%28575%2C694%2C715%2C402%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/914c8056-4e66-4dc9-b43f-a1e565164587,1797451751095/full/max/0/default.jpg?im=Crop%2Crect%3D%28575%2C694%2C715%2C402%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-16T21:11:41+00:00"
@@ -1279,7 +1320,7 @@
   {
    "id": "9a3cf0043bc008d6",
    "title": "Donald Trump could delay Jan. 1 deadline for 50% tariffs on Canada if trade deal is close, U.S. ambassador says",
-   "summary": "Talks are planned 'in the coming days,' but Carney did not hold out hope that the dispute would be resolved soon, as the threat of more tariffs looms.",
+   "summary": "Hoekstra warned that the Trump administration is ‘not bluffing’ about a move that manufacturers in Canada say will cripple an integrated cross-border industry.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/we-will-not-take-orders-from-the-united-states-mark-carney-says-as-trade-war-drags-on/article_5baead92-b60b-417e-9bc8-846f7fe4c9b2.html",
    "date": "2026-12-16T19:30:00+00:00",
@@ -1290,10 +1331,10 @@
    ],
    "kind": "news",
    "image": {
-    "h": 825,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/1f/81f2cb82-f7e3-58c2-89b2-abbf3fd27d6e/6b22e3387be10.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/1f/81f2cb82-f7e3-58c2-89b2-abbf3fd27d6e/6b22e3387be10.image.jpg?resize=1200%2C",
-    "w": 1200
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/12/f12b4f3f-055e-5ee0-8232-cc4c5c7bbc60/6b21885e66dec.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/12/f12b4f3f-055e-5ee0-8232-cc4c5c7bbc60/6b21885e66dec.image.jpg?resize=640%2C"
    },
    "breaking": false,
    "addedAt": "2026-12-16T19:45:48+00:00"
@@ -8108,44 +8149,6 @@
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/786cd3bc93ff012d2ac62a3a7e6a392470800c45/409_388_3255_2605/master/3255.jpg?width=700&quality=85&auto=format&fit=max&s=540b06ec847b4accb56339625cf7853f",
     "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T14:40:11+00:00"
-  },
-  {
-   "id": "cb7dbf4679d85eee",
-   "title": "Carney has no meeting planned with Trump at G20, but he's going to Mar-a-Lago",
-   "summary": "Prime Minister Mark Carney has no bilateral meeting planned with his American counterpart while he is in Doral, Fla., for the G20 summit, but he could have a chance for some informal facetime with U.S.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/carney-trump-g20-9.7460505?cmp=rss",
-   "date": "2026-12-14T14:28:14+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/23bdd171-33cc-4f38-9cec-d4ffda5372c7,1797256937593/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C413%2C7918%2C4453%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T14:49:56+00:00"
-  },
-  {
-   "id": "6bfb964ef72f93f0",
-   "title": "Ontario career colleges concerned over proposed OSAP ban on online programs",
-   "summary": "The proposed regulation is part of a suite of new measures being brought in by Colleges and Universities Minister Nolan Quinn in response to skyrocketing OSAP usage in the career college sector and alleged misuse at some schools.",
-   "source": "CBC Toronto",
-   "url": "https://www.cbc.ca/news/canada/toronto/ontario-career-colleges-osap-ban-online-program-9.7460437?cmp=rss",
-   "date": "2026-12-14T14:27:08+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/dd6b1780-7db1-4b60-a88b-3de3f63d9b65,1795466604797/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C73%2C2709%2C1523%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-14T14:40:11+00:00"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T01:26:38+00:00",
+ "generatedAt": "2026-12-17T01:36:20+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,33 +166,12 @@
  ],
  "items": [
   {
-   "id": "4b767af42ea86e39",
-   "title": "Trump administration ending deportation protection for Sudanese nationals in U.S.",
-   "summary": "The Trump administration has announced plans to end a temporary status that protects about 1,800 Sudanese nationals in the U.S. from being deported to their home country, which remains in the grips of a deadly, years-long civil war.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/trump-administration-tps-sudan-9.7464914?cmp=rss",
-   "date": "2026-12-17T01:19:40+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "url": "https://i.cbc.ca/ais/a5f1061b-6ece-4456-ae3c-853eb621c3cc,1797469177386/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5500%2C3093%29%3B",
-    "credit": "",
-    "caption": ""
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T01:26:38+00:00"
-  },
-  {
    "id": "d214c2197c8ffdde",
    "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ as Woolworths CEO hopes online shopping back ‘well before Easter’",
    "summary": "With Woolworths online shopping down until 2027 after cyber-attacks, follow the latest news about data breaches today Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-   "date": "2026-12-17T01:18:47+00:00",
+   "date": "2026-12-17T01:29:57+00:00",
    "topic": "asia",
    "region": "world",
    "tags": [],
@@ -207,8 +186,29 @@
    "addedAt": "2026-12-16T21:49:18+00:00"
   },
   {
+   "id": "4b767af42ea86e39",
+   "title": "Trump administration ending deportation protection for Sudanese nationals in U.S.",
+   "summary": "The Trump administration has announced plans to end a temporary status that protects about 1,800 Sudanese nationals in the U.S. from being deported to their home country, which remains in the grips of a deadly, years-long civil war.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/trump-administration-tps-sudan-9.7464914?cmp=rss",
+   "date": "2026-12-17T01:19:40+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "caption": "",
+    "credit": "",
+    "url": "https://i.cbc.ca/ais/a5f1061b-6ece-4456-ae3c-853eb621c3cc,1797469177386/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5500%2C3093%29%3B"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T01:26:38+00:00"
+  },
+  {
    "id": "eabc1dcdc9c48429",
-   "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+   "title": "Former US marines pilot Daniel Duggan extradited from Australia to US – reports",
    "summary": "Duggan, accused by the US of illegally training Chinese military pilots, is ‘on his way to the US’ according to his wife Daniel Duggan has been extradited from Australia to the US, his wife said in a statement on Thursday.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
@@ -218,10 +218,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/fe484715492f218ccb5ce8bee6eec0a36165254b/217_0_2169_1735/master/2169.jpg?width=700&quality=85&auto=format&fit=max&s=6aa95e7c97cc67db7f7545ba6112c95a",
-    "w": 700,
+    "credit": "Photograph: AP",
     "h": 560,
-    "credit": "Photograph: AP"
+    "url": "https://i.guim.co.uk/img/media/fe484715492f218ccb5ce8bee6eec0a36165254b/217_0_2169_1735/master/2169.jpg?width=700&quality=85&auto=format&fit=max&s=6aa95e7c97cc67db7f7545ba6112c95a",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-17T01:26:38+00:00"
@@ -557,9 +557,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/c01740b1-f642-42e2-97fa-8bffca65a0a3,1797462482924/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C661%2C7433%2C4181%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/c01740b1-f642-42e2-97fa-8bffca65a0a3,1797462482924/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C661%2C7433%2C4181%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-16T23:23:57+00:00"
@@ -1331,10 +1331,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/12/f12b4f3f-055e-5ee0-8232-cc4c5c7bbc60/6b21885e66dec.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/12/f12b4f3f-055e-5ee0-8232-cc4c5c7bbc60/6b21885e66dec.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/12/f12b4f3f-055e-5ee0-8232-cc4c5c7bbc60/6b21885e66dec.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/12/f12b4f3f-055e-5ee0-8232-cc4c5c7bbc60/6b21885e66dec.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-16T19:45:48+00:00"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T14:23:39+00:00",
+ "generatedAt": "2026-12-17T14:33:30+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "BBC News",
@@ -59,7 +59,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
    "ok": true,
-   "kept": 19
+   "kept": 20
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,24 +166,24 @@
  ],
  "items": [
   {
-   "id": "ff9b599f1e3a4b0c",
-   "title": "House of Lords to be replaced by indirectly elected senate, says Burnham as he sets out 10-year plan – UK politics live",
-   "summary": "Prime minister addresses Commons on his 10-year plan and says Lords will be scrapped in favour of a representative second chamber Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”.",
+   "id": "eb75ac07df8727e0",
+   "title": "Trump doubles down on his last-minute veto of Epstein bill as House moves toward override vote – live",
+   "summary": "President calls his last-minute veto ‘courageous’; Republican House speaker to call vote to override it",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-   "date": "2026-12-17T14:19:25+00:00",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+   "date": "2026-12-17T14:21:39+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: PRU/AFP/Getty Images",
+    "credit": "Photograph: Kevin Lamarque/Reuters",
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/3cc10d36cb0f2de2caf517ce40d6bc6d4c89413e/491_0_3338_2671/master/3338.jpg?width=700&quality=85&auto=format&fit=max&s=16086bdb816066b4b0e215747e7553fe",
+    "url": "https://i.guim.co.uk/img/media/cdf37d950016407d737ca39198bf61da1c38cdf9/986_0_6604_5282/master/6604.jpg?width=700&quality=85&auto=format&fit=max&s=4eac54cb16bdc360512af7cc7676b26c",
     "w": 700
    },
    "breaking": false,
-   "addedAt": "2026-12-17T08:21:41+00:00"
+   "addedAt": "2026-12-17T11:07:25+00:00"
   },
   {
    "id": "28e11ba5287752c4",
@@ -197,9 +197,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/0c1dab0c-9339-4f5b-acda-90225580a662,1797515385524/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C75%2C5901%2C3319%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/0c1dab0c-9339-4f5b-acda-90225580a662,1797515385524/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C75%2C5901%2C3319%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-17T14:23:39+00:00"
@@ -216,10 +216,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/d34949610bc7f87adbc31beabebce97e29ff33fb/0_0_4165_3333/master/4165.jpg?width=700&quality=85&auto=format&fit=max&s=b2f63b6a8615b458fe8ea4b509e4bcbe",
-    "w": 700,
+    "credit": "Photograph: David Dee Delgado/Reuters",
     "h": 560,
-    "credit": "Photograph: David Dee Delgado/Reuters"
+    "url": "https://i.guim.co.uk/img/media/d34949610bc7f87adbc31beabebce97e29ff33fb/0_0_4165_3333/master/4165.jpg?width=700&quality=85&auto=format&fit=max&s=b2f63b6a8615b458fe8ea4b509e4bcbe",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-17T14:23:39+00:00"
@@ -236,13 +236,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b23d6c31a8e4-1797510851.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b23d6c31a8e4-1797510851.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b23d6c31a8e4-1797510851.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b23d6c31a8e4-1797510851.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-17T14:23:39+00:00"
+  },
+  {
+   "id": "ff9b599f1e3a4b0c",
+   "title": "House of Lords to be replaced by indirectly elected senate, says Burnham as he sets out 10-year plan – UK politics live",
+   "summary": "Prime minister addresses Commons on his 10-year plan and says Lords will be scrapped in favour of a representative second chamber Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+   "date": "2026-12-17T14:08:49+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: PRU/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/3cc10d36cb0f2de2caf517ce40d6bc6d4c89413e/491_0_3338_2671/master/3338.jpg?width=700&quality=85&auto=format&fit=max&s=16086bdb816066b4b0e215747e7553fe",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T08:21:41+00:00"
   },
   {
    "id": "173b696c59b59b86",
@@ -263,26 +283,6 @@
    },
    "breaking": true,
    "addedAt": "2026-12-17T05:17:52+00:00"
-  },
-  {
-   "id": "eb75ac07df8727e0",
-   "title": "Trump doubles down on his last-minute veto of Epstein bill as House moves toward override vote – live",
-   "summary": "President calls his last-minute veto ‘courageous’; Republican House speaker to call vote to override it",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "date": "2026-12-17T14:04:13+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kevin Lamarque/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/cdf37d950016407d737ca39198bf61da1c38cdf9/986_0_6604_5282/master/6604.jpg?width=700&quality=85&auto=format&fit=max&s=4eac54cb16bdc360512af7cc7676b26c",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T11:07:25+00:00"
   },
   {
    "id": "8e995923290c93b3",
@@ -316,10 +316,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/0f27ddeb5a18fcf05120839d5f9752758b2775c8/175_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=29178784dfd6fc70db6591ff036cf7fe",
-    "w": 700,
+    "credit": "Photograph: Bloomberg/Getty Images",
     "h": 560,
-    "credit": "Photograph: Bloomberg/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/0f27ddeb5a18fcf05120839d5f9752758b2775c8/175_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=29178784dfd6fc70db6591ff036cf7fe",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-17T14:23:39+00:00"
@@ -338,18 +338,18 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/3b350a0456707101e4981ee1e1815b9d31444adc/821_1_2939_2351/master/2939.jpg?width=700&quality=85&auto=format&fit=max&s=bb1087ce46c54d0c428aac1cecbcf9e7",
-    "w": 700,
+    "credit": "Photograph: Michael Currie/SOPA Images/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Michael Currie/SOPA Images/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/3b350a0456707101e4981ee1e1815b9d31444adc/821_1_2939_2351/master/2939.jpg?width=700&quality=85&auto=format&fit=max&s=bb1087ce46c54d0c428aac1cecbcf9e7",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-17T14:23:39+00:00"
   },
   {
    "id": "de626f2fc420a818",
-   "title": "LIVE: Congress to vote as Trump pledges repeated vetoes of Epstein bills",
-   "summary": "Amid controversy, Trump opposes Epstein records bill, saying it won't enhance public transparency as intended.",
+   "title": "LIVE: Congress to vote as Trump vows repeated vetoes against Epstein bills",
+   "summary": "Amid controversy, Trump opposes Epstein records bill, insisting it won't enhance public transparency as intended.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
    "date": "2026-12-17T14:00:16+00:00",
@@ -358,10 +358,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b23e944697f-1797515588.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b23e944697f-1797515588.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b23e944697f-1797515588.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b23e944697f-1797515588.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-17T14:23:39+00:00"
@@ -385,6 +385,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T13:36:40+00:00"
+  },
+  {
+   "id": "5fa76d9749eedb1e",
+   "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+   "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T13:27:38+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3dee/live/77209530-fa14-11f1-b462-6bbda1ac84cb.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3dee/live/77209530-fa14-11f1-b462-6bbda1ac84cb.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T14:33:30+00:00"
   },
   {
    "id": "c900f571d1f013ce",
@@ -848,7 +868,7 @@
   },
   {
    "id": "ec7c709a3d69790f",
-   "title": "US group of Republican lawyers is behind push to install Trump-aligned judges",
+   "title": "Republican lawyer group is behind push to install Trump-aligned judges",
    "summary": "Movement to elevate conservative judges by the Federalist Society has been inherited by another group – and tweaked In the spring of 2025, Donald Trump ripped on Leonard Leo , the influential conservative who had quietly and dramatically moved the federal…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/17/republican-push-trump-aligned-judges",
@@ -8101,21 +8121,6 @@
    "source": "NPR",
    "url": "https://www.npr.org/2026/12/15/nx-s1-6078500/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in-public-schools",
    "date": "2026-12-15T09:13:38+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-15T09:28:27+00:00"
-  },
-  {
-   "id": "c39b8612dba3f7ec",
-   "title": "California's Supreme Court set to reject Gov. Newsom's death penalty commutations",
-   "summary": "California's Supreme Court appears set to reject many of the death penalty commutations that Gov. Gavin Newsom had hoped to order to clear the state's death row.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6078549/californias-supreme-court-set-to-reject-gov-newsoms-death-penalty-commutations",
-   "date": "2026-12-15T09:12:28+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],

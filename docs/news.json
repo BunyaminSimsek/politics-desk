@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T16:53:09+00:00",
+ "generatedAt": "2026-12-17T17:02:17+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "Global News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 29
+   "kept": 30
   },
   {
    "source": "The Guardian",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,66 @@
  ],
  "items": [
   {
+   "id": "ad2ee3a88158c45b",
+   "title": "24-7 construction, indirect costs behind $37.7B Ontario Line price tag: Metrolinx CEO",
+   "summary": "The Ontario Line has also faced millions of dollars of external costs private and municipal infrastructure that Metrolinx has agreed to pay in order to get to the finish line.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12196393/ontario-line-37-billion-cost-metrolinx-ceo/",
+   "date": "2026-12-17T17:00:34+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/08/CP176714442.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/08/CP176714442.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T17:02:17+00:00"
+  },
+  {
+   "id": "eb75ac07df8727e0",
+   "title": "House overrides Trump’s veto of Epstein bill – live",
+   "summary": "The move, rebuking the president, sends the measure to the Senate; if the bill passes in both chambers it will become law despite Trump’s veto Full report: House votes to override Trump’s veto of Epstein Files Transparency Act",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+   "date": "2026-12-17T16:51:55+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Aaron Schwartz/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=3bc7cec4fc4ddbfc839ae20e43a994b1",
+    "w": 700
+   },
+   "breaking": true,
+   "addedAt": "2026-12-17T11:07:25+00:00"
+  },
+  {
+   "id": "3dfc3607840bfdf9",
+   "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+   "summary": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+   "date": "2026-12-17T16:51:48+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2406a3-1797523107.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2406a3-1797523107.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T17:02:17+00:00"
+  },
+  {
    "id": "ff9b599f1e3a4b0c",
    "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
    "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam.",
@@ -184,6 +244,25 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T08:21:41+00:00"
+  },
+  {
+   "id": "cff3a604f49e46ac",
+   "title": "House of Representatives overrides Trump veto on new Epstein bill",
+   "summary": "The Republican-controlled House of Representatives voted overwhelmingly on Thursday to override U.S. President Donald Trump's veto of new legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463?cmp=rss",
+   "date": "2026-12-17T16:42:54+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/c8c2cf03-0de0-4c70-838a-a4f71b75b9a8,1797523172119/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4927%2C2771%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T17:02:17+00:00"
   },
   {
    "id": "2e4e500de1abd52e",
@@ -270,24 +349,24 @@
    "addedAt": "2026-12-17T16:35:00+00:00"
   },
   {
-   "id": "eb75ac07df8727e0",
-   "title": "House overrides Trump’s veto of Epstein bill – live",
-   "summary": "The move, rebuking the president, sends the measure to the Senate; if the bill passes in both chambers it will become law despite Trump’s veto Full report: House votes to override Trump’s veto of Epstein Files Transparency Act",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "date": "2026-12-17T16:23:48+00:00",
+   "id": "43c1e7021f55d65b",
+   "title": "Democrats vow to override Trump’s veto of Epstein files bill",
+   "summary": "US Democratic lawmakers condemned President Trump's veto of the Epstein Files Transparency Act vowed to override it.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
+   "date": "2026-12-17T16:27:32+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Aaron Schwartz/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=3bc7cec4fc4ddbfc839ae20e43a994b1",
-    "w": 700
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797524845.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797524845.jpg?quality=80&resize=640%2C427"
    },
-   "breaking": true,
-   "addedAt": "2026-12-17T11:07:25+00:00"
+   "breaking": false,
+   "addedAt": "2026-12-17T17:02:17+00:00"
   },
   {
    "id": "4010a9edc5a95ab7",
@@ -8059,90 +8138,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T11:37:29+00:00"
-  },
-  {
-   "id": "54185b84e65827b0",
-   "title": "India to buy $500bn of US goods under trade deal: How did they get here?",
-   "summary": "After months of tricky negotiations, New Delhi and Washington have reached an interim trade deal.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
-   "date": "2026-12-15T11:15:33+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "trade"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b21011c7984-1797325084.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b21011c7984-1797325084.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T11:28:17+00:00"
-  },
-  {
-   "id": "78cb16c24fb67bbc",
-   "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
-   "summary": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyber-attacks and biological weapons UK politics live – latest updates Business live – latest updates Demis Hassabis, the Nobel prize-winning co-founder of Google…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
-   "date": "2026-12-15T11:11:55+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Dado Ruvić/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/7f6995a23d5d3f6329ff0534734e33fbe49f1a39/0_0_3313_2652/master/3313.jpg?width=700&quality=85&auto=format&fit=max&s=aae052e210fda09f95db1582149fc0fb",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T11:37:29+00:00"
-  },
-  {
-   "id": "8d5ec2c4454fb82f",
-   "title": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
-   "summary": "Former PM is turning street violence into a weapon against the fragile arithmetic of Israel's new government.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss",
-   "date": "2026-12-15T11:02:09+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-1212-israel-protests-1797130218.png?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-1212-israel-protests-1797130218.png?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T11:09:22+00:00"
-  },
-  {
-   "id": "248811cb7fde071f",
-   "title": "Trump’s hosting the G20 at his own resort. We now take his corruption for granted | Robert Reich",
-   "summary": "The president’s self-enrichment has become normalized. What can Democrats do to change that? Seven years ago, when Trump announced he’d hold a meeting of the world’s major economies at his Doral golf resort in Miami, the outcry was bipartisan.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/15/trump-resort-g20-miami-host",
-   "date": "2026-12-15T11:00:07+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Lukas Coch/AAP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/10b63b961480f1b8a48ccd205daa25455b640bc9/0_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=24c8bb483e8c5552de89d4ce4d5c8e16",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T11:09:22+00:00"
   }
  ]
 }

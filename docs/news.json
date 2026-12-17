@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T23:51:45+00:00",
+ "generatedAt": "2026-12-17T00:00:52+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/04/404b9291-033e-5eb9-a0c2-88fbb8722549/6b230dde9afc8.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 863,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/04/404b9291-033e-5eb9-a0c2-88fbb8722549/6b230dde9afc8.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/04/404b9291-033e-5eb9-a0c2-88fbb8722549/6b230dde9afc8.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/04/404b9291-033e-5eb9-a0c2-88fbb8722549/6b230dde9afc8.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-16T23:51:45+00:00"
@@ -1389,9 +1389,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/e550fcf0-417c-45bb-a50a-0688aeeec72c,1797465274680/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C7533%2C4237%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/e550fcf0-417c-45bb-a50a-0688aeeec72c,1797450686643/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C563%2C7533%2C4237%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-16T17:14:11+00:00"

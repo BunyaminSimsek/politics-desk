@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T23:42:06+00:00",
+ "generatedAt": "2026-12-17T23:51:31+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -65,7 +65,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "Al Jazeera",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "dc30265060b8295b",
+   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T23:45:51+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+    "w": 1200
+   },
+   "breaking": true,
+   "addedAt": "2026-12-17T21:46:33+00:00"
+  },
+  {
    "id": "4fe65f73e5375e43",
    "title": "Citing sovereign immunity, Venezuela's Maduro urges U.S. judge to end his criminal case",
    "summary": "Nicolas Maduro and his wife appeared in a New York courthouse to try to stop the administration's case against them by arguing Maduro is protected from prosecution as a head of state.",
@@ -192,10 +212,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2458fe-1797544190.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2458fe-1797544190.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2458fe-1797544190.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2458fe-1797544190.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-17T23:42:06+00:00"
@@ -380,26 +400,6 @@
    "addedAt": "2026-12-17T22:43:53+00:00"
   },
   {
-   "id": "dc30265060b8295b",
-   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T22:21:37+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-    "w": 1200
-   },
-   "breaking": true,
-   "addedAt": "2026-12-17T21:46:33+00:00"
-  },
-  {
    "id": "042d081c0aa9a50b",
    "title": "Trump blasts Congress for overriding his Epstein files bill",
    "summary": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
@@ -501,7 +501,7 @@
   },
   {
    "id": "9153dd3d1ef7cb29",
-   "title": "Social insurance, health-care numbers breached in Alberta government cyberattack",
+   "title": "SIN, health-care numbers breached in cyberattack on Alberta government",
    "summary": "The Alberta government said the breach happened Saturday and involved a government testing system that contained both real and fake personal information of Albertans.",
    "source": "Global News",
    "url": "https://globalnews.ca/news/12197249/alberta-government-cyberattack-information/",
@@ -4510,7 +4510,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html",
    "date": "2026-12-16T21:00:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

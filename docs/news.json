@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T07:35:55+00:00",
+ "generatedAt": "2026-12-17T07:45:05+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,13 +11,13 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 8
+   "kept": 0
   },
   {
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 8
+   "kept": 0
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -911,10 +911,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c796/live/4e192ea0-f9eb-11f1-857b-116d6e26972c.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c796/live/4e192ea0-f9eb-11f1-857b-116d6e26972c.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c796/live/4e192ea0-f9eb-11f1-857b-116d6e26972c.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c796/live/4e192ea0-f9eb-11f1-857b-116d6e26972c.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-17T00:19:54+00:00"
@@ -1533,7 +1533,7 @@
    "id": "563411193e5de6e0",
    "title": "No Victoria Cross for Canada's Afghan war heroes, review concludes",
    "summary": "An independent review panel has rejected upgrading any of the 20 Stars of Military Valour awarded to Canadian soldiers during the Afghanistan war to the Victoria Cross. The decision follows a grassroots campaign to recognize the late Pte. Jess Larochelle.",
-   "source": "CBC World",
+   "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/war-medals-review-victoria-cross-canada-9.7464346?cmp=rss",
    "date": "2026-12-16T21:00:00+00:00",
    "topic": "federal",
@@ -2309,7 +2309,7 @@
    "id": "d482e5bef17e3def",
    "title": "Airport privatization closer to reality after Ottawa tables new oversight measures",
    "summary": "The federal government is taking the next step toward airport privatization, expanding cabinet powers over airport authorities as part of a massive omnibus bill.",
-   "source": "CBC Toronto",
+   "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/airport-privatization-oversight-measures-9.7463854?cmp=rss",
    "date": "2026-12-16T16:21:12+00:00",
    "topic": "federal",
@@ -2673,7 +2673,7 @@
    "id": "f2ee2ebf8c189342",
    "title": "Ford pushes Carney for stronger home invasion self-defence rules in letter",
    "summary": "Ontario Premier Doug Ford is urging Prime Minister Mark Carney to amend the Criminal Code to provide stronger protections for residents who defend themselves using force during a home invasion.",
-   "source": "CBC Toronto",
+   "source": "CBC News",
    "url": "https://www.cbc.ca/news/canada/toronto/ford-carney-letter-self-defence-home-invasions-9.7463587?cmp=rss",
    "date": "2026-12-16T14:16:41+00:00",
    "topic": "federal",
@@ -3294,11 +3294,11 @@
    "id": "88531f7f7bc43d86",
    "title": "G20 leaders put differences with Trump on full display at summit",
    "summary": "Perhaps U.S. President Donald Trump thought that hosting the G20 summit at one of his Florida golf courses, then wining and dining the invited leaders at his Mar-a-Lago resort would persuade world leaders to say only nice things out loud. It did not.",
-   "source": "CBC World",
+   "source": "CBC News",
    "url": "https://www.cbc.ca/news/world/trump-g20-summit-9.7462239?cmp=rss",
    "date": "2026-12-16T09:00:00+00:00",
-   "topic": "us",
-   "region": "world",
+   "topic": "federal",
+   "region": "local",
    "tags": [],
    "kind": "news",
    "image": {

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T00:00:52+00:00",
+ "generatedAt": "2026-12-17T00:10:38+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "source": "CBC World",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,66 @@
   }
  ],
  "items": [
+  {
+   "id": "9888feed917bb729",
+   "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+   "summary": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+   "date": "2026-12-17T00:00:00+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261103__D69F8JF__v2__HighRes__TopshotYemenSaudiUsIsraelIranWar-1797460617.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261103__D69F8JF__v2__HighRes__TopshotYemenSaudiUsIsraelIranWar-1797460617.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T00:10:38+00:00"
+  },
+  {
+   "id": "66ea9f266021bb60",
+   "title": "Philippine Senate set to vote on impeaching Vice President Sara Duterte",
+   "summary": "Sara Duterte is accused of amassing unexplained wealth, and a conviction could end her hopes of becoming president.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+   "date": "2026-12-16T23:58:38+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261204__D9FJ29E__v2__HighRes__TopshotPhilippinesPoliticsImpeachmentDuterte-1797464719_332876-1797465452.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261204__D9FJ29E__v2__HighRes__TopshotPhilippinesPoliticsImpeachmentDuterte-1797464719_332876-1797465452.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T00:10:38+00:00"
+  },
+  {
+   "id": "7bd0eb42a86dba34",
+   "title": "Mark Carney says he won't push pharmacare next year, focusing instead on core health care",
+   "summary": "The prime minister says core health care, not pharmacare, is his focus for 2027.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/mark-carney-says-he-won-t-push-pharmacare-next-year-focusing-instead-on-core-health-care/article_db518cf5-f584-42d2-beb1-9315e1f8c2a9.html",
+   "date": "2026-12-16T23:55:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/5e/e5e183e3-08dd-517f-b52b-522d3ef5c9db/6b2319d228090.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 837,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/5e/e5e183e3-08dd-517f-b52b-522d3ef5c9db/6b2319d228090.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T00:10:38+00:00"
+  },
   {
    "id": "d214c2197c8ffdde",
    "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ as Woolworths CEO hopes online shopping back ‘well before Easter’",
@@ -702,7 +762,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html",
    "date": "2026-12-16T21:00:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -1379,8 +1439,8 @@
   },
   {
    "id": "710bf7941ea7481c",
-   "title": "Prime Minister Mark Carney holds year-end news conference",
-   "summary": "Prime Minister Mark Carney is speaking to the media on Wednesday for a year-end news conference, as Parliament wraps for its extended Christmas break.",
+   "title": "Carney says health care will be a primary focus for 2027",
+   "summary": "Prime Minister Mark Carney has spent much of the last 18 months seized with foreign policy matters and U.S. President Donald Trump's punishing trade war. But next year, he said, the to-do list will include a focus on a major domestic issue: health care.",
    "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/carney-year-end-news-conference-9.7464001?cmp=rss",
    "date": "2026-12-16T17:06:30+00:00",
@@ -1389,9 +1449,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/e550fcf0-417c-45bb-a50a-0688aeeec72c,1797465274680/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C7533%2C4237%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/e550fcf0-417c-45bb-a50a-0688aeeec72c,1797465274680/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C7533%2C4237%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-16T17:14:11+00:00"
@@ -8091,67 +8151,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-14T14:21:48+00:00"
-  },
-  {
-   "id": "6d16864119a609c4",
-   "title": "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say",
-   "summary": "The national inflation rate slowed to 2.4 per cent year-over-year in November, according to data released by Statistics Canada on Monday.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/business/cpi-inflation-november-9.7460429?cmp=rss",
-   "date": "2026-12-14T13:36:22+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/f52f466e-c26f-43c9-9088-8b3573620b1f,1797256840911/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T15:17:58+00:00"
-  },
-  {
-   "id": "9a4f97b986fa3d65",
-   "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-   "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-   "date": "2026-12-14T13:33:39+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Luis Tato/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/941097716aec0d13622772ab9fe5f7488c8d9c6e/417_0_4167_3333/master/4167.jpg?width=700&quality=85&auto=format&fit=max&s=ad823678f1021169995e8d10f05f9984",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T06:04:19+00:00"
-  },
-  {
-   "id": "8ee4a50d421fdbbe",
-   "title": "Ontario career colleges worry about proposed OSAP ban on online programs",
-   "summary": "Legislation that passed Thursday and its associated regulations will also cap the growth of students funded by OSAP at career colleges.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12191490/potential-osap-online-program-ban/",
-   "date": "2026-12-14T12:56:15+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/b3980cdee4eba4e4ad4ffe733b9287ff2bb98ed9589e03262f2c3a5024c43349.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/b3980cdee4eba4e4ad4ffe733b9287ff2bb98ed9589e03262f2c3a5024c43349.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024
-   },
-   "breaking": false,
-   "addedAt": "2026-12-14T12:58:07+00:00"
   }
  ]
 }

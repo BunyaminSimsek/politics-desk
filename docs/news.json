@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T12:10:14+00:00",
+ "generatedAt": "2026-12-18T12:19:55+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2301835187-1797593048.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2301835187-1797593048.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2301835187-1797593048.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2301835187-1797593048.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-18T12:10:14+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/1888c5a399397bd2352bbb6067fd0f435896f69e/266_0_2663_2131/master/2663.jpg?width=700&quality=85&auto=format&fit=max&s=0cf87a175640c6f85bf8935e7ff923ac",
-    "w": 700,
+    "credit": "Photograph: Julia Demaree Nikhinson/AP",
     "h": 560,
-    "credit": "Photograph: Julia Demaree Nikhinson/AP"
+    "url": "https://i.guim.co.uk/img/media/1888c5a399397bd2352bbb6067fd0f435896f69e/266_0_2663_2131/master/2663.jpg?width=700&quality=85&auto=format&fit=max&s=0cf87a175640c6f85bf8935e7ff923ac",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-18T12:10:14+00:00"
@@ -224,6 +224,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-18T08:41:57+00:00"
+  },
+  {
+   "id": "9bc670b4c22b3e67",
+   "title": "Putin wins big at Trump's glitzy G20 summit | Politics Weekly America",
+   "summary": "World leaders were treated to expensive bottles of Trump water and coffee in bespoke Trump cups, but with Ukraine's president, Volodymyr Zelenskyy, not even getting an invite, critics suggest Russia was the real winner of the week.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/video/2026/dec/18/putin-wins-big-at-trumps-glitzy-g20-summit-politics-weekly-america",
+   "date": "2026-12-18T12:00:09+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/9d01a7132f3afb17c8ff33a6600fb99df78f0ea6/627_0_6267_5014/master/6267.jpg?width=700&quality=85&auto=format&fit=max&s=d024b5011fd5bba3262b038516262f37",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: EPA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T12:19:55+00:00"
   },
   {
    "id": "c04807dc59e9afc3",
@@ -564,9 +584,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/0b828418-108d-4ddd-b180-ef77f5a784d3,1797542484558/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C403%2C7745%2C4356%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/0b828418-108d-4ddd-b180-ef77f5a784d3,1797542484558/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C403%2C7745%2C4356%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-18T10:06:50+00:00"
@@ -8070,26 +8090,6 @@
     "h": 675,
     "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg",
     "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T01:53:33+00:00"
-  },
-  {
-   "id": "ba525accf4de76a4",
-   "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
-   "summary": "US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts with Russia.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
-   "date": "2026-12-16T01:35:40+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797384934.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797384934.jpg?quality=80&resize=1200%2C800",
     "w": 1200
    },
    "breaking": false,

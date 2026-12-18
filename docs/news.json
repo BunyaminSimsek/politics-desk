@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T08:51:09+00:00",
+ "generatedAt": "2026-12-18T09:00:25+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,13 +11,13 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 7
+   "kept": 0
   },
   {
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 10
+   "kept": 0
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,32 +166,12 @@
  ],
  "items": [
   {
-   "id": "b325546aaeb9577f",
-   "title": "Burnham proposes 400-member UK Senate and vows to consult with King Charles",
-   "summary": "PM says new upper chamber will retain ‘expertise’ of the Lords as Tory leader claims plans are ‘half-baked’ Parliament’s new upper chamber will have about 400 members, the prime minister has said, as he vowed to work with Buckingham Palace to allay King…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords",
-   "date": "2026-12-18T08:33:24+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: WPA/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/7abc5163e0b46da11e7ec537d83a74954fef18a4/886_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=c83948496a3abd34bae57eccde3e8a57",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T08:41:57+00:00"
-  },
-  {
    "id": "da4686ccf1c87d92",
    "title": "Burnham says he will ‘work closely’ with the king over Lords reform – UK politics live",
-   "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Good morning and welcome to our UK politics blog.",
+   "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Andy Burnham said he does not believe it is “justifiable” for the House of Lords to have more than 800 members, saying he wanted…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-   "date": "2026-12-18T08:27:11+00:00",
+   "date": "2026-12-18T08:48:05+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
@@ -200,6 +180,26 @@
     "credit": "Photograph: Chris Jackson/PA",
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/457_19_2692_2154/master/2692.jpg?width=700&quality=85&auto=format&fit=max&s=03fdc446c0a3d99fe2f7c8a48df3d0c8",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T08:41:57+00:00"
+  },
+  {
+   "id": "b325546aaeb9577f",
+   "title": "UK senate would have 400 members, says PM as he vows to consult King Charles",
+   "summary": "PM says new upper chamber will retain ‘expertise’ of Lords as Tory leader claims plans are ‘half-baked’ Parliament’s new upper chamber will have about 400 members, the prime minister has said, as he vowed to work with Buckingham Palace to allay King Charles’s…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords",
+   "date": "2026-12-18T08:40:51+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: WPA/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/7abc5163e0b46da11e7ec537d83a74954fef18a4/886_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=c83948496a3abd34bae57eccde3e8a57",
     "w": 700
    },
    "breaking": false,
@@ -1166,7 +1166,7 @@
    "id": "7a767d34961ec162",
    "title": "Liberals' lawful access bill receives royal assent, but its troubles aren't over",
    "summary": "After a year-and-a-half of heated debate and rewrites, the Liberal government's bill giving police and spies easier access to Canadians' information during investigations is now law.",
-   "source": "CBC Toronto",
+   "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/bill-c-22-lawful-access-privacy-surveillance-court-9.7466004?cmp=rss",
    "date": "2026-12-17T21:20:55+00:00",
    "topic": "federal",
@@ -3551,11 +3551,11 @@
    "id": "32b41975aa2b1d61",
    "title": "RCMP quietly ends structural war crime investigations of Israel-Hamas, Ukraine, Yazidi conflicts",
    "summary": "The RCMP has discontinued all structural investigations into war crimes abroad, including a scarcely advertized probe into the Israel-Hamas conflict, the national police force told CBC News. It did not clarify reasons for the decision nor when it took effect.",
-   "source": "CBC World",
+   "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/rcmp-war-crimes-structural-investigations-9.7464671?cmp=rss",
    "date": "2026-12-17T09:00:00+00:00",
-   "topic": "mideast",
-   "region": "world",
+   "topic": "federal",
+   "region": "local",
    "tags": [],
    "kind": "news",
    "image": {
@@ -5075,7 +5075,7 @@
    "id": "563411193e5de6e0",
    "title": "No Victoria Cross for Canada's Afghan war heroes, review concludes",
    "summary": "An independent review panel has rejected upgrading any of the 20 Stars of Military Valour awarded to Canadian soldiers during the Afghanistan war to the Victoria Cross. The decision follows a grassroots campaign to recognize the late Pte. Jess Larochelle.",
-   "source": "CBC World",
+   "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/war-medals-review-victoria-cross-canada-9.7464346?cmp=rss",
    "date": "2026-12-16T21:00:00+00:00",
    "topic": "federal",

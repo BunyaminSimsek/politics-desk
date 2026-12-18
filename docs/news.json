@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T23:03:42+00:00",
+ "generatedAt": "2026-12-18T23:13:03+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -65,7 +65,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "Al Jazeera",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "ce525f6783cfdfad",
+   "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+   "summary": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+   "date": "2026-12-18T22:43:57+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b259ed8-1797627608.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b259ed8-1797627608.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T23:13:03+00:00"
+  },
+  {
    "id": "06115c14aaee6acf",
    "title": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
    "summary": "Outgoing congressman, who co-sponsored the legislation, says Trump ‘came out looking horrible’; survivors begin applications to force release of more files",
@@ -187,14 +209,16 @@
   },
   {
    "id": "a948348cf72907bd",
-   "title": "Australian of the Year Katherine Bennell-Pegg knocked back for mission to International Space Station",
-   "summary": "A serious mission for the first Australian flagged astronaut to the ISS would be ‘the STEM and productivity catalyst Australia most needs’, peak body says Get our breaking news email , free app or daily news podcast The Australian government has failed to…",
+   "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+   "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
    "date": "2026-12-18T22:26:37+00:00",
    "topic": "europe",
    "region": "world",
-   "tags": [],
+   "tags": [
+    "economy"
+   ],
    "kind": "news",
    "image": {
     "credit": "Photograph: Jamie Kidston/ANU",
@@ -8098,26 +8122,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T13:29:56+00:00"
-  },
-  {
-   "id": "32530a49d7cb80a0",
-   "title": "First Thing: Lavrov photo op and Ukraine snub overshadow Trump’s G20 summit",
-   "summary": "Declaration that fails to mention Ukraine and images of Russian minister chatting with US figures prompt sharp rebukes. Plus, the sad demise of the Eskimo curlew Don’t already get First Thing in your inbox? Sign up here Good morning.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/16/first-thing-trump-g20-lavrov-photo-op-ukraine-snub",
-   "date": "2026-12-16T12:52:22+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: DA Varela/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ea787149fb12a4e0cd0aaff83dfe26697712344d/896_0_4700_3760/master/4700.jpg?width=700&quality=85&auto=format&fit=max&s=3588906d53a35b754ed0a18141d5925a",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T13:01:47+00:00"
   }
  ]
 }

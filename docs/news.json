@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T00:29:54+00:00",
+ "generatedAt": "2026-12-18T00:39:15+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 29
+   "kept": 28
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -177,13 +177,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b246083-1797546115.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b246083-1797546115.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b246083-1797546115.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b246083-1797546115.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-18T00:29:54+00:00"
+  },
+  {
+   "id": "eb75ac07df8727e0",
+   "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
+   "summary": "Epstein files bill automatically becomes law despite president’s veto after Senate and House pass measure by significantly higher margins than the two-thirds required Full report: US House and Senate override Trump’s veto of Epstein bill to make it law…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+   "date": "2026-12-18T00:20:08+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Aaron Schwartz/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=3bc7cec4fc4ddbfc839ae20e43a994b1",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T11:07:25+00:00"
   },
   {
    "id": "b5254faeb67c78d9",
@@ -197,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2447d667501-1797539798.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2447d667501-1797539798.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2447d667501-1797539798.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2447d667501-1797539798.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-18T00:29:54+00:00"
@@ -226,26 +246,6 @@
    "addedAt": "2026-12-18T00:10:59+00:00"
   },
   {
-   "id": "eb75ac07df8727e0",
-   "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
-   "summary": "Epstein files bill automatically becomes law despite president’s veto after Senate and House pass measure by significantly higher margins than the two-thirds required Full report: US House and Senate override Trump’s veto of Epstein bill to make it law…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "date": "2026-12-18T00:00:36+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Aaron Schwartz/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=3bc7cec4fc4ddbfc839ae20e43a994b1",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T11:07:25+00:00"
-  },
-  {
    "id": "91683baef14e5341",
    "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
    "summary": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
@@ -257,10 +257,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-04-25T071909Z_1282860776_RC2TTKAPWFG4_RTRMADP_3_IRAN-CRISIS-IRGC-SEIZURE-1792667243.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-04-25T071909Z_1282860776_RC2TTKAPWFG4_RTRMADP_3_IRAN-CRISIS-IRGC-SEIZURE-1792667243.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-04-25T071909Z_1282860776_RC2TTKAPWFG4_RTRMADP_3_IRAN-CRISIS-IRGC-SEIZURE-1792667243.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-04-25T071909Z_1282860776_RC2TTKAPWFG4_RTRMADP_3_IRAN-CRISIS-IRGC-SEIZURE-1792667243.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-18T00:29:54+00:00"
@@ -827,9 +827,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/65a27107-cdb3-4acc-91d6-6e2962b0edac,1797538452608/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C122%2C5104%2C2871%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/65a27107-cdb3-4acc-91d6-6e2962b0edac,1797538452608/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C122%2C5104%2C2871%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-17T20:30:32+00:00"

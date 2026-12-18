@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T16:44:37+00:00",
+ "generatedAt": "2026-12-18T16:54:31+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "2ac0b9d21d281a06",
+   "title": "US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk",
+   "summary": "It is one of Congress’s last legislative acts before the Democrats take control of both chambers in the new year The US Senate passed a multibillion-dollar farm bill to aid farmers who have been suffering economic losses for several years due to global…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill",
+   "date": "2026-12-18T16:45:20+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/417269555c9c7cf29477eaab5ecfca9290dadcb2/555_0_4234_3386/master/4234.jpg?width=700&quality=85&auto=format&fit=max&s=4c0d05f9a97f0b7573230d0dc08f24f3",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Olivier Touron/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T16:54:31+00:00"
+  },
+  {
+   "id": "06115c14aaee6acf",
+   "title": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
+   "summary": "Survivors have begun applications to force the Department of Justice to release more files related to the disgraced financier and sex offender",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+   "date": "2026-12-18T16:43:42+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Julia Demaree Nikhinson/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/1888c5a399397bd2352bbb6067fd0f435896f69e/266_0_2663_2131/master/2663.jpg?width=700&quality=85&auto=format&fit=max&s=0cf87a175640c6f85bf8935e7ff923ac",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T12:10:14+00:00"
+  },
+  {
    "id": "dc30265060b8295b",
    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
    "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
@@ -191,7 +233,7 @@
    "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Zack Polanksi said the king made a “huge mistake” in responding to Burnhham’s plans for reform to the House of Lords.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-   "date": "2026-12-18T16:28:39+00:00",
+   "date": "2026-12-18T16:39:20+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
@@ -237,10 +279,10 @@
    "tags": [],
    "kind": "analysis",
    "image": {
-    "url": "https://images.theconversation.com/files/779538/original/file-20261217-76-n5fbpj.jpg?ixlib=rb-4.1.1&rect=0%2C326%2C7254%2C3627&q=45&auto=format&h=668&w=1200&fit=clip",
-    "w": 1200,
     "h": 600,
-    "small": "https://images.theconversation.com/files/779538/original/file-20261217-76-n5fbpj.jpg?ixlib=rb-4.1.1&rect=0%2C326%2C7254%2C3627&q=45&auto=format&h=668&w=640&fit=clip"
+    "small": "https://images.theconversation.com/files/779538/original/file-20261217-76-n5fbpj.jpg?ixlib=rb-4.1.1&rect=0%2C326%2C7254%2C3627&q=45&auto=format&h=668&w=640&fit=clip",
+    "url": "https://images.theconversation.com/files/779538/original/file-20261217-76-n5fbpj.jpg?ixlib=rb-4.1.1&rect=0%2C326%2C7254%2C3627&q=45&auto=format&h=668&w=1200&fit=clip",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-18T16:44:37+00:00"
@@ -264,26 +306,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-18T16:25:44+00:00"
-  },
-  {
-   "id": "06115c14aaee6acf",
-   "title": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
-   "summary": "Survivors have begun applications to force the Department of Justice to release more files related to the disgraced financier and sex offender",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-   "date": "2026-12-18T16:06:42+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Julia Demaree Nikhinson/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/1888c5a399397bd2352bbb6067fd0f435896f69e/266_0_2663_2131/master/2663.jpg?width=700&quality=85&auto=format&fit=max&s=0cf87a175640c6f85bf8935e7ff923ac",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T12:10:14+00:00"
   },
   {
    "id": "483c56123acfecff",
@@ -8063,26 +8085,6 @@
     "credit": "Photograph: Peter Dazeley",
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/f7d37e34cb66cc7ad62712fb0056ea8166451de3/126_0_3780_3024/master/3780.jpg?width=700&quality=85&auto=format&fit=max&s=c304af7060baab8dcea2b1e2256753ec",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T07:19:03+00:00"
-  },
-  {
-   "id": "99c1edc4ec8bf47b",
-   "title": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
-   "summary": "Warning comes as climate breakdown and cyber-attacks pose serious and growing risks to food security MPs say they are “deeply disturbed” to learn the UK government has no plan to deal with severe disruptions to food supply, as climate breakdown and…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
-   "date": "2026-12-16T07:00:31+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Maureen McLean/REX/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/6fe891da65afc988293acca601cda193a4f9e8ce/615_0_3744_2995/master/3744.jpg?width=700&quality=85&auto=format&fit=max&s=88e69268b9eb4e57507d396a9febf8e0",
     "w": 700
    },
    "breaking": false,

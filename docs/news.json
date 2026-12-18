@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T00:01:03+00:00",
+ "generatedAt": "2026-12-18T00:10:59+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "45c3f8e790094aee",
+   "title": "Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips",
+   "summary": "Senators took commerce secretary to task over China’s access to Nvidia chips and Trump’s investment in company The US commerce secretary faced three hours of tense bipartisan Senate grilling on Thursday over how his department handled Nvidia ’s vaunted AI…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia",
+   "date": "2026-12-18T00:03:30+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/087de53e9d1bc7a439bd18c52812cb6754d7373a/418_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=0944cbc1544f3105b57a2791cc62098b",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: J Scott Applewhite/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T00:10:59+00:00"
+  },
+  {
+   "id": "eb75ac07df8727e0",
+   "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
+   "summary": "Epstein files bill automatically becomes law despite president’s veto after Senate and House pass measure by significantly higher margins than the two-thirds required Full report: US House and Senate override Trump’s veto of Epstein bill to make it law…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+   "date": "2026-12-18T00:00:36+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Aaron Schwartz/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=3bc7cec4fc4ddbfc839ae20e43a994b1",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T11:07:25+00:00"
+  },
+  {
    "id": "dc30265060b8295b",
    "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
    "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
@@ -186,24 +226,24 @@
    "addedAt": "2026-12-17T21:46:33+00:00"
   },
   {
-   "id": "eb75ac07df8727e0",
-   "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
-   "summary": "Epstein files bill automatically becomes law despite president’s veto after Senate and House pass measure by significantly higher margins than the two-thirds required Full report: US House and Senate override Trump’s veto of Epstein bill to make it law…",
+   "id": "d9ea3e8ac3b9880b",
+   "title": "Louisiana immigrant detention center failed to provide prenatal care, federal watchdog finds",
+   "summary": "After surprise inspection, inspector general found pregnant detainees were not taken to OB-GYN for over two months A southern Louisiana detention facility failed to provide urgent and essential prenatal care to pregnant detainees, a new report by federal…",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "date": "2026-12-17T23:43:01+00:00",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/louisiana-immigration-jail-ice-pregnant-detainees",
+   "date": "2026-12-17T23:48:50+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Aaron Schwartz/Reuters",
+    "url": "https://i.guim.co.uk/img/media/66063a1dac96c291ff802ba414320f21019995bf/484_0_4837_3870/master/4837.jpg?width=700&quality=85&auto=format&fit=max&s=5a5266c051eb567f56fb442a1e610420",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=3bc7cec4fc4ddbfc839ae20e43a994b1",
-    "w": 700
+    "credit": "Photograph: Gerald Herbert/AP"
    },
    "breaking": false,
-   "addedAt": "2026-12-17T11:07:25+00:00"
+   "addedAt": "2026-12-18T00:10:59+00:00"
   },
   {
    "id": "4fe65f73e5375e43",
@@ -8070,46 +8110,6 @@
     "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/2f/72ff893f-9ee9-5d7a-b8d7-761c702b924a/6b217c62411a6.image.jpg?resize=640%2C",
     "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/2f/72ff893f-9ee9-5d7a-b8d7-761c702b924a/6b217c62411a6.image.jpg?resize=1200%2C",
     "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T17:59:44+00:00"
-  },
-  {
-   "id": "15de15d8dcd0731d",
-   "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
-   "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Burnham will be shocked by ‘strategic defeat’ row about Russia.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
-   "date": "2026-12-15T17:42:51+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Anna Moneymaker/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/4b1e040017ed1189ed97e3f4614357fd86146ce6/401_0_4728_3783/master/4728.jpg?width=700&quality=85&auto=format&fit=max&s=f23150e938bd7e1176fb47d53c33611d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T17:59:44+00:00"
-  },
-  {
-   "id": "d85c45e8de16ab67",
-   "title": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
-   "summary": "The president will be interviewed for seven hours ‘on the record’ over a two-day period next month After months of legal wrangling, attorney correspondence and court hearings, representatives for Donald Trump finally agreed to dates – from 19 January to 20…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
-   "date": "2026-12-15T17:36:26+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/cd7e8b77673628724878f9290c42d01f193d9e6e/699_0_6882_5504/master/6882.jpg?width=700&quality=85&auto=format&fit=max&s=56639448a51a474488652d2726d69a1b",
-    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-15T17:59:44+00:00"

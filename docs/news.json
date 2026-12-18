@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T23:13:03+00:00",
+ "generatedAt": "2026-12-18T23:22:19+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,41 @@
  ],
  "items": [
   {
+   "id": "77f765b466d373f1",
+   "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+   "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T23:17:49+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T23:22:19+00:00"
+  },
+  {
+   "id": "10188ae6977a4026",
+   "title": "The Nvidia scandal is coming for the Trump administration",
+   "summary": "In the weeks since the Nvidia scandal broke, we've seen widening consequences in political, business and national security spheres.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration",
+   "date": "2026-12-18T23:07:39+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-18T23:22:19+00:00"
+  },
+  {
    "id": "ce525f6783cfdfad",
    "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
    "summary": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
@@ -179,10 +214,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b259ed8-1797627608.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b259ed8-1797627608.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b259ed8-1797627608.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b259ed8-1797627608.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-18T23:13:03+00:00"
@@ -8083,45 +8118,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T14:25:22+00:00"
-  },
-  {
-   "id": "1152ed5b94006304",
-   "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-   "summary": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-   "date": "2026-12-16T14:04:07+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b227514-1797420308.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b227514-1797420308.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T14:44:27+00:00"
-  },
-  {
-   "id": "1fc35e36c28fea33",
-   "title": "White House envoys Kushner, Witkoff greet Ukrainian prisoners of war after swap with Russia",
-   "summary": "Ukraine and Russia exchanged 1,000 prisoners for a second straight day on Wednesday, part of a swap billed as the war's biggest, ‌under the gaze of White House envoys Jared Kushner and Steve Witkoff, who hailed it as a breakthrough in U.S.-led diplomacy.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/belarus-russia-ukraine-swap-day2-witkoff-kushner-9.7463475?cmp=rss",
-   "date": "2026-12-16T13:16:12+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/b022288f-0c60-4374-9e7b-191165b5ec8d,1797435172254/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C146%2C2066%2C1162%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T13:29:56+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T23:31:44+00:00",
+ "generatedAt": "2026-12-18T23:41:03+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "CBC World",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "17e82645efe9f546",
+   "title": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
+   "summary": "Private prison operator CoreCivic accused of enriching itself by not paying detainees who perform labor nationwide Immigrant detainees are suing private prison operator CoreCivic for wage theft, accusing the company of enriching itself from their labor at two…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
+   "date": "2026-12-18T23:26:27+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/14d81584ee02c4f56827ad53f11f4c89df477951/792_0_4800_3840/master/4800.jpg?width=700&quality=85&auto=format&fit=max&s=c90a1a05734280b0daf279eb24f95fd0",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Alexandra Buxbaum/Alamy"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T23:41:03+00:00"
+  },
   {
    "id": "77f765b466d373f1",
    "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
@@ -8097,27 +8117,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T14:44:27+00:00"
-  },
-  {
-   "id": "f2ee2ebf8c189342",
-   "title": "Ford pushes Carney for stronger home invasion self-defence rules in letter",
-   "summary": "Ontario Premier Doug Ford is urging Prime Minister Mark Carney to amend the Criminal Code to provide stronger protections for residents who defend themselves using force during a home invasion.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/canada/toronto/ford-carney-letter-self-defence-home-invasions-9.7463587?cmp=rss",
-   "date": "2026-12-16T14:16:41+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/41b6b0c0-aa5f-4943-82a4-b74186633538,1797427521030/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C148%2C5512%2C3100%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T14:25:22+00:00"
   }
  ]
 }

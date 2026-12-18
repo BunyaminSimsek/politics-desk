@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T22:34:49+00:00",
+ "generatedAt": "2026-12-18T22:44:08+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "06115c14aaee6acf",
+   "title": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
+   "summary": "Outgoing congressman, who co-sponsored the legislation, says Trump ‘came out looking horrible’; survivors begin applications to force release of more files",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+   "date": "2026-12-18T22:29:08+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Anna Moneymaker/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/efeff617e2b1df899f811923c662adb9eb28409d/372_0_3724_2979/master/3724.jpg?width=700&quality=85&auto=format&fit=max&s=ba3770ea75582faa858dba6fc56c5abc",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T12:10:14+00:00"
+  },
+  {
+   "id": "a948348cf72907bd",
+   "title": "Australian of the year Katherine Bennell-Pegg knocked back for mission to International Space Station",
+   "summary": "A serious mission for the first Australian flagged astronaut to the ISS would be ‘the STEM and productivity catalyst Australia most needs’, peak body says Get our breaking news email , free app or daily news podcast The Australian government has failed to…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+   "date": "2026-12-18T22:26:37+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/c6baf78604459d8fb5c9a31d3660562e2b810638/2549_920_4733_3787/master/4733.jpg?width=700&quality=85&auto=format&fit=max&s=afdbe0e40479cd73f7b4b5229c1d4aa1",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Jamie Kidston/ANU"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T22:44:08+00:00"
+  },
+  {
    "id": "5c0a92f4c58504fc",
    "title": "US government to extend Trump tariff refunds to small importers",
    "summary": "Small importers previously excluded from the government's electronic tariff refund system will now be given access.",
@@ -179,33 +219,13 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae16e805e42-1793158784.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae16e805e42-1793158784.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae16e805e42-1793158784.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae16e805e42-1793158784.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-18T22:34:49+00:00"
-  },
-  {
-   "id": "06115c14aaee6acf",
-   "title": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
-   "summary": "Outgoing congressman, who co-sponsored the legislation, says Trump ‘came out looking horrible’; survivors begin applications to force release of more files",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-   "date": "2026-12-18T22:01:13+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Anna Moneymaker/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/efeff617e2b1df899f811923c662adb9eb28409d/372_0_3724_2979/master/3724.jpg?width=700&quality=85&auto=format&fit=max&s=ba3770ea75582faa858dba6fc56c5abc",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T12:10:14+00:00"
   },
   {
    "id": "515dd2d74caf7e88",
@@ -270,7 +290,7 @@
   },
   {
    "id": "1f7bd2307f7a3ee9",
-   "title": "Republicans nearly united in condemning Trump’s veto of second Epstein files bill",
+   "title": "‘Embarrassingly dumb’: Republicans rebuke Trump veto of Epstein files bill",
    "summary": "‘Disgust’ and ‘embarrassingly dumb’ among responses to president’s veto of latest bill forcing Epstein files release Lawmakers, politicians and pundits from all sides of the ideological spectrum were united on Thursday in rebuking Donald Trump for vetoing…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii",
@@ -6863,7 +6883,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html",
    "date": "2026-12-16T21:00:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -8098,26 +8118,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T13:01:47+00:00"
-  },
-  {
-   "id": "f9be3853aba23510",
-   "title": "US soldier tells court he thought bets on Maduro operation were legal",
-   "summary": "Lawyers for Gannon Ken Van Dyke, who is accused of insider trading, say he based his bets on public media reports.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/crn4keqj112po?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-16T12:36:21+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9cd5/live/944036e0-f8c8-11f1-9351-197085b2fea2.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9cd5/live/944036e0-f8c8-11f1-9351-197085b2fea2.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T12:43:29+00:00"
   }
  ]
 }

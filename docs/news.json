@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T11:42:07+00:00",
+ "generatedAt": "2026-12-18T11:51:41+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 26
+   "kept": 27
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,86 @@
   }
  ],
  "items": [
+  {
+   "id": "c04807dc59e9afc3",
+   "title": "First Thing: Trump humiliated as Congress overrides Epstein files veto, with DoJ threatening legal response",
+   "summary": "Todd Blanche claims new Epstein bill ‘blatantly unconstitutional’ as House and Senate unite to overrule president’s intervention. Plus scientists investigate the curious case of the woman who shows signs of hibernation Good morning.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/first-thing-trump-humiliated-as-congress-overrides-epstein-files-veto-with-doj-threatening-legal-response",
+   "date": "2026-12-18T11:43:37+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/24bc84251bbf99cbd9ccc7093750779ad5808475/0_866_2667_2132/master/2667.jpg?width=700&quality=85&auto=format&fit=max&s=7d1168146c6d5b13f6a645e2d0f62531",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Bloomberg/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T11:51:41+00:00"
+  },
+  {
+   "id": "0b919c78610ef545",
+   "title": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
+   "summary": "Prime Minister Ali al-Zaidi has been cracking down on Kataib Hezbollah in a bid to assert Iraqi government control.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
+   "date": "2026-12-18T11:31:50+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b24f6ea0cc3d-1797584618.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b24f6ea0cc3d-1797584618.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T11:51:41+00:00"
+  },
+  {
+   "id": "a4b415f8c8c829ee",
+   "title": "He sought refuge in the US after fighting for Afghan human rights. Then ICE arrested him",
+   "summary": "Shaban Ali Rafat endured a harrowing journey through Iran, Brazil, Central America and Mexico before US agents detained him despite an asylum claim When Afghanistan fell to the Taliban in August 2021 , shortly after Joe Biden withdrew troops from the country…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/us-immigration-afghanistan-shaban-ali-rafat",
+   "date": "2026-12-18T11:30:06+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/cc6853f4e8f384a4ab8ba6da8396d00350a9d999/0_0_1500_1200/master/1500.jpg?width=700&quality=85&auto=format&fit=max&s=046194f679ba0429a8eef227ab86293f",
+    "w": 700,
+    "h": 560,
+    "credit": "Composite: Obtained by The Guardian, AFP via Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T11:51:41+00:00"
+  },
+  {
+   "id": "d33209e81749858e",
+   "title": "Donald Trump: you can’t hide the Epstein files anymore",
+   "summary": "The historic vote in Congress is a first, and bipartisan, step toward justice Four hundred fifteen to five in the House . Ninety-eight to one in the Senate. Those are remarkable numbers for a Congress that usually can’t agree on the color of the sky.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/18/donald-trump-epstein-files-congress",
+   "date": "2026-12-18T11:30:05+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=3bc7cec4fc4ddbfc839ae20e43a994b1",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Aaron Schwartz/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T11:51:41+00:00"
+  },
   {
    "id": "55f53939570fdf79",
    "title": "Canada’s flu vaccination goal is getting old. So are we.",
@@ -5594,7 +5674,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html",
    "date": "2026-12-16T21:00:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -8015,86 +8095,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T07:09:16+00:00"
-  },
-  {
-   "id": "f3faf5df99e52200",
-   "title": "Federal 'lawful access' bill clears final legislative hurdle, awaits royal assent",
-   "summary": "OTTAWA - Public Safety Minister Gary Anandasangaree says a government bill that would help police and spies navigate the online world will receive royal assent in coming days.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/federal-lawful-access-bill-clears-final-legislative-hurdle-awaits-royal-assent/article_ea823465-f30d-53d3-9f21-4d86d932bed8.html",
-   "date": "2026-12-16T00:26:01+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/1a/21a3820c-c385-564c-8c82-e4317e0c540f/6b21db8912d32.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/1a/21a3820c-c385-564c-8c82-e4317e0c540f/6b21db8912d32.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T00:46:53+00:00"
-  },
-  {
-   "id": "38eaedfb999145a9",
-   "title": "How is Sudan’s war testing regional alliances?",
-   "summary": "Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
-   "date": "2026-12-16T00:11:02+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/1000289121-1794657366.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/1000289121-1794657366.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T00:37:25+00:00"
-  },
-  {
-   "id": "7f0db9e43fd141ca",
-   "title": "Apartment evictions spark violent clashes in Berlin",
-   "summary": "German police clashed with hundreds of protesters in Berlin following a court-ordered eviction.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
-   "date": "2026-12-16T00:02:33+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797379328.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797379328.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T00:37:25+00:00"
-  },
-  {
-   "id": "8148e98df70f0466",
-   "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-   "summary": "Iran's security chief says steps to break the US naval blockade are under way alongside efforts to neutralise it.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-   "date": "2026-12-16T00:00:00+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261215__E2KP3HA__v2__HighRes__TopshotIranUsIsraelWar-1797372511.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261215__E2KP3HA__v2__HighRes__TopshotIranUsIsraelWar-1797372511.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T00:37:25+00:00"
   }
  ]
 }

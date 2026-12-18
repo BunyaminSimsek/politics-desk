@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T11:51:41+00:00",
+ "generatedAt": "2026-12-18T12:00:59+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,13 +177,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/24bc84251bbf99cbd9ccc7093750779ad5808475/0_866_2667_2132/master/2667.jpg?width=700&quality=85&auto=format&fit=max&s=7d1168146c6d5b13f6a645e2d0f62531",
-    "w": 700,
+    "credit": "Photograph: Bloomberg/Getty Images",
     "h": 560,
-    "credit": "Photograph: Bloomberg/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/24bc84251bbf99cbd9ccc7093750779ad5808475/0_866_2667_2132/master/2667.jpg?width=700&quality=85&auto=format&fit=max&s=7d1168146c6d5b13f6a645e2d0f62531",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-18T11:51:41+00:00"
+  },
+  {
+   "id": "97d971d0fabe159f",
+   "title": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
+   "summary": "US presidential vetoes have been overridden only 112 times, often amid dramatic political clashes in Congress.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
+   "date": "2026-12-18T11:35:05+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b251aa1-1797593761.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b251aa1-1797593761.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T12:00:59+00:00"
   },
   {
    "id": "0b919c78610ef545",
@@ -197,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b24f6ea0cc3d-1797584618.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b24f6ea0cc3d-1797584618.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b24f6ea0cc3d-1797584618.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b24f6ea0cc3d-1797584618.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-18T11:51:41+00:00"
@@ -217,10 +237,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/cc6853f4e8f384a4ab8ba6da8396d00350a9d999/0_0_1500_1200/master/1500.jpg?width=700&quality=85&auto=format&fit=max&s=046194f679ba0429a8eef227ab86293f",
-    "w": 700,
+    "credit": "Composite: Obtained by The Guardian, AFP via Getty Images",
     "h": 560,
-    "credit": "Composite: Obtained by The Guardian, AFP via Getty Images"
+    "url": "https://i.guim.co.uk/img/media/cc6853f4e8f384a4ab8ba6da8396d00350a9d999/0_0_1500_1200/master/1500.jpg?width=700&quality=85&auto=format&fit=max&s=046194f679ba0429a8eef227ab86293f",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-18T11:51:41+00:00"
@@ -237,10 +257,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=3bc7cec4fc4ddbfc839ae20e43a994b1",
-    "w": 700,
+    "credit": "Photograph: Aaron Schwartz/Reuters",
     "h": 560,
-    "credit": "Photograph: Aaron Schwartz/Reuters"
+    "url": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=3bc7cec4fc4ddbfc839ae20e43a994b1",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-18T11:51:41+00:00"
@@ -8073,28 +8093,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T01:06:03+00:00"
-  },
-  {
-   "id": "0d17a5a2dd5dda90",
-   "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
-   "summary": "India and the US announce a $500bn trade deal, but key details on tariffs, market access and benefits remain unclear.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-16T00:42:39+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "trade"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9fd3/live/f128f0a0-f845-11f1-ac72-554f3b5b645a.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9fd3/live/f128f0a0-f845-11f1-ac72-554f3b5b645a.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T07:09:16+00:00"
   }
  ]
 }

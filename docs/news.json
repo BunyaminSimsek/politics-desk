@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T09:00:25+00:00",
+ "generatedAt": "2026-12-18T09:10:03+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,13 +11,13 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 0
+   "kept": 7
   },
   {
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 0
+   "kept": 9
   },
   {
    "source": "Global News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 25
+   "kept": 26
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,12 +166,103 @@
  ],
  "items": [
   {
+   "id": "2057a7188b97311d",
+   "title": "Sen. Ruben Gallego, D-Ariz., on next step after Secretary Lutnick's testimony",
+   "summary": "NPR's Steve Inskeep speaks with Sen. Ruben Gallego (D-Ariz.), who sits on the Senate Banking Committee, about potential next steps after Commerce Secretary Howard Lutnick's testimony.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6082836/sen-ruben-gallego-d-ariz-on-next-step-after-secretary-lutnicks-testimony",
+   "date": "2026-12-18T09:02:38+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-18T09:10:03+00:00"
+  },
+  {
+   "id": "b102df0110a5500a",
+   "title": "Commerce Secretary Lutnick faced tough questions in Senate over Nvidia chips",
+   "summary": "Senators zeroed in on Lutnick's oversight on export controls, and what responsibility Commerce bears for some of Nvidia's most advanced AI chips being smuggled into China.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6084106/commerce-secretary-lutnick-faced-tough-questions-in-senate-over-nvidia-chips",
+   "date": "2026-12-18T09:02:15+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-18T09:10:03+00:00"
+  },
+  {
+   "id": "e390ab9a344c7029",
+   "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+   "summary": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+   "date": "2026-12-18T09:00:02+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/39952824b3751d8fe2de000c9f6162a4e0db60ca/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=27113fdd5fb52b78431c70d133b845f5",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Daniel Leal/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T09:10:03+00:00"
+  },
+  {
+   "id": "8be29f0d0af451ba",
+   "title": "Funeral home sanctioned in U.S. over alleged Mafia ties is tenant of Canadian senator's family",
+   "summary": "One of the family-owned funeral homes sanctioned by the U.S. government over alleged links to the Mafia has leased from a Canadian senator's family company for more than 20 years, CBC News has learned.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/vescio-funeral-homes-woodbridge-chapel-sanctions-lease-9.7464916?cmp=rss",
+   "date": "2026-12-18T09:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/b2eb50b5-9d54-492b-8627-f8d45ec55395,1797466022646/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C3066%2C1724%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T09:10:03+00:00"
+  },
+  {
+   "id": "082f6cfc34ee82ed",
+   "title": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
+   "summary": "Former Philippine VP Sara Duterte said her impeachment came as no surprise, and that she hadn’t lobbied senators.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
+   "date": "2026-12-18T08:59:27+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797584341.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797584341.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T09:10:03+00:00"
+  },
+  {
    "id": "da4686ccf1c87d92",
    "title": "Burnham says he will ‘work closely’ with the king over Lords reform – UK politics live",
-   "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Andy Burnham said he does not believe it is “justifiable” for the House of Lords to have more than 800 members, saying he wanted…",
+   "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan The prime minister is interested in “preserving the essence” of crossbench peers in the Lords, Lucy Powell said.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-   "date": "2026-12-18T08:48:05+00:00",
+   "date": "2026-12-18T08:54:37+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
@@ -188,10 +279,10 @@
   {
    "id": "b325546aaeb9577f",
    "title": "UK senate would have 400 members, says PM as he vows to consult King Charles",
-   "summary": "PM says new upper chamber will retain ‘expertise’ of Lords as Tory leader claims plans are ‘half-baked’ Parliament’s new upper chamber will have about 400 members, the prime minister has said, as he vowed to work with Buckingham Palace to allay King Charles’s…",
+   "summary": "PM says new upper chamber will retain ‘expertise’ of Lords as Tory leader claims plans are ‘half-baked’ UK politics live – latest updates Parliament’s new upper chamber will have about 400 members, the prime minister has said, as he vowed to work with…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords",
-   "date": "2026-12-18T08:40:51+00:00",
+   "date": "2026-12-18T08:52:43+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -1166,7 +1257,7 @@
    "id": "7a767d34961ec162",
    "title": "Liberals' lawful access bill receives royal assent, but its troubles aren't over",
    "summary": "After a year-and-a-half of heated debate and rewrites, the Liberal government's bill giving police and spies easier access to Canadians' information during investigations is now law.",
-   "source": "CBC News",
+   "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/politics/bill-c-22-lawful-access-privacy-surveillance-court-9.7466004?cmp=rss",
    "date": "2026-12-17T21:20:55+00:00",
    "topic": "federal",
@@ -3551,11 +3642,11 @@
    "id": "32b41975aa2b1d61",
    "title": "RCMP quietly ends structural war crime investigations of Israel-Hamas, Ukraine, Yazidi conflicts",
    "summary": "The RCMP has discontinued all structural investigations into war crimes abroad, including a scarcely advertized probe into the Israel-Hamas conflict, the national police force told CBC News. It did not clarify reasons for the decision nor when it took effect.",
-   "source": "CBC News",
+   "source": "CBC World",
    "url": "https://www.cbc.ca/news/politics/rcmp-war-crimes-structural-investigations-9.7464671?cmp=rss",
    "date": "2026-12-17T09:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
+   "topic": "mideast",
+   "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
@@ -5075,7 +5166,7 @@
    "id": "563411193e5de6e0",
    "title": "No Victoria Cross for Canada's Afghan war heroes, review concludes",
    "summary": "An independent review panel has rejected upgrading any of the 20 Stars of Military Valour awarded to Canadian soldiers during the Afghanistan war to the Victoria Cross. The decision follows a grassroots campaign to recognize the late Pte. Jess Larochelle.",
-   "source": "CBC News",
+   "source": "CBC World",
    "url": "https://www.cbc.ca/news/politics/war-medals-review-victoria-cross-canada-9.7464346?cmp=rss",
    "date": "2026-12-16T21:00:00+00:00",
    "topic": "federal",
@@ -8020,103 +8111,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T21:18:55+00:00"
-  },
-  {
-   "id": "1e0fc9153737144e",
-   "title": "New Israeli foreign minister promises to crack down on settler violence",
-   "summary": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-   "date": "2026-12-15T20:31:46+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Ohad Zwigenberg/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/34fdc38faadcdb230eca12430237eff955281981/330_0_5006_4005/master/5006.jpg?width=700&quality=85&auto=format&fit=max&s=80df4f9e860b7e0750db4ed7d96a393b",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T13:18:53+00:00"
-  },
-  {
-   "id": "c279197c2ca928a5",
-   "title": "Transport Canada loosens rules for northern airlines, allowing longer shifts for pilots",
-   "summary": "Some northern airlines say the change is important for people who live in remote communities where flights can be the only way to get food, medication or other essentials.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/canada/north/transport-canada-loosens-rules-for-northern-airlines-allowing-longer-shifts-for-pilots-9.7462759?cmp=rss",
-   "date": "2026-12-15T20:25:03+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/1.6163251,1637889730000/full/max/0/default.jpg?im=Crop%2Crect%3D%28235%2C316%2C933%2C524%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T20:41:00+00:00"
-  },
-  {
-   "id": "c8c65a75e6775797",
-   "title": "Canadian Epstein survivor wants more files released to 'connect all of these dots' around powerful abusers",
-   "summary": "Epstein survivor Sharlene Rochard wants to see more files related to the late sex offender. But a new bill that could force that release is awaiting U.S. President Donald Trump's signature — or his veto.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/radio/thecurrent/sharlene-rochard-epstein-files-release-9.7462722?cmp=rss",
-   "date": "2026-12-15T20:20:00+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/4403993e-59bc-4f1d-bf49-e903d0daf388,1779988871416/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T20:31:27+00:00"
-  },
-  {
-   "id": "169bedab9d3cd741",
-   "title": "Prepare for major cyberattacks with strong passwords, offline backups, cash on hand, says federal government",
-   "summary": "The federal government says while Canadians may not be able to prevent a digital disruption, they can prepare for one.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/cyberattack-checklist-canada-9.7462735?cmp=rss",
-   "date": "2026-12-15T20:06:24+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/ab0211b7-d372-4d0d-bee0-c6443b0dd92a,1797364753860/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C456%2C4943%2C2780%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T20:12:28+00:00"
-  },
-  {
-   "id": "3ae060ec8c498610",
-   "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
-   "summary": "Putin’s G20 address highlights Washington’s renewed engagement with Moscow, despite continued European opposition.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
-   "date": "2026-12-15T20:04:26+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2051fa215d-1797280250.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2051fa215d-1797280250.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T20:22:12+00:00"
   }
  ]
 }

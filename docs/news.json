@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T19:54:19+00:00",
+ "generatedAt": "2026-12-18T20:13:36+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -166,9 +166,71 @@
  ],
  "items": [
   {
+   "id": "5e68c4bcf6576599",
+   "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+   "summary": "Filimon Ghirmay had sought refuge in the US after fleeing and despite being granted protection against removal, was deported An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+   "date": "2026-12-18T20:06:26+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=700&quality=85&auto=format&fit=max&s=0075f295cc08cd2ed4e8158716f86d31",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Sringer/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T20:13:36+00:00"
+  },
+  {
+   "id": "6e7e70787de1a9ce",
+   "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+   "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T19:57:35+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T20:13:36+00:00"
+  },
+  {
+   "id": "d4efc898367f7355",
+   "title": "Fresh talks on future of Chagos Islands set for new year",
+   "summary": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\".",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T19:50:41+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/63ef/live/533a9e50-0c7a-11f1-bbff-03527479c958.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/63ef/live/533a9e50-0c7a-11f1-bbff-03527479c958.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T20:13:36+00:00"
+  },
+  {
    "id": "26dcfbe3b6b841c9",
    "title": "Hundreds attend funeral of Jacky Jie Cai Liang as family calls for love, not hate",
-   "summary": "Residents, elected officials and Liang’s family from China pay respects to chef killed by teenagers in subway attack Hundreds of Brooklyn residents, visitors from across the country and political and religious leaders paid their respects to the family of…",
+   "summary": "Residents, elected officials and Liang’s family from China pay respects to chef killed by youths in subway attack Hundreds of Brooklyn residents, visitors from across the country and political and religious leaders paid their respects to the family of Jacky…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/18/jacky-jie-cai-liang-funeral-new-york-city",
    "date": "2026-12-18T19:47:34+00:00",
@@ -177,10 +239,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/5b498e9d22b9d600b4c7c87d8fbfbe8e149f2036/499_0_2501_2000/master/2501.jpg?width=700&quality=85&auto=format&fit=max&s=a6e00d1c9935695cc5047929e3278bfb",
-    "w": 700,
+    "credit": "Photograph: David Dee Delgado/Getty Images",
     "h": 560,
-    "credit": "Photograph: David Dee Delgado/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/5b498e9d22b9d600b4c7c87d8fbfbe8e149f2036/499_0_2501_2000/master/2501.jpg?width=700&quality=85&auto=format&fit=max&s=a6e00d1c9935695cc5047929e3278bfb",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-18T19:54:19+00:00"
@@ -248,7 +310,7 @@
   {
    "id": "156d7bca4ddf3052",
    "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-   "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to a previous Tibetan leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited the Dalai…",
+   "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
    "date": "2026-12-18T19:13:43+00:00",
@@ -257,10 +319,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Lisa/AFF-USA/Shutterstock",
+    "url": "https://i.guim.co.uk/img/media/95a2e76347b385597fbfdc7c540ecf7d4e26db32/250_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=486ca8d3acf1c7ebe2d6b0dd5791b407",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/84f776367259219bd89d30f434ee997c3ddcaf50/436_14_3764_3012/master/3764.jpg?width=700&quality=85&auto=format&fit=max&s=7fd6048474812c9178883b61d4f3f177",
-    "w": 700
+    "credit": "Photograph: Warner Bros. Ent./Niko Tavernise. All Rights Reserved"
    },
    "breaking": false,
    "addedAt": "2026-12-18T19:26:06+00:00"
@@ -1594,9 +1656,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/2e88d99f-c00a-4477-918c-c362c5fb403d,1797622993634/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C188%2C4032%2C2268%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/4c205dfd-21a1-46b7-8cd5-06ec262a4335,1797434381234/full/max/0/default.jpg?im=Crop%2Crect%3D%28230%2C489%2C3554%2C1999%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-18T15:00:11+00:00"
@@ -8046,66 +8108,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T14:34:55+00:00"
-  },
-  {
-   "id": "0d466bb1eeba4639",
-   "title": "Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair",
-   "summary": "Exclusive: Sir Howard Davies urges PM to ‘grip these big infrastructure things’ and bring down welfare spending Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee",
-   "date": "2026-12-16T10:06:32+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Neil Hall/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e72b412ab0e0948a85b428302ae4f74aaaf813bb/84_0_2025_1620/master/2025.jpg?width=700&quality=85&auto=format&fit=max&s=05e93c6e57a6caf274cd72a6ab66a0d8",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T06:22:55+00:00"
-  },
-  {
-   "id": "d004ba500887432a",
-   "title": "Tribal protesters demanding land and jobs storm India state parliament",
-   "summary": "Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
-   "date": "2026-12-16T10:02:47+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/Chhattisgarh-Assembly-1797413023.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Chhattisgarh-Assembly-1797413023.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T10:15:05+00:00"
-  },
-  {
-   "id": "e4dc0e06a92228a7",
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-16T10:02:36+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T02:49:06+00:00"
   }
  ]
 }

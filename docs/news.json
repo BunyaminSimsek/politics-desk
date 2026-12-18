@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T00:39:15+00:00",
+ "generatedAt": "2026-12-18T00:49:14+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "ac493f681ee84eaf",
+   "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+   "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T00:42:48+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "analysis",
+   "image": {
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-17T18:54:38+00:00"
+  },
   {
    "id": "9eb47aa31bb056cd",
    "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
@@ -492,9 +512,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/4c025154-a142-406a-a893-45ea5b1f954a,1797451159297/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/4c025154-a142-406a-a893-45ea5b1f954a,1797451159297/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-17T22:43:53+00:00"
@@ -827,9 +847,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/65a27107-cdb3-4acc-91d6-6e2962b0edac,1797538452608/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C122%2C5104%2C2871%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/65a27107-cdb3-4acc-91d6-6e2962b0edac,1797538452608/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C122%2C5104%2C2871%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-17T20:30:32+00:00"
@@ -1150,26 +1170,6 @@
     "h": 675,
     "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8333/live/5b84fc20-fa47-11f1-b462-6bbda1ac84cb.jpg",
     "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/8333/live/5b84fc20-fa47-11f1-b462-6bbda1ac84cb.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T18:54:38+00:00"
-  },
-  {
-   "id": "ac493f681ee84eaf",
-   "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-   "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T18:26:09+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "analysis",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
     "w": 1200
    },
    "breaking": false,

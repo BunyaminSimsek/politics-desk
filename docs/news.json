@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T11:03:58+00:00",
+ "generatedAt": "2026-12-18T11:13:28+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2025/10/CP174503109.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2025/10/CP174503109.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2025/10/CP174503109.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2025/10/CP174503109.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-18T11:03:58+00:00"
@@ -197,13 +197,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/6f600e7fcc96347d7100ce87e6072f6df7d67797/62_0_1875_1500/master/1875.jpg?width=700&quality=85&auto=format&fit=max&s=aa9222df3cf1b6b9fb3b1c87afe42895",
-    "w": 700,
+    "credit": "Photograph: Kevin Whipple for The Trace",
     "h": 560,
-    "credit": "Photograph: Kevin Whipple for The Trace"
+    "url": "https://i.guim.co.uk/img/media/6f600e7fcc96347d7100ce87e6072f6df7d67797/62_0_1875_1500/master/1875.jpg?width=700&quality=85&auto=format&fit=max&s=aa9222df3cf1b6b9fb3b1c87afe42895",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-18T11:03:58+00:00"
+  },
+  {
+   "id": "e6980b327cac0d7e",
+   "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
+   "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
+   "date": "2026-12-18T11:00:06+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/84f30d4adbcfa41fee44763d0d67e0ec9cf30c1b/320_0_2678_2143/master/2678.jpg?width=700&quality=85&auto=format&fit=max&s=603e6f7f370dde7688b170647a826e42",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Misiona Simo/Samoa Observer/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T11:13:28+00:00"
   },
   {
    "id": "da4686ccf1c87d92",
@@ -259,10 +279,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b24fc27-1797585959.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b24fc27-1797585959.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b24fc27-1797585959.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b24fc27-1797585959.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-18T11:03:58+00:00"
@@ -573,9 +593,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/b2eb50b5-9d54-492b-8627-f8d45ec55395,1797466022646/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C3066%2C1724%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/b2eb50b5-9d54-492b-8627-f8d45ec55395,1797466022646/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C3066%2C1724%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-18T09:10:03+00:00"
@@ -8076,26 +8096,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T23:31:40+00:00"
-  },
-  {
-   "id": "a21f530a598b22fb",
-   "title": "Trump woos world leaders at his Miami hotel – Decoding America video",
-   "summary": "In their last episode of the year, Reged Ahmad and Jonathan Yerushalmy take a call from senior Guardian reporter Ben Doherty , who is at the heart of the G20 in Florida.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/video/2026/dec/16/trump-woos-world-leaders-at-his-miami-hotel-decoding-america-video",
-   "date": "2026-12-15T23:09:06+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: The Guardian",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/41af09636830921923752040cec0f4f3ff2a5116/1_0_3748_3000/master/3748.jpg?width=700&quality=85&auto=format&fit=max&s=3a34aeed98d1a5d090d9f4a9df83cb37",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T23:22:05+00:00"
   }
  ]
 }

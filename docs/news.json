@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T00:20:20+00:00",
+ "generatedAt": "2026-12-18T00:29:54+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "9eb47aa31bb056cd",
+   "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+   "summary": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+   "date": "2026-12-18T00:21:30+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b246083-1797546115.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b246083-1797546115.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T00:29:54+00:00"
+  },
+  {
+   "id": "b5254faeb67c78d9",
+   "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+   "summary": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+   "date": "2026-12-18T00:07:56+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2447d667501-1797539798.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2447d667501-1797539798.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T00:29:54+00:00"
+  },
+  {
    "id": "45c3f8e790094aee",
    "title": "Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips",
    "summary": "Senators took commerce secretary to task over China’s access to Nvidia chips and Trump’s investment in company The US commerce secretary faced three hours of tense bipartisan Senate grilling on Thursday over how his department handled Nvidia ’s vaunted AI…",
@@ -204,6 +244,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T11:07:25+00:00"
+  },
+  {
+   "id": "91683baef14e5341",
+   "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+   "summary": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+   "date": "2026-12-18T00:00:00+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-04-25T071909Z_1282860776_RC2TTKAPWFG4_RTRMADP_3_IRAN-CRISIS-IRGC-SEIZURE-1792667243.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-04-25T071909Z_1282860776_RC2TTKAPWFG4_RTRMADP_3_IRAN-CRISIS-IRGC-SEIZURE-1792667243.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T00:29:54+00:00"
   },
   {
    "id": "dc30265060b8295b",
@@ -8054,65 +8114,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-15T18:09:03+00:00"
-  },
-  {
-   "id": "25aedcd41b3b4b7d",
-   "title": "Feds offer analog advice to prepare for digital disruption as cyberthreats grow",
-   "summary": "OTTAWA - The federal government is giving Canadians some old-school advice to deal with modern disruptions to digital services they use every day.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/ottawa-to-outline-cyberdefence-measures-just-weeks-after-attack-on-federal-systems/article_26ba0551-6016-5b89-acb7-9c784c5f3936.html",
-   "date": "2026-12-15T18:01:26+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 784,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/8e/18e15afd-8cf3-5f50-ba01-a41400d44f0b/6b17d1a131115.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/8e/18e15afd-8cf3-5f50-ba01-a41400d44f0b/6b17d1a131115.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T18:09:03+00:00"
-  },
-  {
-   "id": "3aa3ac4a01012a48",
-   "title": "Carney says Stellantis deal preserves 7,000 jobs despite Windsor production pause",
-   "summary": "The comments from the prime minister come one day after the automaker announced plans to idle its Windsor, Ont., assembly plant for eight weeks early next year.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/canada/windsor/stellantis-carney-jobs-windsor-pause-9.7462481?cmp=rss",
-   "date": "2026-12-15T17:51:16+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/9d168412-79bb-497e-9593-a6c107004db1,1797356067696/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T18:27:48+00:00"
-  },
-  {
-   "id": "dfa8494f6c54ec30",
-   "title": "Environment minister Todd McCarthy steps down from Doug Ford's cabinet",
-   "summary": "Ford said Red Tape Reduction Minister Andrea Khanjin will take on the environment portfolio.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/provincial/environment-minister-todd-mccarthy-steps-down-from-doug-ford-s-cabinet/article_bd1e86af-31cf-4c52-a483-2e1a033d884d.html",
-   "date": "2026-12-15T17:45:00+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/2f/72ff893f-9ee9-5d7a-b8d7-761c702b924a/6b217c62411a6.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/2f/72ff893f-9ee9-5d7a-b8d7-761c702b924a/6b217c62411a6.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-15T17:59:44+00:00"
   }
  ]
 }

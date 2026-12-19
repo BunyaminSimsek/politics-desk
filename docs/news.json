@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:23:18+00:00",
+ "generatedAt": "2026-12-19T12:32:35+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/ac3a8d3513b9fbfef49922517717a8668aa467a9/458_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=fdaeaf954959df4ca9e2eb5597511ab3",
-    "w": 700,
+    "credit": "Photograph: Seth Herald/Reuters",
     "h": 560,
-    "credit": "Photograph: Seth Herald/Reuters"
+    "url": "https://i.guim.co.uk/img/media/ac3a8d3513b9fbfef49922517717a8668aa467a9/458_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=fdaeaf954959df4ca9e2eb5597511ab3",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-19T12:23:18+00:00"
@@ -199,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/ca6f1b893c8840a4b601cac29c8801e922e35f4a/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=737aa4b107e003840215836c6cbb69fb",
-    "w": 700,
+    "credit": "Composite: The Guardian/Getty Images/United States Immigration Court/United States Department of Justice",
     "h": 560,
-    "credit": "Composite: The Guardian/Getty Images/United States Immigration Court/United States Department of Justice"
+    "url": "https://i.guim.co.uk/img/media/ca6f1b893c8840a4b601cac29c8801e922e35f4a/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=737aa4b107e003840215836c6cbb69fb",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-19T12:23:18+00:00"
@@ -627,7 +627,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -7577,7 +7577,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html",
    "date": "2026-12-16T21:00:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",

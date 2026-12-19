@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:32:35+00:00",
+ "generatedAt": "2026-12-19T12:41:49+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,36 @@
   }
  ],
  "items": [
+  {
+   "id": "db1055ffc350eb21",
+   "title": "Howard Lutnick had a rough week before Congress. What did his testimony reveal?",
+   "summary": "Commerce Secretary Howard Lutnick did himself few favors before Congress this week. But what did we actually learn from his testimony?",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal",
+   "date": "2026-12-19T12:37:34+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-19T12:41:49+00:00"
+  },
+  {
+   "id": "6ab5237ba375d2b7",
+   "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+   "summary": "Congress overrode President Trump's veto of the Epstein Files Transparency Act, after he accused them of having the \"Epstein yips.\" And Commerce Secretary Howard Lutnick had a rough hearing on Nvidia.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
+   "date": "2026-12-19T12:37:24+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-19T12:41:49+00:00"
+  },
   {
    "id": "604719044df0bd53",
    "title": "A year after ICE killings in Minneapolis shocked the US, justice remains elusive",
@@ -627,7 +657,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -8092,46 +8122,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T18:29:55+00:00"
-  },
-  {
-   "id": "afc38fd05a90e278",
-   "title": "Carney says Canada will hold Iran ‘to account’ for alleged tie to shootings",
-   "summary": "Carney’s comments came just minutes after Canada’s spy chief said drive-by shootings of Toronto synagogues, businesses “bear the hallmark” of Iranian operations.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12194993/csis-dan-rogers-2026-annual-speech/",
-   "date": "2026-12-16T18:11:09+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 708,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/5d9a0b4c66a8b0a355d532b7300203aabcd9f84214e9db9f5e87155b40f5c3d6.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/5d9a0b4c66a8b0a355d532b7300203aabcd9f84214e9db9f5e87155b40f5c3d6.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T18:11:22+00:00"
-  },
-  {
-   "id": "90567d76ac58d8fa",
-   "title": "Russia accused of using AI to lure foreigners into Ukraine war",
-   "summary": "OpenAI, Anthropic and Meta say they have uncovered a sophisticated AI-powered scheme to lure foreigners from at least 20 countries into fighting for Russia in Ukraine.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/ck0jx0x48pejo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-16T18:09:42+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7fbc/live/cf1c7520-f973-11f1-857b-116d6e26972c.png",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7fbc/live/cf1c7520-f973-11f1-857b-116d6e26972c.png",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T07:26:45+00:00"
   }
  ]
 }

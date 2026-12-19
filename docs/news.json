@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T20:41:43+00:00",
+ "generatedAt": "2026-12-19T20:51:14+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,25 @@
   }
  ],
  "items": [
+  {
+   "id": "776f6acf9ee82c49",
+   "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
+   "summary": "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957?cmp=rss",
+   "date": "2026-12-19T20:41:30+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/c779cb2c-3951-41e9-9a35-44dd8ff0c057,1797711812732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-19T20:51:14+00:00"
+  },
   {
    "id": "7f6fdbb779b7f1d4",
    "title": "Why Nigeria’s battleground state is split ahead of January elections",
@@ -6498,11 +6517,11 @@
    "id": "32b41975aa2b1d61",
    "title": "RCMP quietly ends structural war crime investigations of Israel-Hamas, Ukraine, Yazidi conflicts",
    "summary": "The RCMP has discontinued all structural investigations into war crimes abroad, including a scarcely advertized probe into the Israel-Hamas conflict, the national police force told CBC News. It did not clarify reasons for the decision nor when it took effect.",
-   "source": "CBC World",
+   "source": "CBC News",
    "url": "https://www.cbc.ca/news/politics/rcmp-war-crimes-structural-investigations-9.7464671?cmp=rss",
    "date": "2026-12-17T09:00:00+00:00",
-   "topic": "mideast",
-   "region": "world",
+   "topic": "federal",
+   "region": "local",
    "tags": [],
    "kind": "news",
    "image": {
@@ -8116,28 +8135,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T21:30:33+00:00"
-  },
-  {
-   "id": "1b5d4f9f87577ee4",
-   "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-   "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
-   "date": "2026-12-16T20:48:09+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Canadian Press/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/de93b78dcfb8e15a2ad2cbee5df1b816711bba86/1194_0_6201_4961/master/6201.jpg?width=700&quality=85&auto=format&fit=max&s=853ac4ed47ac9d291e13a82e891077bd",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T20:52:40+00:00"
   }
  ]
 }

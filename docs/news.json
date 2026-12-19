@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T01:16:47+00:00",
+ "generatedAt": "2026-12-19T01:26:06+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,71 @@
  ],
  "items": [
   {
+   "id": "89d6c095e5e6e49d",
+   "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+   "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+   "date": "2026-12-19T01:17:07+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "economy",
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=700&quality=85&auto=format&fit=max&s=035c8264c7bd245970e1ae9093e3379b",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Joe Raedle/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-19T01:26:06+00:00"
+  },
+  {
+   "id": "06115c14aaee6acf",
+   "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – live",
+   "summary": "President claims he is ‘taking the heat for something that they would have liked to have done’ one day after 255 Republican lawmakers voted to override his veto",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+   "date": "2026-12-19T01:15:45+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Saul Loeb/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/07addb95863de98ea226ed9c7f75594fdf0ea1f8/1061_0_5330_4264/master/5330.jpg?width=700&quality=85&auto=format&fit=max&s=070f876121d678148b9844f2ea62ed1d",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-18T12:10:14+00:00"
+  },
+  {
+   "id": "33344ab1f222ef6b",
+   "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+   "summary": "Trump threatens to pull US troops in meeting with South Korean leader",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+   "date": "2026-12-19T00:52:41+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797641457.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797641457.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-19T01:26:06+00:00"
+  },
+  {
    "id": "351e56190fdef427",
    "title": "Ontario daycare construction deadline gets 11th-hour extension: 'Tremendous relief'",
    "summary": "Provincial, federal government agree on deal as many operators said they couldn't make Dec. 31 date.",
@@ -184,26 +249,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-19T00:58:11+00:00"
-  },
-  {
-   "id": "06115c14aaee6acf",
-   "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – live",
-   "summary": "President claims he is ‘taking the heat for something that they would have liked to have done’ one day after 255 Republican lawmakers voted to override his veto",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-   "date": "2026-12-19T00:38:15+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Saul Loeb/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/07addb95863de98ea226ed9c7f75594fdf0ea1f8/1061_0_5330_4264/master/5330.jpg?width=700&quality=85&auto=format&fit=max&s=070f876121d678148b9844f2ea62ed1d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T12:10:14+00:00"
   },
   {
    "id": "a948348cf72907bd",
@@ -8071,48 +8116,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T15:30:28+00:00"
-  },
-  {
-   "id": "9da5eeb04d548556",
-   "title": "BBC will die without licence fee overhaul, says Lisa Nandy",
-   "summary": "Culture secretary confirms every household in UK will have to pay new cheaper TV licence fee UK politics live – latest updates The BBC will die without an overhaul of its funding, the culture secretary has said, as she confirmed every household in the UK…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/media/2026/dec/16/bbc-hq-to-move-out-of-london-as-part-of-major-overhaul-of-corporation",
-   "date": "2026-12-16T15:02:01+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mark Thomas/Alamy Stock Photo/Alamy Live News.",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/3d3f84eb0911b7277407ea242cf2e347e24ddbb8/135_0_6154_4921/master/6154.jpg?width=700&quality=85&auto=format&fit=max&s=4f5f18224c53ab661b0782906227dcc9",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T15:21:09+00:00"
-  },
-  {
-   "id": "f523f3406c517617",
-   "title": "A year after a man died in ICE custody, his family is still fighting for answers",
-   "summary": "Jean Wilson Brutus, a Haitian asylum seeker, died hours after he was taken to Delaney Hall. His family has spent the year fighting – but remains in the dark Marie Belony was praying at church on a Friday evening last December when her phone rang.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/16/haitian-ice-custudy-death-delaney-hall",
-   "date": "2026-12-16T15:00:41+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Philip-Daniel Ducasse/The Guardian",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/69a59034522a0a25f78eb5ae446cb3fccd617e83/0_24_3000_2401/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=6a86e91451dc1db3059db81e01826a9a",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T19:32:35+00:00"
   }
  ]
 }

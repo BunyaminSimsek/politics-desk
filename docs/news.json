@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T20:51:14+00:00",
+ "generatedAt": "2026-12-19T21:00:59+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 5
+   "kept": 3
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -177,9 +177,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/c779cb2c-3951-41e9-9a35-44dd8ff0c057,1797711812732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/c779cb2c-3951-41e9-9a35-44dd8ff0c057,1797711812732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-19T20:51:14+00:00"
@@ -209,7 +209,7 @@
   {
    "id": "91a106bd0a4b8ec8",
    "title": "Police and courts crack down on France’s pre-Christmas protests",
-   "summary": "Courts ban planned march through Paris, while police check bags at train stations and use teargas in clashes with protesters French police using teargas clashed with protesters Saturday as authorities used a mass presence of security forces and court orders…",
+   "summary": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters Saturday as authorities used a mass presence of security forces and court orders to…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
    "date": "2026-12-19T19:19:10+00:00",
@@ -1113,7 +1113,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -8032,105 +8032,6 @@
     "h": 800,
     "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image2-1-1-1797450490.jpg?resize=640%2C427",
     "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image2-1-1-1797450490.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T21:30:33+00:00"
-  },
-  {
-   "id": "563411193e5de6e0",
-   "title": "No Victoria Cross for Canada's Afghan war heroes, review concludes",
-   "summary": "An independent review panel has rejected upgrading any of the 20 Stars of Military Valour awarded to Canadian soldiers during the Afghanistan war to the Victoria Cross. The decision follows a grassroots campaign to recognize the late Pte. Jess Larochelle.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/war-medals-review-victoria-cross-canada-9.7464346?cmp=rss",
-   "date": "2026-12-16T21:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/914c8056-4e66-4dc9-b43f-a1e565164587,1797451751095/full/max/0/default.jpg?im=Crop%2Crect%3D%28575%2C694%2C715%2C402%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T21:11:41+00:00"
-  },
-  {
-   "id": "008658464c51a43f",
-   "title": "Mark Carney cautions Doug Ford over demand for Criminal Code changes targeting home invasions",
-   "summary": "Ford says forced entry and the presence of children should be considered in determining the reasonableness of defensive actions in a home invasion.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html",
-   "date": "2026-12-16T21:00:00+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/f7/0f7e4eab-1b2d-564f-958f-2f5a4d5f87a5/6b23333792526.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/f7/0f7e4eab-1b2d-564f-958f-2f5a4d5f87a5/6b23333792526.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T14:16:17+00:00"
-  },
-  {
-   "id": "8e584d782daa60a5",
-   "title": "Ford government again delays deadline for Niagara casino proposals",
-   "summary": "Thursday's deadline to submit a proposal to build a new Niagara Falls casino resort has been extended again, this time until Jan. 29.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/provincial/ford-government-again-delays-deadline-for-niagara-casino-proposals/article_2f76a269-e139-4bd2-b742-2e85d3b3dc17.html",
-   "date": "2026-12-16T21:00:00+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 779,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/65/a65e1365-9d8e-5f89-911a-f963205a8878/6af5f1bf33d8d.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/65/a65e1365-9d8e-5f89-911a-f963205a8878/6af5f1bf33d8d.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T21:21:17+00:00"
-  },
-  {
-   "id": "d71e908abc99c4cb",
-   "title": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
-   "summary": "Ex-Fox News host is a defendant in ongoing lawsuit against network over its coverage of the 2020 presidential election Smartmatic, which sued Fox Corporation in early 2021 over Fox News Channel’s coverage of the voting technology’s role in the 2020…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
-   "date": "2026-12-16T20:59:39+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Alexander Tamargo/Getty Images for American Business Forum",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/9ad4c770401b8fdef9c530f6ab8ca341bdee05d3/0_92_2386_1909/master/2386.jpg?width=700&quality=85&auto=format&fit=max&s=dbb41dc1c4ba925abc94781ca97a3861",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T21:11:41+00:00"
-  },
-  {
-   "id": "9d53c417f220e26c",
-   "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
-   "summary": "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
-   "date": "2026-12-16T20:59:38+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b22e452a2a0-1797448786.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b22e452a2a0-1797448786.jpg?resize=1200%2C800",
     "w": 1200
    },
    "breaking": false,

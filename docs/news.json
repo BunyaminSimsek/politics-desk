@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T14:16:35+00:00",
+ "generatedAt": "2026-12-19T14:25:48+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/cdd68f68a090bcf6adf848f66f380d78da21de2c/0_1460_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=cc8fe63098062467a89da3ac5a11f0f3",
-    "w": 700,
+    "credit": "Photograph: supplied",
     "h": 560,
-    "credit": "Photograph: supplied"
+    "url": "https://i.guim.co.uk/img/media/cdd68f68a090bcf6adf848f66f380d78da21de2c/0_1460_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=cc8fe63098062467a89da3ac5a11f0f3",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-19T14:16:35+00:00"
@@ -800,7 +800,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

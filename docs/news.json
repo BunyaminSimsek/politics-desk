@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:13:53+00:00",
+ "generatedAt": "2026-12-19T12:23:18+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,48 @@
   }
  ],
  "items": [
+  {
+   "id": "604719044df0bd53",
+   "title": "A year after ICE killings in Minneapolis shocked the US, justice remains elusive",
+   "summary": "Alex Pretti’s killer has been charged, but in Minneapolis victims and advocates say the Trump administration has helped other officials involved in Operation Metro Surge avoid accountability A year after Minneapolis became the epicenter of Trump’s mass…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/ice-raids-minneapolis-justice",
+   "date": "2026-12-19T12:00:39+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/ac3a8d3513b9fbfef49922517717a8668aa467a9/458_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=fdaeaf954959df4ca9e2eb5597511ab3",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Seth Herald/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-19T12:23:18+00:00"
+  },
+  {
+   "id": "9f5388bf9b180af4",
+   "title": "‘Psychological torture’: the vulnerable, legal immigrants pulled into Trump’s chaotic third-country deportations",
+   "summary": "Despite protections, LGBTQ+ people have been transported to Mexico, and onward to countries they fled for very real threats of persecution, with no apparent legal framework It started out as an ordinary fall evening for Laura Castro, eating takeout and…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/lgbtq-immigrant-third-country-deportations",
+   "date": "2026-12-19T12:00:39+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/ca6f1b893c8840a4b601cac29c8801e922e35f4a/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=737aa4b107e003840215836c6cbb69fb",
+    "w": 700,
+    "h": 560,
+    "credit": "Composite: The Guardian/Getty Images/United States Immigration Court/United States Department of Justice"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-19T12:23:18+00:00"
+  },
   {
    "id": "55e8cc94280745a1",
    "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
@@ -585,7 +627,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -8090,46 +8132,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T07:26:45+00:00"
-  },
-  {
-   "id": "262306fb2f9e48b1",
-   "title": "Strengthen Criminal Code for home invasions, Ford tells Carney",
-   "summary": "Ford told Prime Minister Mark Carney in a letter Wednesday that Ottawa needs to strengthen self-defence protections and criminal penalties related to violent home invasions.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12194768/ford-carney-home-invasion-criminal-code/",
-   "date": "2026-12-16T18:03:29+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Ford-Carney.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Ford-Carney.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T18:11:22+00:00"
-  },
-  {
-   "id": "2fef487ee9bd399c",
-   "title": "China poses less of a cyber threat to Canada than Russia, Iran, North Korea: Carney",
-   "summary": "OTTAWA - Russia, Iran and North Korea represent the biggest threats to Canada's cybersecurity because Ottawa has no dialogue or leverage with them, Prime Minister Mark Carney said Wednesday.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/prime-minister-carney-to-address-reporters-in-year-end-news-conference/article_967c08bd-f47b-5e72-a320-4d302d44a283.html",
-   "date": "2026-12-16T17:53:14+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/11/511a8818-a965-5c39-aa43-fbd3efcdddfb/6b1ad4b62ba0c.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/11/511a8818-a965-5c39-aa43-fbd3efcdddfb/6b1ad4b62ba0c.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T18:29:55+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:10:13+00:00",
+ "generatedAt": "2026-12-19T21:19:35+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -179,13 +179,32 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3741x3174+1017+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F3a%2Ff6435b0540d894ac4be1080fe5bf%2Fap26349831766153.jpg",
-    "w": 1200,
     "h": 1018,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3741x3174+1017+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F3a%2Ff6435b0540d894ac4be1080fe5bf%2Fap26349831766153.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3741x3174+1017+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F3a%2Ff6435b0540d894ac4be1080fe5bf%2Fap26349831766153.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3741x3174+1017+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F3a%2Ff6435b0540d894ac4be1080fe5bf%2Fap26349831766153.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-19T21:10:13+00:00"
+  },
+  {
+   "id": "b01a508c2490c956",
+   "title": "Israel decries 'mob attacks' against Arabs as anti-government unrest intensifies",
+   "summary": "Thousands of anti-government protesters in Israel gathered on Saturday night for their largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab…",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/israel-protests-arabs-government-netanyahu-9.7468973?cmp=rss",
+   "date": "2026-12-19T21:00:21+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/f514a1b1-7281-4e06-96cb-3be7c849b3d6,1797712784494/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C39%2C5437%2C3058%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-19T21:19:35+00:00"
   },
   {
    "id": "c1db699504bfe653",
@@ -199,10 +218,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26e7e09975-1797711840.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26e7e09975-1797711840.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26e7e09975-1797711840.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26e7e09975-1797711840.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-19T21:10:13+00:00"
@@ -219,10 +238,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797713529.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797713529.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797713529.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797713529.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-19T21:10:13+00:00"

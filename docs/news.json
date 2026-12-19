@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:45:18+00:00",
+ "generatedAt": "2026-12-19T22:54:42+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 20
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "344cb1242995acce",
+   "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+   "summary": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+   "date": "2026-12-19T22:47:05+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/70490da989c7b82acc4fce94e7a1c942e39275ff/296_180_2394_1917/master/2394.jpg?width=700&quality=85&auto=format&fit=max&s=3c6614508a2f255d149aa3cf9a9cd5df",
+    "w": 700,
+    "h": 561,
+    "credit": "Photograph: U.S. Southern Command"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-19T22:54:42+00:00"
+  },
+  {
+   "id": "2efc3c3dbd80089b",
+   "title": "Six police injured during Tel Aviv protests against new Israeli government",
+   "summary": "Gadi Eisenkot calls for calm as police Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Six Israeli police officers were wounded on Saturday, the force said, as supporters of the former prime minister Benjamin Netanyahu rallied in Tel…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+   "date": "2026-12-19T22:46:48+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/7ebe000a103d851e117f11bafb33395908c0ea1d/819_0_4167_3335/master/4167.jpg?width=700&quality=85&auto=format&fit=max&s=4f5ab0614542ad77dfdec3c5cc8bae5d",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Ronen Zvulun/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-19T22:54:42+00:00"
+  },
+  {
    "id": "929a8c40332fa53e",
    "title": "Approximately 350K people impacted by cyberattack on Alberta government",
    "summary": "Premier Danielle Smith told Global News Saturday that the testing system that was breached contained both real and fictitious information that the government is sorting through.",
@@ -177,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2021/06/20210602140656-1f4c46e2669a6d9797d5067cf67a65a92ae888ad57e77c0804c132c9c1bd1178.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 669,
-    "small": "https://globalnews.ca/wp-content/uploads/2021/06/20210602140656-1f4c46e2669a6d9797d5067cf67a65a92ae888ad57e77c0804c132c9c1bd1178.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2021/06/20210602140656-1f4c46e2669a6d9797d5067cf67a65a92ae888ad57e77c0804c132c9c1bd1178.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2021/06/20210602140656-1f4c46e2669a6d9797d5067cf67a65a92ae888ad57e77c0804c132c9c1bd1178.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-12-19T22:45:18+00:00"
@@ -199,10 +239,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/627dcb495558d289c7bb0dc46264ceb1c6fb31f8/242_0_2423_1939/master/2423.jpg?width=700&quality=85&auto=format&fit=max&s=13cfe0b73d9cd55e60848d2407b254f0",
-    "w": 700,
+    "credit": "Photograph: Daniel Cole/Reuters",
     "h": 560,
-    "credit": "Photograph: Daniel Cole/Reuters"
+    "url": "https://i.guim.co.uk/img/media/627dcb495558d289c7bb0dc46264ceb1c6fb31f8/242_0_2423_1939/master/2423.jpg?width=700&quality=85&auto=format&fit=max&s=13cfe0b73d9cd55e60848d2407b254f0",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-19T22:45:18+00:00"
@@ -376,9 +416,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/c779cb2c-3951-41e9-9a35-44dd8ff0c057,1797711812732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/c779cb2c-3951-41e9-9a35-44dd8ff0c057,1797711812732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-19T20:51:14+00:00"
@@ -1312,7 +1352,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -7862,68 +7902,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T23:04:51+00:00"
-  },
-  {
-   "id": "c1e5ef9fe43a2009",
-   "title": "Rep. Henry Cuellar, whom Trump pardoned, may now be facing a censure in the House",
-   "summary": "The House ethics committee has recommended the Texas Democrat face a censure vote after concluding he took hundreds of thousands of dollars in \"impermissible payments\" from foreign entities.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
-   "date": "2026-12-16T22:52:15+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7560x5043+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2F2e%2F5056be2740cb80eeaf497ca8c061%2Fgettyimages-2283286829.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7560x5043+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2F2e%2F5056be2740cb80eeaf497ca8c061%2Fgettyimages-2283286829.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T23:04:51+00:00"
-  },
-  {
-   "id": "52d78c96d5d5732d",
-   "title": "Final Victorian election results show Coalition to rely on One Nation, Greens or Labor to pass legislation",
-   "summary": "Liberals and Nationals fall short of 21 seats needed for upper house majority as results for Legislative Council declared Victorian election results: map and seat counts See all our Victoria state election coverage The Victorian Coalition government will need…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-election-results-final-upper-house-coalition-one-nation-greens-labor-ntwnfb",
-   "date": "2026-12-16T22:50:11+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Con Chronis/AAP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/8c8c835f7f4cb20444a4a928ad006a2cfbdcc387/460_0_4595_3677/master/4595.jpg?width=700&quality=85&auto=format&fit=max&s=1048cc711a52977e0d01ef04ce3bb8f9",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T23:14:25+00:00"
-  },
-  {
-   "id": "b3e7108fc28197fa",
-   "title": "Elementary teachers union a step closer to strike by seeking conciliation in talks",
-   "summary": "The union president cites the need to \"move things along\" in negotiations with the Ford government.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/provincial/elementary-teachers-union-applies-for-conciliation-amid-slow-pace-of-bargaining-talks-with-ford-government/article_0d3e97b1-f077-43f4-87d8-83dcdab01e5c.html",
-   "date": "2026-12-16T22:47:00+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/67/467016e9-680d-5051-bc4b-36856d7ae932/6a99d7a422e61.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/67/467016e9-680d-5051-bc4b-36856d7ae932/6a99d7a422e61.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T15:02:55+00:00"
   }
  ]
 }

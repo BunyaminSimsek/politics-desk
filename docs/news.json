@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:54:42+00:00",
+ "generatedAt": "2026-12-19T23:04:20+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/70490da989c7b82acc4fce94e7a1c942e39275ff/296_180_2394_1917/master/2394.jpg?width=700&quality=85&auto=format&fit=max&s=3c6614508a2f255d149aa3cf9a9cd5df",
-    "w": 700,
+    "credit": "Photograph: U.S. Southern Command",
     "h": 561,
-    "credit": "Photograph: U.S. Southern Command"
+    "url": "https://i.guim.co.uk/img/media/70490da989c7b82acc4fce94e7a1c942e39275ff/296_180_2394_1917/master/2394.jpg?width=700&quality=85&auto=format&fit=max&s=3c6614508a2f255d149aa3cf9a9cd5df",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-19T22:54:42+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/7ebe000a103d851e117f11bafb33395908c0ea1d/819_0_4167_3335/master/4167.jpg?width=700&quality=85&auto=format&fit=max&s=4f5ab0614542ad77dfdec3c5cc8bae5d",
-    "w": 700,
+    "credit": "Photograph: Ronen Zvulun/Reuters",
     "h": 560,
-    "credit": "Photograph: Ronen Zvulun/Reuters"
+    "url": "https://i.guim.co.uk/img/media/7ebe000a103d851e117f11bafb33395908c0ea1d/819_0_4167_3335/master/4167.jpg?width=700&quality=85&auto=format&fit=max&s=4f5ab0614542ad77dfdec3c5cc8bae5d",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-19T22:54:42+00:00"
@@ -416,9 +416,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/c779cb2c-3951-41e9-9a35-44dd8ff0c057,1797711812732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/c779cb2c-3951-41e9-9a35-44dd8ff0c057,1797711812732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-19T20:51:14+00:00"
@@ -1352,7 +1352,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -7862,46 +7862,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-16T23:23:57+00:00"
-  },
-  {
-   "id": "b03359c2803c0102",
-   "title": "Philippines vice-president Duterte faces a nail-biting impeachment vote. Will she survive?",
-   "summary": "Vice-President Sara Duterte's hopes of becoming president will end if she is convicted.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw24e0pzply8o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-16T23:02:05+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0bba/live/7c0d5970-f839-11f1-9b27-a536e19b45b0.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/0bba/live/7c0d5970-f839-11f1-9b27-a536e19b45b0.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T23:14:25+00:00"
-  },
-  {
-   "id": "d1d82e395f979240",
-   "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
-   "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
-   "date": "2026-12-16T22:57:06+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7139x4760+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2F21%2F73a9fa3a461ba29b21c5aa18d2e9%2Fap24310816226718.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7139x4760+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2F21%2F73a9fa3a461ba29b21c5aa18d2e9%2Fap24310816226718.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-16T23:04:51+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T04:14:51+00:00",
+ "generatedAt": "2026-12-19T04:24:52+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-19T04:14:51+00:00"
@@ -255,7 +255,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -424,9 +424,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/84c2abcc-70c9-4eab-b033-d26ffe23182c,1793884931285/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C280%2C5375%2C3023%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/84c2abcc-70c9-4eab-b033-d26ffe23182c,1793884931285/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C280%2C5375%2C3023%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-19T00:00:05+00:00"
@@ -443,9 +443,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/fba27375-e1bd-4670-99e0-5251daa508a8,1797635558854/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C182%2C4009%2C2255%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/fba27375-e1bd-4670-99e0-5251daa508a8,1797635558854/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C182%2C4009%2C2255%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-19T00:00:05+00:00"
@@ -7205,7 +7205,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-demands-mark-carney-beef-up-criminal-code-to-target-home-invasions/article_d5de3121-1cf3-4cb6-aa3a-2593be6d3c01.html",
    "date": "2026-12-16T21:00:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",

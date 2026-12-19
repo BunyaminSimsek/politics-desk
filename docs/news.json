@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T02:35:37+00:00",
+ "generatedAt": "2026-12-19T02:49:52+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,31 +166,12 @@
  ],
  "items": [
   {
-   "id": "9529f7c6c0505b2a",
-   "title": "Ottawa again extends deadline for Ontario to create child-care spaces",
-   "summary": "The federal government has agreed to give Ontario extra time to create thousands of new child-care spaces. The nine-month extension comes after the original deadline of Dec. 31, 2026, was pushed to March 31, 2027.",
-   "source": "CBC Toronto",
-   "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
-   "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/7e65c713-e6d3-4a94-b082-383c4508d7be,1797646526478/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C93%2C4800%2C2700%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-19T02:25:55+00:00"
-  },
-  {
    "id": "06115c14aaee6acf",
    "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – live",
    "summary": "President claims he is ‘taking the heat for something that they would have liked to have done’ one day after 255 Republican lawmakers voted to override his veto",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-   "date": "2026-12-19T02:02:48+00:00",
+   "date": "2026-12-19T02:37:13+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -203,6 +184,25 @@
    },
    "breaking": false,
    "addedAt": "2026-12-18T12:10:14+00:00"
+  },
+  {
+   "id": "9529f7c6c0505b2a",
+   "title": "Ottawa again extends deadline for Ontario to create child-care spaces",
+   "summary": "The federal government has agreed to give Ontario extra time to create thousands of new child-care spaces. The nine-month extension comes after the original deadline of Dec. 31, 2026, was pushed to March 31, 2027.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
+   "date": "2026-12-19T02:22:23+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "caption": "",
+    "credit": "",
+    "url": "https://i.cbc.ca/ais/7e65c713-e6d3-4a94-b082-383c4508d7be,1797646526478/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C93%2C4800%2C2700%29%3B"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-19T02:25:55+00:00"
   },
   {
    "id": "89d6c095e5e6e49d",

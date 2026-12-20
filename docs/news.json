@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T08:55:57+00:00",
+ "generatedAt": "2026-12-20T09:05:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,44 @@
   }
  ],
  "items": [
+  {
+   "id": "c9edcae8c567a3cf",
+   "title": "Canada-Brazil-Mexico partnership puts very different players on 1 team",
+   "summary": "Canada, Mexico and Brazil, which agreed on a new partnership at the G20 in Florida last week, are not necessarily natural partners in an alliance designed to resist U.S. pressure. Brazil is much less vulnerable to the U.S.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/carney-sheinbaum-lula-carney-analysis-9.7466437?cmp=rss",
+   "date": "2026-12-20T09:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/a1cd9fc5-fb3b-45a1-b50f-2fd00bde16f9,1797635496181/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C163%2C7963%2C4479%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T09:05:09+00:00"
+  },
+  {
+   "id": "ccce633e6b189ffe",
+   "title": "Caledon food bank faces pressure as approximately 20 new families seek support every month",
+   "summary": "Caledon Community Services, the Ontario town's largest social service agency, says its food bank is serving 20 new families each month as food insecurity in the area rises.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/news/canada/toronto/caledon-food-bank-pressure-food-insecurity-9.7448820?cmp=rss",
+   "date": "2026-12-20T09:00:00+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/13ffd34c-4e5e-41ec-93d6-e7e3b79ae15a,1796512077676/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T09:05:09+00:00"
+  },
   {
    "id": "ec3061e474057a72",
    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
@@ -1696,7 +1734,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -7054,123 +7092,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T09:17:01+00:00"
-  },
-  {
-   "id": "c4f372a5acd9e463",
-   "title": "Philippine Senate votes to impeach Vice President Sara Duterte",
-   "summary": "Fifteen of 20 senators vote to remove Vice President Duterte from office.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
-   "date": "2026-12-17T09:04:16+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2366f794703-1797482231.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2366f794703-1797482231.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T09:17:01+00:00"
-  },
-  {
-   "id": "5c9fb5482f249c22",
-   "title": "Royal Canadian Air Force wants to pull the plug on troubled Cyclone helicopters",
-   "summary": "Canada's air force has recommended retiring its troubled Cyclone maritime helicopters, estimating a replacement fleet could save taxpayers between $6 billion and $8 billion over the coming decade.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/air-force-helicopters-cyclone-military-lockheed-martin-9.7462867?cmp=rss",
-   "date": "2026-12-17T09:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/261a2279-561a-45bf-a76b-74ce4b36bedb,1797374791337/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C330%2C3000%2C1687%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T09:07:33+00:00"
-  },
-  {
-   "id": "32b41975aa2b1d61",
-   "title": "RCMP quietly ends structural war crime investigations of Israel-Hamas, Ukraine, Yazidi conflicts",
-   "summary": "The RCMP has discontinued all structural investigations into war crimes abroad, including a scarcely advertized probe into the Israel-Hamas conflict, the national police force told CBC News. It did not clarify reasons for the decision nor when it took effect.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/rcmp-war-crimes-structural-investigations-9.7464671?cmp=rss",
-   "date": "2026-12-17T09:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/55a68020-dc85-4603-be5e-a3ad339890be,1797473755385/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C195%2C4032%2C2268%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T09:07:33+00:00"
-  },
-  {
-   "id": "2baea9585f8028d1",
-   "title": "Ontario backtracks on blue box plan that would have ended flexible plastics, overflow recycling pick-up",
-   "summary": "Following backlash, the Ontario government says it won’t be rolling out changes to the provincewide blue box program that would have ended the collection of overflow materials and flexible plastics.",
-   "source": "CBC Toronto",
-   "url": "https://www.cbc.ca/news/canada/toronto/blue-box-ontario-change-cancelled-9.7464307?cmp=rss",
-   "date": "2026-12-17T09:00:00+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/3ade3aa7-61e5-4f8b-8b13-85fc86715e3c,1797447746223/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C89%2C5306%2C2984%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T09:07:33+00:00"
-  },
-  {
-   "id": "180bf31e5ff2a587",
-   "title": "How safe is your bank account? Why cybersecurity experts say don't panic",
-   "summary": "Cybersecurity experts say there's no reason for Canadians to withdraw significant savings from their bank accounts, as the federal government recommends cash and paper financial statements to safeguard against \"digital disruptions\" amid a wave of digital…",
-   "source": "CBC Toronto",
-   "url": "https://www.cbc.ca/news/business/canada-bank-account-safety-9.7464941?cmp=rss",
-   "date": "2026-12-17T09:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/1c9505cc-0113-4838-96c9-fc186c06be6a,1797469258360/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T09:07:33+00:00"
-  },
-  {
-   "id": "1ec8254a7ff4a381",
-   "title": "Why Howard Lutnick's testimony to Congress about Nvidia will be worth watching",
-   "summary": "U.S. Commerce Secretary Howard Lutnick is due to testify before a Senate committee hearing on Thursday on whether his inaction allowed China to gain access to Nvidia's top-of-the-line chips that power artificial intelligence.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/howard-lutnick-senate-hearing-nvidia-chips-export-controls-9.7460987?cmp=rss",
-   "date": "2026-12-17T09:00:00+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/9e1cbb0a-a7be-4351-9079-ace0f16a3fb2,1797442361231/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C92%2C8060%2C4533%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T09:07:33+00:00"
   }
  ]
 }

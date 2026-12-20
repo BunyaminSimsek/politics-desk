@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T18:07:45+00:00",
+ "generatedAt": "2026-12-20T18:17:14+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -186,6 +186,28 @@
    "addedAt": "2026-12-20T14:37:06+00:00"
   },
   {
+   "id": "7ce3f570bbe2f0b2",
+   "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+   "summary": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+   "date": "2026-12-20T17:55:17+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2802fcd1aab-1797784316.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2802fcd1aab-1797784316.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T18:17:14+00:00"
+  },
+  {
    "id": "05533eb2d5269c24",
    "title": "We must support the European court of human rights | Letter",
    "summary": "The ECHR provides an incontrovertible historical record to which we can turn when there is the political will, writes Philip Leach Your delving into the National Archives underscores two lessons to remember about human rights ( Blair wished to do business…",
@@ -217,10 +239,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/01/2026-01-17T020753Z_390019145_RC2D2JAJEN94_RTRMADP_3_USA-VENEZUELA-CUBA-1769327718.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/01/2026-01-17T020753Z_390019145_RC2D2JAJEN94_RTRMADP_3_USA-VENEZUELA-CUBA-1769327718.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/01/2026-01-17T020753Z_390019145_RC2D2JAJEN94_RTRMADP_3_USA-VENEZUELA-CUBA-1769327718.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/01/2026-01-17T020753Z_390019145_RC2D2JAJEN94_RTRMADP_3_USA-VENEZUELA-CUBA-1769327718.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-20T18:07:45+00:00"
@@ -239,10 +261,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797788349.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797788349.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797788349.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797788349.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-20T18:07:45+00:00"
@@ -6047,26 +6069,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T18:36:22+00:00"
-  },
-  {
-   "id": "0a82a53f3007fd9d",
-   "title": "Why did Donald Trump veto the Epstein files transparency bill?",
-   "summary": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-   "date": "2026-12-17T18:09:44+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797530974.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797530974.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T18:26:45+00:00"
   }
  ]
 }

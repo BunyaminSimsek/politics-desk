@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T09:24:16+00:00",
+ "generatedAt": "2026-12-20T09:33:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "f6dc2ce22d737ec8",
+   "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T09:24:29+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T04:16:24+00:00"
+  },
+  {
    "id": "50e5b4f95b1074e0",
    "title": "Rhetoric vs reality: Israel’s new PR offensive",
    "summary": "Israel’s new government tries to rehabilitate the state’s image as violence against Palestinians continues.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797757555.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797757555.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797757555.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797757555.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-20T09:24:16+00:00"
@@ -282,26 +302,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T06:17:33+00:00"
-  },
-  {
-   "id": "f6dc2ce22d737ec8",
-   "title": "Dozens injured as Israel anti-government protests turn violent",
-   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T05:48:41+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-20T04:16:24+00:00"
   },
   {
    "id": "c321bbb59a1a3c5c",
@@ -1774,7 +1774,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6948,58 +6948,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T09:54:34+00:00"
-  },
-  {
-   "id": "e2c80e89e15c31c3",
-   "title": "Veto over FCA boss could protect against ‘dangerous’ Trump-style appointments, MP argues",
-   "summary": "Exclusive: Meg Hillier, chair of cross-party Treasury committee, cites need for backstop against politicised appointments by ‘mad’ governments The influential Treasury committee is demanding veto powers over the appointment of the UK’s financial watchdog…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/17/treasury-committee-demands-powers-to-veto-appointment-of-fca-chair",
-   "date": "2026-12-17T09:32:05+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Roger Harris/Roger Harris/UK Parliament",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e722f605a7139db5cfa6924c3a4d372c3842d275/162_521_4159_3327/master/4159.jpg?width=700&quality=85&auto=format&fit=max&s=27e9890539b2364ed5c0eb1db986a427",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T06:22:49+00:00"
-  },
-  {
-   "id": "dd7560fdc052a454",
-   "title": "College sports bill faces U.S. Senate",
-   "summary": "A bill that would enact major reforms in college sports to issues like transfers, eligibility, NIL deals and international student participation has passed the House and now faces Senate action.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6081558/college-sports-bill-faces-u-s-senate",
-   "date": "2026-12-17T09:27:00+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-17T09:35:23+00:00"
-  },
-  {
-   "id": "01783152eafc1d7d",
-   "title": "Swing voters weigh in on Nvidia scandal",
-   "summary": "As Commerce Secretary Howard Lutnick takes questions about the Nvidia scandal in the U.S. Senate, NPR checks in with swing voters to see what they think of it all.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6078654/swing-voters-weigh-in-on-nvidia-scandal",
-   "date": "2026-12-17T09:25:16+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-17T09:35:23+00:00"
   }
  ]
 }

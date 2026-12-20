@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T21:07:44+00:00",
+ "generatedAt": "2026-12-20T21:16:59+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -835,6 +835,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T14:18:11+00:00"
+  },
+  {
+   "id": "9c0c78942bc260ac",
+   "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+   "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T13:11:23+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T21:16:59+00:00"
   },
   {
    "id": "9e8a33bec06201ad",
@@ -2681,7 +2701,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -5714,26 +5734,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T21:27:53+00:00"
-  },
-  {
-   "id": "a447cae8cc55beb7",
-   "title": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides",
-   "summary": "Sara Brenner says measles is spreading ‘around the world, not just the US’ in response to question on US outbreak and vaccines Sara Brenner, the new acting commissioner of the US Food and Drug Administration (FDA), faced difficult questions from staff on…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting",
-   "date": "2026-12-17T21:11:18+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Elizabeth Frantz/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/a784b80971ff35413105cad5c3622a38f8243c47/620_280_2046_1637/master/2046.jpg?width=700&quality=85&auto=format&fit=max&s=f7e76509cefeaa0f6a2fca82f8d582c5",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T21:18:29+00:00"
   }
  ]
 }

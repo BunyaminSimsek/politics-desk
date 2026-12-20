@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T16:04:34+00:00",
+ "generatedAt": "2026-12-20T16:14:07+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -199,13 +199,33 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27fa56-1797782102.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27fa56-1797782102.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27fa56-1797782102.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27fa56-1797782102.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-20T16:04:34+00:00"
+  },
+  {
+   "id": "36fe437be72a2fef",
+   "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+   "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+   "date": "2026-12-20T15:52:00+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Jack Guez/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=700&quality=85&auto=format&fit=max&s=2ace25945b6951036f5da1192a2291e1",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T10:11:03+00:00"
   },
   {
    "id": "a81908013b35b591",
@@ -226,26 +246,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T15:55:21+00:00"
-  },
-  {
-   "id": "36fe437be72a2fef",
-   "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – latest updates",
-   "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-   "date": "2026-12-20T15:39:34+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jack Guez/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=700&quality=85&auto=format&fit=max&s=2ace25945b6951036f5da1192a2291e1",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-20T10:11:03+00:00"
   },
   {
    "id": "e5b1ccedca7d62e8",
@@ -6333,41 +6333,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T12:13:15+00:00"
-  },
-  {
-   "id": "21bed021720df454",
-   "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
-   "summary": "President references Jean-Marie Le Pen’s remarks about gas chambers, as far-right politicians attend tribute to Ginette Kolinka against her family’s wishes Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
-   "date": "2026-12-17T16:09:50+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Raphaël Lafargue/ABACA/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e1902564e026d63268efdfbca127b6394f00715d/491_0_4911_3929/master/4911.jpg?width=700&quality=85&auto=format&fit=max&s=90b5a258f43e18589134c927d91ab491",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T16:25:18+00:00"
-  },
-  {
-   "id": "5259b40fc02bb705",
-   "title": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation",
-   "summary": "NPR speaks with Dani Bensky, a survivor of Jeffrey Epstein's abuse, about President Trump's late night veto of Epstein transparency legislation.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation",
-   "date": "2026-12-17T16:08:21+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-17T16:15:51+00:00"
   }
  ]
 }

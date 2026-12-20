@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T14:18:11+00:00",
+ "generatedAt": "2026-12-20T14:27:44+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "36fe437be72a2fef",
+   "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – latest updates",
+   "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+   "date": "2026-12-20T14:07:35+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=700&quality=85&auto=format&fit=max&s=2ace25945b6951036f5da1192a2291e1",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Jack Guez/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T10:11:03+00:00"
+  },
+  {
    "id": "2d6bceb22c697899",
    "title": "Why does the US give Israel so much aid? Your questions answered | Politics Weekly America",
    "summary": "Jonathan Freedland and Shrai Popat answer listener questions, including what language we should use to describe senior politicians, why the US sends so much money to Israel, and why Democrats haven't invoked the insurrection clause of the 14th amendment After…",
@@ -177,33 +197,13 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "credit": "Photograph: AP",
+    "h": 560,
     "url": "https://i.guim.co.uk/img/media/13ac05063e2cb55287f23a71d08db29c156135c0/131_0_1290_1032/master/1290.jpg?width=700&quality=85&auto=format&fit=max&s=fb99ce7aec9d52e5f15e685c67ee5102",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: AP"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-20T14:18:11+00:00"
-  },
-  {
-   "id": "36fe437be72a2fef",
-   "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – latest updates",
-   "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-   "date": "2026-12-20T13:51:11+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jack Guez/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/202b341a9a412a4f66b9f06855986cf44aae0e6d/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=d36cce7292614a73319bf18e29d8bd5e",
     "w": 700
    },
    "breaking": false,
-   "addedAt": "2026-12-20T10:11:03+00:00"
+   "addedAt": "2026-12-20T14:18:11+00:00"
   },
   {
    "id": "9db0a3b13ae96974",
@@ -2130,7 +2130,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6482,26 +6482,6 @@
     "h": 800,
     "small": "https://globalnews.ca/wp-content/uploads/2026/12/cellphone-5-e1797518061973.jpg?w=640&h=427&crop=1&quality=70&strip=all",
     "url": "https://globalnews.ca/wp-content/uploads/2026/12/cellphone-5-e1797518061973.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T14:42:44+00:00"
-  },
-  {
-   "id": "2568fe5308cc362a",
-   "title": "UK’s Burnham announces plan to replace House of Lords with elected senate",
-   "summary": "In a rare intervention, Buckingham Palace issued a statement that appeared to raise concerns over the plan.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
-   "date": "2026-12-17T14:26:48+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b23e412-1797514258.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b23e412-1797514258.jpg?resize=1200%2C800",
     "w": 1200
    },
    "breaking": false,

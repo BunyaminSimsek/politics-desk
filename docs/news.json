@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T17:28:47+00:00",
+ "generatedAt": "2026-12-20T17:38:21+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,25 @@
   }
  ],
  "items": [
+  {
+   "id": "ef1f04c07754807a",
+   "title": "Local governments in Upstate New York sue Trump over Lake Ontario name change",
+   "summary": "The City of Rochester and Monroe County in upstate New York sued U.S.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589?cmp=rss",
+   "date": "2026-12-20T17:26:14+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/842cffb6-122b-4852-b374-2c03c9eab274,1797786323007/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C5660%2C3183%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T17:38:21+00:00"
+  },
   {
    "id": "48697224d7ca44bc",
    "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
@@ -605,7 +624,7 @@
   },
   {
    "id": "f6dc2ce22d737ec8",
-   "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+   "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
@@ -6091,67 +6110,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T17:58:05+00:00"
-  },
-  {
-   "id": "e080bbdd8fb23979",
-   "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-   "summary": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-   "date": "2026-12-17T17:37:09+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797528717.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797528717.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T17:58:05+00:00"
-  },
-  {
-   "id": "b09e8f5847704bb8",
-   "title": "Back from G20, Carney jokes about how Trump's name was everywhere",
-   "summary": "Prime Minister Mark Carney poked fun on Thursday at U.S. President Donald Trump's penchant for putting his name on the properties he owns, including at the summit site where leaders met this week for the G20 meeting.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/g20-trump-miami-resort-carney-9.7465652?cmp=rss",
-   "date": "2026-12-17T17:32:30+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/2bd7d89d-ac72-4a76-b366-da5353f328cb,1797525831741/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C153%2C2952%2C1660%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T17:39:19+00:00"
-  },
-  {
-   "id": "164a8bb141447134",
-   "title": "Trump fires deputy US ambassador to UN after he reportedly grew frustrated with her",
-   "summary": "Tammy Bruce ousted amid reports that her relationship with Trump officials had been strained over the last year Tammy Bruce , the deputy US ambassador to the United Nations, has been fired after reports that Donald Trump had grown frustrated with her.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/17/tammy-bruce-fired-deputy-un-ambassador",
-   "date": "2026-12-17T17:32:22+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Lev Radin/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/44d741723bfbe42959243b16acfc9f285d087fbf/299_0_2916_2333/master/2916.jpg?width=700&quality=85&auto=format&fit=max&s=9c7d905982cc8bf30d94421bf6e6d7ef",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T17:39:19+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T11:34:44+00:00",
+ "generatedAt": "2026-12-20T11:43:59+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,32 +166,12 @@
  ],
  "items": [
   {
-   "id": "b77423f877a1dfe2",
-   "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-   "summary": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-   "date": "2026-12-20T11:22:57+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T095715Z_5032116_RC2KBPA9MEER_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1797761485.jpg?resize=1200%2C800",
-    "w": 1200,
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T095715Z_5032116_RC2KBPA9MEER_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1797761485.jpg?resize=640%2C427"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-20T11:34:44+00:00"
-  },
-  {
    "id": "36fe437be72a2fef",
    "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
-   "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu Golan earlier this morning had also been quick to condemn Netanyahu for “inciting hatred against Israeli police officers,” accusing him on X of putting their…",
+   "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu On Saturday, protesters had surrounded the house of Mansour Abbas, leader of the Arab-Israeli Ra’am party which supports the government.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-   "date": "2026-12-20T11:19:42+00:00",
+   "date": "2026-12-20T11:30:12+00:00",
    "topic": "mideast",
    "region": "world",
    "tags": [],
@@ -204,6 +184,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T10:11:03+00:00"
+  },
+  {
+   "id": "b77423f877a1dfe2",
+   "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+   "summary": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+   "date": "2026-12-20T11:22:57+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T095715Z_5032116_RC2KBPA9MEER_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1797761485.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T095715Z_5032116_RC2KBPA9MEER_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1797761485.jpg?resize=1200%2C800",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T11:34:44+00:00"
   },
   {
    "id": "f6dc2ce22d737ec8",
@@ -1976,7 +1976,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

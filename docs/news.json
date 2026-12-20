@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T01:17:40+00:00",
+ "generatedAt": "2026-12-20T01:27:07+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "15d5fda2d5e0855a",
+   "title": "Why are US servicemen leaving the military?",
+   "summary": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+   "date": "2026-12-20T01:12:41+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797729115.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797729115.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T01:27:07+00:00"
+  },
+  {
    "id": "83b5a0cc77f4b0dd",
    "title": "Iraqi militias protest government disarmament order",
    "summary": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
@@ -177,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1797728373.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1797728373.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1797728373.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1797728373.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-20T01:17:40+00:00"
@@ -457,9 +479,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/f514a1b1-7281-4e06-96cb-3be7c849b3d6,1797712784494/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C39%2C5437%2C3058%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/f514a1b1-7281-4e06-96cb-3be7c849b3d6,1797712784494/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C39%2C5437%2C3058%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-19T21:19:35+00:00"
@@ -7561,49 +7583,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T02:03:59+00:00"
-  },
-  {
-   "id": "6c2910abc5073149",
-   "title": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
-   "summary": "Critics say the suspension could help Milei by shielding him from early backlash ahead of the October general election.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
-   "date": "2026-12-17T01:24:52+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b23290fcf603-1797466383.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b23290fcf603-1797466383.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T01:54:47+00:00"
-  },
-  {
-   "id": "4b767af42ea86e39",
-   "title": "Trump administration ending deportation protection for Sudanese nationals in U.S.",
-   "summary": "The Trump administration has announced plans to end a temporary status that protects about 1,800 Sudanese nationals in the U.S. from being deported to their home country, which remains in the grips of a deadly, years-long civil war.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/trump-administration-tps-sudan-9.7464914?cmp=rss",
-   "date": "2026-12-17T01:19:40+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/a5f1061b-6ece-4456-ae3c-853eb621c3cc,1797469177386/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5500%2C3093%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T01:26:38+00:00"
   }
  ]
 }

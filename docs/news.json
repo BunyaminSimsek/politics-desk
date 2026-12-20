@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T20:38:35+00:00",
+ "generatedAt": "2026-12-20T20:48:33+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 25
+   "kept": 26
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/438cc3f58d4abad0b61cc91622c10dceae00ac55/0_0_1440_1152/master/1440.jpg?width=700&quality=85&auto=format&fit=max&s=7407aae1c4a0c85d16635db87b1ab808",
-    "w": 700,
+    "credit": "Photograph: instagram.com/carolinewren",
     "h": 560,
-    "credit": "Photograph: instagram.com/carolinewren"
+    "url": "https://i.guim.co.uk/img/media/438cc3f58d4abad0b61cc91622c10dceae00ac55/0_0_1440_1152/master/1440.jpg?width=700&quality=85&auto=format&fit=max&s=7407aae1c4a0c85d16635db87b1ab808",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-20T20:38:35+00:00"
@@ -199,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b280fda-1797787610.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b280fda-1797787610.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b280fda-1797787610.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b280fda-1797787610.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-20T20:38:35+00:00"
@@ -504,9 +504,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/b3ec2b08-1868-404e-a4d1-9007e295f739,1797781410218/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C6648%2C3739%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/b3ec2b08-1868-404e-a4d1-9007e295f739,1797781410218/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C6648%2C3739%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-20T16:32:43+00:00"
@@ -2661,7 +2661,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -5714,65 +5714,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T21:18:29+00:00"
-  },
-  {
-   "id": "d2ead8c36cdfeef0",
-   "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
-   "summary": "Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
-   "date": "2026-12-17T20:44:18+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b243721-1797535521.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b243721-1797535521.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T20:59:38+00:00"
-  },
-  {
-   "id": "d437aa586de54b9b",
-   "title": "Poilievre calls for harsher punishment after Carney's $100 ethics violation fine",
-   "summary": "Conservative Leader Pierre Poilievre says his party will be introducing legislation calling for stricter punishments for ethics violations after Prime Minister Mark Carney was fined $100 over the delayed disclosure of his friendship with Telesat CEO Dan…",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/poilievre-goldberg-reax-9.7466175?cmp=rss",
-   "date": "2026-12-17T20:42:11+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/afff96be-89b7-47d3-89dc-5d69b1748978,1797539711324/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C369%2C7373%2C4147%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T20:50:02+00:00"
-  },
-  {
-   "id": "cd4c0ee69292eb60",
-   "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-   "summary": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-   "date": "2026-12-17T20:39:15+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20250921__76AT2YW__v7__HighRes__SyriaIsraelConflictUnBorder-1797434321.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20250921__76AT2YW__v7__HighRes__SyriaIsraelConflictUnBorder-1797434321.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T20:59:38+00:00"
   }
  ]
 }

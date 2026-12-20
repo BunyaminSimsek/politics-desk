@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T19:22:55+00:00",
+ "generatedAt": "2026-12-20T19:32:08+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,46 @@
   }
  ],
  "items": [
+  {
+   "id": "231408f13d508e11",
+   "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
+   "summary": "PM’s ambition to scrap the Lords has provoked a fierce row with the establishment – but perhaps that’s exactly what Burnham wants Keir Starmer started calling the House of Lords “indefensible” back in 2022 – so it can hardly come as too much of a surprise to…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
+   "date": "2026-12-20T19:09:32+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/c2c09a9afa586e194921595ec42c51258026009b/0_804_1575_1260/master/1575.jpg?width=700&quality=85&auto=format&fit=max&s=747c80ed6f6c372a73f4b478f9a0b7a6",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T19:32:08+00:00"
+  },
+  {
+   "id": "c321bbb59a1a3c5c",
+   "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+   "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+   "date": "2026-12-20T19:07:28+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Hollie Adams/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=700&quality=85&auto=format&fit=max&s=97feab5aecf5a97ae780e32f11d53f32",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T00:39:43+00:00"
+  },
   {
    "id": "d97f086662d9c00a",
    "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
@@ -1063,26 +1103,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T06:17:33+00:00"
-  },
-  {
-   "id": "c321bbb59a1a3c5c",
-   "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-   "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-   "date": "2026-12-20T05:14:36+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Hollie Adams/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=700&quality=85&auto=format&fit=max&s=97feab5aecf5a97ae780e32f11d53f32",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-20T00:39:43+00:00"
   },
   {
    "id": "3675aeae816b50a0",
@@ -2515,7 +2535,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -5828,26 +5848,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T20:11:22+00:00"
-  },
-  {
-   "id": "bbb86eac8ccef426",
-   "title": "Key moments from Howard Lutnick's defensive Senate hearing – video",
-   "summary": "Howard Lutnick, Donald Trump's commerce secretary, testified in front of the Senate banking committee on Thursday.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/video/2026/dec/17/key-moments-from-howard-lutnicks-defensive-senate-hearing-video",
-   "date": "2026-12-17T19:30:47+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/36713866af573efce8c35b2fd87b2068f40e4ffb/266_0_1916_1532/master/1916.jpg?width=700&quality=85&auto=format&fit=max&s=b510b7ebc47f15e6a5b666ab774549c7",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T19:52:27+00:00"
   }
  ]
 }

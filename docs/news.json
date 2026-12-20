@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T10:38:57+00:00",
+ "generatedAt": "2026-12-20T10:48:08+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797762880.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797762880.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797762880.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797762880.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-20T10:38:57+00:00"
@@ -204,6 +204,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T10:11:03+00:00"
+  },
+  {
+   "id": "922ddaf147bd6cd4",
+   "title": "US vice-president JD Vance challenges heckler during Turning Point speech – video",
+   "summary": "JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix, Arizona, on Saturday.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/video/2026/dec/20/us-vice-president-jd-vance-challenges-heckler-during-turning-point-speech-video",
+   "date": "2026-12-20T10:27:04+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/f9a280019daa46a831f34e10875000a05e71a9f9/0_0_4912_3928/master/4912.jpg?width=700&quality=85&auto=format&fit=max&s=ed36fabc06a21234b5039055be0f63df",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: ZUMA Press Wire/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T10:48:08+00:00"
   },
   {
    "id": "2a14efe3c2733f8f",
@@ -319,10 +339,10 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
+    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
-    "w": 1200
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-20T04:16:24+00:00"
@@ -1916,7 +1936,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

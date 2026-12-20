@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T13:30:41+00:00",
+ "generatedAt": "2026-12-20T13:39:59+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "Global News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "9db0a3b13ae96974",
+   "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+   "summary": "Series of incidents in Europe signal an apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched a fresh attack on the Kerch bridge connecting annexed Crimea to Russia on Sunday for the second time in three days, as a series…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+   "date": "2026-12-20T13:30:12+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/3163c314c6715f970868debfa10e8bd805cd52d0/1627_0_7062_5650/master/7062.jpg?width=700&quality=85&auto=format&fit=max&s=33725100c6ebf5bfcaddb6f4a6692353",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Satellite image ©2026 Vantor/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T13:39:59+00:00"
+  },
   {
    "id": "36fe437be72a2fef",
    "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
@@ -283,7 +303,7 @@
   {
    "id": "b77423f877a1dfe2",
    "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-   "summary": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.",
+   "summary": "Hezbollah Secretary-General Naim Qassem strikes defiant tone in televised address as supporters flood central Beirut.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
    "date": "2026-12-20T11:22:57+00:00",
@@ -539,6 +559,25 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T09:05:09+00:00"
+  },
+  {
+   "id": "c87bcf187d078f03",
+   "title": "Was Modi rally a foreign influence operation that should have been registered?",
+   "summary": "The rally held for Indian Prime Minister Narendra Modi in Toronto earlier this month included political elites, promotion of bilateral trade and was backed by a billionaire, but the group that organized it isn't listed in Canada's registry for foreign…",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/investigates/modi-rally-toronto-foreign-influence-registry-9.7468249?cmp=rss",
+   "date": "2026-12-20T09:00:00+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/1ce2acd6-c018-424a-9afd-7a62d2dd5fc2,1797639021873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C160%2C3697%2C2079%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T13:39:59+00:00"
   },
   {
    "id": "63c25053adba40cf",
@@ -2071,7 +2110,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6568,26 +6607,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T14:23:39+00:00"
-  },
-  {
-   "id": "fcb1ec913b066d28",
-   "title": "HSBC prevents AI agents from accessing customer accounts",
-   "summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-   "date": "2026-12-17T13:33:05+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: VCG/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/de38ed069a25b74ed73272559d522330463e1147/292_30_3679_2942/master/3679.jpg?width=700&quality=85&auto=format&fit=max&s=7811c9485ac5614b2046e3db734a3dcd",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T13:36:40+00:00"
   }
  ]
 }

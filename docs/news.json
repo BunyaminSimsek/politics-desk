@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T17:00:36+00:00",
+ "generatedAt": "2026-12-20T17:10:01+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "48697224d7ca44bc",
+   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+   "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+   "date": "2026-12-20T16:46:28+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae63d00d524-1793473792.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae63d00d524-1793473792.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T17:10:01+00:00"
+  },
+  {
    "id": "76afc6d10c25929a",
    "title": "Feds, bank representatives assuring Canadians on money security after cyberattack warnings",
    "summary": "After the federal government published a checklist on preparing for digital disruption earlier this week amid public concerns over cyberattacks, government officials and bank representatives are reassuring Canadians about the security of their money.",
@@ -196,10 +216,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-20T17:00:36+00:00"
@@ -2333,7 +2353,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",

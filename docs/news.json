@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T20:00:44+00:00",
+ "generatedAt": "2026-12-20T20:10:29+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "2b6f94d278f272f8",
+   "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
+   "summary": "Outgoing Republican speaker says ‘equities of House needed to be respected’ after 415-5 vote to reverse veto After Congress defied Trump, what happens now with the Epstein files?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
+   "date": "2026-12-20T19:52:11+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/b16d757eec2ac5fe9dc790f1ed1e842992c9ed11/257_0_2668_2135/master/2668.jpg?width=700&quality=85&auto=format&fit=max&s=c92a0c500034bff6de94e43c50366896",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Emily Curiel/EPA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T20:10:29+00:00"
+  },
   {
    "id": "c05d115e05deae57",
    "title": "Could Carney's Putin condemnation have a global impact?",
@@ -622,9 +642,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/4e1ed7ec-65a5-4aec-85e7-345da9e307b6,1797783470114/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C351%2C6000%2C3375%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/4e1ed7ec-65a5-4aec-85e7-345da9e307b6,1797783470114/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C351%2C6000%2C3375%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-20T17:57:58+00:00"
@@ -2554,7 +2574,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

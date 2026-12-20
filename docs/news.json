@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T20:29:17+00:00",
+ "generatedAt": "2026-12-20T20:38:35+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "cd2e3d6ff8dba315",
+   "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+   "summary": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’ Caroline Wren – a newly appointed White House political and communications staffer, hired to work alongside new press secretary Mike Waltz – is “…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+   "date": "2026-12-20T20:29:16+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/438cc3f58d4abad0b61cc91622c10dceae00ac55/0_0_1440_1152/master/1440.jpg?width=700&quality=85&auto=format&fit=max&s=7407aae1c4a0c85d16635db87b1ab808",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: instagram.com/carolinewren"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T20:38:35+00:00"
+  },
+  {
+   "id": "3ca4cfeee1fec03c",
+   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+   "summary": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+   "date": "2026-12-20T20:19:08+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b280fda-1797787610.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b280fda-1797787610.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T20:38:35+00:00"
+  },
+  {
    "id": "872385df16e8f31f",
    "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
    "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
@@ -180,10 +222,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b282334-1797792564.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b282334-1797792564.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b282334-1797792564.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b282334-1797792564.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": true,
    "addedAt": "2026-12-20T20:29:17+00:00"
@@ -462,9 +504,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/b3ec2b08-1868-404e-a4d1-9007e295f739,1797781410218/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C6648%2C3739%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/b3ec2b08-1868-404e-a4d1-9007e295f739,1797781410218/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C6648%2C3739%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-20T16:32:43+00:00"
@@ -746,10 +788,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/0b2cf74e320f91d10cb13c84cdd6273ae86906a5/554_203_2746_2197/master/2746.jpg?width=700&quality=85&auto=format&fit=max&s=021e1b592bc2017ff93cf1cab41950f6",
-    "w": 700,
+    "credit": "Photograph: Liz Ham/The Guardian",
     "h": 560,
-    "credit": "Photograph: Liz Ham/The Guardian"
+    "url": "https://i.guim.co.uk/img/media/0b2cf74e320f91d10cb13c84cdd6273ae86906a5/554_203_2746_2197/master/2746.jpg?width=700&quality=85&auto=format&fit=max&s=021e1b592bc2017ff93cf1cab41950f6",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-20T20:29:17+00:00"
@@ -5731,26 +5773,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T20:59:38+00:00"
-  },
-  {
-   "id": "8d909b0086dc8230",
-   "title": "US population grows at lowest rate since records began, as more people leave than enter",
-   "summary": "New US Census Bureau data covers a 12-month period during which President Trump has carried out an immigration crackdown.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T20:30:46+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4eb7/live/ddd8b700-fa49-11f1-b462-6bbda1ac84cb.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4eb7/live/ddd8b700-fa49-11f1-b462-6bbda1ac84cb.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T16:35:00+00:00"
   }
  ]
 }

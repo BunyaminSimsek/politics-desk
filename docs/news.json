@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T14:27:44+00:00",
+ "generatedAt": "2026-12-20T14:37:06+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "062ede49f81585e5",
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "summary": "In a televised speech, the group's leader, Naim Qassem, called for the expulsion of the US ambassador.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T14:24:05+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T14:37:06+00:00"
+  },
+  {
    "id": "36fe437be72a2fef",
    "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – latest updates",
    "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=700&quality=85&auto=format&fit=max&s=2ace25945b6951036f5da1192a2291e1",
-    "w": 700,
+    "credit": "Photograph: Jack Guez/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Jack Guez/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=700&quality=85&auto=format&fit=max&s=2ace25945b6951036f5da1192a2291e1",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-20T10:11:03+00:00"
@@ -6463,26 +6483,6 @@
     "small": "https://globalnews.ca/wp-content/uploads/2026/12/a4ebda4e664167a49542a63b5dbf08f433c349aeb89ef7d4fb267aab3961c8de_d38c1b.jpg?w=640&h=427&crop=1&quality=70&strip=all",
     "url": "https://globalnews.ca/wp-content/uploads/2026/12/a4ebda4e664167a49542a63b5dbf08f433c349aeb89ef7d4fb267aab3961c8de_d38c1b.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
     "w": 1024
-   },
-   "breaking": false,
-   "addedAt": "2026-12-17T14:42:44+00:00"
-  },
-  {
-   "id": "d7175cf647b47bcb",
-   "title": "Windscribe says it is fleeing Canada over Liberal ‘lawful access’ bill",
-   "summary": "The legislation will require electronic service providers to develop and maintain the technical capabilities to enable authorities to obtain information for investigations.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12196284/tech-company-fleeing-canada-bill-c22/",
-   "date": "2026-12-17T14:34:33+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/cellphone-5-e1797518061973.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/cellphone-5-e1797518061973.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-17T14:42:44+00:00"

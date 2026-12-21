@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T15:20:24+00:00",
+ "generatedAt": "2026-12-21T15:29:41+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -219,10 +219,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/718602ea9c3c76fe8e4e943a9d293df813662d7c/657_0_4593_3674/master/4593.jpg?width=700&quality=85&auto=format&fit=max&s=c99ac823e3282d409734f62a27062c4d",
-    "w": 700,
+    "credit": "Photograph: Christopher Neundorf/EPA",
     "h": 560,
-    "credit": "Photograph: Christopher Neundorf/EPA"
+    "url": "https://i.guim.co.uk/img/media/718602ea9c3c76fe8e4e943a9d293df813662d7c/657_0_4593_3674/master/4593.jpg?width=700&quality=85&auto=format&fit=max&s=c99ac823e3282d409734f62a27062c4d",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-21T15:20:24+00:00"
@@ -259,10 +259,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/d4907d71016c8715361fa7b58b888d6b2b3de985/763_154_1110_888/master/1110.jpg?width=700&quality=85&auto=format&fit=max&s=951394809209639d527de21d8c8d6cc9",
-    "w": 700,
+    "credit": "Photograph: Leon Neal/Getty Images",
     "h": 560,
-    "credit": "Photograph: Leon Neal/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/d4907d71016c8715361fa7b58b888d6b2b3de985/763_154_1110_888/master/1110.jpg?width=700&quality=85&auto=format&fit=max&s=951394809209639d527de21d8c8d6cc9",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-21T15:11:07+00:00"
@@ -5204,26 +5204,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-18T15:57:18+00:00"
-  },
-  {
-   "id": "d21591f39f33b038",
-   "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-   "summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-   "date": "2026-12-18T15:26:52+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5345x3563+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F33%2Fb1%2F33f0a673421abced253109f519fc%2Fgettyimages-2307880501.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5345x3563+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F33%2Fb1%2F33f0a673421abced253109f519fc%2Fgettyimages-2307880501.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T15:38:31+00:00"
   }
  ]
 }

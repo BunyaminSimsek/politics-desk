@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T21:13:56+00:00",
+ "generatedAt": "2026-12-21T21:23:19+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,32 +166,12 @@
  ],
  "items": [
   {
-   "id": "39952ec219fc60e5",
-   "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
-   "summary": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
-   "date": "2026-12-21T20:59:07+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b29838f58-1797882767.jpg?resize=1200%2C800",
-    "w": 1200,
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b29838f58-1797882767.jpg?resize=640%2C427"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T21:13:56+00:00"
-  },
-  {
    "id": "1e3a05e3f300397a",
    "title": "China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live",
    "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-   "date": "2026-12-21T20:47:18+00:00",
+   "date": "2026-12-21T21:07:00+00:00",
    "topic": "asia",
    "region": "world",
    "tags": [],
@@ -204,6 +184,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-21T11:34:44+00:00"
+  },
+  {
+   "id": "39952ec219fc60e5",
+   "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+   "summary": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+   "date": "2026-12-21T20:59:07+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b29838f58-1797882767.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b29838f58-1797882767.jpg?resize=1200%2C800",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T21:13:56+00:00"
   },
   {
    "id": "ddffa772a69f0549",
@@ -558,9 +558,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/6446e5bc-dbb1-4ae5-9d3a-39e9fca54d95,1797868657873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C53%2C3373%2C1897%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/6446e5bc-dbb1-4ae5-9d3a-39e9fca54d95,1797868657873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C53%2C3373%2C1897%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-21T17:14:16+00:00"
@@ -4978,47 +4978,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-18T22:06:25+00:00"
-  },
-  {
-   "id": "5947538ac33cec4a",
-   "title": "Judge rules Trump broke US law by sending migrants to Guantánamo Bay",
-   "summary": "Ruling blocks administration from detaining non-citizens designated for deportation at naval base in Cuba A judge ruled on Friday that the Trump administration violated federal law by ⁠ holding migrants designated for deportation at the US navy base at…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/18/guantanamo-bay-migrants-judge-trump",
-   "date": "2026-12-18T21:23:07+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Miami Herald/TNS",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/edb4b1bc9fa84c7e06391a70e41d05644aef35e8/646_0_1354_1084/master/1354.jpg?width=700&quality=85&auto=format&fit=max&s=0f54c184412de8d2c82510024d892c81",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T21:38:05+00:00"
-  },
-  {
-   "id": "3f9e858ef1c60c4d",
-   "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
-   "summary": "France's national counterterrorism prosecutor's office says Canada has refused an extradition request for Hassan Diab, three years after the Ottawa man was found guilty of a 1980 bombing in Paris.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/canada/ottawa/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing-9.7468037?cmp=rss",
-   "date": "2026-12-18T21:14:23+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/9b56d2af-acd9-4e2c-964d-b1ef9b1360f7,1797627769264/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C226%2C5080%2C2857%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T21:47:24+00:00"
   }
  ]
 }

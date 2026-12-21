@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T00:43:46+00:00",
+ "generatedAt": "2026-12-21T00:53:28+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2865cc-1797809612.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2865cc-1797809612.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2865cc-1797809612.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2865cc-1797809612.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-21T00:43:46+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=700&quality=85&auto=format&fit=max&s=11ef4987b3aa76941fcf2fcec8ebbe36",
-    "w": 700,
+    "credit": "Photograph: Win McNamee/Getty Images",
     "h": 560,
-    "credit": "Photograph: Win McNamee/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=700&quality=85&auto=format&fit=max&s=11ef4987b3aa76941fcf2fcec8ebbe36",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-21T00:43:46+00:00"
@@ -217,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349578334672-1797810176.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349578334672-1797810176.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349578334672-1797810176.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349578334672-1797810176.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-21T00:43:46+00:00"
@@ -257,10 +257,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/652447a60b7c6e59a086e11d6fda8347508df53d/1440_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=925f770c0375183293ec36d08b9fa3fb",
-    "w": 700,
+    "credit": "Photograph: Asanka Ratnayake/Getty Images",
     "h": 560,
-    "credit": "Photograph: Asanka Ratnayake/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/652447a60b7c6e59a086e11d6fda8347508df53d/1440_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=925f770c0375183293ec36d08b9fa3fb",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-21T00:43:46+00:00"
@@ -437,9 +437,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1d145ebc-366e-4ab6-99ec-6f54ebef75b6,1797787570419/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C512%2C288%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1d145ebc-366e-4ab6-99ec-6f54ebef75b6,1797787570419/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C512%2C288%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-20T19:41:42+00:00"
@@ -5403,45 +5403,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-18T01:08:30+00:00"
-  },
-  {
-   "id": "5889c663a5cba8f8",
-   "title": "'Hurting the country': Republicans join Democrats to pressure Lutnick for answers on Nvidia, China",
-   "summary": "On the brink of Democrats taking over both houses of Congress and ushering in more scrutiny of the administration, lawmakers in the president's own party are signalling openness to piling on.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/analysis-lutnick-republicans-committee-hearing-nvidia-china-chips-9.7466600?cmp=rss",
-   "date": "2026-12-18T00:53:27+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/47dbf1e9-93fb-458a-a349-0fe38396098f,1797553419369/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C117%2C6000%2C3375%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T01:08:30+00:00"
-  },
-  {
-   "id": "3db9e2943a24489d",
-   "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
-   "summary": "Congress on Thursday gave final approval to a bill banning vehicles from China, Russia, Iran and North Korea for at least 15 years The US House overwhelmingly passed legislation ⁠Thursday that would ban Chinese cars until at least 2042 over national security…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
-   "date": "2026-12-18T00:44:03+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: VCG/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/1c84b9a2e8760811ccabf7bddb9cfa5a98c76449/468_0_4250_3400/master/4250.jpg?width=700&quality=85&auto=format&fit=max&s=1dac20acf335b380cee1b454145e0e67",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T00:58:53+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T12:02:35+00:00",
+ "generatedAt": "2026-12-21T12:11:52+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "a6ee35dc6fd0d6fe",
+   "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+   "summary": "The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+   "date": "2026-12-21T11:59:08+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b290891-1797851281.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b290891-1797851281.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T12:11:52+00:00"
+  },
   {
    "id": "7b2c0fbb0f91ddd1",
    "title": "‘He betrayed and violated me,’ Joanne Young tells court as ex-husband to be sentenced for drugging and raping her – latest updates",
@@ -5012,26 +5032,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-18T12:38:45+00:00"
-  },
-  {
-   "id": "b60ed4f2204b64e4",
-   "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
-   "summary": "Rom Braslavski previously spoke of his desire to ‘hang’ Palestinian prisoners.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
-   "date": "2026-12-18T12:06:21+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2301835187-1797593048.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2301835187-1797593048.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T12:10:14+00:00"
   }
  ]
 }

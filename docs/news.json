@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T15:38:57+00:00",
+ "generatedAt": "2026-12-21T15:48:11+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 28
+   "kept": 29
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,12 +166,52 @@
  ],
  "items": [
   {
+   "id": "5bfb1c00e4e62f1d",
+   "title": "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live",
+   "summary": "PM says investigation under way as No 10 continues to play down rift over scrapping House of Lords Andy Burnham said his pledge to tackle homelessness “isn’t just for Christmas” but acknowledged some rough sleepers might stay on the streets “because you can’t…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
+   "date": "2026-12-21T15:45:02+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Kin Cheung/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/2ab565bca4de16692765af214cbbe6f271e9bff6/871_230_6033_4826/master/6033.jpg?width=700&quality=85&auto=format&fit=max&s=fe0e10b8a6f2154c59ae96c66dd853a1",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T09:41:31+00:00"
+  },
+  {
+   "id": "e68a7601b7dce174",
+   "title": "US Senate bans sexual relationships between senators and staffers",
+   "summary": "Change comes after a series of sexual misconduct cases in Congress raised concern about lack of a formal rule The US Senate has unanimously agreed to ban sexual relationships between members and staffers after a series of sexual misconduct scandals in Congress.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/senate-sexual-relationship-ban",
+   "date": "2026-12-21T15:44:12+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/f0effa403e0face92ac6a44d9ab34e9a8d67204c/683_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=3519e907b4677c27e3daec07cdd372f7",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Evelyn Hockstein/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T15:48:11+00:00"
+  },
+  {
    "id": "7b2c0fbb0f91ddd1",
    "title": "Joanne Young is ‘hero of our times’, judge says, as Philip Young given life sentence for drugging and raping her – latest updates",
    "summary": "Young, a former Conservative councillor, is being sentenced ahead of five other men who abused her at the couple’s Wiltshire home Opening the case against Philip Young, Sarah Jones KC, prosecuting, told Winchester Crown court: Outwardly to his wife, his…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
-   "date": "2026-12-21T15:29:25+00:00",
+   "date": "2026-12-21T15:41:35+00:00",
    "topic": "toronto",
    "region": "local",
    "tags": [],
@@ -184,6 +224,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-21T09:41:31+00:00"
+  },
+  {
+   "id": "1e3a05e3f300397a",
+   "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
+   "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+   "date": "2026-12-21T15:39:35+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: J Scott Applewhite/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/072498959c560560089b9e4c0abd7904e9cd3093/417_0_4167_3334/master/4167.jpg?width=700&quality=85&auto=format&fit=max&s=aefcbf2da8c3a8c5c54cb569caf0edbc",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T11:34:44+00:00"
   },
   {
    "id": "8ca2d782b490cf5e",
@@ -217,53 +277,13 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b5ec6ae0268f133c27790b3d34de03d531c9eaf1/0_130_515_412/master/515.jpg?width=700&quality=85&auto=format&fit=max&s=1c489d053c92b914a04a2530288933d1",
-    "w": 700,
+    "credit": "Photograph: Wiltshire Police/Reuters",
     "h": 560,
-    "credit": "Photograph: Wiltshire Police/Reuters"
+    "url": "https://i.guim.co.uk/img/media/b5ec6ae0268f133c27790b3d34de03d531c9eaf1/0_130_515_412/master/515.jpg?width=700&quality=85&auto=format&fit=max&s=1c489d053c92b914a04a2530288933d1",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-21T15:38:57+00:00"
-  },
-  {
-   "id": "5bfb1c00e4e62f1d",
-   "title": "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live",
-   "summary": "PM says investigation under way as No 10 continues to play down rift over scrapping House of Lords Andy Burnham said his pledge to tackle homelessness “isn’t just for Christmas” but acknowledged some rough sleepers might stay on the streets “because you can’t…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
-   "date": "2026-12-21T15:19:59+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kin Cheung/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/2ab565bca4de16692765af214cbbe6f271e9bff6/871_230_6033_4826/master/6033.jpg?width=700&quality=85&auto=format&fit=max&s=fe0e10b8a6f2154c59ae96c66dd853a1",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T09:41:31+00:00"
-  },
-  {
-   "id": "1e3a05e3f300397a",
-   "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
-   "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-   "date": "2026-12-21T15:13:42+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: J Scott Applewhite/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/072498959c560560089b9e4c0abd7904e9cd3093/417_0_4167_3334/master/4167.jpg?width=700&quality=85&auto=format&fit=max&s=aefcbf2da8c3a8c5c54cb569caf0edbc",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T11:34:44+00:00"
   },
   {
    "id": "06bfe3792b3dda0f",
@@ -4000,7 +4020,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

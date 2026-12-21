@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T23:17:41+00:00",
+ "generatedAt": "2026-12-21T23:27:48+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "1e3a05e3f300397a",
+   "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
+   "summary": "House votes 331-0 to support measure that approves AI chip export controls as Nvidia scandal roils Trump administration; unclear if US president will sign it into law House passes export-control bill in emphatic rebuke to Trump",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+   "date": "2026-12-21T23:09:42+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Walid Berrazeg/SOPA Images/LightRocket/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=700&quality=85&auto=format&fit=max&s=0f47b9607cffe14f0b0adff009c29723",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T11:34:44+00:00"
+  },
+  {
    "id": "36b4fa1f22177142",
    "title": "Liberals' cyberattack messaging 'caused more panic and fear,' Poilievre says",
    "summary": "Conservative Leader Pierre Poilievre says the federal government has \"caused more panic and fear\" among Canadians in its response to confusion over whether or not consumers would be covered for financial losses from a cyberattack.",
@@ -177,9 +197,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/0ec4d1e7-314e-4645-b641-a41c9a362190,1797894088717/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C638%2C7899%2C4443%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/0ec4d1e7-314e-4645-b641-a41c9a362190,1797894088717/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C638%2C7899%2C4443%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-21T23:17:41+00:00"
@@ -203,26 +223,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-21T21:51:34+00:00"
-  },
-  {
-   "id": "1e3a05e3f300397a",
-   "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
-   "summary": "House votes 331-0 to support measure that approves AI chip export controls as Nvidia scandal roils Trump administration; unclear if US president will sign it into law House passes export-control bill in emphatic rebuke to Trump",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-   "date": "2026-12-21T22:51:19+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Walid Berrazeg/SOPA Images/LightRocket/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=700&quality=85&auto=format&fit=max&s=0f47b9607cffe14f0b0adff009c29723",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T11:34:44+00:00"
   },
   {
    "id": "056e465b9546db62",
@@ -5025,26 +5025,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-18T23:50:20+00:00"
-  },
-  {
-   "id": "17e82645efe9f546",
-   "title": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
-   "summary": "Private prison operator CoreCivic accused of enriching itself by not paying detainees who perform labor nationwide Immigrant detainees are suing private prison operator CoreCivic for wage theft, accusing the company of enriching itself from their labor at two…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
-   "date": "2026-12-18T23:26:27+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Alexandra Buxbaum/Alamy",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/14d81584ee02c4f56827ad53f11f4c89df477951/792_0_4800_3840/master/4800.jpg?width=700&quality=85&auto=format&fit=max&s=c90a1a05734280b0daf279eb24f95fd0",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T23:41:03+00:00"
   }
  ]
 }

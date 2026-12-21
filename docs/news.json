@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T09:12:56+00:00",
+ "generatedAt": "2026-12-21T09:22:39+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "9c0c78942bc260ac",
+   "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+   "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T09:18:33+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-20T21:16:59+00:00"
+  },
   {
    "id": "1951d39eb66ea3a5",
    "title": "Markets shrug off US export control legislation on chip sales to China – business live",
@@ -217,10 +237,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/0ec06bbd14696444370d10765c3d43400fadc7d8/340_0_6471_5182/master/6471.jpg?width=700&quality=85&auto=format&fit=max&s=1f05599711c045117e3fae0eb6ab1d0e",
-    "w": 700,
+    "credit": "Photograph: Andy Rain/EPA",
     "h": 561,
-    "credit": "Photograph: Andy Rain/EPA"
+    "url": "https://i.guim.co.uk/img/media/0ec06bbd14696444370d10765c3d43400fadc7d8/340_0_6471_5182/master/6471.jpg?width=700&quality=85&auto=format&fit=max&s=1f05599711c045117e3fae0eb6ab1d0e",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-21T09:12:56+00:00"
@@ -237,9 +257,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1d9d75d5-963f-46cf-8b5b-4bc6472a47f9,1797537835240/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C549%2C5282%2C2971%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1d9d75d5-963f-46cf-8b5b-4bc6472a47f9,1797537835240/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C549%2C5282%2C2971%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-21T09:12:56+00:00"
@@ -1413,26 +1433,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T14:18:11+00:00"
-  },
-  {
-   "id": "9c0c78942bc260ac",
-   "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-   "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T13:11:23+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-20T21:16:59+00:00"
   },
   {
    "id": "9e8a33bec06201ad",
@@ -5148,21 +5148,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-18T09:29:11+00:00"
-  },
-  {
-   "id": "e3affce9c64aa39e",
-   "title": "Nicolas Maduro urges U.S. judge to end his criminal case",
-   "summary": "Venezuela's former president Nicolas Maduro appeared in a New York court Thursday to try to get his criminal case dismissed.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-6084156/nicolas-maduro-urges-u-s-judge-to-end-his-criminal-case",
-   "date": "2026-12-18T09:13:17+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-18T09:19:45+00:00"
   }
  ]
 }

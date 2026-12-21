@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T16:45:42+00:00",
+ "generatedAt": "2026-12-21T16:55:28+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "BBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 27
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "8b8a49163bfec143",
+   "title": "Greenland's PM says plan made in case he was seized by US",
+   "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T16:47:35+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T16:55:28+00:00"
+  },
+  {
    "id": "e433ea7dc878e21d",
    "title": "Black Hawk helicopter deal cleared by U.S. Congress after trade war delay",
    "summary": "The U.S. Congress has cleared the proposed sale of 16 Black Hawk helicopters to Canada’s special forces. The Carney government suspended the purchase last summer amid trade tensions with Washington.",
@@ -179,12 +199,52 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1.7231653,1718132106000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4236%2C2382%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1.7231653,1718132106000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4236%2C2382%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-21T16:45:42+00:00"
+  },
+  {
+   "id": "1e3a05e3f300397a",
+   "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
+   "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+   "date": "2026-12-21T16:42:41+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Emily Curiel/EPA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/b16d757eec2ac5fe9dc790f1ed1e842992c9ed11/329_0_2668_2135/master/2668.jpg?width=700&quality=85&auto=format&fit=max&s=4d6936d46223503bde84a2b873bf0cb4",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T11:34:44+00:00"
+  },
+  {
+   "id": "5bfb1c00e4e62f1d",
+   "title": "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live",
+   "summary": "PM says investigation under way as No 10 continues to play down rift over scrapping House of Lords Andy Burnham said his pledge to tackle homelessness “isn’t just for Christmas” but acknowledged some rough sleepers might stay on the streets “because you can’t…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
+   "date": "2026-12-21T16:40:58+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Kin Cheung/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/2ab565bca4de16692765af214cbbe6f271e9bff6/871_230_6033_4826/master/6033.jpg?width=700&quality=85&auto=format&fit=max&s=fe0e10b8a6f2154c59ae96c66dd853a1",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T09:41:31+00:00"
   },
   {
    "id": "235130f901e6de4a",
@@ -244,46 +304,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-21T16:25:43+00:00"
-  },
-  {
-   "id": "5bfb1c00e4e62f1d",
-   "title": "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live",
-   "summary": "PM says investigation under way as No 10 continues to play down rift over scrapping House of Lords Andy Burnham said his pledge to tackle homelessness “isn’t just for Christmas” but acknowledged some rough sleepers might stay on the streets “because you can’t…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
-   "date": "2026-12-21T16:20:16+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kin Cheung/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/2ab565bca4de16692765af214cbbe6f271e9bff6/871_230_6033_4826/master/6033.jpg?width=700&quality=85&auto=format&fit=max&s=fe0e10b8a6f2154c59ae96c66dd853a1",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T09:41:31+00:00"
-  },
-  {
-   "id": "1e3a05e3f300397a",
-   "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
-   "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-   "date": "2026-12-21T16:18:35+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Emily Curiel/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b16d757eec2ac5fe9dc790f1ed1e842992c9ed11/329_0_2668_2135/master/2668.jpg?width=700&quality=85&auto=format&fit=max&s=4d6936d46223503bde84a2b873bf0cb4",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T11:34:44+00:00"
   },
   {
    "id": "2e4cca3a8e82f276",
@@ -1232,7 +1252,7 @@
   {
    "id": "3f4ed70f3292be07",
    "title": "Big tech fines, political falls and fixing mega methane leaks: how Guardian reporting helped shape 2026",
-   "summary": "Here are just 10 of the deeply impactful stories our audience helped us to bring to life in 2026 Support impactful journalism today What is it that you expect when you come to the Guardian?",
+   "summary": "Here are just 10 of the deeply impactful stories our audience helped us to bring to life in 2026 Support impactful journalism today Guardian US stories that drove change this year What is it that you expect when you come to the Guardian?",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/membership/2026/dec/21/big-tech-fines-political-falls-and-fixing-mega-methane-leaks-how-guardian-reporting-helped-shape-2026",
    "date": "2026-12-21T06:00:29+00:00",
@@ -4124,7 +4144,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

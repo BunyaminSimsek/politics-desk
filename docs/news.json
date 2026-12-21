@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T03:33:12+00:00",
+ "generatedAt": "2026-12-21T04:01:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 6
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 15
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "3cddaaa27878505e",
+   "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+   "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+   "date": "2026-12-21T03:42:43+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Asanka Ratnayake/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/652447a60b7c6e59a086e11d6fda8347508df53d/1440_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=925f770c0375183293ec36d08b9fa3fb",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T00:43:46+00:00"
+  },
   {
    "id": "062ede49f81585e5",
    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -266,26 +286,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-21T01:40:36+00:00"
-  },
-  {
-   "id": "3cddaaa27878505e",
-   "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-   "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In the thousands they came.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-   "date": "2026-12-21T01:18:53+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Asanka Ratnayake/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/652447a60b7c6e59a086e11d6fda8347508df53d/1440_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=925f770c0375183293ec36d08b9fa3fb",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T00:43:46+00:00"
   },
   {
    "id": "f629744c7917f6d4",
@@ -441,6 +441,26 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-20T22:29:38+00:00"
+  },
+  {
+   "id": "53f4a01a3c78e31d",
+   "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+   "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T21:06:14+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T04:01:37+00:00"
   },
   {
    "id": "3644d0885f6d44f8",
@@ -2980,7 +3000,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -5303,68 +5323,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-18T04:46:12+00:00"
-  },
-  {
-   "id": "156b355a5bd9b4c5",
-   "title": "Israelis block roads in violent anti-government protests",
-   "summary": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
-   "date": "2026-12-18T03:53:14+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-at-03.46.25-1797565749.png?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-at-03.46.25-1797565749.png?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T04:18:20+00:00"
-  },
-  {
-   "id": "580cd4bde5a5d3e0",
-   "title": "Cuba strengthens defences as US military pressure mounts",
-   "summary": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
-   "date": "2026-12-18T03:46:28+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260128__94992CT__v2__HighRes__TopshotCubaPoliticsAnniversaryMarti-1796631200.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260128__94992CT__v2__HighRes__TopshotCubaPoliticsAnniversaryMarti-1796631200.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T04:09:01+00:00"
-  },
-  {
-   "id": "34c87f735f903553",
-   "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
-   "summary": "Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leader The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
-   "date": "2026-12-18T03:33:59+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/392_97_3608_2887/master/3608.jpg?width=700&quality=85&auto=format&fit=max&s=d80dd431a1cf840476ddec97fa08cbcd",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T03:50:24+00:00"
   }
  ]
 }

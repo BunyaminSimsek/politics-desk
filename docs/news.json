@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T06:42:36+00:00",
+ "generatedAt": "2026-12-21T06:51:54+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -337,10 +337,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/8ac7/live/e5c44880-fcf1-11f1-b462-6bbda1ac84cb.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8ac7/live/e5c44880-fcf1-11f1-b462-6bbda1ac84cb.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8ac7/live/e5c44880-fcf1-11f1-b462-6bbda1ac84cb.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/8ac7/live/e5c44880-fcf1-11f1-b462-6bbda1ac84cb.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-21T06:42:36+00:00"

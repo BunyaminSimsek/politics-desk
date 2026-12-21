@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T17:14:16+00:00",
+ "generatedAt": "2026-12-21T17:24:17+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,13 +11,13 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 4
+   "kept": 0
   },
   {
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 12
+   "kept": 0
   },
   {
    "source": "Global News",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 9
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "7b2c0fbb0f91ddd1",
+   "title": "Joanne Young tells men ‘silence isn’t an option’ when women are abused, after ex-husband given life sentence for drugging and raping her – latest updates",
+   "summary": "Philip Young, a former Conservative councillor, was jailed for life while four other men who abused her at the couple’s Wiltshire home also sentenced Opening the case against Philip Young, Sarah Jones KC, prosecuting, told Winchester Crown court: Outwardly to…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
+   "date": "2026-12-21T17:05:48+00:00",
+   "topic": "toronto",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Hannah McKay/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/9567757abc6e792da6f176a7608a6f8a67fab88f/112_0_2860_2288/master/2860.jpg?width=700&quality=85&auto=format&fit=max&s=57143a0828c5977156715ab38cff2d28",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T09:41:31+00:00"
+  },
+  {
    "id": "0717f4e24f739a0a",
    "title": "Israeli shells hit UN warehouse in Gaza killing 3, authorities say",
    "summary": "Three people including a child were killed when Israeli shells hit a UN aid centre sheltering displaced people in Gaza, and three men were killed in a separate airstrike, Gaza authorities said on Monday, a day before Israel's new leader is set to meet U.S.",
@@ -177,9 +197,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/6446e5bc-dbb1-4ae5-9d3a-39e9fca54d95,1797868657873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C53%2C3373%2C1897%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/6446e5bc-dbb1-4ae5-9d3a-39e9fca54d95,1797868657873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C53%2C3373%2C1897%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-21T17:14:16+00:00"
@@ -196,33 +216,13 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797865533.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797865533.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797865533.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797865533.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-21T17:14:16+00:00"
-  },
-  {
-   "id": "7b2c0fbb0f91ddd1",
-   "title": "Joanne Young tells men ‘silence isn’t an option’ when women are abused, after ex-husband Young given life sentence for drugging and raping her – latest updates",
-   "summary": "Philip Young, a former Conservative councillor, was jailed for life while four other men who abused her at the couple’s Wiltshire home also sentenced Opening the case against Philip Young, Sarah Jones KC, prosecuting, told Winchester Crown court: Outwardly to…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
-   "date": "2026-12-21T16:58:28+00:00",
-   "topic": "toronto",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Hannah McKay/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/9567757abc6e792da6f176a7608a6f8a67fab88f/112_0_2860_2288/master/2860.jpg?width=700&quality=85&auto=format&fit=max&s=57143a0828c5977156715ab38cff2d28",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T09:41:31+00:00"
   },
   {
    "id": "72daa5a283f943a1",
@@ -236,10 +236,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797871860.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797871860.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797871860.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797871860.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-21T17:14:16+00:00"
@@ -276,10 +276,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797871591.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797871591.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797871591.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797871591.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-21T17:14:16+00:00"
@@ -5206,26 +5206,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-18T18:00:53+00:00"
-  },
-  {
-   "id": "7ff74f888ea260e4",
-   "title": "Miliband warns US against renewing hostilities against Iran",
-   "summary": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband, the UK foreign…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-   "date": "2026-12-18T17:17:44+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Filip Singer/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/34b511fbb375245b9f9a2b3f80dec62ad63bedfb/250_0_2179_1744/master/2179.jpg?width=700&quality=85&auto=format&fit=max&s=ae4bc8b907300849307d80135ef70005",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T17:22:53+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T06:14:38+00:00",
+ "generatedAt": "2026-12-21T06:23:55+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b971/live/0435bf40-fcfe-11f1-9e17-6baccad93aa4.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b971/live/0435bf40-fcfe-11f1-9e17-6baccad93aa4.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b971/live/0435bf40-fcfe-11f1-9e17-6baccad93aa4.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b971/live/0435bf40-fcfe-11f1-9e17-6baccad93aa4.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-21T06:14:38+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/a24417ae05f747cd1a532159ac528a407eac7393/0_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=d1409f397662726e559f5c35254103c1",
-    "w": 700,
+    "credit": "Composite: Supplied/Guardian Design",
     "h": 560,
-    "credit": "Composite: Supplied/Guardian Design"
+    "url": "https://i.guim.co.uk/img/media/a24417ae05f747cd1a532159ac528a407eac7393/0_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=d1409f397662726e559f5c35254103c1",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-21T06:14:38+00:00"
@@ -237,10 +237,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/f970a70ccac3a9e1f1c80d2d2d6653eb5727b071/2467_2743_2171_1737/master/2171.jpg?width=700&quality=85&auto=format&fit=max&s=1047d0399d353fcdc330d3bf3c10fb1c",
-    "w": 700,
+    "credit": "Photograph: AP S (uk)/Alamy",
     "h": 560,
-    "credit": "Photograph: AP S (uk)/Alamy"
+    "url": "https://i.guim.co.uk/img/media/f970a70ccac3a9e1f1c80d2d2d6653eb5727b071/2467_2743_2171_1737/master/2171.jpg?width=700&quality=85&auto=format&fit=max&s=1047d0399d353fcdc330d3bf3c10fb1c",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-21T06:14:38+00:00"
@@ -3140,7 +3140,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T14:04:57+00:00",
+ "generatedAt": "2026-12-21T14:14:18+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/63a5262e75126181f1fd7181be7d9c5e49a26a20/616_0_6155_4926/master/6155.jpg?width=700&quality=85&auto=format&fit=max&s=f2de89d6a9ecc96aa59db755aa7ead50",
-    "w": 700,
+    "credit": "Photograph: William Volcov/Shutterstock",
     "h": 560,
-    "credit": "Photograph: William Volcov/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/63a5262e75126181f1fd7181be7d9c5e49a26a20/616_0_6155_4926/master/6155.jpg?width=700&quality=85&auto=format&fit=max&s=f2de89d6a9ecc96aa59db755aa7ead50",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-21T14:04:57+00:00"
@@ -221,10 +221,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/05/2025-05-14T171719Z_64379619_RC2CHEAZV0V3_RTRMADP_3_INDIA-PAKISTAN-1779188541.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/05/2025-05-14T171719Z_64379619_RC2CHEAZV0V3_RTRMADP_3_INDIA-PAKISTAN-1779188541.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/05/2025-05-14T171719Z_64379619_RC2CHEAZV0V3_RTRMADP_3_INDIA-PAKISTAN-1779188541.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/05/2025-05-14T171719Z_64379619_RC2CHEAZV0V3_RTRMADP_3_INDIA-PAKISTAN-1779188541.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-21T14:04:57+00:00"
@@ -261,17 +261,17 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/2ab565bca4de16692765af214cbbe6f271e9bff6/871_230_6033_4826/master/6033.jpg?width=700&quality=85&auto=format&fit=max&s=fe0e10b8a6f2154c59ae96c66dd853a1",
-    "w": 700,
+    "credit": "Photograph: Kin Cheung/AP",
     "h": 560,
-    "credit": "Photograph: Kin Cheung/AP"
+    "url": "https://i.guim.co.uk/img/media/2ab565bca4de16692765af214cbbe6f271e9bff6/871_230_6033_4826/master/6033.jpg?width=700&quality=85&auto=format&fit=max&s=fe0e10b8a6f2154c59ae96c66dd853a1",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-21T09:41:31+00:00"
   },
   {
    "id": "205f663dda73fa13",
-   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+   "title": "China threatens measures against US laws to restrict AI chip exports",
    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",

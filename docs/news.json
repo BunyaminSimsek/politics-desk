@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T22:10:53+00:00",
+ "generatedAt": "2026-12-21T22:20:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -171,7 +171,7 @@
    "summary": "US lawmakers give broad support to crack down on Chinese access to advanced chipmaking equipment; China had threatened ‘resolute measures’ if legislation passed",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-   "date": "2026-12-21T21:59:10+00:00",
+   "date": "2026-12-21T22:14:26+00:00",
    "topic": "asia",
    "region": "world",
    "tags": [],
@@ -197,9 +197,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/4e1eb547-0a30-4e18-8328-29a7c0d260b1,1797890107260/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C350%2C6720%2C3780%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/4e1eb547-0a30-4e18-8328-29a7c0d260b1,1797890107260/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C350%2C6720%2C3780%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-21T22:10:53+00:00"
@@ -221,8 +221,8 @@
   },
   {
    "id": "3ba53455b5c2444d",
-   "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
-   "summary": "Catherine Pollard expected to take up role as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain UK politics live – latest updates The UN security council was forced on Monday to appoint a caretaker secretary general for an initial two…",
+   "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+   "summary": "Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain The UN security council was forced on Monday to appoint a caretaker secretary general for an initial two months as the British decision…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
    "date": "2026-12-21T21:56:46+00:00",
@@ -251,13 +251,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=700&quality=85&auto=format&fit=max&s=e1433310bc42d56d0d359be078dd0677",
-    "w": 700,
+    "credit": "Photograph: Tasos Katopodis/Getty Images",
     "h": 560,
-    "credit": "Photograph: Tasos Katopodis/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=700&quality=85&auto=format&fit=max&s=e1433310bc42d56d0d359be078dd0677",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-21T22:10:53+00:00"
+  },
+  {
+   "id": "c9c8b6b59c0dd40e",
+   "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+   "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+   "date": "2026-12-21T21:55:59+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "trade"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b298fd1-1797885905.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b298fd1-1797885905.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T22:20:37+00:00"
   },
   {
    "id": "df7c7728d39da2d8",
@@ -605,9 +627,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/e5c4064c-db16-42f2-b0aa-4539c34e21a1,1797874353534/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C153%2C4098%2C2305%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/e5c4064c-db16-42f2-b0aa-4539c34e21a1,1797874353534/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C153%2C4098%2C2305%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-21T18:01:53+00:00"
@@ -5021,28 +5043,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-18T23:13:03+00:00"
-  },
-  {
-   "id": "5c0a92f4c58504fc",
-   "title": "US government to extend Trump tariff refunds to small importers",
-   "summary": "Small importers previously excluded from the government's electronic tariff refund system will now be given access.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
-   "date": "2026-12-18T22:14:40+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "trade"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae16e805e42-1793158784.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae16e805e42-1793158784.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T22:34:49+00:00"
   }
  ]
 }

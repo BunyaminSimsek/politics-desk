@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T01:21:50+00:00",
+ "generatedAt": "2026-12-21T01:31:19+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 28
+   "kept": 27
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "3cddaaa27878505e",
+   "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+   "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In the thousands they came.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+   "date": "2026-12-21T01:18:53+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Asanka Ratnayake/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/652447a60b7c6e59a086e11d6fda8347508df53d/1440_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=925f770c0375183293ec36d08b9fa3fb",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T00:43:46+00:00"
+  },
+  {
    "id": "f629744c7917f6d4",
    "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
    "summary": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797814253.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797814253.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797814253.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797814253.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-21T01:21:50+00:00"
@@ -264,26 +284,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T23:54:22+00:00"
-  },
-  {
-   "id": "3cddaaa27878505e",
-   "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-   "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast Thousands of protesters have gathered outside Victoria’s parliament on the…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-   "date": "2026-12-20T23:32:03+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Asanka Ratnayake/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/652447a60b7c6e59a086e11d6fda8347508df53d/1440_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=925f770c0375183293ec36d08b9fa3fb",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T00:43:46+00:00"
   },
   {
    "id": "16b46b3074260a87",
@@ -2898,7 +2898,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -5383,26 +5383,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-18T00:58:53+00:00"
-  },
-  {
-   "id": "31721e6b30998393",
-   "title": "California passes historic ban on some artificial stone products amid lung disease crisis",
-   "summary": "State grappling with dramatic increase in cases of silicosis among mostly Latino workers installing countertops California occupational health officials have approved a first-in-the-nation ban on the fabrication of certain artificial stone products as the…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
-   "date": "2026-12-18T01:28:32+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Brian van der Brug/Los Angeles Times/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/9433492dc35aeecbbbc9376480365500744936ec/132_0_3001_2400/master/3001.jpg?width=700&quality=85&auto=format&fit=max&s=fbe6802ac4bb08acd13218db6127b497",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T01:37:01+00:00"
   }
  ]
 }

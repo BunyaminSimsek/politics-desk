@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T09:41:31+00:00",
+ "generatedAt": "2026-12-21T09:51:12+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b2f9f48f37266d609076587bef169c3c659c2d8c/546_0_4913_3933/master/4913.jpg?width=700&quality=85&auto=format&fit=max&s=1f9fccaf7d08f63c8e7e256f736b15e6",
-    "w": 700,
+    "credit": "Photograph: Jack Taylor/Reuters",
     "h": 560,
-    "credit": "Photograph: Jack Taylor/Reuters"
+    "url": "https://i.guim.co.uk/img/media/b2f9f48f37266d609076587bef169c3c659c2d8c/546_0_4913_3933/master/4913.jpg?width=700&quality=85&auto=format&fit=max&s=1f9fccaf7d08f63c8e7e256f736b15e6",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-21T09:41:31+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/d9d133fb59af352e494c51bd5280aa463607ef1c/826_0_4517_3615/master/4517.jpg?width=700&quality=85&auto=format&fit=max&s=65e316571161a92fba5e782aa0ae10d7",
-    "w": 700,
+    "credit": "Photograph: Ken Jack/Getty Images",
     "h": 560,
-    "credit": "Photograph: Ken Jack/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/d9d133fb59af352e494c51bd5280aa463607ef1c/826_0_4517_3615/master/4517.jpg?width=700&quality=85&auto=format&fit=max&s=65e316571161a92fba5e782aa0ae10d7",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-21T09:41:31+00:00"
@@ -3361,7 +3361,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/ont-child-care-9.7468582?cmp=rss",
    "date": "2026-12-19T02:22:23+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

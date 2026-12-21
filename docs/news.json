@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T08:53:30+00:00",
+ "generatedAt": "2026-12-21T09:03:03+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "e1815fe83d5044a6",
+   "title": "Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people",
+   "summary": "Victoria's newly elected Liberal government campaigned on a promise to repeal the treaty within its first 100 days.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c3ewwln090q5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T09:00:45+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8ac7/live/e5c44880-fcf1-11f1-b462-6bbda1ac84cb.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/8ac7/live/e5c44880-fcf1-11f1-b462-6bbda1ac84cb.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T06:42:36+00:00"
+  },
   {
    "id": "d12c1f59df9ec4f0",
    "title": "Two more ships attacked in Hormuz as Iran remains defiant",
@@ -426,26 +446,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-21T00:43:46+00:00"
-  },
-  {
-   "id": "e1815fe83d5044a6",
-   "title": "Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people",
-   "summary": "Victoria's newly elected Liberal government campaigned on a promise to repeal the treaty within its first 100 days.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c3ewwln090q5o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-21T03:56:03+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8ac7/live/e5c44880-fcf1-11f1-b462-6bbda1ac84cb.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/8ac7/live/e5c44880-fcf1-11f1-b462-6bbda1ac84cb.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T06:42:36+00:00"
   },
   {
    "id": "062ede49f81585e5",
@@ -5189,136 +5189,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-18T09:19:45+00:00"
-  },
-  {
-   "id": "2057a7188b97311d",
-   "title": "Sen. Ruben Gallego, D-Ariz., on next step after Secretary Lutnick's testimony",
-   "summary": "NPR's Steve Inskeep speaks with Sen. Ruben Gallego (D-Ariz.), who sits on the Senate Banking Committee, about potential next steps after Commerce Secretary Howard Lutnick's testimony.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-6082836/sen-ruben-gallego-d-ariz-on-next-step-after-secretary-lutnicks-testimony",
-   "date": "2026-12-18T09:02:38+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-18T09:10:03+00:00"
-  },
-  {
-   "id": "b102df0110a5500a",
-   "title": "Commerce Secretary Lutnick faced tough questions in Senate over Nvidia chips",
-   "summary": "Senators zeroed in on Lutnick's oversight on export controls, and what responsibility Commerce bears for some of Nvidia's most advanced AI chips being smuggled into China.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-6084106/commerce-secretary-lutnick-faced-tough-questions-in-senate-over-nvidia-chips",
-   "date": "2026-12-18T09:02:15+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-18T09:10:03+00:00"
-  },
-  {
-   "id": "9434cbdbfe3c974a",
-   "title": "Union calls for federal funding to prevent injuries among corrections officers",
-   "summary": "OTTAWA - The head of a union representing corrections officers says the $100 million-plus in the 2026 federal budget to cover costs associated with workplace injury and illness claims isn't enough — and Ottawa should be doing more to prevent…",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/union-calls-for-federal-funding-to-prevent-injuries-among-corrections-officers/article_d198ee8e-9c5f-5af5-be47-f138c58b2c69.html",
-   "date": "2026-12-18T09:00:03+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/e8/5e803200-f13b-5d22-bc21-5d78fd462761/6b24f73feea7d.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/e8/5e803200-f13b-5d22-bc21-5d78fd462761/6b24f73feea7d.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T09:19:45+00:00"
-  },
-  {
-   "id": "e390ab9a344c7029",
-   "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-   "summary": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
-   "date": "2026-12-18T09:00:02+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Daniel Leal/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/39952824b3751d8fe2de000c9f6162a4e0db60ca/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=27113fdd5fb52b78431c70d133b845f5",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T09:10:03+00:00"
-  },
-  {
-   "id": "8be29f0d0af451ba",
-   "title": "Funeral home sanctioned in U.S. over alleged Mafia ties is tenant of Canadian senator's family",
-   "summary": "One of the family-owned funeral homes sanctioned by the U.S. government over alleged links to the Mafia has leased from a Canadian senator's family company for more than 20 years, CBC News has learned.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/vescio-funeral-homes-woodbridge-chapel-sanctions-lease-9.7464916?cmp=rss",
-   "date": "2026-12-18T09:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/b2eb50b5-9d54-492b-8627-f8d45ec55395,1797466022646/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C3066%2C1724%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T09:10:03+00:00"
-  },
-  {
-   "id": "1f6809a0e062cc7c",
-   "title": "Random police stops in Quebec unjustifiably violate Black drivers’ rights, Supreme Court rules",
-   "summary": "The Supreme Court of Canada has struck down a Quebec law allowing police officers to conduct random traffic stops without reasonable grounds, ruling 7-1 in the landmark case of Montrealer Joseph-Christopher Luamba.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805?cmp=rss",
-   "date": "2026-12-18T09:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/2e88d99f-c00a-4477-918c-c362c5fb403d,1797622993634/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C188%2C4032%2C2268%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T15:00:11+00:00"
-  },
-  {
-   "id": "082f6cfc34ee82ed",
-   "title": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
-   "summary": "Former Philippine VP Sara Duterte said her impeachment came as no surprise, and that she hadn’t lobbied senators.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
-   "date": "2026-12-18T08:59:27+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797584341.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797584341.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T09:10:03+00:00"
   }
  ]
 }

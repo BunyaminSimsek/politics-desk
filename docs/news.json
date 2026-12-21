@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T16:16:22+00:00",
+ "generatedAt": "2026-12-21T16:25:43+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 29
+   "kept": 28
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,12 +166,32 @@
  ],
  "items": [
   {
+   "id": "c20fec364766edd5",
+   "title": "Poilievre wants CDIC to clarify ‘truth’ on deposit insurance amid AI fears",
+   "summary": "A series of AI-enabled hacks across the world have put public focus squarely on the issue of Canada's cybersecurity apparatus.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12201124/cdic-deposit-insurance-cyberattacks/",
+   "date": "2026-12-21T16:20:31+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Pierre-Poilievre-CDIC.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Pierre-Poilievre-CDIC.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T16:25:43+00:00"
+  },
+  {
    "id": "7b2c0fbb0f91ddd1",
    "title": "Joanne Young is ‘hero of our times’, judge says, as Philip Young given life sentence for drugging and raping her – latest updates",
-   "summary": "Young, a former Conservative councillor, is being sentenced ahead of five other men who abused her at the couple’s Wiltshire home Opening the case against Philip Young, Sarah Jones KC, prosecuting, told Winchester Crown court: Outwardly to his wife, his…",
+   "summary": "Philip Young, a former Conservative councillor, was jailed for life while four other men who abused her at the couple’s Wiltshire home also sentenced Opening the case against Philip Young, Sarah Jones KC, prosecuting, told Winchester Crown court: Outwardly to…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
-   "date": "2026-12-21T15:57:54+00:00",
+   "date": "2026-12-21T16:12:23+00:00",
    "topic": "toronto",
    "region": "local",
    "tags": [],
@@ -184,6 +204,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-21T09:41:31+00:00"
+  },
+  {
+   "id": "2e4cca3a8e82f276",
+   "title": "Is UK PM Andy Burnham on track to end homelessness?",
+   "summary": "UK Prime Minister Andy Burnham pledged to end homelessness by Christmas when he took office in June.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss",
+   "date": "2026-12-21T16:04:15+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "housing"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/21_12_REPORTED-UK-HOMELESSNESS_WIDE-THUMB-1797868985.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/21_12_REPORTED-UK-HOMELESSNESS_WIDE-THUMB-1797868985.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T16:25:43+00:00"
   },
   {
    "id": "1e3a05e3f300397a",
@@ -454,7 +496,7 @@
   {
    "id": "06d1077a8a3fbfd2",
    "title": "New York governor Kathy Hochul endorses AOC in US Senate race",
-   "summary": "Hochul backs the progressive Democratic congresswoman’s 2028 bid for the upper chamber of Congress New York governor Kathy Hochul has endorsed Alexandria Ocasio-Cortez in her run for the US Senate , throwing her weight behind the progressive Democratic…",
+   "summary": "Hochul backs the progressive Democratic congresswoman’s 2028 bid for the upper chamber of Congress New York’s governor, Kathy Hochul, has endorsed Alexandria Ocasio-Cortez in her run for the US Senate , throwing her weight behind the progressive Democratic…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/21/aoc-senate-race-hochul",
    "date": "2026-12-21T13:57:40+00:00",
@@ -5126,46 +5168,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-17T21:46:33+00:00"
-  },
-  {
-   "id": "5640f1a0a164c44d",
-   "title": "AI is changing the cybersecurty threats facing Canada. Is the country ready?",
-   "summary": "What would happen if a cyberattack knocked out the services Canadians rely on every day? Banking, communications, utilities and other essential services could all be affected by a major digital disruption.",
-   "source": "The Conversation",
-   "url": "https://theconversation.com/ai-is-changing-the-cybersecurty-threats-facing-canada-is-the-country-ready-299420",
-   "date": "2026-12-18T16:19:50+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "analysis",
-   "image": {
-    "h": 600,
-    "small": "https://images.theconversation.com/files/779538/original/file-20261217-76-n5fbpj.jpg?ixlib=rb-4.1.1&rect=0%2C326%2C7254%2C3627&q=45&auto=format&h=668&w=640&fit=clip",
-    "url": "https://images.theconversation.com/files/779538/original/file-20261217-76-n5fbpj.jpg?ixlib=rb-4.1.1&rect=0%2C326%2C7254%2C3627&q=45&auto=format&h=668&w=1200&fit=clip",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T16:25:44+00:00"
-  },
-  {
-   "id": "aad0cd8e485abe25",
-   "title": "AI is changing the cybersecurity threats facing Canada. Is the country ready?",
-   "summary": "What would happen if a cyberattack knocked out the services Canadians rely on every day? Banking, communications, utilities and other essential services could all be affected by a major digital disruption.",
-   "source": "The Conversation",
-   "url": "https://theconversation.com/ai-is-changing-the-cybersecurity-threats-facing-canada-is-the-country-ready-299420",
-   "date": "2026-12-18T16:19:50+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "analysis",
-   "image": {
-    "h": 600,
-    "small": "https://images.theconversation.com/files/779538/original/file-20261217-76-n5fbpj.jpg?ixlib=rb-4.1.1&rect=0%2C326%2C7254%2C3627&q=45&auto=format&h=668&w=640&fit=clip",
-    "url": "https://images.theconversation.com/files/779538/original/file-20261217-76-n5fbpj.jpg?ixlib=rb-4.1.1&rect=0%2C326%2C7254%2C3627&q=45&auto=format&h=668&w=1200&fit=clip",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T16:44:37+00:00"
   }
  ]
 }

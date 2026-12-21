@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T23:54:22+00:00",
+ "generatedAt": "2026-12-21T00:43:46+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -65,7 +65,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "Al Jazeera",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 27
+   "kept": 28
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,66 @@
  ],
  "items": [
   {
+   "id": "e1e1a05111303455",
+   "title": "Cyberattack targets Libya’s government websites, disrupts services",
+   "summary": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+   "date": "2026-12-21T00:37:47+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2865cc-1797809612.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2865cc-1797809612.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T00:43:46+00:00"
+  },
+  {
+   "id": "fcedd58368ca1f5e",
+   "title": "US Senate passes export-control bill amid Nvidia concerns",
+   "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+   "date": "2026-12-21T00:19:42+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=700&quality=85&auto=format&fit=max&s=11ef4987b3aa76941fcf2fcec8ebbe36",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Win McNamee/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T00:43:46+00:00"
+  },
+  {
+   "id": "fefce17f0953ea77",
+   "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+   "summary": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "date": "2026-12-21T00:00:00+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349578334672-1797810176.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349578334672-1797810176.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T00:43:46+00:00"
+  },
+  {
    "id": "c51281cb009a5aa2",
    "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
    "summary": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
@@ -177,13 +237,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797809501.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797809501.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797809501.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797809501.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-20T23:54:22+00:00"
+  },
+  {
+   "id": "3cddaaa27878505e",
+   "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+   "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast Thousands of protesters have gathered outside Victoria’s parliament on the…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+   "date": "2026-12-20T23:32:03+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/652447a60b7c6e59a086e11d6fda8347508df53d/1440_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=925f770c0375183293ec36d08b9fa3fb",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Asanka Ratnayake/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T00:43:46+00:00"
   },
   {
    "id": "16b46b3074260a87",
@@ -197,10 +277,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261204__D9JG4P8__v1__MidRes__UruguayBrazilMujicaAward-1797805007.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261204__D9JG4P8__v1__MidRes__UruguayBrazilMujicaAward-1797805007.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261204__D9JG4P8__v1__MidRes__UruguayBrazilMujicaAward-1797805007.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261204__D9JG4P8__v1__MidRes__UruguayBrazilMujicaAward-1797805007.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-20T23:54:22+00:00"
@@ -357,9 +437,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/1d145ebc-366e-4ab6-99ec-6f54ebef75b6,1797787570419/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C512%2C288%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/1d145ebc-366e-4ab6-99ec-6f54ebef75b6,1797787570419/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C512%2C288%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-20T19:41:42+00:00"
@@ -5362,86 +5442,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-18T00:58:53+00:00"
-  },
-  {
-   "id": "9eb47aa31bb056cd",
-   "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
-   "summary": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
-   "date": "2026-12-18T00:21:30+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b246083-1797546115.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b246083-1797546115.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T00:29:54+00:00"
-  },
-  {
-   "id": "b5254faeb67c78d9",
-   "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-   "summary": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-   "date": "2026-12-18T00:07:56+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2447d667501-1797539798.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2447d667501-1797539798.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T00:29:54+00:00"
-  },
-  {
-   "id": "45c3f8e790094aee",
-   "title": "Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips",
-   "summary": "Senators took commerce secretary to task over China’s access to Nvidia chips and Trump’s investment in company The US commerce secretary faced three hours of tense bipartisan Senate grilling on Thursday over how his department handled Nvidia ’s vaunted AI…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia",
-   "date": "2026-12-18T00:03:30+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: J Scott Applewhite/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/087de53e9d1bc7a439bd18c52812cb6754d7373a/418_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=0944cbc1544f3105b57a2791cc62098b",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T00:10:59+00:00"
-  },
-  {
-   "id": "91683baef14e5341",
-   "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-   "summary": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-   "date": "2026-12-18T00:00:00+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-04-25T071909Z_1282860776_RC2TTKAPWFG4_RTRMADP_3_IRAN-CRISIS-IRGC-SEIZURE-1792667243.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-04-25T071909Z_1282860776_RC2TTKAPWFG4_RTRMADP_3_IRAN-CRISIS-IRGC-SEIZURE-1792667243.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-18T00:29:54+00:00"
   }
  ]
 }

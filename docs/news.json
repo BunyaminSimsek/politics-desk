@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T16:01:45+00:00",
+ "generatedAt": "2026-12-22T16:11:24+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 25
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/0aa0bf03ec75ab6c1ec07bfb8b1a9a17717b8534/171_0_1705_1365/master/1705.jpg?width=700&quality=85&auto=format&fit=max&s=a09492d7a03349fdc110c318ffa53ac8",
-    "w": 700,
+    "credit": "Photograph: Israeli Prime Minister/APAImages/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Israeli Prime Minister/APAImages/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/0aa0bf03ec75ab6c1ec07bfb8b1a9a17717b8534/171_0_1705_1365/master/1705.jpg?width=700&quality=85&auto=format&fit=max&s=a09492d7a03349fdc110c318ffa53ac8",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-22T11:54:10+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/7e110df696c6febddc146b97788d06d7ab5a8b47/570_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=b6a2e47a1f60a0a027d64099111d7515",
-    "w": 700,
+    "credit": "Photograph: Rodrigo Abd/AP",
     "h": 560,
-    "credit": "Photograph: Rodrigo Abd/AP"
+    "url": "https://i.guim.co.uk/img/media/7e110df696c6febddc146b97788d06d7ab5a8b47/570_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=b6a2e47a1f60a0a027d64099111d7515",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-22T16:01:45+00:00"
@@ -217,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a7e61a73f-1797946977.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a7e61a73f-1797946977.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a7e61a73f-1797946977.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a7e61a73f-1797946977.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-22T16:01:45+00:00"
@@ -266,6 +266,26 @@
    "addedAt": "2026-12-22T15:52:25+00:00"
   },
   {
+   "id": "fe2ab5ae4dc962e6",
+   "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+   "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’ conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+   "date": "2026-12-22T15:47:35+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/412f016a4cc1a7b137505ed94b0e7444f903e371/696_297_4625_3702/master/4625.jpg?width=700&quality=85&auto=format&fit=max&s=61247f24ab66d22e412c2c41a7432fb3",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Óscar del Pozo/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T16:11:24+00:00"
+  },
+  {
    "id": "2d444e990ff0f6b8",
    "title": "Red Cross executives to meet with Trump officials after reports of headquarters sale",
    "summary": "Washington Post report says DC headquarters could be sold by the government to Trump’s library foundation American Red Cross executives plan to meet White House officials after it was reported that the organization’s Washington DC headquarters could be sold…",
@@ -284,6 +304,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T15:52:25+00:00"
+  },
+  {
+   "id": "2452ee54fef828a3",
+   "title": "How news editors across the country picked U.S. tariffs as CP's top 2026 story",
+   "summary": "OTTAWA - Canada's ongoing tariff dispute with the United States — and Ottawa's efforts to find new trading partners in response — have been voted The Canadian Press News Story of the Year.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/how-news-editors-across-the-country-picked-u-s-tariffs-as-cp-s-top-2026-story/article_19123a9c-f185-5c37-843a-515c80e5988f.html",
+   "date": "2026-12-22T15:39:58+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "trade"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/c3/7c3d4683-b7e1-5f94-9990-50f92ceb0efa/6b2a9afd04b97.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 794,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/c3/7c3d4683-b7e1-5f94-9990-50f92ceb0efa/6b2a9afd04b97.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T16:11:24+00:00"
   },
   {
    "id": "b2c6af96c7878b0c",
@@ -441,7 +483,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "economy"
@@ -1396,6 +1438,44 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T09:03:48+00:00"
+  },
+  {
+   "id": "2c42f1522116fb23",
+   "title": "Activists in France sound alarm over country's far-right media machine",
+   "summary": "As travellers rushed to catch trains at Gare de Lyon in central Paris on Dec.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/france-activists-far-right-media-machine-9.7470338?cmp=rss",
+   "date": "2026-12-22T09:00:00+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/b5cd8dac-3310-4717-912c-16b43c803c4a,1797869714409/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C210%2C2400%2C1350%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T16:11:24+00:00"
+  },
+  {
+   "id": "5ee2834d745aa331",
+   "title": "Trump meets new Israeli PM — and may find more agreement with him than Netanyahu",
+   "summary": "On Iran, the West Bank and Gaza, the new Israeli Prime Minister Gadi Eisenkot's plans could closely align with the U.S. president's when they meet for the first time this week in Florida, just days after Eisenkot took over from Benjamin Netanyahu.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-9.7471139?cmp=rss",
+   "date": "2026-12-22T09:00:00+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/d322d880-e1f1-473e-ba9e-6ee93d7f12e2,1797902574561/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2596%2C1460%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T16:11:24+00:00"
   },
   {
    "id": "0e15b47b82c83c16",

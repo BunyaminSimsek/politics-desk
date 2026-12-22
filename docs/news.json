@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T11:16:24+00:00",
+ "generatedAt": "2026-12-22T11:25:43+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/6bdef8a0be447f24d319202a2e4c797efe38c9eb/250_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=516782399c864499290030da0c92b774",
-    "w": 700,
+    "credit": "Photograph: Lloyd Bishop/MS NOW",
     "h": 560,
-    "credit": "Photograph: Lloyd Bishop/MS NOW"
+    "url": "https://i.guim.co.uk/img/media/6bdef8a0be447f24d319202a2e4c797efe38c9eb/250_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=516782399c864499290030da0c92b774",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-22T11:16:24+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b60af90f0cf611b2ac0cd7df953c7c57561ae3b0/0_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=ecb25c4410a217aa6f854656ac66483a",
-    "w": 700,
+    "credit": "Photograph: Grid",
     "h": 560,
-    "credit": "Photograph: Grid"
+    "url": "https://i.guim.co.uk/img/media/b60af90f0cf611b2ac0cd7df953c7c57561ae3b0/0_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=ecb25c4410a217aa6f854656ac66483a",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-22T11:16:24+00:00"
@@ -217,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x4160+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa3%2Fe8%2Fc204af1546a4aa2e542872da2d5a%2Fimg-0351.jpg",
-    "w": 1200,
     "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x4160+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa3%2Fe8%2Fc204af1546a4aa2e542872da2d5a%2Fimg-0351.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x4160+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa3%2Fe8%2Fc204af1546a4aa2e542872da2d5a%2Fimg-0351.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x4160+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa3%2Fe8%2Fc204af1546a4aa2e542872da2d5a%2Fimg-0351.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-22T11:16:24+00:00"
@@ -237,10 +237,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-22T11:16:24+00:00"
@@ -5228,26 +5228,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-19T19:35:36+00:00"
-  },
-  {
-   "id": "55e8cc94280745a1",
-   "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
-   "summary": "Prime Minister Ali al-Zaidi has dissolved three PMF brigades tied to the Iran-aligned group: Why now?",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
-   "date": "2026-12-19T11:17:13+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26421c3f8b-1797669404.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26421c3f8b-1797669404.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-19T11:36:48+00:00"
   }
  ]
 }

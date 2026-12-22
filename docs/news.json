@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T17:46:20+00:00",
+ "generatedAt": "2026-12-22T17:56:06+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "Global News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "c27b7333cc09c0f7",
+   "title": "Trump announces deal to sell Red Cross building to his library foundation",
+   "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T17:49:16+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
+    "w": 1200
+   },
+   "breaking": true,
+   "addedAt": "2026-12-22T12:41:20+00:00"
+  },
+  {
+   "id": "e61c792cf336df17",
+   "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
+   "summary": "Trump claims expansion would be ‘seamless’ but that ‘a lot of work’ would have to be done on the Red Cross building",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+   "date": "2026-12-22T17:38:31+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Anna Moneymaker/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/4e139eb9effa37b0385a5af84e3819c9b8cd0286/533_0_4610_3689/master/4610.jpg?width=700&quality=85&auto=format&fit=max&s=8f089ad8dc3ac3302090de72f7b95a37",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T11:54:10+00:00"
+  },
+  {
    "id": "32aa3718b6065e7c",
    "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
    "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
@@ -228,46 +268,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T17:27:37+00:00"
-  },
-  {
-   "id": "c27b7333cc09c0f7",
-   "title": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
-   "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T17:17:06+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T12:41:20+00:00"
-  },
-  {
-   "id": "e61c792cf336df17",
-   "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
-   "summary": "Trump claims expansion would be ‘seamless’ but that ‘a lot of work’ would have to be done on the Red Cross building",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "date": "2026-12-22T17:16:18+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Anna Moneymaker/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/4e139eb9effa37b0385a5af84e3819c9b8cd0286/533_0_4610_3689/master/4610.jpg?width=700&quality=85&auto=format&fit=max&s=8f089ad8dc3ac3302090de72f7b95a37",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T11:54:10+00:00"
   },
   {
    "id": "34233339fa0726bb",
@@ -1296,9 +1296,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/7f483890-05e7-4ae3-9399-7ad046019c73,1797951920166/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C354%2C4523%2C2544%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/7f483890-05e7-4ae3-9399-7ad046019c73,1797951920166/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C354%2C4523%2C2544%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-22T15:42:45+00:00"
@@ -1899,9 +1899,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/dbb412c7-b23c-47f3-9ce6-07cc004e2a28,1797906384709/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C187%2C8114%2C4564%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/dbb412c7-b23c-47f3-9ce6-07cc004e2a28,1797906384709/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C187%2C8114%2C4564%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-22T15:42:45+00:00"

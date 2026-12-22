@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T22:50:11+00:00",
+ "generatedAt": "2026-12-22T23:00:16+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,12 +166,47 @@
  ],
  "items": [
   {
+   "id": "d41a5b7b8a318fb8",
+   "title": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
+   "summary": "NPR's Juana Summers talks with Rep. Jamie Raskin, D-Md., about the Trump administration's agreement to sell the Red Cross headquarters to the president's library foundation.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale",
+   "date": "2026-12-22T22:49:47+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-22T23:00:16+00:00"
+  },
+  {
+   "id": "21db62ac67958718",
+   "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+   "summary": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+   "date": "2026-12-22T22:36:31+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2acfbc8b913-1797967804.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2acfbc8b913-1797967804.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T23:00:16+00:00"
+  },
+  {
    "id": "e61c792cf336df17",
    "title": "Trump meets with Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
    "summary": "Eisenkot has said that Iran will be the main topic in his sit-down with the president, slated for 5pm ET.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "date": "2026-12-22T22:19:43+00:00",
+   "date": "2026-12-22T22:32:49+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -434,9 +469,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/9ca92b3c-e109-4736-9056-6a6db89d5346,1797035113599/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2625%2C1476%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/9ca92b3c-e109-4736-9056-6a6db89d5346,1797035113599/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2625%2C1476%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-22T20:46:38+00:00"
@@ -1109,7 +1144,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "economy"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T11:35:01+00:00",
+ "generatedAt": "2026-12-22T11:44:40+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,48 @@
   }
  ],
  "items": [
+  {
+   "id": "94ac4f93b6039c9c",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T11:42:30+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-21T21:51:34+00:00"
+  },
+  {
+   "id": "32aa3718b6065e7c",
+   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+   "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T11:40:09+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T09:23:26+00:00"
+  },
   {
    "id": "f1809dbd8785f6eb",
    "title": "MPs say poorest households should get up to £250 extra winter fuel bill help to offset ‘grossly unfair’ flaws in government’s scheme – UK politics live",
@@ -359,10 +401,10 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/38/238a6c6e-e8cf-5d21-96f0-22ec0fdbb683/6b216ceac276d.image.jpg?resize=1200%2C",
+    "w": 1200,
     "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/29/e298ab1c-ba6e-56b4-95f4-d8e91ccf8afc/6b18b96e37c7a.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/29/e298ab1c-ba6e-56b4-95f4-d8e91ccf8afc/6b18b96e37c7a.image.jpg?resize=1200%2C",
-    "w": 1200
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/38/238a6c6e-e8cf-5d21-96f0-22ec0fdbb683/6b216ceac276d.image.jpg?resize=640%2C"
    },
    "breaking": false,
    "addedAt": "2026-12-22T10:10:23+00:00"
@@ -420,28 +462,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-22T09:51:16+00:00"
-  },
-  {
-   "id": "32aa3718b6065e7c",
-   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-   "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T09:13:47+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T09:23:26+00:00"
   },
   {
    "id": "ea02cb0e03e27b92",
@@ -728,26 +748,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T07:19:07+00:00"
-  },
-  {
-   "id": "94ac4f93b6039c9c",
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T06:54:51+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T21:51:34+00:00"
   },
   {
    "id": "c0e23e57bf8724e7",

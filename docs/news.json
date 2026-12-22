@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T19:59:08+00:00",
+ "generatedAt": "2026-12-22T20:08:40+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "ccee54b3de5b3418",
+   "title": "Family of Nolan Wells calls for congressional investigation into unsolved death",
+   "summary": "Parents, alongside daughter of Martin Luther King Jr and NAACP, reiterate demand for federal involvement On Tuesday, almost six months after the death of Nolan Wells, his family and others held a press conference to call on Congress to investigate the 18-year…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/nolan-wells-congressional-investigation",
+   "date": "2026-12-22T19:59:13+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/585d5d66a715c750e2dbca9b9dde5b21e8b6a832/825_0_6274_5022/master/6274.jpg?width=700&quality=85&auto=format&fit=max&s=76bfff1e37e2f105e5deebba7a4563d6",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Scott Olson/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T20:08:40+00:00"
+  },
+  {
    "id": "c27b7333cc09c0f7",
    "title": "Trump confirms deal to sell historic building near White House to his library foundation",
    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
@@ -191,7 +211,7 @@
    "summary": "Trump claims expansion would be ‘seamless’ but that ‘a lot of work’ would have to be done on the Red Cross building",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "date": "2026-12-22T19:45:11+00:00",
+   "date": "2026-12-22T19:48:52+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -204,6 +224,46 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T11:54:10+00:00"
+  },
+  {
+   "id": "c6ac9a8bd2d1016b",
+   "title": "Can the war in Sudan widen into a regional conflict?",
+   "summary": "Fighting spreads across the country causing more deaths and displacement.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+   "date": "2026-12-22T19:40:30+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ac97d1b68-1797966205.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ac97d1b68-1797966205.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T20:08:40+00:00"
+  },
+  {
+   "id": "c768acb96ff35ac0",
+   "title": "Jerusalem Daily: French FM visits Gaza crossing",
+   "summary": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+   "date": "2026-12-22T19:39:23+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797968349.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797968349.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T20:08:40+00:00"
   },
   {
    "id": "69c79fb68e6bad96",

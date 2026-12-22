@@ -1,23 +1,23 @@
 {
- "generatedAt": "2026-12-22T15:33:24+00:00",
+ "generatedAt": "2026-12-22T15:42:45+00:00",
  "feeds": [
   {
    "source": "CBC News",
    "url": "https://www.cbc.ca/webfeed/rss/rss-politics",
    "ok": true,
-   "kept": 0
+   "kept": 20
   },
   {
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 0
+   "kept": 3
   },
   {
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 0
+   "kept": 9
   },
   {
    "source": "Global News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 25
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-    "w": 1200,
     "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-22T15:33:24+00:00"
@@ -219,10 +219,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
-    "w": 1200,
     "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-22T15:33:24+00:00"
@@ -361,17 +361,17 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "economy"
    ],
    "kind": "analysis",
    "image": {
-    "url": "https://images.theconversation.com/files/779220/original/file-20261216-62-7rskbv.jpg?ixlib=rb-4.1.1&rect=1077%2C33%2C4024%2C2012&q=45&auto=format&h=668&w=1200&fit=clip",
-    "w": 1200,
     "h": 600,
-    "small": "https://images.theconversation.com/files/779220/original/file-20261216-62-7rskbv.jpg?ixlib=rb-4.1.1&rect=1077%2C33%2C4024%2C2012&q=45&auto=format&h=668&w=640&fit=clip"
+    "small": "https://images.theconversation.com/files/779220/original/file-20261216-62-7rskbv.jpg?ixlib=rb-4.1.1&rect=1077%2C33%2C4024%2C2012&q=45&auto=format&h=668&w=640&fit=clip",
+    "url": "https://images.theconversation.com/files/779220/original/file-20261216-62-7rskbv.jpg?ixlib=rb-4.1.1&rect=1077%2C33%2C4024%2C2012&q=45&auto=format&h=668&w=1200&fit=clip",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-22T15:33:24+00:00"
@@ -1043,6 +1043,25 @@
    "addedAt": "2026-12-22T11:16:24+00:00"
   },
   {
+   "id": "5d305f9c4a070a8c",
+   "title": "How Scott Moe's relationship with Mark Carney came into focus in 2026",
+   "summary": "Premier Scott Moe says the more productive relationship between Saskatchewan and Ottawa is the result of Prime Minister Mark Carney's commitment to \"co-operative federalism.\"",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/canada/saskatchewan/scott-moe-carney-year-end-2026-9.7462500?cmp=rss",
+   "date": "2026-12-22T11:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/7f483890-05e7-4ae3-9399-7ad046019c73,1797951920166/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C354%2C4523%2C2544%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T15:42:45+00:00"
+  },
+  {
    "id": "efbe1d6989b2b517",
    "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
    "summary": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq's prime minister orders an investigation.",
@@ -1587,6 +1606,25 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T04:31:38+00:00"
+  },
+  {
+   "id": "5d4553a4df05d412",
+   "title": "Justice minister orders new trial for Welland, Ont., man's 1988 'shaken baby' conviction",
+   "summary": "A man convicted of manslaughter almost 40 years ago in the death of his nine-week-old baby will get a new trial, after new information came to light during a criminal conviction review, Justice Minister Sean Fraser said Monday.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/canada/hamilton/john-brady-dovak-welland-9.7471255?cmp=rss",
+   "date": "2026-12-22T02:35:29+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/dbb412c7-b23c-47f3-9ce6-07cc004e2a28,1797906384709/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C187%2C8114%2C4564%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T15:42:45+00:00"
   },
   {
    "id": "ac01cdc108b3b728",

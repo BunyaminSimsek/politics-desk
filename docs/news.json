@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T02:37:46+00:00",
+ "generatedAt": "2026-12-22T02:47:06+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "ac01cdc108b3b728",
+   "title": "Eisenkot leaves for first meeting with President Trump",
+   "summary": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+   "date": "2026-12-22T02:26:20+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797906352.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797906352.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T02:47:06+00:00"
+  },
   {
    "id": "94ac4f93b6039c9c",
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
@@ -4951,26 +4971,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-18T12:10:14+00:00"
-  },
-  {
-   "id": "3fb12287b1da3397",
-   "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-   "summary": "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
-   "date": "2026-12-19T02:44:29+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-18T075438Z_1005581734_RC27APABDU5F_RTRMADP_3_PHILIPPINES-POLITICS-1797644401.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-18T075438Z_1005581734_RC27APABDU5F_RTRMADP_3_PHILIPPINES-POLITICS-1797644401.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-19T03:08:51+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T16:49:25+00:00",
+ "generatedAt": "2026-12-22T16:58:55+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "c27b7333cc09c0f7",
+   "title": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
+   "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T16:56:57+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T12:41:20+00:00"
+  },
+  {
    "id": "f1809dbd8785f6eb",
    "title": "Burnham says government may tighten law to prevent use of third-party consent as a defence in rape cases – UK politics live",
    "summary": "PM pays tribute to ‘immense’ bravery of Joanne Young, and says notion that consent can be given on another’s behalf is ‘completely wrong’ Andy Burnham has said that he despises Westminster’s culture of unattributable briefings.",
@@ -199,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/4c2c8ed07875ec7f5aa2b700510a18bcde47ee6d/14_0_626_501/master/626.jpg?width=700&quality=85&auto=format&fit=max&s=8134b88ba460c60a83a387f905184f03",
-    "w": 700,
+    "credit": "Photograph: OPSS",
     "h": 560,
-    "credit": "Photograph: OPSS"
+    "url": "https://i.guim.co.uk/img/media/4c2c8ed07875ec7f5aa2b700510a18bcde47ee6d/14_0_626_501/master/626.jpg?width=700&quality=85&auto=format&fit=max&s=8134b88ba460c60a83a387f905184f03",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-22T16:49:25+00:00"
@@ -226,26 +246,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T11:54:10+00:00"
-  },
-  {
-   "id": "c27b7333cc09c0f7",
-   "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-   "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T16:34:13+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T12:41:20+00:00"
   },
   {
    "id": "a6dadb267bcfb374",
@@ -321,10 +321,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/7e110df696c6febddc146b97788d06d7ab5a8b47/801_158_7002_5602/master/7002.jpg?width=700&quality=85&auto=format&fit=max&s=0e059b2ac8062a56683e95c4ac4d6d59",
-    "w": 700,
+    "credit": "Photograph: Rodrigo Abd/AP",
     "h": 560,
-    "credit": "Photograph: Rodrigo Abd/AP"
+    "url": "https://i.guim.co.uk/img/media/7e110df696c6febddc146b97788d06d7ab5a8b47/801_158_7002_5602/master/7002.jpg?width=700&quality=85&auto=format&fit=max&s=0e059b2ac8062a56683e95c4ac4d6d59",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-22T16:01:45+00:00"
@@ -445,10 +445,10 @@
    ],
    "kind": "news",
    "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
-    "w": 1200
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-22T15:33:24+00:00"
@@ -956,9 +956,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/cc9dc7bf-1471-4bbc-a9eb-d22015f9befc,1797939342383/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C352%2C4746%2C2669%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/cc9dc7bf-1471-4bbc-a9eb-d22015f9befc,1797939342383/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C352%2C4746%2C2669%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-22T14:55:17+00:00"

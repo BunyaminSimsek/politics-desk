@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T18:24:37+00:00",
+ "generatedAt": "2026-12-22T18:34:05+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 24
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -143,7 +143,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/americas/rss",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,70 @@
   }
  ],
  "items": [
+  {
+   "id": "2d444e990ff0f6b8",
+   "title": "Red Cross executives to meet with Trump officials after learning of headquarters’ sale",
+   "summary": "Organization’s DC headquarters could be sold by the government to Trump’s library foundation American Red Cross executives plan to meet White House officials after it emerged that the organization’s Washington DC headquarters could be sold by the US federal…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+   "date": "2026-12-22T18:28:49+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/7faaa0c46ed6e39508ddee65bc4160ec04c3da37/535_0_6766_5414/master/6766.jpg?width=700&quality=85&auto=format&fit=max&s=ff87130058e3ccf051e80381af0a38eb",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T15:52:25+00:00"
+  },
+  {
+   "id": "81c86697284da26a",
+   "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
+   "summary": "The far-right president promised Argentina would be the freest country in the world. Three years on, its economic fortunes depend on decisions taken in Washington Has Donald Trump’s favourite president just slashed his way into recession? It seems so.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
+   "date": "2026-12-22T18:25:10+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/7e8920d968a0b55164e79ca8daa77ae478d39690/363_0_5773_4619/master/5773.jpg?width=700&quality=85&auto=format&fit=max&s=e47d8d235b189173e5e99f9818bd4b04",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Natacha Pisarenko/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T18:34:05+00:00"
+  },
+  {
+   "id": "c19f112a5713fb18",
+   "title": "Former military officer loses challenge against Afghanistan killings inquiry",
+   "summary": "Soldier fails in high court legal case against decision to refuse him access to restricted evidence A former senior military officer who served in Afghanistan has lost a legal challenge against the inquiry looking into allegations of unlawful killings there…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry",
+   "date": "2026-12-22T18:17:04+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/7cead297d733ae711e846bc2160c4721ca05367c/479_50_2693_2155/master/2693.jpg?width=700&quality=85&auto=format&fit=max&s=b342c1e964236e608a7d74279ddc029f",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Jonathan Brady/PA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T18:34:05+00:00"
+  },
   {
    "id": "c27b7333cc09c0f7",
    "title": "Trump announces deal to sell Red Cross building to his library foundation",
@@ -217,10 +281,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/c9e8980887140d065a0b290ad71868450d6abe90/1081_0_5406_4325/master/5406.jpg?width=700&quality=85&auto=format&fit=max&s=6b1a5e53a01417c2f6eee05accc947f6",
-    "w": 700,
+    "credit": "Photograph: Mohammed Salha/APAImages/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Mohammed Salha/APAImages/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/c9e8980887140d065a0b290ad71868450d6abe90/1081_0_5406_4325/master/5406.jpg?width=700&quality=85&auto=format&fit=max&s=6b1a5e53a01417c2f6eee05accc947f6",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-22T18:24:37+00:00"
@@ -244,6 +308,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T11:54:10+00:00"
+  },
+  {
+   "id": "e2d4a46d1d33e00d",
+   "title": "Alleged Serbian war criminal to be extradited from UK",
+   "summary": "Boro Marusic is to face trial in Croatia over alleged war crimes committed in 1991.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cx300l79q1zdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T17:48:49+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a604/live/694907a0-fe18-11f1-946f-6352b676968a.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a604/live/694907a0-fe18-11f1-946f-6352b676968a.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T18:34:05+00:00"
   },
   {
    "id": "32aa3718b6065e7c",
@@ -493,7 +577,7 @@
   },
   {
    "id": "48e471ee7421160f",
-   "title": "Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation",
+   "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
    "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
    "source": "NPR",
    "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
@@ -530,26 +614,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T16:11:24+00:00"
-  },
-  {
-   "id": "2d444e990ff0f6b8",
-   "title": "Red Cross executives to meet with Trump officials after reports of headquarters sale",
-   "summary": "Washington Post report says DC headquarters could be sold by the government to Trump’s library foundation American Red Cross executives plan to meet White House officials after it was reported that the organization’s Washington DC headquarters could be sold…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
-   "date": "2026-12-22T15:42:23+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/7faaa0c46ed6e39508ddee65bc4160ec04c3da37/535_0_6766_5414/master/6766.jpg?width=700&quality=85&auto=format&fit=max&s=ff87130058e3ccf051e80381af0a38eb",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T15:52:25+00:00"
   },
   {
    "id": "2452ee54fef828a3",
@@ -5832,48 +5896,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-19T19:26:17+00:00"
-  },
-  {
-   "id": "a1f2e364ff993312",
-   "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-   "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-   "date": "2026-12-19T18:33:48+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Yan Dobronosov/Global Images Ukraine/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/331a8f158894f4daea9873ba246fea4deaaccce9/412_0_4101_3282/master/4101.jpg?width=700&quality=85&auto=format&fit=max&s=1fc431ff27cfc9123e2c5703b66d8c27",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-19T18:39:19+00:00"
-  },
-  {
-   "id": "1cb18d0a228e5708",
-   "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-   "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-   "date": "2026-12-19T18:33:08+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mauricio Torres/Anadolu/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/75399dd701267a901971babd7435739eb68a0052/48_44_5609_4487/master/5609.jpg?width=700&quality=85&auto=format&fit=max&s=3b0294052cbdaf5c834055986e1b0339",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-19T18:39:19+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T14:45:35+00:00",
+ "generatedAt": "2026-12-22T14:55:17+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,48 @@
   }
  ],
  "items": [
+  {
+   "id": "e61c792cf336df17",
+   "title": "White House AI task force reportedly says US will enforce existing laws to protect Americans - live",
+   "summary": "Memo acknowledges broad risks posed by AI yet underscores Trump’s belief that excessive regulation would hinder its potential military and financial upsides, the AP reports",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+   "date": "2026-12-22T14:39:19+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/4a39e4704d733e06bb6bcbc50264c8fca9fb751e/850_0_4267_3416/master/4267.jpg?width=700&quality=85&auto=format&fit=max&s=b61855fe873768556c6236e9de5a5351",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T11:54:10+00:00"
+  },
+  {
+   "id": "05691bd4c2c6603f",
+   "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
+   "summary": "New research into Israeli parliamentary debates reveals the domestic politics behind Eisenkot’s diplomatic offensive.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
+   "date": "2026-12-22T14:37:56+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a72bb5094-1797943995.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a72bb5094-1797943995.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T14:55:17+00:00"
+  },
   {
    "id": "f1809dbd8785f6eb",
    "title": "Burnham says government may tighten law to prevent use of third-party consent as a defence in rape cases – UK politics live",
@@ -248,26 +290,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T14:26:47+00:00"
-  },
-  {
-   "id": "e61c792cf336df17",
-   "title": "White House AI task force reportedly says US will enforce existing laws to protect Americans - live",
-   "summary": "Memo acknowledges broad risks posed by AI yet underscores Trump’s belief that excessive regulation would hinder its potential military and financial upsides, the AP reports",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "date": "2026-12-22T14:11:32+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/4a39e4704d733e06bb6bcbc50264c8fca9fb751e/850_0_4267_3416/master/4267.jpg?width=700&quality=85&auto=format&fit=max&s=b61855fe873768556c6236e9de5a5351",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T11:54:10+00:00"
   },
   {
    "id": "b6036830fc8a189e",
@@ -570,6 +592,25 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T12:41:20+00:00"
+  },
+  {
+   "id": "e62b772d4523d8ba",
+   "title": "Democrats outraged by Trump plan to buy Red Cross building in D.C. for presidential library",
+   "summary": "Democratic lawmakers questioned on Monday the legal basis for the reported sale of the Red Cross headquarters by U.S. President Donald Trump's administration to the Republican leader's library foundation.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/white-house-red-cross-building-sale-9.7471311?cmp=rss",
+   "date": "2026-12-22T12:37:29+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/cc9dc7bf-1471-4bbc-a9eb-d22015f9befc,1797939342383/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C352%2C4746%2C2669%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T14:55:17+00:00"
   },
   {
    "id": "976321b3fca5413a",

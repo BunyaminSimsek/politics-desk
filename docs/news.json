@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T06:13:37+00:00",
+ "generatedAt": "2026-12-22T06:23:18+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 21
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/bf8be39b1eaf761918208077633ce664aa18c1f2/422_0_3640_2912/master/3640.jpg?width=700&quality=85&auto=format&fit=max&s=80746ea54fa3fe774390dcae89763135",
-    "w": 700,
+    "credit": "Photograph: Mohammed Huwais/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Mohammed Huwais/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/bf8be39b1eaf761918208077633ce664aa18c1f2/422_0_3640_2912/master/3640.jpg?width=700&quality=85&auto=format&fit=max&s=80746ea54fa3fe774390dcae89763135",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-22T06:13:37+00:00"
@@ -2343,9 +2343,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/e498d89d-baa3-4e95-b848-f5a971926984,1797816302930/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/e498d89d-baa3-4e95-b848-f5a971926984,1797816302930/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-22T02:09:20+00:00"
@@ -4932,26 +4932,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-19T08:01:07+00:00"
-  },
-  {
-   "id": "e3f38394ffd5b3e4",
-   "title": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
-   "summary": "His pledges to slash public spending and tighten immigration rules are drawing voters from France’s traditional right.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss",
-   "date": "2026-12-19T06:19:27+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b211fdbae8a-1797332955.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b211fdbae8a-1797332955.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-19T06:36:14+00:00"
   }
  ]
 }

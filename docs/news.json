@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T17:27:37+00:00",
+ "generatedAt": "2026-12-22T17:37:00+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "BBC News",
@@ -59,7 +59,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
    "ok": true,
-   "kept": 17
+   "kept": 18
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "f1809dbd8785f6eb",
+   "title": "Albanian PM accuses Farage of ‘lazy scapegoating’ after Reform suggests visa ban on some countries – UK politics live",
+   "summary": "Edi Rama tells Reform leader to ‘stop badmouthing my country’ in social media exchange Andy Burnham has said that he despises Westminster’s culture of unattributable briefings.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
+   "date": "2026-12-22T17:25:09+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/0164c28c25666ed870389f0ace1d22235120dc42/496_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=053fd7fdbfe6f9c3833fb42d9e67b2f8",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Dursun Aydemir/Anadolu/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T09:32:45+00:00"
+  },
+  {
    "id": "da3e258522ae4c7e",
    "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
    "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
@@ -177,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/0379/live/7e70a9b0-fe1f-11f1-8a12-ff4890b186c7.jpg",
-    "w": 1200,
     "h": 673,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0379/live/7e70a9b0-fe1f-11f1-8a12-ff4890b186c7.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0379/live/7e70a9b0-fe1f-11f1-8a12-ff4890b186c7.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/0379/live/7e70a9b0-fe1f-11f1-8a12-ff4890b186c7.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-22T17:27:37+00:00"
@@ -206,26 +228,24 @@
    "addedAt": "2026-12-22T12:41:20+00:00"
   },
   {
-   "id": "f1809dbd8785f6eb",
-   "title": "Reform UK ‘increasingly extreme’, says Labour, as Tice calls for prosecutions over net zero policies – UK politics live",
-   "summary": "Energy department minister Martin McCluskey accuses Reform’s deputy leader of ‘unserious politics’ Andy Burnham has said that he despises Westminster’s culture of unattributable briefings.",
+   "id": "e61c792cf336df17",
+   "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
+   "summary": "Trump claims expansion would be ‘seamless’ but that ‘a lot of work’ would have to be done on the Red Cross building",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
-   "date": "2026-12-22T17:14:49+00:00",
-   "topic": "europe",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+   "date": "2026-12-22T17:16:18+00:00",
+   "topic": "us",
    "region": "world",
-   "tags": [
-    "climate"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Temilade Adelaja/Reuters",
+    "credit": "Photograph: Anna Moneymaker/Getty Images",
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/6560b9651c2f99dd333a59189c81ab1c6821ed19/356_0_3556_2845/master/3556.jpg?width=700&quality=85&auto=format&fit=max&s=308c2f72d298d9b7aeb81f752f3f5791",
+    "url": "https://i.guim.co.uk/img/media/4e139eb9effa37b0385a5af84e3819c9b8cd0286/533_0_4610_3689/master/4610.jpg?width=700&quality=85&auto=format&fit=max&s=8f089ad8dc3ac3302090de72f7b95a37",
     "w": 700
    },
    "breaking": false,
-   "addedAt": "2026-12-22T09:32:45+00:00"
+   "addedAt": "2026-12-22T11:54:10+00:00"
   },
   {
    "id": "34233339fa0726bb",
@@ -239,10 +259,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-22T17:27:37+00:00"
@@ -266,26 +286,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T15:05:04+00:00"
-  },
-  {
-   "id": "e61c792cf336df17",
-   "title": "Trump says Red Cross headquarters will be acquired by his foundation and will become part of White House – live",
-   "summary": "Trump claims expansion would be ‘seamless’ but that ‘a lot of work’ would have to be done on the Red Cross building",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "date": "2026-12-22T17:09:01+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Anna Moneymaker/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/4e139eb9effa37b0385a5af84e3819c9b8cd0286/533_0_4610_3689/master/4610.jpg?width=700&quality=85&auto=format&fit=max&s=8f089ad8dc3ac3302090de72f7b95a37",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T11:54:10+00:00"
   },
   {
    "id": "7fb25d5d747bbbbf",
@@ -472,7 +472,7 @@
   {
    "id": "fe2ab5ae4dc962e6",
    "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-   "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’ conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following…",
+   "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
    "date": "2026-12-22T15:47:35+00:00",

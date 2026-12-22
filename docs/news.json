@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T16:58:55+00:00",
+ "generatedAt": "2026-12-22T17:08:55+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -89,7 +89,7 @@
    "source": "NPR",
    "url": "https://feeds.npr.org/1014/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -186,23 +186,43 @@
    "addedAt": "2026-12-22T12:41:20+00:00"
   },
   {
+   "id": "e61c792cf336df17",
+   "title": "New Israeli PM arrives in Florida for first meeting with Trump to discuss Iran and Gaza – live",
+   "summary": "In Eisenkot’s first appearance on the world stage, he carries Israel’s battered reputation and strained ties with Washington into this first meeting with the US president",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+   "date": "2026-12-22T16:52:14+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Israeli Prime Minister/APAImages/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/0aa0bf03ec75ab6c1ec07bfb8b1a9a17717b8534/171_0_1705_1365/master/1705.jpg?width=700&quality=85&auto=format&fit=max&s=a09492d7a03349fdc110c318ffa53ac8",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T11:54:10+00:00"
+  },
+  {
    "id": "f1809dbd8785f6eb",
-   "title": "Burnham says government may tighten law to prevent use of third-party consent as a defence in rape cases – UK politics live",
-   "summary": "PM pays tribute to ‘immense’ bravery of Joanne Young, and says notion that consent can be given on another’s behalf is ‘completely wrong’ Andy Burnham has said that he despises Westminster’s culture of unattributable briefings.",
+   "title": "Reform UK ‘increasingly extreme’, says Labour, as Tice calls for prosecutions over net zero policies – UK politics live",
+   "summary": "Energy department minister Martin McCluskey accuses Reform’s deputy leader of ‘unserious politics’ Andy Burnham has said that he despises Westminster’s culture of unattributable briefings.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
    "date": "2026-12-22T16:44:53+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [
-    "defence"
+    "climate"
    ],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Peter Nicholls/Pool AFP/AP",
+    "url": "https://i.guim.co.uk/img/media/6560b9651c2f99dd333a59189c81ab1c6821ed19/356_0_3556_2845/master/3556.jpg?width=700&quality=85&auto=format&fit=max&s=308c2f72d298d9b7aeb81f752f3f5791",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/4b6c84f3ee3354c1740c3dd1af174ee7c1d83462/430_0_4167_3333/master/4167.jpg?width=700&quality=85&auto=format&fit=max&s=b0cf214976b19d42dd5a9ce490be7c68",
-    "w": 700
+    "credit": "Photograph: Temilade Adelaja/Reuters"
    },
    "breaking": false,
    "addedAt": "2026-12-22T09:32:45+00:00"
@@ -228,24 +248,24 @@
    "addedAt": "2026-12-22T16:49:25+00:00"
   },
   {
-   "id": "e61c792cf336df17",
-   "title": "New Israeli PM arrives in Florida for first meeting with Trump to discuss Iran and Gaza – live",
-   "summary": "In Eisenkot’s first appearance on the world stage, he carries Israel’s battered reputation and strained ties with Washington into this first meeting with the US president",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "date": "2026-12-22T16:38:43+00:00",
-   "topic": "mideast",
+   "id": "7d0e09c06d783aac",
+   "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+   "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T16:41:08+00:00",
+   "topic": "us",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Israeli Prime Minister/APAImages/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/0aa0bf03ec75ab6c1ec07bfb8b1a9a17717b8534/171_0_1705_1365/master/1705.jpg?width=700&quality=85&auto=format&fit=max&s=a09492d7a03349fdc110c318ffa53ac8",
-    "w": 700
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg"
    },
    "breaking": false,
-   "addedAt": "2026-12-22T11:54:10+00:00"
+   "addedAt": "2026-12-22T17:08:55+00:00"
   },
   {
    "id": "a6dadb267bcfb374",
@@ -312,7 +332,7 @@
   {
    "id": "aaa9d9bd7d24efb7",
    "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-   "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina on Tuesday convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that the judges…",
+   "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
    "date": "2026-12-22T15:57:53+00:00",
@@ -445,10 +465,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-22T15:33:24+00:00"
@@ -956,9 +976,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/cc9dc7bf-1471-4bbc-a9eb-d22015f9befc,1797939342383/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C352%2C4746%2C2669%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/cc9dc7bf-1471-4bbc-a9eb-d22015f9befc,1797939342383/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C352%2C4746%2C2669%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-22T14:55:17+00:00"

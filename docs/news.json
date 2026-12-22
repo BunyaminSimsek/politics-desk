@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T17:56:06+00:00",
+ "generatedAt": "2026-12-22T18:05:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "e61c792cf336df17",
+   "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
+   "summary": "Trump claims expansion would be ‘seamless’ but that ‘a lot of work’ would have to be done on the Red Cross building",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+   "date": "2026-12-22T17:57:57+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Anna Moneymaker/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/4e139eb9effa37b0385a5af84e3819c9b8cd0286/533_0_4610_3689/master/4610.jpg?width=700&quality=85&auto=format&fit=max&s=8f089ad8dc3ac3302090de72f7b95a37",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T11:54:10+00:00"
+  },
+  {
    "id": "c27b7333cc09c0f7",
    "title": "Trump announces deal to sell Red Cross building to his library foundation",
    "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
@@ -184,26 +204,6 @@
    },
    "breaking": true,
    "addedAt": "2026-12-22T12:41:20+00:00"
-  },
-  {
-   "id": "e61c792cf336df17",
-   "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
-   "summary": "Trump claims expansion would be ‘seamless’ but that ‘a lot of work’ would have to be done on the Red Cross building",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "date": "2026-12-22T17:38:31+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Anna Moneymaker/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/4e139eb9effa37b0385a5af84e3819c9b8cd0286/533_0_4610_3689/master/4610.jpg?width=700&quality=85&auto=format&fit=max&s=8f089ad8dc3ac3302090de72f7b95a37",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T11:54:10+00:00"
   },
   {
    "id": "32aa3718b6065e7c",
@@ -4990,7 +4990,7 @@
   },
   {
    "id": "30d075533a4ed497",
-   "title": "Non-U.S. exports soar as Canada works to diversify its global trade tries",
+   "title": "Non-U.S. exports soar as Canada works to diversify its global trade ties",
    "summary": "OTTAWA - Since taking office, Prime Minister Mark Carney has been circling the globe, shaking hands and promoting economic ties with Canada in a bid to diversify trade.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/news/canada/non-u-s-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/article_7c852677-65db-56d5-8cd5-aa13f614be0a.html",

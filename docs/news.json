@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T12:13:11+00:00",
+ "generatedAt": "2026-12-22T12:22:31+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,41 @@
  ],
  "items": [
   {
+   "id": "0d5e9837e8a25348",
+   "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+   "summary": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+   "date": "2026-12-22T12:16:06+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-22T12:22:31+00:00"
+  },
+  {
+   "id": "923a93ee1676426e",
+   "title": "Enemies on Yemen’s battlefield, loving brothers on the phone",
+   "summary": "Across enemy lines, two brothers maintain family ties despite fighting for opposing sides in Yemen's war.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
+   "date": "2026-12-22T12:13:59+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261026__D4GV6KE__v1__HighRes__YemenSaudiIsranUsIsraelWar-1797933589.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261026__D4GV6KE__v1__HighRes__YemenSaudiIsranUsIsraelWar-1797933589.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T12:22:31+00:00"
+  },
+  {
    "id": "b6036830fc8a189e",
    "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
@@ -177,13 +212,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f2bb/live/110dca40-fdf4-11f1-857b-116d6e26972c.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
     "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f2bb/live/110dca40-fdf4-11f1-857b-116d6e26972c.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-22T12:13:11+00:00"
+  },
+  {
+   "id": "e61c792cf336df17",
+   "title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
+   "summary": "‘Status quo has failed’, says New York representative Greg Meeks after unanimous passage of Export Controls Modernization Act Outgoing Colorado congresswoman Lauren Boebert resigned Monday, delivering a scripture-referencing final address, saying “I’m not…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+   "date": "2026-12-22T12:10:00+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "trade"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Chip Somodevilla/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/e82db528b1ee4db92eb36775e65953f8678a2d4c/909_0_6444_5155/master/6444.jpg?width=700&quality=85&auto=format&fit=max&s=4bbfa4a5efedf9f7ec986dcd8dbe4fc9",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T11:54:10+00:00"
   },
   {
    "id": "e1cf07190be58eea",
@@ -204,6 +261,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T12:03:28+00:00"
+  },
+  {
+   "id": "cb7c5ce361300e17",
+   "title": "Trump says ‘nobody is coming in’ from Mexico. In fact, immigration courts on the border are overwhelmed",
+   "summary": "As federal prosecutors focus on illegal crossings, sentences for child sexual abuse, firearms and money laundering drop John David Montero-Tenelema stood in a federal courtroom in Las Cruces, New Mexico, after pleading guilty to crossing the border illegally.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/us-immigration-courts-federal-prosecutions",
+   "date": "2026-12-22T12:00:02+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/89dd6c4d4ccac8d1574f5edc598ef2e3052e1614/446_0_2107_1686/master/2107.jpg?width=700&quality=85&auto=format&fit=max&s=b1c84e50443e229285d520aadc3b7a4b",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Omar Ornelas"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T12:22:31+00:00"
   },
   {
    "id": "10d1e125a1704f35",
@@ -228,31 +307,9 @@
    "addedAt": "2026-12-22T07:37:53+00:00"
   },
   {
-   "id": "e61c792cf336df17",
-   "title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
-   "summary": "‘Status quo has failed’, says New York representative Greg Meeks after unanimous passage of Export Controls Modernization Act Israel’s new prime minister, Gadi Eisenkot , will meet with Donald Trump for the first time in Florida later today, in a short visit…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "date": "2026-12-22T11:53:07+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "trade"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Chip Somodevilla/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e82db528b1ee4db92eb36775e65953f8678a2d4c/909_0_6444_5155/master/6444.jpg?width=700&quality=85&auto=format&fit=max&s=4bbfa4a5efedf9f7ec986dcd8dbe4fc9",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T11:54:10+00:00"
-  },
-  {
    "id": "f1809dbd8785f6eb",
-   "title": "Burnham confirms he wants new second chamber to be elected by regional list system – UK politics live",
-   "summary": "Prime minister gives details on his proposals for how the senate of the nations and regions, his planned replacement for the House of Lords, would work Andy Burnham has suggested that giving children under the age of 11 a smartphone could be as harmful as…",
+   "title": "Burnham suggests giving children smartphones could be as harmful as giving them cigarettes – UK politics live",
+   "summary": "In his 10-year-plan Burnham said the government would consult on new smartphones guidance for parents Andy Burnham has suggested that giving children under the age of 11 a smartphone could be as harmful as giving them cigarettes.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
    "date": "2026-12-22T11:52:21+00:00",
@@ -268,6 +325,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T09:32:45+00:00"
+  },
+  {
+   "id": "c8bcf5eda6b859c2",
+   "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
+   "summary": "People holding Overseas Citizen of India cards and foreign nationals barred from participating in strikes and protests.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
+   "date": "2026-12-22T11:52:13+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-10-10T101830Z_831270863_RC290OARVNP2_RTRMADP_3_INDIA-POLITICS-GEN-Z-1791699803.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-10-10T101830Z_831270863_RC290OARVNP2_RTRMADP_3_INDIA-POLITICS-GEN-Z-1791699803.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T12:22:31+00:00"
   },
   {
    "id": "94ac4f93b6039c9c",

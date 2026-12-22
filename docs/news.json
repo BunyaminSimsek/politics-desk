@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T16:21:10+00:00",
+ "generatedAt": "2026-12-22T16:30:41+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "f12cc8b76ba9656b",
+   "title": "Six members of Maradona's medical team guilty of contributing to his death",
+   "summary": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T16:22:21+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T15:33:24+00:00"
+  },
   {
    "id": "f1809dbd8785f6eb",
    "title": "Burnham says government may tighten law to prevent use of third-party consent as a defence in rape cases – UK politics live",
@@ -229,7 +249,7 @@
   },
   {
    "id": "4a6442881d4c9049",
-   "title": "India’s deadly coal mine disaster: Families clash with police over delays",
+   "title": "India’s coal mine disaster: Families clash with government over delays",
    "summary": "Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
@@ -246,26 +266,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T16:01:45+00:00"
-  },
-  {
-   "id": "f12cc8b76ba9656b",
-   "title": "Six members of Maradona's medical team guilty of contributing to his death",
-   "summary": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T15:51:34+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T15:33:24+00:00"
   },
   {
    "id": "48e471ee7421160f",

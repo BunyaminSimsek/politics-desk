@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T20:08:40+00:00",
+ "generatedAt": "2026-12-22T20:17:55+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 24
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "2d444e990ff0f6b8",
+   "title": "Trump confirms cut-price deal to sell American Red Cross HQ for his library",
+   "summary": "Humanitarian body seeks meeting over agreement for government to sell site to post-presidential foundation Donald Trump has confirmed his administration had agreed to sell the American Red Cross headquarters in Washington DC to the foundation he set up to…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+   "date": "2026-12-22T20:09:51+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/7faaa0c46ed6e39508ddee65bc4160ec04c3da37/535_0_6766_5414/master/6766.jpg?width=700&quality=85&auto=format&fit=max&s=ff87130058e3ccf051e80381af0a38eb",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T15:52:25+00:00"
+  },
+  {
    "id": "ccee54b3de5b3418",
    "title": "Family of Nolan Wells calls for congressional investigation into unsolved death",
    "summary": "Parents, alongside daughter of Martin Luther King Jr and NAACP, reiterate demand for federal involvement On Tuesday, almost six months after the death of Nolan Wells, his family and others held a press conference to call on Congress to investigate the 18-year…",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/585d5d66a715c750e2dbca9b9dde5b21e8b6a832/825_0_6274_5022/master/6274.jpg?width=700&quality=85&auto=format&fit=max&s=76bfff1e37e2f105e5deebba7a4563d6",
-    "w": 700,
+    "credit": "Photograph: Scott Olson/Getty Images",
     "h": 560,
-    "credit": "Photograph: Scott Olson/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/585d5d66a715c750e2dbca9b9dde5b21e8b6a832/825_0_6274_5022/master/6274.jpg?width=700&quality=85&auto=format&fit=max&s=76bfff1e37e2f105e5deebba7a4563d6",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-22T20:08:40+00:00"
@@ -237,10 +257,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ac97d1b68-1797966205.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ac97d1b68-1797966205.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ac97d1b68-1797966205.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ac97d1b68-1797966205.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-22T20:08:40+00:00"
@@ -257,10 +277,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797968349.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797968349.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797968349.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797968349.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-22T20:08:40+00:00"
@@ -304,26 +324,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T19:02:14+00:00"
-  },
-  {
-   "id": "2d444e990ff0f6b8",
-   "title": "Red Cross executives to meet with Trump officials after learning of HQ sale",
-   "summary": "Organization’s DC headquarters could be sold by the government to Trump’s library foundation American Red Cross executives plan to meet White House officials after it emerged that the organization’s Washington DC headquarters could be sold by the US federal…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
-   "date": "2026-12-22T18:28:49+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/7faaa0c46ed6e39508ddee65bc4160ec04c3da37/535_0_6766_5414/master/6766.jpg?width=700&quality=85&auto=format&fit=max&s=ff87130058e3ccf051e80381af0a38eb",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T15:52:25+00:00"
   },
   {
    "id": "81c86697284da26a",
@@ -851,7 +851,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "economy"
@@ -1755,9 +1755,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/b5cd8dac-3310-4717-912c-16b43c803c4a,1797869714409/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C210%2C2400%2C1350%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/b5cd8dac-3310-4717-912c-16b43c803c4a,1797869714409/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C210%2C2400%2C1350%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-22T16:11:24+00:00"
@@ -1774,9 +1774,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/d322d880-e1f1-473e-ba9e-6ee93d7f12e2,1797902574561/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2596%2C1460%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/d322d880-e1f1-473e-ba9e-6ee93d7f12e2,1797902574561/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2596%2C1460%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-22T16:11:24+00:00"

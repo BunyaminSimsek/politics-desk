@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T20:46:38+00:00",
+ "generatedAt": "2026-12-22T20:56:26+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "e61c792cf336df17",
+   "title": "‘Shameless self-dealing’: Democratic senators slam Trump’s move to take over Red Cross headquarters",
+   "summary": "Trump said contract ⁠was signed by his library foundation ⁠for purchase of Red ⁠Cross headquarters, near White ‌House",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+   "date": "2026-12-22T20:44:47+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Anna Moneymaker/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/4e139eb9effa37b0385a5af84e3819c9b8cd0286/533_0_4610_3689/master/4610.jpg?width=700&quality=85&auto=format&fit=max&s=8f089ad8dc3ac3302090de72f7b95a37",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T11:54:10+00:00"
+  },
+  {
    "id": "83966beb0e635ace",
    "title": "Health Canada investigates progesterone pill Prometrium after thousands of complaints",
    "summary": "While the maker of Prometrium says it has found no issues with the pill, women whose disruptive menopausal symptoms have suddenly returned while taking the medication are demanding answers from health authorities.",
@@ -177,9 +197,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/9ca92b3c-e109-4736-9056-6a6db89d5346,1797035113599/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2625%2C1476%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/9ca92b3c-e109-4736-9056-6a6db89d5346,1797035113599/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2625%2C1476%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-22T20:46:38+00:00"
@@ -229,7 +249,7 @@
   {
    "id": "ccee54b3de5b3418",
    "title": "Family of Nolan Wells calls for congressional investigation into death",
-   "summary": "Parents, alongside daughter of Martin Luther King Jr and NAACP, reiterate demand for federal involvement On Tuesday, almost six months after the death of Nolan Wells, his family and others held a press conference to call on Congress to investigate the 18-year…",
+   "summary": "Parents, alongside daughter of Martin Luther King Jr and NAACP, reiterate demand for federal involvement On Tuesday, almost six months after the death of Nolan Wells, his family and others held a press conference to call on Congress to investigate the…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/22/nolan-wells-congressional-investigation",
    "date": "2026-12-22T20:01:46+00:00",
@@ -265,26 +285,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T12:41:20+00:00"
-  },
-  {
-   "id": "e61c792cf336df17",
-   "title": "‘Shameless self-dealing’: Democratic senators slam Trump’s move to take over Red Cross headquarters",
-   "summary": "Trump said contract ⁠was signed by his library foundation ⁠for purchase of Red ⁠Cross headquarters, near White ‌House",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "date": "2026-12-22T19:48:52+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Anna Moneymaker/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/4e139eb9effa37b0385a5af84e3819c9b8cd0286/533_0_4610_3689/master/4610.jpg?width=700&quality=85&auto=format&fit=max&s=8f089ad8dc3ac3302090de72f7b95a37",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T11:54:10+00:00"
   },
   {
    "id": "c6ac9a8bd2d1016b",
@@ -892,7 +892,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "economy"
@@ -5952,26 +5952,6 @@
     "h": 800,
     "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26e7e09975-1797711840.jpg?resize=640%2C427",
     "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26e7e09975-1797711840.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-19T21:10:13+00:00"
-  },
-  {
-   "id": "4e32367e3ff1453e",
-   "title": "Israel imposes sweeping movement restrictions across West Bank",
-   "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-   "date": "2026-12-19T20:52:16+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797713529.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797713529.jpg?quality=80&resize=1200%2C800",
     "w": 1200
    },
    "breaking": false,

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T07:39:20+00:00",
+ "generatedAt": "2026-12-23T07:48:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -53,7 +53,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -186,6 +186,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T05:36:51+00:00"
+  },
+  {
+   "id": "b23ca7c3fe094a4e",
+   "title": "Pakistan launches deadly air raids on Afghanistan",
+   "summary": "Pakistan says military hit two sites in Afghanistan’s Paktika province, killing 19 members of armed groups.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+   "date": "2026-12-23T07:05:53+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/02/AFP__20260227__996M9W9__v1__HighRes__AfghanistanPakistanConflict-1772188583.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/02/AFP__20260227__996M9W9__v1__HighRes__AfghanistanPakistanConflict-1772188583.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T07:48:37+00:00"
   },
   {
    "id": "391ac384ee703a43",
@@ -1594,7 +1614,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "economy"

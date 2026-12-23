@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T01:03:30+00:00",
+ "generatedAt": "2026-12-23T01:12:52+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,12 +166,52 @@
  ],
  "items": [
   {
+   "id": "c27b7333cc09c0f7",
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T01:08:35+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T12:41:20+00:00"
+  },
+  {
+   "id": "21a4923733d83226",
+   "title": "Former Oakland mayor Sheng Thao found guilty of bribery",
+   "summary": "Ex-mayor was on trial for alleged pay-to-play scheme involving prominent East Bay family and political mailers The former Oakland mayor Sheng Thao has been convicted on several bribery charges for an alleged quid pro quo deal with a prominent East Bay family…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
+   "date": "2026-12-23T01:03:57+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/23fb69ac7e33c4dd8af8748fad0eace0b5e8df71/500_0_2500_2001/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=4996828e8ec70718f3a8bc2b5467f736",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Scott Strazzante/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T01:12:52+00:00"
+  },
+  {
    "id": "e61c792cf336df17",
-   "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – US politics live",
-   "summary": "The president took questions from reporters at Mar-a-Lago seated next to Israel’s newly elected leader",
+   "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
+   "summary": "This live blog is now closed. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "date": "2026-12-23T00:48:59+00:00",
+   "date": "2026-12-23T00:59:26+00:00",
    "topic": "mideast",
    "region": "world",
    "tags": [],
@@ -184,6 +224,48 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T11:54:10+00:00"
+  },
+  {
+   "id": "f13728ee8e8f5ed5",
+   "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+   "summary": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot , to Mar-a-Lago for the first meeting since former…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+   "date": "2026-12-23T00:57:38+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Nathan Howard/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/1ee4456e8cf0fb025643686a7f77cd1ca89f43b9/451_4_3780_3023/master/3780.jpg?width=700&quality=85&auto=format&fit=max&s=9c3ec51dda8fe163300024a5e9fc56a2",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-22T23:09:44+00:00"
+  },
+  {
+   "id": "fa77109590d54284",
+   "title": "US homeland security orders Somali refugees to leave country or be deported",
+   "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+   "date": "2026-12-23T00:55:17+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/21262d0150b1ff49c98c4436a17c34bfbaa2b330/504_0_3724_2979/master/3724.jpg?width=700&quality=85&auto=format&fit=max&s=957f472c29be0bb578017cfde6825dcb",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Annie Mulligan/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T01:12:52+00:00"
   },
   {
    "id": "0b6385d335751c56",
@@ -248,26 +330,6 @@
    "addedAt": "2026-12-23T00:16:19+00:00"
   },
   {
-   "id": "c27b7333cc09c0f7",
-   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T23:41:27+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T12:41:20+00:00"
-  },
-  {
    "id": "4e2d7cc4f4b49fd0",
    "title": "Top News Advisory for Tuesday, Dec. 22, 2026.",
    "summary": "Here are the latest Top News stories from The Canadian Press. All times are Eastern unless otherwise stated. Coverage plans are included when available. Entries are subject to change as news develops.",
@@ -305,26 +367,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T23:19:25+00:00"
-  },
-  {
-   "id": "f13728ee8e8f5ed5",
-   "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
-   "summary": "US president welcomes new leader to Mar-a-Lago, with private discussions likely to include ensuring Iran does not acquire nuclear weapon US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot , to Mar-a-Lago for the…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-   "date": "2026-12-22T22:55:51+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Nathan Howard/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/1ee4456e8cf0fb025643686a7f77cd1ca89f43b9/451_4_3780_3023/master/3780.jpg?width=700&quality=85&auto=format&fit=max&s=9c3ec51dda8fe163300024a5e9fc56a2",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T23:09:44+00:00"
   },
   {
    "id": "379508d07c7db2f1",
@@ -571,9 +613,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/ff3bb11a-7f4b-4d8c-8dde-9afd36d84c63,1797971622900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C455%2C5717%2C3215%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/ff3bb11a-7f4b-4d8c-8dde-9afd36d84c63,1797971622900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C455%2C5717%2C3215%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-22T21:05:42+00:00"
@@ -1285,7 +1327,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "economy"
@@ -5988,28 +6030,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T04:16:24+00:00"
-  },
-  {
-   "id": "15d5fda2d5e0855a",
-   "title": "Why are US servicemen leaving the military?",
-   "summary": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
-   "date": "2026-12-20T01:12:41+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797729115.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797729115.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-20T01:27:07+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T11:05:49+00:00",
+ "generatedAt": "2026-12-23T11:15:32+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -219,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/192ddaedf9d89412718d79ad394bd76236fdfb48/594_0_3597_2877/master/3597.jpg?width=700&quality=85&auto=format&fit=max&s=b7fc6518a9c75c8ecb23128cd79c903d",
-    "w": 700,
+    "credit": "Photograph: Stefan Rousseau/PA",
     "h": 560,
-    "credit": "Photograph: Stefan Rousseau/PA"
+    "url": "https://i.guim.co.uk/img/media/192ddaedf9d89412718d79ad394bd76236fdfb48/594_0_3597_2877/master/3597.jpg?width=700&quality=85&auto=format&fit=max&s=b7fc6518a9c75c8ecb23128cd79c903d",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-23T11:05:49+00:00"
@@ -613,9 +613,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/00ecda44-5d3e-4d9b-a3da-99e1d726c696,1797975370923/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C325%2C7295%2C4103%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/00ecda44-5d3e-4d9b-a3da-99e1d726c696,1797975370923/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C325%2C7295%2C4103%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-23T09:03:15+00:00"
@@ -632,9 +632,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/ad0ece6b-77a2-4cdd-8f03-dc6cafae19bb,1797968346187/full/max/0/default.jpg?im=Crop%2Crect%3D%28978%2C1127%2C3184%2C1791%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/ad0ece6b-77a2-4cdd-8f03-dc6cafae19bb,1797968346187/full/max/0/default.jpg?im=Crop%2Crect%3D%28978%2C1127%2C3184%2C1791%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-23T09:03:15+00:00"
@@ -651,9 +651,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/9df1b985-347b-4182-af72-3f802be3d7e4,1797881560434/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C105%2C3500%2C1968%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/9df1b985-347b-4182-af72-3f802be3d7e4,1797881560434/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C105%2C3500%2C1968%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-23T09:03:15+00:00"
@@ -2143,7 +2143,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "economy"
@@ -6383,26 +6383,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T11:34:44+00:00"
-  },
-  {
-   "id": "f6dc2ce22d737ec8",
-   "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T11:14:22+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-20T04:16:24+00:00"
   }
  ]
 }

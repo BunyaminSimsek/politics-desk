@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T16:45:53+00:00",
+ "generatedAt": "2026-12-23T16:55:16+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "bfedd791551d7f18",
+   "title": "Is Burnham ‘wasting political capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questions – UK politics live",
+   "summary": "Guardian readers have their chance to ask about Westminster Chris Philp , the shadow home secretary, has been tweeting this morning about migrants.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
+   "date": "2026-12-23T16:41:58+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Alastair Grant/PA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/cc392f89a985a53e380c523185da7b8fd446246a/902_151_4499_3599/master/4499.jpg?width=700&quality=85&auto=format&fit=max&s=56bd16d008fae9f68511e747934528b8",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T09:40:56+00:00"
+  },
+  {
    "id": "758c9f80a824e723",
    "title": "People in Lebanon adapt to protests and road closures",
    "summary": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798043814.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798043814.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798043814.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798043814.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-23T16:45:53+00:00"
@@ -204,26 +224,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T16:36:31+00:00"
-  },
-  {
-   "id": "bfedd791551d7f18",
-   "title": "Is Burnham ‘wasting political capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questions – UK politics live",
-   "summary": "Guardian readers have their chance to ask about Westminster Chris Philp , the shadow home secretary, has been tweeting this morning about migrants.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
-   "date": "2026-12-23T16:28:19+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Alastair Grant/PA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/cc392f89a985a53e380c523185da7b8fd446246a/902_151_4499_3599/master/4499.jpg?width=700&quality=85&auto=format&fit=max&s=56bd16d008fae9f68511e747934528b8",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-23T09:40:56+00:00"
   },
   {
    "id": "717b7a7a4902c743",
@@ -6636,26 +6636,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T17:48:23+00:00"
-  },
-  {
-   "id": "48697224d7ca44bc",
-   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-   "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-   "date": "2026-12-20T16:46:28+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae63d00d524-1793473792.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae63d00d524-1793473792.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-20T17:10:01+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T03:25:28+00:00",
+ "generatedAt": "2026-12-23T03:35:01+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -168,7 +168,7 @@
   {
    "id": "a29ed4d2e3005272",
    "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-   "summary": "Corporate regulator Asic apologises for disruption to business activities while federal Treasury closes foreign investment portal Get our breaking news email , free app or daily news podcast Australia’s corporate regulator is one of several government bodies…",
+   "summary": "Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposed Get our breaking news email , free app or daily news podcast Australia’s corporate regulator is one of several government bodies that…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
    "date": "2026-12-23T02:12:44+00:00",
@@ -267,16 +267,14 @@
   },
   {
    "id": "681569d2b93104f7",
-   "title": "Tensions mount on India-Bangladesh border as Sheikh Hasina vows return",
+   "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
    "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-23T01:18:57+00:00",
    "topic": "asia",
    "region": "world",
-   "tags": [
-    "immigration"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
     "h": 675,
@@ -301,9 +299,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-23T01:22:39+00:00"
@@ -504,9 +502,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/dfc2c670-d59d-4af9-84a2-803156924b30,1797979871977/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C427%2C8201%2C4613%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/dfc2c670-d59d-4af9-84a2-803156924b30,1797979871977/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C427%2C8201%2C4613%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-22T23:19:25+00:00"
@@ -1470,7 +1468,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "economy"

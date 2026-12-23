@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T00:53:47+00:00",
+ "generatedAt": "2026-12-23T01:03:30+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -149,7 +149,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/africa/rss",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "The Conversation",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/992a32285a1a0687ac1ea3d35fa8092a7e6d73e9/271_0_4335_3468/master/4335.jpg?width=700&quality=85&auto=format&fit=max&s=779cbd28099b2d163459ac42c68a8a58",
-    "w": 700,
+    "credit": "Photograph: Joe Raedle/Getty Images",
     "h": 560,
-    "credit": "Photograph: Joe Raedle/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/992a32285a1a0687ac1ea3d35fa8092a7e6d73e9/271_0_4335_3468/master/4335.jpg?width=700&quality=85&auto=format&fit=max&s=779cbd28099b2d163459ac42c68a8a58",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-22T11:54:10+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/a47886cdcff8afc74780f6e12c5394ea7019ffb2/689_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=ee5290064f9d17a4a347ec6d3c9da92c",
-    "w": 700,
+    "credit": "Photograph: Matías Basualdo/ZUMA Press Wire/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Matías Basualdo/ZUMA Press Wire/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/a47886cdcff8afc74780f6e12c5394ea7019ffb2/689_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=ee5290064f9d17a4a347ec6d3c9da92c",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-23T00:53:47+00:00"
@@ -219,10 +219,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2afa9c-1797978780.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2afa9c-1797978780.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2afa9c-1797978780.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2afa9c-1797978780.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-23T00:53:47+00:00"
@@ -610,9 +610,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/9ca92b3c-e109-4736-9056-6a6db89d5346,1797035113599/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2625%2C1476%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/9ca92b3c-e109-4736-9056-6a6db89d5346,1797035113599/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2625%2C1476%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-22T20:46:38+00:00"
@@ -1285,7 +1285,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "economy"
@@ -6010,26 +6010,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T01:27:07+00:00"
-  },
-  {
-   "id": "83b5a0cc77f4b0dd",
-   "title": "Iraqi militias protest government disarmament order",
-   "summary": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
-   "date": "2026-12-20T01:00:05+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1797728373.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1797728373.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-20T01:17:40+00:00"
   }
  ]
 }

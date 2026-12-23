@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T18:20:43+00:00",
+ "generatedAt": "2026-12-23T18:30:23+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -143,7 +143,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/americas/rss",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,92 @@
   }
  ],
  "items": [
+  {
+   "id": "8272f3ae78a1048d",
+   "title": "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial",
+   "summary": "The president longs for a distraction from political difficulties.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/the-guardian-view-on-us-threats-to-havana-trump-wants-an-easy-win-cubans-are-likely-to-lose-either-way",
+   "date": "2026-12-23T18:25:39+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/0d768eb58dee02e2eb012c7b4325b38bca97ceb6/78_0_2880_2304/master/2880.jpg?width=700&quality=85&auto=format&fit=max&s=9bb4c1f5e83eba7e7f5ca9cd86974b3e",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T18:30:23+00:00"
+  },
+  {
+   "id": "1abcfb423264a812",
+   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T18:21:04+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T05:36:51+00:00"
+  },
+  {
+   "id": "60b23ae31d468226",
+   "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live",
+   "summary": "Three advocacy groups filed suit in federal court to block recent state department directive, arguing it violates rights to due process and equal protection under the law",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+   "date": "2026-12-23T18:09:26+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/845cce66d8ddb0f90526c0b9e9412da97802ab67/1260_0_6298_5039/master/6298.jpg?width=700&quality=85&auto=format&fit=max&s=5c035e011a6b667711d62215b19c0b6e",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Nicolas Tucat/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T12:21:23+00:00"
+  },
+  {
+   "id": "957004d2e6ac2b1b",
+   "title": "Who is John McEntee, former Trump aide touted for a 2028 presidential run?",
+   "summary": "The former White House official, 36, made headlines with a fiery speech at a rightwing convention last week John McEntee, a former aide to Donald Trump , is in the headlines again after making a fiery speech at Turning Point USA ’s AmericaFest that caught the…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/who-is-john-mcentee-republican",
+   "date": "2026-12-23T18:08:40+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/5cc7a7291cc5ed76357750acedb895a94f1bb3a8/448_0_4604_3684/master/4604.jpg?width=700&quality=85&auto=format&fit=max&s=1d83c79df9a0da68a95ecbd189f7cda3",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Daniel Cole/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T18:30:23+00:00"
+  },
   {
    "id": "1cf15efbf642bd3c",
    "title": "Canadian ambassador meets with Democrats ahead of U.S. Congress changeover",
@@ -204,26 +290,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T17:24:10+00:00"
-  },
-  {
-   "id": "60b23ae31d468226",
-   "title": "‘2027 can’t come soon enough’: Senate Democrats are eager to take on Trump’s agenda in new Congress – live",
-   "summary": "Trump’s tariffs, the war in Iran and the affordability crisis are at the top of Democrats’ list for what to address once the new session begins on 3 January",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
-   "date": "2026-12-23T17:40:16+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/344e89cde19ba5deb5ff6629c4eb529192b1b45e/1157_603_2435_1948/master/2435.jpg?width=700&quality=85&auto=format&fit=max&s=19c1e803be07114d49298b9ac1ad4199",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-23T12:21:23+00:00"
   },
   {
    "id": "bfedd791551d7f18",
@@ -290,8 +356,8 @@
   },
   {
    "id": "e40a8b173930ddb6",
-   "title": "US contractor missing for more than four years is dead according to DNA provided by Taliban",
-   "summary": "Mahmood Habibi was detained in 2022 but Taliban had previously refused to acknowledge they were holding him captive An Afghan American contractor who was missing for more than four years is dead, the US government said Wednesday, after the Taliban provided…",
+   "title": "US contractor missing since 2022 is dead according to DNA provided by Taliban",
+   "summary": "Taliban had previously refused to acknowledge they were holding Mahmood Habibi captive An Afghan American contractor who was missing for more than four years is dead, the US government said on Wednesday, after the Taliban provided genetic material that was…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban",
    "date": "2026-12-23T17:07:29+00:00",
@@ -753,28 +819,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T15:49:11+00:00"
-  },
-  {
-   "id": "1abcfb423264a812",
-   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-   "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-23T13:37:26+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-23T05:36:51+00:00"
   },
   {
    "id": "2911bdcc7ce2fef3",
@@ -6618,26 +6662,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T00:39:43+00:00"
-  },
-  {
-   "id": "d97f086662d9c00a",
-   "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-   "summary": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-   "date": "2026-12-20T18:25:29+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/16_9-Thumbnail-1-1797791075.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/16_9-Thumbnail-1-1797791075.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-20T18:45:44+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T19:37:50+00:00",
+ "generatedAt": "2026-12-23T19:47:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "8a9f7bcd1eb5353b",
+   "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
+   "summary": "Charge d'affaires Lianys Torres Rivera says Cuba is looking for dialogue, despite blockade and military threats.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
+   "date": "2026-12-23T19:34:01+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_9319-1798048400.jpeg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_9319-1798048400.jpeg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T19:47:37+00:00"
+  },
+  {
    "id": "78de70c30b4f11eb",
    "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
    "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said on Wednesday it imposed speed ⁠limits on its Starlink ⁠satellite internet service in Ukraine ​in October over suspected unauthorized…",
@@ -179,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/80709232d9f5dcffe5fe66d5f0f775aef8eea084/768_547_4474_3578/master/4474.jpg?width=700&quality=85&auto=format&fit=max&s=21c6b93895ba55f12e0a8e93b8e3c4bd",
-    "w": 700,
+    "credit": "Photograph: Dmytro Smolienko/Ukrinform/NurPhoto/Getty Images",
     "h": 560,
-    "credit": "Photograph: Dmytro Smolienko/Ukrinform/NurPhoto/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/80709232d9f5dcffe5fe66d5f0f775aef8eea084/768_547_4474_3578/master/4474.jpg?width=700&quality=85&auto=format&fit=max&s=21c6b93895ba55f12e0a8e93b8e3c4bd",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-23T19:37:50+00:00"
@@ -1607,9 +1627,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/8900e158-43f0-4e84-9d6c-bf851a8bcc31,1798054106882/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C800%2C450%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/8900e158-43f0-4e84-9d6c-bf851a8bcc31,1798054106882/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C800%2C450%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-23T09:59:43+00:00"
@@ -3207,7 +3227,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "economy"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T23:05:28+00:00",
+ "generatedAt": "2026-12-23T23:14:58+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -65,7 +65,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "source": "Al Jazeera",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/a8a236d16770ae84d84e246472e0d2ecd41b00ab/245_0_2985_2389/master/2985.jpg?width=700&quality=85&auto=format&fit=max&s=dd08290451fdb213d652641dc4c326c6",
-    "w": 700,
+    "credit": "Photograph: Xinhua/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Xinhua/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/a8a236d16770ae84d84e246472e0d2ecd41b00ab/245_0_2985_2389/master/2985.jpg?width=700&quality=85&auto=format&fit=max&s=dd08290451fdb213d652641dc4c326c6",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-23T23:05:28+00:00"
@@ -3530,7 +3530,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "economy"
@@ -6969,26 +6969,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T23:54:22+00:00"
-  },
-  {
-   "id": "a6481140cdf3237e",
-   "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-   "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-   "date": "2026-12-20T23:07:02+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Andrew Harnik/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e44905997f5cadb38f09f93a87fc8f2f8d371861/74_0_4006_3207/master/4006.jpg?width=700&quality=85&auto=format&fit=max&s=ad47b5940cfb88e31fde9f81070e3c8c",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-20T23:16:48+00:00"
   }
  ]
 }

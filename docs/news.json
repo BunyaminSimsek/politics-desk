@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T19:47:37+00:00",
+ "generatedAt": "2026-12-23T19:56:58+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "60b23ae31d468226",
+   "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live",
+   "summary": "Three advocacy groups filed suit in federal court to block recent state department directive, arguing it violates rights to due process and equal protection under the law",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+   "date": "2026-12-23T19:40:40+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Nicolas Tucat/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/845cce66d8ddb0f90526c0b9e9412da97802ab67/1260_0_6298_5039/master/6298.jpg?width=700&quality=85&auto=format&fit=max&s=5c035e011a6b667711d62215b19c0b6e",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T12:21:23+00:00"
+  },
+  {
    "id": "8a9f7bcd1eb5353b",
    "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
    "summary": "Charge d'affaires Lianys Torres Rivera says Cuba is looking for dialogue, despite blockade and military threats.",
@@ -177,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_9319-1798048400.jpeg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_9319-1798048400.jpeg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_9319-1798048400.jpeg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_9319-1798048400.jpeg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-23T19:47:37+00:00"
@@ -226,28 +248,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T19:28:06+00:00"
-  },
-  {
-   "id": "60b23ae31d468226",
-   "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live",
-   "summary": "Three advocacy groups filed suit in federal court to block recent state department directive, arguing it violates rights to due process and equal protection under the law",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
-   "date": "2026-12-23T19:17:17+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Nicolas Tucat/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/845cce66d8ddb0f90526c0b9e9412da97802ab67/1260_0_6298_5039/master/6298.jpg?width=700&quality=85&auto=format&fit=max&s=5c035e011a6b667711d62215b19c0b6e",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-23T12:21:23+00:00"
   },
   {
    "id": "872ae16d946f4cb6",
@@ -6786,26 +6786,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T20:29:17+00:00"
-  },
-  {
-   "id": "2b6f94d278f272f8",
-   "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
-   "summary": "Outgoing Republican speaker says ‘equities of House needed to be respected’ after 415-5 vote to reverse veto After Congress defied Trump, what happens now with the Epstein files?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
-   "date": "2026-12-20T19:52:11+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Emily Curiel/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b16d757eec2ac5fe9dc790f1ed1e842992c9ed11/257_0_2668_2135/master/2668.jpg?width=700&quality=85&auto=format&fit=max&s=c92a0c500034bff6de94e43c50366896",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-20T20:10:29+00:00"
   }
  ]
 }

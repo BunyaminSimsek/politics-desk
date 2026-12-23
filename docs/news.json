@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T18:50:07+00:00",
+ "generatedAt": "2026-12-23T18:59:28+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -59,7 +59,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
    "ok": true,
-   "kept": 18
+   "kept": 19
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "b5b053c6cfc2a37f",
+   "title": "Ex-Syrian military police chief sentenced to death over Saydnaya prison torture",
+   "summary": "Akram al-Abdullah controlled the notorious prison, which Amnesty International called the \"human slaughterhouse\", for three years.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T18:54:05+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7772/live/8ca5f230-fefe-11f1-9fa6-cf13276c3d88.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7772/live/8ca5f230-fefe-11f1-9fa6-cf13276c3d88.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T18:59:28+00:00"
+  },
+  {
    "id": "1abcfb423264a812",
    "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
    "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
@@ -186,6 +208,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T05:36:51+00:00"
+  },
+  {
+   "id": "0e116c5723d65f08",
+   "title": "IBU ban on Russian athletes remains in place after CAS ruling",
+   "summary": "Russian biathlon federation fails in Court of Arbitration for Sport challenge over ban during war on Ukraine.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
+   "date": "2026-12-23T18:39:31+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26340461645899-1798050017.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26340461645899-1798050017.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T18:59:28+00:00"
   },
   {
    "id": "60b23ae31d468226",

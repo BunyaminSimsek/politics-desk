@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T01:32:30+00:00",
+ "generatedAt": "2026-12-23T01:41:50+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -65,13 +65,13 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "31ada012113b9776",
+   "title": "Some bank branches running out of cash after Ottawa’s cyberattack warning",
+   "summary": "Some Canadians report difficulty withdrawing cash after federal emergency advice, while a banking expert says branch shortages are likely temporary.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-adviceberattack-warning/",
+   "date": "2026-12-23T01:40:25+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/1f84cc0147891d2e6b64e774bc20dcf9cb4ebc4f904bccb46278dcaafc107970_d73a6b.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1009,
+    "h": 768,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/1f84cc0147891d2e6b64e774bc20dcf9cb4ebc4f904bccb46278dcaafc107970_d73a6b.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T01:41:50+00:00"
+  },
+  {
    "id": "cd99720a4a178247",
    "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
    "summary": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797988832.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797988832.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797988832.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797988832.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-23T01:32:30+00:00"
@@ -199,10 +219,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-23T01:32:30+00:00"
@@ -605,7 +625,7 @@
   },
   {
    "id": "b1a195f668e6f0e9",
-   "title": "Driver sentenced to prison time for collision involving Doug Ford",
+   "title": "Driver sentenced for collision involving Doug Ford",
    "summary": "Jaiwin Kirubananthan, who is serving a prison sentence for a crash that killed a father of three, has been handed an additional six months in custody for hitting a vehicle carrying Premier Doug Ford nearly a year ago.",
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/toronto/driver-ontario-deadly-crash-doug-ford-collision-9.7472348?cmp=rss",
@@ -615,9 +635,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/530bc4de-9c69-4cb2-b33b-bf2ab68804eb,1777315508788/full/max/0/default.jpg?im=Crop%2Crect%3D%2813%2C0%2C3557%2C2000%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/530bc4de-9c69-4cb2-b33b-bf2ab68804eb,1777315508788/full/max/0/default.jpg?im=Crop%2Crect%3D%2813%2C0%2C3557%2C2000%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-22T21:34:13+00:00"

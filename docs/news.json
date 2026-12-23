@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T11:43:25+00:00",
+ "generatedAt": "2026-12-23T11:52:43+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -89,7 +89,7 @@
    "source": "NPR",
    "url": "https://feeds.npr.org/1014/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,36 @@
   }
  ],
  "items": [
+  {
+   "id": "6a7287603c292806",
+   "title": "Groups raise concerns about Trump's plan to sell Red Cross building to his foundation",
+   "summary": "The General Services Administration has agreed to sell the Washington, D.C., Red Cross headquarters complex to the Trump Library Foundation, raising a number of potentially thorny legal questions.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation",
+   "date": "2026-12-23T11:41:50+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-23T11:52:43+00:00"
+  },
+  {
+   "id": "e86c61431e04ce01",
+   "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+   "summary": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
+   "date": "2026-12-23T11:41:43+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-23T11:52:43+00:00"
+  },
   {
    "id": "bfedd791551d7f18",
    "title": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",

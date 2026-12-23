@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T15:30:39+00:00",
+ "generatedAt": "2026-12-23T15:39:54+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 24
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -143,7 +143,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/americas/rss",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -186,6 +186,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T05:36:51+00:00"
+  },
+  {
+   "id": "60b23ae31d468226",
+   "title": "Trump tells Eisenkot he would have US support in escalating operations against Hamas – US politics live",
+   "summary": "Trump welcomed Eisenkot to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+   "date": "2026-12-23T15:21:35+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Nathan Howard/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/811919c6c5c5359fcd12303cea77eb0215c4218d/164_0_4616_3694/master/4616.jpg?width=700&quality=85&auto=format&fit=max&s=504ced0dac39e1e84dabe18037868462",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T12:21:23+00:00"
   },
   {
    "id": "f3791c94091971ef",
@@ -257,10 +277,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Alastair Grant/PA",
+    "url": "https://i.guim.co.uk/img/media/cc392f89a985a53e380c523185da7b8fd446246a/902_151_4499_3599/master/4499.jpg?width=700&quality=85&auto=format&fit=max&s=56bd16d008fae9f68511e747934528b8",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/cc392f89a985a53e380c523185da7b8fd446246a/623_102_4807_3845/master/4807.jpg?width=700&quality=85&auto=format&fit=max&s=e293343eb1389744888e402cecfc320c",
-    "w": 700
+    "credit": "Photograph: Alastair Grant/PA"
    },
    "breaking": false,
    "addedAt": "2026-12-23T09:40:56+00:00"
@@ -286,26 +306,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T15:11:47+00:00"
-  },
-  {
-   "id": "60b23ae31d468226",
-   "title": "Trump tells Eisenkot he would have US support in escalating operations against Hamas – US politics live",
-   "summary": "Trump welcomed Eisenkot to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
-   "date": "2026-12-23T14:59:28+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Nathan Howard/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/811919c6c5c5359fcd12303cea77eb0215c4218d/164_0_4616_3694/master/4616.jpg?width=700&quality=85&auto=format&fit=max&s=504ced0dac39e1e84dabe18037868462",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-23T12:21:23+00:00"
   },
   {
    "id": "50d3954eb49b7d54",
@@ -2672,7 +2672,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "economy"
@@ -6596,26 +6596,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T15:55:21+00:00"
-  },
-  {
-   "id": "e5b1ccedca7d62e8",
-   "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
-   "summary": "Stevens infuriated fellow Democrats by endorsing Republican Michigan Senate nominee over Abdul El-Sayed Haley Stevens would consider working for Donald Trump’s administration despite insisting that she is a Democrat and the president’s being a Republican, the…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
-   "date": "2026-12-20T15:33:41+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Sarah Rice/Bloomberg via Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ae87f818da29a665d278719d9c62c459fc0a1b0a/608_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=70e436ac7b53350aa78aee7c5f487c69",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-20T15:45:19+00:00"
   }
  ]
 }

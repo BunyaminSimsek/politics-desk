@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T16:36:31+00:00",
+ "generatedAt": "2026-12-23T16:45:53+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "758c9f80a824e723",
+   "title": "People in Lebanon adapt to protests and road closures",
+   "summary": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+   "date": "2026-12-23T16:38:11+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798043814.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798043814.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T16:45:53+00:00"
+  },
+  {
    "id": "02904cf84ef7f0ab",
    "title": "Bank customers should prepare for ‘disruption,’ European official warns",
    "summary": "A senior European banking regulator says AI attacks against financial institutions have significantly increased in 2026, particularly over recent months.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/20-dollar-bills.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/20-dollar-bills.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/20-dollar-bills.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/20-dollar-bills.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-23T16:36:31+00:00"
@@ -217,10 +237,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/4a5946271078ee87786e4a910228a6f380431cd4/467_0_4681_3744/master/4681.jpg?width=700&quality=85&auto=format&fit=max&s=ea06c49b10664e21658ac7fb1bc12e35",
-    "w": 700,
+    "credit": "Photograph: Chedly Ben Ibrahim/NurPhoto via Getty Images",
     "h": 560,
-    "credit": "Photograph: Chedly Ben Ibrahim/NurPhoto via Getty Images"
+    "url": "https://i.guim.co.uk/img/media/4a5946271078ee87786e4a910228a6f380431cd4/467_0_4681_3744/master/4681.jpg?width=700&quality=85&auto=format&fit=max&s=ea06c49b10664e21658ac7fb1bc12e35",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-23T16:36:31+00:00"
@@ -1222,8 +1242,8 @@
   },
   {
    "id": "2dd07f08a192eced",
-   "title": "Anand confirms Russian drone strike hit Canadian diplomatic housing in Kyiv",
-   "summary": "Russia launched missiles and drones at Ukraine's capital Kyiv and other major cities on Wednesday just hours before a Christmas ceasefire was due to begin, after a heavy night of attacks that killed at least 19 people and left dozens injured.",
+   "title": "Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms",
+   "summary": "Foreign Affairs Minister Anita Anand has confirmed a Russian drone strike in Kyiv on Tuesday damaged a building housing Canadian government accommodations, but all staff are \"safe and accounted for.\"",
    "source": "CBC World",
    "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792?cmp=rss",
    "date": "2026-12-23T09:53:41+00:00",
@@ -2835,7 +2855,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "economy"

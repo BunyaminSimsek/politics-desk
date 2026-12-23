@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T15:01:55+00:00",
+ "generatedAt": "2026-12-23T15:11:47+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 24
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "2131eeee45d37bcf",
+   "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+   "summary": "Footage shows Ukrainians taking shelter in a Kyiv metro station during an air raid alert on Wednesday",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
+   "date": "2026-12-23T15:03:08+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/clean-wide-1798038099.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/clean-wide-1798038099.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T15:11:47+00:00"
+  },
+  {
    "id": "50d3954eb49b7d54",
    "title": "Why are tensions high between the US and Cuba right now?",
    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
@@ -207,8 +229,8 @@
   },
   {
    "id": "bfedd791551d7f18",
-   "title": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
-   "summary": "Forces may be reduced from 43 to 20 under compromise option agreed by Downing Street, the Home Office and police leaders Chris Philp , the shadow home secretary, has been tweeting this morning about migrants.",
+   "title": "Andy Sparrow answers readers questions on Burnham, Reform and more – UK politics live",
+   "summary": "Guardian political correspondent Andrew Sparrow is answering your questions Chris Philp , the shadow home secretary, has been tweeting this morning about migrants.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
    "date": "2026-12-23T14:42:13+00:00",
@@ -217,10 +239,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Ian Forsyth/Getty Images",
+    "url": "https://i.guim.co.uk/img/media/cc392f89a985a53e380c523185da7b8fd446246a/623_102_4807_3845/master/4807.jpg?width=700&quality=85&auto=format&fit=max&s=e293343eb1389744888e402cecfc320c",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/fb3a48200c9bfdc28c8f86d0a99739405bf387af/23_0_4556_3647/master/4556.jpg?width=700&quality=85&auto=format&fit=max&s=6d3bf2e5cb874f723652638d7495162a",
-    "w": 700
+    "credit": "Photograph: Alastair Grant/PA"
    },
    "breaking": false,
    "addedAt": "2026-12-23T09:40:56+00:00"
@@ -237,10 +259,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-2.34.15-pm-1798036820.png?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-2.34.15-pm-1798036820.png?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-2.34.15-pm-1798036820.png?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-2.34.15-pm-1798036820.png?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-23T15:01:55+00:00"
@@ -994,9 +1016,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/b0be0e21-c583-4a12-8561-6874690bb2a0,1798036125187/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C297%2C5706%2C3209%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/b0be0e21-c583-4a12-8561-6874690bb2a0,1798036125187/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C297%2C5706%2C3209%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-23T09:59:43+00:00"
@@ -2594,7 +2616,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "economy"

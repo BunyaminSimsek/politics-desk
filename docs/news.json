@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T00:07:05+00:00",
+ "generatedAt": "2026-12-23T00:16:19+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,12 +166,32 @@
  ],
  "items": [
   {
+   "id": "9b62c2c62bc005c1",
+   "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+   "summary": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+   "date": "2026-12-23T00:00:00+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T064455Z_580292385_RC2TCPAAK8WK_RTRMADP_3_IRAQ-SECURITY-1797925013.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T064455Z_580292385_RC2TCPAAK8WK_RTRMADP_3_IRAQ-SECURITY-1797925013.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T00:16:19+00:00"
+  },
+  {
    "id": "e61c792cf336df17",
    "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – US politics live",
    "summary": "The president took questions from reporters at Mar-a-Lago seated next to Israel’s newly elected leader",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "date": "2026-12-22T23:47:30+00:00",
+   "date": "2026-12-22T23:51:44+00:00",
    "topic": "mideast",
    "region": "world",
    "tags": [],

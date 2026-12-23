@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T17:14:24+00:00",
+ "generatedAt": "2026-12-23T17:24:10+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "60b23ae31d468226",
+   "title": "‘2027 can’t come soon enough’: Senate Democrats are eager to take on Trump’s agenda in new Congress – live",
+   "summary": "Trump’s tariffs, the war in Iran and the affordability crisis are at the top of Democrats’ list for what to address once the new session begins on 3 January",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+   "date": "2026-12-23T17:18:47+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/344e89cde19ba5deb5ff6629c4eb529192b1b45e/1157_603_2435_1948/master/2435.jpg?width=700&quality=85&auto=format&fit=max&s=19c1e803be07114d49298b9ac1ad4199",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Mandel Ngan/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T12:21:23+00:00"
+  },
+  {
+   "id": "001497b69a25324c",
+   "title": "More than 80 peers attended under 10% of Lords sittings this year and eight none at all",
+   "summary": "Low attendance by some members may bolster Andy Burnham’s plans to replace the upper chamber with an elected senate More than 80 members of the House of Lords attended fewer than 10% of possible sittings in 2026, and eight did not even turn up once, official…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+   "date": "2026-12-23T17:11:47+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/6957ccfd982f66187100c9af35ab70bf68a71e3f/75_0_5216_4175/master/5216.jpg?width=700&quality=85&auto=format&fit=max&s=2ae6808378dd063817b95bcb8e0186ce",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Kirsty Wigglesworth/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T17:24:10+00:00"
+  },
+  {
    "id": "7de3f14c26ff7833",
    "title": "Russian drone strike hits Canadian diplomat housing in Ukraine, GAC says",
    "summary": "Foreign Affairs Minister Anita Anand said Canada has summoned the Russian ambassador to make it clear any threat to diplomatic missions and personnel is 'indefensible.'",
@@ -180,10 +220,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/d20fa7edcf984cf41b3b343b6c923fc28a6144b27b1ba7da91f24b4359189709.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/d20fa7edcf984cf41b3b343b6c923fc28a6144b27b1ba7da91f24b4359189709.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/d20fa7edcf984cf41b3b343b6c923fc28a6144b27b1ba7da91f24b4359189709.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/d20fa7edcf984cf41b3b343b6c923fc28a6144b27b1ba7da91f24b4359189709.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-12-23T17:14:24+00:00"
@@ -194,7 +234,7 @@
    "summary": "Guardian readers have their chance to ask about Westminster Chris Philp , the shadow home secretary, has been tweeting this morning about migrants.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
-   "date": "2026-12-23T16:59:24+00:00",
+   "date": "2026-12-23T17:07:49+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
@@ -207,6 +247,48 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T09:40:56+00:00"
+  },
+  {
+   "id": "e40a8b173930ddb6",
+   "title": "US contractor missing for more than four years is dead according to DNA provided by Taliban",
+   "summary": "Mahmood Habibi was detained in 2022 but Taliban had previously refused to acknowledge they were holding him captive An Afghan American contractor who was missing for more than four years is dead, the US government said Wednesday, after the Taliban provided…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban",
+   "date": "2026-12-23T17:07:29+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/9df8ef93b66341d4c42ba2505c276f57964db648/959_0_4801_3840/master/4801.jpg?width=700&quality=85&auto=format&fit=max&s=d97d1f5a8d16ec417a555386c642af37",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Samiullah Popal/EPA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T17:24:10+00:00"
+  },
+  {
+   "id": "1273b4bd6b31d294",
+   "title": "Is NATO still fit for purpose? Military chief on a changing threat",
+   "summary": "NATO's military chief says the alliance is investing in filling gaps as the US scales down its commitments.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+   "date": "2026-12-23T17:00:00+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798043570.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798043570.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-23T17:24:10+00:00"
   },
   {
    "id": "a77ba2cf5819744c",
@@ -307,26 +389,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T16:26:52+00:00"
-  },
-  {
-   "id": "60b23ae31d468226",
-   "title": "Trump tells Eisenkot he would have US support in escalating operations against Hamas – US politics live",
-   "summary": "Trump welcomed Eisenkot to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
-   "date": "2026-12-23T16:14:12+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Nathan Howard/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/811919c6c5c5359fcd12303cea77eb0215c4218d/164_0_4616_3694/master/4616.jpg?width=700&quality=85&auto=format&fit=max&s=504ced0dac39e1e84dabe18037868462",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-23T12:21:23+00:00"
   },
   {
    "id": "ef40ee7aea424820",
@@ -1278,9 +1340,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/ed899ceb-ee71-4eda-b36c-f56d170817a0,1798045050589/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/ed899ceb-ee71-4eda-b36c-f56d170817a0,1798045050589/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-23T09:59:43+00:00"
@@ -2878,7 +2940,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "economy"
@@ -3039,7 +3101,7 @@
   },
   {
    "id": "91caebeb201f545e",
-   "title": "Stacey Abrams rejects the title ‘Moses’ of the south. Her ambitions are much bigger",
+   "title": "‘I’m not dead’: Stacey Abrams is thinking beyond the south",
    "summary": "After years of expanding voter participation and reshaping southern politics, the former Georgia representative says the fight for democracy is far from over Days after the midterm elections, Kirkland Carden, a commissioner from Gwinnett county, Georgia…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/22/stacey-abrams-georgia-midterms-democracy",

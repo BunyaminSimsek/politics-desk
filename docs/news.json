@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T17:24:10+00:00",
+ "generatedAt": "2026-12-23T17:33:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/344e89cde19ba5deb5ff6629c4eb529192b1b45e/1157_603_2435_1948/master/2435.jpg?width=700&quality=85&auto=format&fit=max&s=19c1e803be07114d49298b9ac1ad4199",
-    "w": 700,
+    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Mandel Ngan/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/344e89cde19ba5deb5ff6629c4eb529192b1b45e/1157_603_2435_1948/master/2435.jpg?width=700&quality=85&auto=format&fit=max&s=19c1e803be07114d49298b9ac1ad4199",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-23T12:21:23+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/6957ccfd982f66187100c9af35ab70bf68a71e3f/75_0_5216_4175/master/5216.jpg?width=700&quality=85&auto=format&fit=max&s=2ae6808378dd063817b95bcb8e0186ce",
-    "w": 700,
+    "credit": "Photograph: Kirsty Wigglesworth/AP",
     "h": 560,
-    "credit": "Photograph: Kirsty Wigglesworth/AP"
+    "url": "https://i.guim.co.uk/img/media/6957ccfd982f66187100c9af35ab70bf68a71e3f/75_0_5216_4175/master/5216.jpg?width=700&quality=85&auto=format&fit=max&s=2ae6808378dd063817b95bcb8e0186ce",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-23T17:24:10+00:00"
@@ -260,10 +260,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/9df8ef93b66341d4c42ba2505c276f57964db648/959_0_4801_3840/master/4801.jpg?width=700&quality=85&auto=format&fit=max&s=d97d1f5a8d16ec417a555386c642af37",
-    "w": 700,
+    "credit": "Photograph: Samiullah Popal/EPA",
     "h": 560,
-    "credit": "Photograph: Samiullah Popal/EPA"
+    "url": "https://i.guim.co.uk/img/media/9df8ef93b66341d4c42ba2505c276f57964db648/959_0_4801_3840/master/4801.jpg?width=700&quality=85&auto=format&fit=max&s=d97d1f5a8d16ec417a555386c642af37",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-23T17:24:10+00:00"
@@ -282,10 +282,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798043570.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798043570.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798043570.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798043570.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-23T17:24:10+00:00"
@@ -6682,25 +6682,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-20T18:07:45+00:00"
-  },
-  {
-   "id": "ef1f04c07754807a",
-   "title": "Local governments in Upstate New York sue Trump over Lake Ontario name change",
-   "summary": "The City of Rochester and Monroe County in Upstate New York sued U.S.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589?cmp=rss",
-   "date": "2026-12-20T17:26:14+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/fbb9fbff-3cc9-4e4b-a150-ee6f70dc2703,1797806949334/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5186%2C2917%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-20T17:38:21+00:00"
   }
  ]
 }

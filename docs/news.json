@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T23:27:25+00:00",
+ "generatedAt": "2026-12-24T23:37:06+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 27
+   "kept": 26
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "215cb38150293377",
+   "title": "Libya’s eastern commander hands military command to son in succession move",
+   "summary": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+   "date": "2026-12-24T23:28:18+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798154854.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798154854.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T23:37:06+00:00"
+  },
   {
    "id": "d76e0931b11d7b19",
    "title": "Incoming Texas attorney general replaces decades of GOP control",
@@ -6474,48 +6496,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T00:14:38+00:00"
-  },
-  {
-   "id": "5ccd3806603e1d5e",
-   "title": "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians",
-   "summary": "Iraq's PM al-Zaidi called the attack a 'flagrant violation' of international law and ordered an immediate investigation.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
-   "date": "2026-12-21T23:35:31+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26355731078273-1797893943.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26355731078273-1797893943.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T00:14:38+00:00"
-  },
-  {
-   "id": "c197fa842acf8138",
-   "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
-   "summary": "The outgoing Colorado Republican congresswoman delivered a scripture-filled farewell speech, saying she plans to remain politically active Outgoing Colorado congresswoman Lauren Boebert resigned Monday, delivering a scripture-referencing final address, saying…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
-   "date": "2026-12-21T23:33:40+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Evelyn Hockstein/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/f948c4ba1fa102c381a58051d9cb0f6c2217c037/124_0_3216_2573/master/3216.jpg?width=700&quality=85&auto=format&fit=max&s=4e85668bc2b3ee9af83511567d8455ea",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T23:55:34+00:00"
   }
  ]
 }

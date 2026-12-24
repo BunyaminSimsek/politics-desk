@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T09:26:35+00:00",
+ "generatedAt": "2026-12-24T09:35:53+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,12 +166,32 @@
  ],
  "items": [
   {
+   "id": "5e54e1bb074eb7da",
+   "title": "Bridget Phillipson says it should be easier for women to have more babies – UK politics live",
+   "summary": "Minister for women calls boosting fertility rate ‘national imperative’ as cost of living prevents people from having larger families The Labour MP and veteran Al Carns has said he hopes a £50,000 reward will mean that “justice will descend” on thieves who…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
+   "date": "2026-12-24T09:29:24+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/6d9e065c241429f80a05e88b8d273965cc8a4bef/404_0_4301_3443/master/4301.jpg?width=700&quality=85&auto=format&fit=max&s=d77f274c619901b44f182b9262952ad5",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Victoria Jones/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T09:35:53+00:00"
+  },
+  {
    "id": "28e63d10cffc95bb",
    "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
-   "summary": "Exclusive: Reform UK leader’s comments to US podcast are first time he has revealed existence of inquiries from tax officials Nigel Farage has complained that tax authorities are “all over” him in comments to a US podcast that have renewed speculation about a…",
+   "summary": "Exclusive: Reform UK leader claims on US podcast that he has been subject to previously unknown inquiries from tax officials Nigel Farage has complained that tax authorities are “all over” him in comments to a US podcast that have renewed speculation about a…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
-   "date": "2026-12-24T08:51:47+00:00",
+   "date": "2026-12-24T09:26:38+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
@@ -184,6 +204,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T20:25:09+00:00"
+  },
+  {
+   "id": "8a80fcb1bd9c8002",
+   "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+   "summary": "President proposes extension of 48-hour truces and says ‘it would be even better not to return to war’ The Ukrainian president, Volodymyr Zelenskyy, has called for the Christmas truce to be extended to a full two weeks, as a fragile deal to pause hostilities…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+   "date": "2026-12-24T09:21:48+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/afba0e0df84953fd0bf9971fabd7a07e84b98f46/205_0_4641_3712/master/4641.jpg?width=700&quality=85&auto=format&fit=max&s=fdd33d23fe6732778f46b2cb9adf626e",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Serhii Dilin/EPA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T09:35:53+00:00"
   },
   {
    "id": "17c04131e9b21f04",
@@ -291,7 +333,7 @@
   },
   {
    "id": "b01d64456f7e98b2",
-   "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+   "title": "U.S. and China agree to extend their trade truce for 6 months",
    "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
    "source": "NPR",
    "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
@@ -4000,7 +4042,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "economy"
@@ -6857,26 +6899,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-21T10:09:55+00:00"
-  },
-  {
-   "id": "53f4a01a3c78e31d",
-   "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-   "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-21T09:28:34+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T04:01:37+00:00"
   }
  ]
 }

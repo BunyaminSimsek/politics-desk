@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T11:57:21+00:00",
+ "generatedAt": "2026-12-24T12:06:50+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -143,7 +143,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/americas/rss",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -166,12 +166,54 @@
  ],
  "items": [
   {
+   "id": "48538d53237a2d6e",
+   "title": "Nigel Farage to be given tax-payer funded armed security",
+   "summary": "Move is first time Reform UK leader will have armed protection and comes after he repeatedly said he faces serious threats Nigel Farage will be protected by taxpayer-funded armed security after he repeatedly said that he faces serious threats.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security",
+   "date": "2026-12-24T12:02:41+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/afe059a509e5fc42d170c96aead46d04daac06eb/643_0_6942_5553/master/6942.jpg?width=700&quality=85&auto=format&fit=max&s=71c0a58fc49585e83977a40d4ae73335",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Carl Court/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T12:06:50+00:00"
+  },
+  {
+   "id": "44f4d2cce21673ac",
+   "title": "How Trump’s wall could flood the darkest skies on the US-Mexico border with light",
+   "summary": "Those living in the world’s largest international dark sky reserve worry about the impact on livelihoods and wildlife after the US high court allowed construction to resume The darkness of night is the only reprieve from the infernal Chihuahuan desert summers…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/global-development/2026/dec/24/trump-wall-flood-us-mexico-border-skies-light",
+   "date": "2026-12-24T12:00:23+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/e9893b9a27b81f1f875f886496fbcec6cbf2deca/864_0_4320_3456/master/4320.jpg?width=700&quality=85&auto=format&fit=max&s=956a944c1cfaa98392280db4cb7f83b2",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Benjamin Swift"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T12:06:50+00:00"
+  },
+  {
    "id": "b6835e37c7c30f55",
    "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
-   "summary": "Zelenskyy says 48-hour cessation should be extended to two weeks and ‘it would be even better not to return to war’ Zelenskyy calls for two-week Christmas ceasefire Former defence secretary, Sir Ben Wallace , said he has been told he was scheduled to appear…",
+   "summary": "Zelenskyy says 48-hour cessation should be extended to two weeks and ‘it would be even better not to return to war’ Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-   "date": "2026-12-24T11:36:45+00:00",
+   "date": "2026-12-24T11:57:43+00:00",
    "topic": "ukraine",
    "region": "world",
    "tags": [
@@ -199,10 +241,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/25af4f713e540aa062d031ae295a256946d12bbe/695_47_5131_4105/master/5131.jpg?width=700&quality=85&auto=format&fit=max&s=fadcc095474bfcc19b13e9fc6828b80b",
-    "w": 700,
+    "credit": "Photograph: SolStock/Getty Images",
     "h": 560,
-    "credit": "Photograph: SolStock/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/25af4f713e540aa062d031ae295a256946d12bbe/695_47_5131_4105/master/5131.jpg?width=700&quality=85&auto=format&fit=max&s=fadcc095474bfcc19b13e9fc6828b80b",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-24T09:35:53+00:00"
@@ -583,10 +625,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-10T025421Z_1148469582_RC220OAFH483_RTRMADP_3_MALAYSIA-EGYPT-1798096127.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-10T025421Z_1148469582_RC220OAFH483_RTRMADP_3_MALAYSIA-EGYPT-1798096127.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-10T025421Z_1148469582_RC220OAFH483_RTRMADP_3_MALAYSIA-EGYPT-1798096127.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-10T025421Z_1148469582_RC220OAFH483_RTRMADP_3_MALAYSIA-EGYPT-1798096127.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-24T11:57:21+00:00"
@@ -6971,48 +7013,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-21T12:21:09+00:00"
-  },
-  {
-   "id": "49d88447e67736c8",
-   "title": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law",
-   "summary": "Sheldon Whitehouse was a trusted voice on climate issues, until he championed a bill advocates see as a betrayal Last month Sheldon Whitehouse, a patrician Rhode Island Democrat who has long been heralded as a climate change champion, spoke on the floor of…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
-   "date": "2026-12-21T12:00:35+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "climate"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Evelyn Hockstein/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ba2296b631bcc6bf912287efbdb435ada4dc43e4/458_0_4585_3668/master/4585.jpg?width=700&quality=85&auto=format&fit=max&s=de745e7f74d2a910ad9fbd215ea0a6be",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T12:21:09+00:00"
-  },
-  {
-   "id": "a6ee35dc6fd0d6fe",
-   "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
-   "summary": "The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
-   "date": "2026-12-21T11:59:08+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b290891-1797851281.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b290891-1797851281.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T12:11:52+00:00"
   }
  ]
 }

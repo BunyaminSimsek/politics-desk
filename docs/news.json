@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T11:00:29+00:00",
+ "generatedAt": "2026-12-24T11:10:08+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 27
+   "kept": 26
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,8 +166,28 @@
  ],
  "items": [
   {
+   "id": "b860e2d42f00a008",
+   "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
+   "summary": "Democrats have vowed to investigate the sale of the American Red Cross building to the president’s library foundation, which already faces legal challenge Donald Trump’s plan to buy the historic headquarters of the American Red Cross for his presidential…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
+   "date": "2026-12-24T11:00:05+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/00742e0f51ada34c61ef26d5e90566dc1c70a721/600_0_5801_4639/master/5801.jpg?width=700&quality=85&auto=format&fit=max&s=267ce9250625149194a5d09e40913ba4",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Douliery Olivier/ABACA/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T11:10:08+00:00"
+  },
+  {
    "id": "a9858620e385be6d",
-   "title": "Ukraine and European allies call for 48-hour truce to be extended",
+   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
    "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
@@ -177,13 +197,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6271/live/0716b9f0-ff81-11f1-8061-f1fe7bbd3e63.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/86b8/live/1955d020-ff8a-11f1-9dfe-497ae87e6995.jpg",
     "w": 1200,
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6271/live/0716b9f0-ff81-11f1-8061-f1fe7bbd3e63.jpg"
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/86b8/live/1955d020-ff8a-11f1-9dfe-497ae87e6995.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-24T11:00:29+00:00"
+  },
+  {
+   "id": "b6835e37c7c30f55",
+   "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
+   "summary": "Zelenskyy says 48-hour cessation should be extended to two weeks and ‘it would be even better not to return to war’ Zelenskyy calls for two-week Christmas ceasefire The US has launched a mechanism to monitor compliance of the Christmas truce, the Ukrainian…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+   "date": "2026-12-24T10:50:23+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Kostiantyn Liberov/Libkos/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/2f166bf071a7bd94bb2fc640c740102b50a4ecbf/437_0_6663_5333/master/6663.jpg?width=700&quality=85&auto=format&fit=max&s=7c375f833081b8ce00df408ad51a6cf3",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T10:04:03+00:00"
   },
   {
    "id": "3a219848e28839e6",
@@ -206,28 +248,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-24T10:51:03+00:00"
-  },
-  {
-   "id": "b6835e37c7c30f55",
-   "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
-   "summary": "Zelenskyy says 48-hour cessation should be extended to two weeks and ‘it would be even better not to return to war’ Zelenskyy calls for two-week Christmas ceasefire The Kremlin said no other agreements have been made after Ukraine called for the Christmas…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-   "date": "2026-12-24T10:37:20+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kostiantyn Liberov/Libkos/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/2f166bf071a7bd94bb2fc640c740102b50a4ecbf/437_0_6663_5333/master/6663.jpg?width=700&quality=85&auto=format&fit=max&s=7c375f833081b8ce00df408ad51a6cf3",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-24T10:04:03+00:00"
   },
   {
    "id": "d906313fffbe0502",
@@ -441,9 +461,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/4e32ae00-9b9f-43e3-8e52-a7a3f3bba1e1,1798038711120/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C387%2C5070%2C2851%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/4e32ae00-9b9f-43e3-8e52-a7a3f3bba1e1,1798038711120/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C387%2C5070%2C2851%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-24T11:00:29+00:00"
@@ -6974,46 +6994,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-21T11:53:16+00:00"
-  },
-  {
-   "id": "04c76ef1a18ea1f2",
-   "title": "At the end of America’s 250th year, Trump doubts ‘all men are created equal’ | Sidney Blumenthal",
-   "summary": "The president recently questioned the hallowed phrase in the Declaration of Independence, perpetuating a dark thread in American history When, on 3 July, Donald Trump proclaimed the 250th anniversary of the declaration of the independence, he offered a…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/21/trump-declaration-of-independence-history",
-   "date": "2026-12-21T11:00:34+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Alex Brandon/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/918e7df263f5f299ea98c77566b53328bfe36efd/323_0_3289_2632/master/3289.jpg?width=700&quality=85&auto=format&fit=max&s=7f584cc0061d409c2e3e26242d783bd7",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T11:15:34+00:00"
-  },
-  {
-   "id": "e649f9599a92f9b8",
-   "title": "Donald Trump’s most unhinged Truth Social posts of 2026 | Arwa Mahdawi",
-   "summary": "The US president posted more than 8,300 times this year, spewing AI slop, threats on other world leaders and nonstop rampages “Truth Social is the most powerful and popular social media platform in the world [ sic ] because it serves as President Trump’s…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/global/commentisfree/2026/dec/21/trump-truth-social-posts-2026",
-   "date": "2026-12-21T11:00:33+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Composite: The Guardian/Truth Social",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/2e0d509e5659c72bdd7bea8a0ff364de5b26e087/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=8324317406efca6b2510d43e8567c493",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T11:15:34+00:00"
   }
  ]
 }

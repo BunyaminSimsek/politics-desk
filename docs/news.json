@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T21:43:11+00:00",
+ "generatedAt": "2026-12-24T21:52:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "source": "BBC News",
@@ -53,7 +53,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "BBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 26
+   "kept": 27
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "a6231a97974caba9",
+   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+   "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+   "date": "2026-12-24T21:41:34+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=700&quality=85&auto=format&fit=max&s=e75a580d27f52fef17508a7085399860",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Saul Loeb/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T21:52:27+00:00"
+  },
+  {
    "id": "2176667938076406",
    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
    "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
@@ -179,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-24T21:43:11+00:00"
@@ -206,6 +226,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-24T20:46:18+00:00"
+  },
+  {
+   "id": "af794fa7dc21580d",
+   "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+   "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T19:53:56+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T21:52:27+00:00"
   },
   {
    "id": "a49f341d36fa27b7",
@@ -439,10 +481,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Kiichiro Sato/AP",
+    "url": "https://i.guim.co.uk/img/media/d7ecb3462c6dc2eacd6994db566e10c1bc03863d/538_0_4791_3834/master/4791.jpg?width=700&quality=85&auto=format&fit=max&s=4653656deeaac2801e5636d610a4c013",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/22f75d03f9cfd2af88427e087ce9ab6ea39bb973/293_0_2915_2333/master/2915.jpg?width=700&quality=85&auto=format&fit=max&s=5654b0b320e0cbaaf1a1e0543b677835",
-    "w": 700
+    "credit": "Photograph: Shutterstock"
    },
    "breaking": false,
    "addedAt": "2026-12-24T17:10:08+00:00"
@@ -610,6 +652,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-24T15:06:21+00:00"
+  },
+  {
+   "id": "2c851734196e4675",
+   "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+   "summary": "It follows calls from the Ukrainian President and several European countries for a longer ceasefire.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T14:15:54+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e1e1/live/f3458380-ffa2-11f1-83aa-1be806eb3ef7.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e1e1/live/f3458380-ffa2-11f1-83aa-1be806eb3ef7.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T21:52:27+00:00"
   },
   {
    "id": "b6835e37c7c30f55",
@@ -5009,7 +5071,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "economy"
@@ -6531,36 +6593,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-21T22:20:37+00:00"
-  },
-  {
-   "id": "df7c7728d39da2d8",
-   "title": "A college multicultural center was shut after a DEI ban. Students keep its memory alive",
-   "summary": "After Texas passed anti-DEI laws in 2023, its flagship public university closed a beloved student multicultural center. Students hope the changing political tides might help the fight to get it back.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6081609/a-college-multicultural-center-was-shut-after-a-dei-ban-students-keep-its-memory-alive",
-   "date": "2026-12-21T21:49:46+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-21T22:01:05+00:00"
-  },
-  {
-   "id": "f7ef33e11d1ecb0f",
-   "title": "2028's presidential swing states could be larger after Democrats won big this year",
-   "summary": "Democratic midterm wins in traditionally red states have the parties rethinking where to invest in 2028.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6058839/2028s-presidential-swing-states-could-be-larger-after-democrats-won-big-this-year",
-   "date": "2026-12-21T21:44:25+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-21T21:51:34+00:00"
   }
  ]
 }

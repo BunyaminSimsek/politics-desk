@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T12:06:50+00:00",
+ "generatedAt": "2026-12-24T12:16:19+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -143,7 +143,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/americas/rss",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "a9858620e385be6d",
+   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+   "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T12:14:10+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e048/live/33998740-ff8c-11f1-9dfe-497ae87e6995.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e048/live/33998740-ff8c-11f1-9dfe-497ae87e6995.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T11:00:29+00:00"
+  },
+  {
+   "id": "17b61290fdd94fe9",
+   "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+   "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+   "date": "2026-12-24T12:13:31+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=700&quality=85&auto=format&fit=max&s=a41e65ed3e82f83de60d7cae8f0673e1",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Claudia Morales/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T12:16:19+00:00"
+  },
+  {
    "id": "48538d53237a2d6e",
    "title": "Nigel Farage to be given tax-payer funded armed security",
    "summary": "Move is first time Reform UK leader will have armed protection and comes after he repeatedly said he faces serious threats Nigel Farage will be protected by taxpayer-funded armed security after he repeatedly said that he faces serious threats.",
@@ -177,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/afe059a509e5fc42d170c96aead46d04daac06eb/643_0_6942_5553/master/6942.jpg?width=700&quality=85&auto=format&fit=max&s=71c0a58fc49585e83977a40d4ae73335",
-    "w": 700,
+    "credit": "Photograph: Carl Court/Getty Images",
     "h": 560,
-    "credit": "Photograph: Carl Court/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/afe059a509e5fc42d170c96aead46d04daac06eb/643_0_6942_5553/master/6942.jpg?width=700&quality=85&auto=format&fit=max&s=71c0a58fc49585e83977a40d4ae73335",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-24T12:06:50+00:00"
@@ -199,13 +239,33 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/e9893b9a27b81f1f875f886496fbcec6cbf2deca/864_0_4320_3456/master/4320.jpg?width=700&quality=85&auto=format&fit=max&s=956a944c1cfaa98392280db4cb7f83b2",
-    "w": 700,
+    "credit": "Photograph: Benjamin Swift",
     "h": 560,
-    "credit": "Photograph: Benjamin Swift"
+    "url": "https://i.guim.co.uk/img/media/e9893b9a27b81f1f875f886496fbcec6cbf2deca/864_0_4320_3456/master/4320.jpg?width=700&quality=85&auto=format&fit=max&s=956a944c1cfaa98392280db4cb7f83b2",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-24T12:06:50+00:00"
+  },
+  {
+   "id": "75b0631337d6a1d8",
+   "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+   "summary": "Military leaders of Burkina Faso, Mali and Niger have vowed to fight attempts to ‘destabilise’ their AES alliance.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
+   "date": "2026-12-24T12:00:14+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2d092d-1798113581.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2d092d-1798113581.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T12:16:19+00:00"
   },
   {
    "id": "b6835e37c7c30f55",
@@ -228,6 +288,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-24T10:04:03+00:00"
+  },
+  {
+   "id": "44dd5c41d6fdfdf5",
+   "title": "Turkiye begins transfer of Russian S-400 missile systems",
+   "summary": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+   "date": "2026-12-24T11:43:44+00:00",
+   "topic": "turkey",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/09/GettyImages-2238878931-1777806734-1790252679.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/09/GettyImages-2238878931-1777806734-1790252679.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T12:16:19+00:00"
   },
   {
    "id": "5e54e1bb074eb7da",
@@ -287,26 +369,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-24T11:10:08+00:00"
-  },
-  {
-   "id": "a9858620e385be6d",
-   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-   "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T10:53:36+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/86b8/live/1955d020-ff8a-11f1-9dfe-497ae87e6995.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/86b8/live/1955d020-ff8a-11f1-9dfe-497ae87e6995.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-24T11:00:29+00:00"
   },
   {
    "id": "3a219848e28839e6",
@@ -616,7 +678,7 @@
   {
    "id": "8ad3318da8e321ef",
    "title": "Malaysia’s UMNO defies king’s order to keep ministers in office",
-   "summary": "UMNO official says cabinet members who resigned 'no longer in a position to remain in the federal government'.",
+   "summary": "Party official says cabinet members who resigned 'no longer in a position to remain in the federal government'.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
    "date": "2026-12-24T07:13:41+00:00",
@@ -739,16 +801,14 @@
   },
   {
    "id": "b5f70d54a24d8497",
-   "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-   "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'.",
+   "title": "Ukraine’s Zelenskyy calls for truce extension as Russia reports violations",
+   "summary": "Ukraine leader says Kyiv had proposed extending the three separate truces to cover a full two-week period.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
    "date": "2026-12-24T05:45:04+00:00",
    "topic": "ukraine",
    "region": "world",
-   "tags": [
-    "defence"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
     "h": 800,
@@ -4364,7 +4424,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "economy"
@@ -6913,106 +6973,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-21T13:55:38+00:00"
-  },
-  {
-   "id": "3ce446546137e077",
-   "title": "French FM enters Gaza, calls on Israel to lift blockade",
-   "summary": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
-   "date": "2026-12-21T12:12:28+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b28f37b3126-1797845883.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b28f37b3126-1797845883.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T12:30:48+00:00"
-  },
-  {
-   "id": "5c95d9be51db996a",
-   "title": "Mike Johnson warns of ‘harmful lawfare’ after overriding Trump’s Epstein veto | First Thing",
-   "summary": "Departing Republican House speaker expresses concern over how the bill was formulated. Plus, can the world’s most colossal trees survive an era of megafires? Good morning.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/first-thing-mike-johnson-overriding-trump-epstein-veto",
-   "date": "2026-12-21T12:11:49+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Annabelle Gordon/CNP/Annabelle Gordon - CNP/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/8d8a761496c341f2f68ff4082eea847fa2ce5946/0_160_3106_2485/master/3106.jpg?width=700&quality=85&auto=format&fit=max&s=93b9f574f2a37be6df6fdf280c8e82a1",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T12:21:09+00:00"
-  },
-  {
-   "id": "26d86da96323eed3",
-   "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
-   "summary": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
-   "date": "2026-12-21T12:10:21+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-21T12:21:09+00:00"
-  },
-  {
-   "id": "094c27908eb3f3dd",
-   "title": "Trump faces pushback from his own party on major issues",
-   "summary": "The end of the congressional term came with unusual pushback on President Trump from members of his own party. Will it last?",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6087142/as-congressional-term-ended-trump-faced-pushback-from-his-own-party-on-major-issues",
-   "date": "2026-12-21T12:10:20+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-21T12:21:09+00:00"
-  },
-  {
-   "id": "b3f4a218a9d3fa15",
-   "title": "GOP strategist on how Trump might adjust as Democrats take control of Congress",
-   "summary": "How will President Trump adjust his strategy and style of governance now that he has lost control of Congress? Leila Fadel asks GOP strategist Ron Bonjean.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6085238/gop-strategist-on-how-trump-might-adjust-as-democrats-take-control-of-congress",
-   "date": "2026-12-21T12:10:08+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-21T12:21:09+00:00"
-  },
-  {
-   "id": "7a1e3514154c0dc8",
-   "title": "Turning Point USA event reveals division over the GOP's future",
-   "summary": "At the annual America Fest gathering of Turning Point USA, a division on views for the future of the Republican Party became apparent when Vice President JD Vance faced boos.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6087146/vice-president-jd-vance-faces-jeers-at-turning-point-usa-event",
-   "date": "2026-12-21T12:10:05+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-21T12:21:09+00:00"
   }
  ]
 }

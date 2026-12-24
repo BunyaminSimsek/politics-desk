@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T14:28:19+00:00",
+ "generatedAt": "2026-12-24T14:37:40+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 26
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -167,7 +167,7 @@
  "items": [
   {
    "id": "b6835e37c7c30f55",
-   "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – Europe live",
+   "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
    "summary": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
@@ -250,7 +250,7 @@
   {
    "id": "8a80fcb1bd9c8002",
    "title": "Zelenskyy calls for two-week Christmas ceasefire as Ukraine and Russia accuse each other of violations",
-   "summary": "President proposes extension of 48-hour truces as each side says the other has carried out drone and artillery attacks Ukraine-Russia ceasefire – latest updates The Ukrainian president, Volodymyr Zelenskyy, has called for a series of Christmas ceasefires with…",
+   "summary": "President proposes extension of 48-hour truces as each side says the other has carried out drone and artillery attacks The Ukrainian president, Volodymyr Zelenskyy, has called for a series of Christmas ceasefires with Russia to be extended to a full two…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
    "date": "2026-12-24T13:52:43+00:00",
@@ -328,6 +328,25 @@
    },
    "breaking": false,
    "addedAt": "2026-12-24T14:00:06+00:00"
+  },
+  {
+   "id": "247b330604bcd012",
+   "title": "Union leader concerned about growing reliance on AI translation tools",
+   "summary": "A federal union leader says he's concerned about the government's growing dependence on artificial intelligence for translation, arguing the tools aren't reliable and are being used as a cost-saving measure.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/canada/ottawa/union-leader-concerned-about-growing-reliance-on-ai-translation-tools-9.7474153?cmp=rss",
+   "date": "2026-12-24T13:20:35+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/f2a601fd-8af1-4ccc-82c3-f66eb913acb0,1798118344868/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C449%2C8230%2C4629%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T14:37:40+00:00"
   },
   {
    "id": "fa4845bbad8e1dd8",
@@ -516,7 +535,7 @@
   },
   {
    "id": "3461055e6617dede",
-   "title": "Bernie Farber, former head of Canadian Jewish Congress and prominant anti-hate advocate, dead at 75",
+   "title": "Bernie Farber, former head of Canadian Jewish Congress and prominent anti-hate advocate, dead at 75",
    "summary": "Bernie Farber, the former head of the Canadian Jewish Congress, has died at the age of 75. Farber's passing was announced on social media by the Centre for Israel and Jewish Affairs on Wednesday.",
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/news/canada/ottawa/bernie-farber-dead-at-75-9.7474075?cmp=rss",
@@ -6967,26 +6986,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-21T15:11:07+00:00"
-  },
-  {
-   "id": "b61202da7aa74836",
-   "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
-   "summary": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this winter, as France’s foreign minister made…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
-   "date": "2026-12-21T14:31:15+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Jack Guez/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/810b2a9d5e8862ab2a05c5e2fa0fc7a5ed6fa891/965_0_4827_3861/master/4827.jpg?width=700&quality=85&auto=format&fit=max&s=00fc6ea247d48260e12ec6a6901d3708",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T14:23:49+00:00"
   }
  ]
 }

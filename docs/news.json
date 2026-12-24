@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T05:51:08+00:00",
+ "generatedAt": "2026-12-24T06:00:23+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,50 @@
   }
  ],
  "items": [
+  {
+   "id": "b5f70d54a24d8497",
+   "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+   "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honor their commitments'.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+   "date": "2026-12-24T05:45:04+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T143737Z_1791635741_RC2MDPAXSRQD_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1798090145_b6431b-1798090175.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T143737Z_1791635741_RC2MDPAXSRQD_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1798090145_b6431b-1798090175.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T06:00:23+00:00"
+  },
+  {
+   "id": "17c04131e9b21f04",
+   "title": "Two-day Christmas ceasefire between Ukraine and Russia appears to hold",
+   "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T05:21:40+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T06:00:23+00:00"
+  },
   {
    "id": "78de70c30b4f11eb",
    "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
@@ -351,7 +395,7 @@
   },
   {
    "id": "99a8708e0c9996ec",
-   "title": "Iran war live: Saudi downs Houthi missile, drones as fighting intensifies",
+   "title": "Iran war live: Saudi Arabia downs Houthi missile, drones as fighting rages",
    "summary": "Saudi Arabia says its forces down a Houthi missile and drones as the group claims attacks on three energy sites.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
@@ -3770,7 +3814,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "economy"

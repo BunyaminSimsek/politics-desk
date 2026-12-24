@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T17:10:08+00:00",
+ "generatedAt": "2026-12-24T17:19:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 11
+   "kept": 7
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "a9858620e385be6d",
+   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+   "summary": "Russian President Vladimir Putin said there were \"some minor violations, but they are of no significant consequence\".",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T17:14:35+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T11:00:29+00:00"
+  },
+  {
    "id": "a5389621ee4d406b",
    "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
    "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI…",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/22f75d03f9cfd2af88427e087ce9ab6ea39bb973/293_0_2915_2333/master/2915.jpg?width=700&quality=85&auto=format&fit=max&s=5654b0b320e0cbaaf1a1e0543b677835",
-    "w": 700,
+    "credit": "Photograph: Kiichiro Sato/AP",
     "h": 560,
-    "credit": "Photograph: Kiichiro Sato/AP"
+    "url": "https://i.guim.co.uk/img/media/22f75d03f9cfd2af88427e087ce9ab6ea39bb973/293_0_2915_2333/master/2915.jpg?width=700&quality=85&auto=format&fit=max&s=5654b0b320e0cbaaf1a1e0543b677835",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-24T17:10:08+00:00"
@@ -197,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
-    "w": 1200,
     "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-24T17:10:08+00:00"
@@ -494,26 +514,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-24T13:50:53+00:00"
-  },
-  {
-   "id": "a9858620e385be6d",
-   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-   "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T13:27:00+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-24T11:00:29+00:00"
   },
   {
    "id": "2d15d3ae8bd5b1e2",
@@ -6704,26 +6704,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-21T18:01:53+00:00"
-  },
-  {
-   "id": "7b2c0fbb0f91ddd1",
-   "title": "Joanne Young tells men ‘silence isn’t an option’ when women are abused, after ex-husband given life sentence for drugging and raping her – as it happened",
-   "summary": "Philip Young, a former Conservative councillor, was jailed for life while four other men who abused her at the couple’s Wiltshire home also sentenced Opening the case against Philip Young, Sarah Jones KC, prosecuting, told Winchester Crown court: Outwardly to…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
-   "date": "2026-12-21T17:18:39+00:00",
-   "topic": "toronto",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Hannah McKay/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/9567757abc6e792da6f176a7608a6f8a67fab88f/112_0_2860_2288/master/2860.jpg?width=700&quality=85&auto=format&fit=max&s=57143a0828c5977156715ab38cff2d28",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T09:41:31+00:00"
   }
  ]
 }

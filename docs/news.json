@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T23:08:28+00:00",
+ "generatedAt": "2026-12-24T23:18:07+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -29,7 +29,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/toronto/feed/",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "source": "CTV News",
@@ -180,10 +180,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/3b65f122c5e856a40b84727f1cae8d4063c5dac6/520_0_3659_2929/master/3659.jpg?width=700&quality=85&auto=format&fit=max&s=0d6b12fb446856c2a51fd9861b41dbfc",
-    "w": 700,
+    "credit": "Photograph: Jae C Hong/AP",
     "h": 560,
-    "credit": "Photograph: Jae C Hong/AP"
+    "url": "https://i.guim.co.uk/img/media/3b65f122c5e856a40b84727f1cae8d4063c5dac6/520_0_3659_2929/master/3659.jpg?width=700&quality=85&auto=format&fit=max&s=0d6b12fb446856c2a51fd9861b41dbfc",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-24T23:08:28+00:00"
@@ -386,9 +386,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1.6670394,1704208887000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C2%2C594%2C334%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1.6670394,1704208887000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C2%2C594%2C334%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-24T19:03:07+00:00"
@@ -5114,7 +5114,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "economy"
@@ -6501,25 +6501,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-21T23:55:34+00:00"
-  },
-  {
-   "id": "36b4fa1f22177142",
-   "title": "Liberals' cyberattack messaging 'caused more panic and fear,' Poilievre says",
-   "summary": "Conservative Leader Pierre Poilievre says the federal government has \"caused more panic and fear\" among Canadians in its response to confusion over whether or not consumers would be covered for financial losses from a cyberattack.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/politics/poilievre-criticizes-liberal-cyberattack-messaging-9.7470944?cmp=rss",
-   "date": "2026-12-21T23:09:01+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/0ec4d1e7-314e-4645-b641-a41c9a362190,1797894088717/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C638%2C7899%2C4443%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T23:17:41+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T02:15:30+00:00",
+ "generatedAt": "2026-12-24T02:25:25+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 21
+   "kept": 22
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "366de34bb348de48",
+   "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+   "summary": "Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on protesters in 2024 Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by crossing over the border from India by land, her…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+   "date": "2026-12-24T02:00:38+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/f7dc7d9310ae1e8759de2d42ccda5097c43a7a22/376_0_3945_3156/master/3945.jpg?width=700&quality=85&auto=format&fit=max&s=927fa5804b9bb19351bc8339791acb63",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Daniel Leal-Olivas/POOL AFP/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T02:25:25+00:00"
+  },
   {
    "id": "ea034e7bba6a76af",
    "title": "Venezuelan man shot by ICE in Texas released from federal custody",
@@ -1092,10 +1112,10 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2025/05/Reitree-mortgage.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/20-dollar-bills.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/20-dollar-bills.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200
+    "small": "https://globalnews.ca/wp-content/uploads/2025/05/Reitree-mortgage.jpg?w=640&h=427&crop=1&quality=70&strip=all"
    },
    "breaking": false,
    "addedAt": "2026-12-23T16:36:31+00:00"
@@ -6907,28 +6927,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T02:09:20+00:00"
-  },
-  {
-   "id": "287dfb5fa9b309ab",
-   "title": "Saudi-led coalition releases video of Houthi missile interceptions",
-   "summary": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
-   "date": "2026-12-21T02:25:07+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797819872.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797819872.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T02:37:07+00:00"
   }
  ]
 }

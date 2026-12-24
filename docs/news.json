@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T13:50:53+00:00",
+ "generatedAt": "2026-12-24T14:00:06+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/2c56e9ac6e12a818572d4d1f49e558efae4efac8/346_0_3459_2767/master/3459.jpg?width=700&quality=85&auto=format&fit=max&s=a34a2867e22b3e83398bdf9e9ebcb55a",
-    "w": 700,
+    "credit": "Photograph: Saul Loeb/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Saul Loeb/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/2c56e9ac6e12a818572d4d1f49e558efae4efac8/346_0_3459_2767/master/3459.jpg?width=700&quality=85&auto=format&fit=max&s=a34a2867e22b3e83398bdf9e9ebcb55a",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-24T13:50:53+00:00"
@@ -268,6 +268,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-24T11:00:29+00:00"
+  },
+  {
+   "id": "2d15d3ae8bd5b1e2",
+   "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+   "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T13:22:27+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a98f/live/d6c8b400-ff9a-11f1-83aa-1be806eb3ef7.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a98f/live/d6c8b400-ff9a-11f1-83aa-1be806eb3ef7.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T14:00:06+00:00"
   },
   {
    "id": "fa4845bbad8e1dd8",
@@ -4525,7 +4545,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "economy"
@@ -6947,26 +6967,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-21T14:23:49+00:00"
-  },
-  {
-   "id": "06d1077a8a3fbfd2",
-   "title": "New York governor Kathy Hochul endorses AOC in US Senate race",
-   "summary": "Hochul backs the progressive Democratic congresswoman’s 2028 bid for the upper chamber of Congress New York’s governor, Kathy Hochul, has endorsed Alexandria Ocasio-Cortez in her run for the US Senate , throwing her weight behind the progressive Democratic…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/aoc-senate-race-hochul",
-   "date": "2026-12-21T13:57:40+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: William Volcov/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/63a5262e75126181f1fd7181be7d9c5e49a26a20/616_0_6155_4926/master/6155.jpg?width=700&quality=85&auto=format&fit=max&s=f2de89d6a9ecc96aa59db755aa7ead50",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T14:04:57+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T16:12:13+00:00",
+ "generatedAt": "2026-12-24T16:22:35+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2d3066-1798123622.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2d3066-1798123622.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2d3066-1798123622.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2d3066-1798123622.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-24T16:12:13+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/f3912ba332cbc4ec96521b99066da7a4eb85e4da/159_0_1390_1112/master/1390.jpg?width=700&quality=85&auto=format&fit=max&s=25ea183b29549f0a64a191790beb2c47",
-    "w": 700,
+    "credit": "Photograph: Ben Birchall/PA",
     "h": 560,
-    "credit": "Photograph: Ben Birchall/PA"
+    "url": "https://i.guim.co.uk/img/media/f3912ba332cbc4ec96521b99066da7a4eb85e4da/159_0_1390_1112/master/1390.jpg?width=700&quality=85&auto=format&fit=max&s=25ea183b29549f0a64a191790beb2c47",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-24T16:12:13+00:00"
@@ -219,10 +219,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/d6/7d66b484-f421-50a4-9eb6-4484059d90e9/6b2d42adc4586.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 756,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/d6/7d66b484-f421-50a4-9eb6-4484059d90e9/6b2d42adc4586.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/d6/7d66b484-f421-50a4-9eb6-4484059d90e9/6b2d42adc4586.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/d6/7d66b484-f421-50a4-9eb6-4484059d90e9/6b2d42adc4586.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-24T16:12:13+00:00"
@@ -526,9 +526,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/9b8345f3-4433-4a80-94f3-5b62974b5932,1798127077119/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3843%2C2161%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/9b8345f3-4433-4a80-94f3-5b62974b5932,1798127077119/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3843%2C2161%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-24T13:02:55+00:00"
@@ -4730,7 +4730,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "economy"
@@ -6884,26 +6884,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-21T04:58:32+00:00"
-  },
-  {
-   "id": "c20fec364766edd5",
-   "title": "Will your cash be protected during an AI hack? Conservatives demand clarity",
-   "summary": "A series of AI-enabled hacks across the world have put public focus squarely on the issue of Canada's cybersecurity apparatus.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12201124/cdic-deposit-insurance-cyberattacks/",
-   "date": "2026-12-21T16:20:31+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Pierre-Poilievre-CDIC.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Pierre-Poilievre-CDIC.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T16:25:43+00:00"
   }
  ]
 }

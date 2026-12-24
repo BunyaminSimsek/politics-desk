@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T10:51:03+00:00",
+ "generatedAt": "2026-12-24T11:00:29+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "a9858620e385be6d",
+   "title": "Ukraine and European allies call for 48-hour truce to be extended",
+   "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T10:53:36+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6271/live/0716b9f0-ff81-11f1-8061-f1fe7bbd3e63.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6271/live/0716b9f0-ff81-11f1-8061-f1fe7bbd3e63.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T11:00:29+00:00"
+  },
+  {
    "id": "3a219848e28839e6",
    "title": "US-China trade ‘truce’ extended amid chip law tension | First Thing",
    "summary": "Bill aimed at blocking Beijing’s access to US-manufactured AI tech risks derailing extended agreement. Plus put your tin-foil hats on for the conspiracy theories that ran amok in the US this year Good morning.",
@@ -179,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b5a6fdec459fc05bc7022aec6574722d04016fb4/0_0_4081_3266/master/4081.jpg?width=700&quality=85&auto=format&fit=max&s=bf3c87b14908ee1ac8b80ea7f948a865",
-    "w": 700,
+    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Mandel Ngan/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/b5a6fdec459fc05bc7022aec6574722d04016fb4/0_0_4081_3266/master/4081.jpg?width=700&quality=85&auto=format&fit=max&s=bf3c87b14908ee1ac8b80ea7f948a865",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-24T10:51:03+00:00"
@@ -223,10 +243,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2cdc48df58-1798102088.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2cdc48df58-1798102088.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2cdc48df58-1798102088.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2cdc48df58-1798102088.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-24T10:51:03+00:00"
@@ -406,6 +426,27 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T20:25:09+00:00"
+  },
+  {
+   "id": "46d4dfe17a9bba10",
+   "title": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
+   "summary": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184?cmp=rss",
+   "date": "2026-12-24T09:00:00+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/4e32ae00-9b9f-43e3-8e52-a7a3f3bba1e1,1798038711120/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C387%2C5070%2C2851%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T11:00:29+00:00"
   },
   {
    "id": "17c04131e9b21f04",
@@ -6970,26 +7011,6 @@
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/2e0d509e5659c72bdd7bea8a0ff364de5b26e087/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=8324317406efca6b2510d43e8567c493",
     "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-21T11:15:34+00:00"
-  },
-  {
-   "id": "2f9df41bc49f7f8d",
-   "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
-   "summary": "President's visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
-   "date": "2026-12-21T10:51:04+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T083929Z_1688839212_RC2KBPAW5PMG_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1797766147.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T083929Z_1688839212_RC2KBPAW5PMG_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1797766147.jpg?resize=1200%2C800",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-21T11:15:34+00:00"

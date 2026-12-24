@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T11:29:06+00:00",
+ "generatedAt": "2026-12-24T11:38:21+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,12 +166,32 @@
  ],
  "items": [
   {
+   "id": "5e54e1bb074eb7da",
+   "title": "It should be easier for women to have more babies, says minister – UK politics live",
+   "summary": "Bridget Phillipson calls boosting fertility rate ‘national imperative’ as cost of living prevents people from having larger families Ben Wallace , the Conservative former defence secretary, said he has been told he was scheduled to appear in a court in…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
+   "date": "2026-12-24T11:30:55+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Victoria Jones/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/6d9e065c241429f80a05e88b8d273965cc8a4bef/404_0_4301_3443/master/4301.jpg?width=700&quality=85&auto=format&fit=max&s=d77f274c619901b44f182b9262952ad5",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-24T09:35:53+00:00"
+  },
+  {
    "id": "b6835e37c7c30f55",
    "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
    "summary": "Zelenskyy says 48-hour cessation should be extended to two weeks and ‘it would be even better not to return to war’ Zelenskyy calls for two-week Christmas ceasefire UK prime minister Andy Burnham has joined the leaders of four other European nations and the…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-   "date": "2026-12-24T11:19:09+00:00",
+   "date": "2026-12-24T11:22:13+00:00",
    "topic": "ukraine",
    "region": "world",
    "tags": [
@@ -188,24 +208,23 @@
    "addedAt": "2026-12-24T10:04:03+00:00"
   },
   {
-   "id": "5e54e1bb074eb7da",
-   "title": "It should be easier for women to have more babies, says minister – UK politics live",
-   "summary": "Bridget Phillipson calls boosting fertility rate ‘national imperative’ as cost of living prevents people from having larger families Back to Bridget Phillipson’s interview in the Daily Mail (see 9.16am ), and here are three reports worth reading on declining…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
-   "date": "2026-12-24T11:14:15+00:00",
-   "topic": "europe",
-   "region": "world",
+   "id": "3461055e6617dede",
+   "title": "Bernie Farber, former head of Canadian Jewish Congress and prominant anti-hate advocate, dead at 75",
+   "summary": "Bernie Farber, the former head of the Canadian Jewish Congress, has died at the age of 75. Farber's passing was announced on social media by the Centre for Israel and Jewish Affairs on Wednesday.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/news/canada/ottawa/bernie-farber-dead-at-75-9.7474075?cmp=rss",
+   "date": "2026-12-24T11:12:41+00:00",
+   "topic": "federal",
+   "region": "local",
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Victoria Jones/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/6d9e065c241429f80a05e88b8d273965cc8a4bef/404_0_4301_3443/master/4301.jpg?width=700&quality=85&auto=format&fit=max&s=d77f274c619901b44f182b9262952ad5",
-    "w": 700
+    "url": "https://i.cbc.ca/ais/1.4174463,1759891839000/full/max/0/default.jpg?im=Crop%2Crect%3D%28192%2C132%2C3072%2C1728%29%3B",
+    "credit": "",
+    "caption": ""
    },
    "breaking": false,
-   "addedAt": "2026-12-24T09:35:53+00:00"
+   "addedAt": "2026-12-24T11:38:21+00:00"
   },
   {
    "id": "b860e2d42f00a008",
@@ -4283,7 +4302,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [
     "economy"

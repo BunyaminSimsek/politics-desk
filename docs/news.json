@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T07:14:31+00:00",
+ "generatedAt": "2026-12-25T07:23:48+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 14
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b03f8bc6fa49c74be87db71fc5514f96000b0254/17_0_4178_3342/master/4178.jpg?width=700&quality=85&auto=format&fit=max&s=c963cf564707052c4a02f9e9c02d36ce",
-    "w": 700,
+    "credit": "Illustration: martin rowson/The Guardian",
     "h": 560,
-    "credit": "Illustration: martin rowson/The Guardian"
+    "url": "https://i.guim.co.uk/img/media/b03f8bc6fa49c74be87db71fc5514f96000b0254/17_0_4178_3342/master/4178.jpg?width=700&quality=85&auto=format&fit=max&s=c963cf564707052c4a02f9e9c02d36ce",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-25T07:14:31+00:00"
@@ -6528,26 +6528,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T08:06:03+00:00"
-  },
-  {
-   "id": "1ee0c8d11d93e07a",
-   "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
-   "summary": "President Donald Trump made the announcement Monday in Mar-a-Lago. The rocket company SpaceX said it would donate one share to each account, and CEO Elon Musk said he'd match it with another.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
-   "date": "2026-12-22T07:19:02+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7987x5325+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F26%2Fc3530c7e41aab913e718761d4398%2Fap26355750394839.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7987x5325+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F26%2Fc3530c7e41aab913e718761d4398%2Fap26355750394839.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T07:28:38+00:00"
   }
  ]
 }

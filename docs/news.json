@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T15:03:17+00:00",
+ "generatedAt": "2026-12-25T15:12:30+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 28
+   "kept": 27
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "654caadd14ec1516",
+   "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+   "summary": "Pontiff decries civilian suffering in Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” during his traditional Christmas message while reiterating warnings over the risks associated with…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+   "date": "2026-12-25T14:57:53+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/88cb9226c11a92b9df759fe2717a21e09d5c4adf/1448_423_1764_1411/master/1764.jpg?width=700&quality=85&auto=format&fit=max&s=7602bface06e9b4ea0e0c5fe45c09f21",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Grzegorz Gałązka/SIPA/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-25T15:12:30+00:00"
+  },
   {
    "id": "50d3954eb49b7d54",
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -5797,48 +5817,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T16:11:24+00:00"
-  },
-  {
-   "id": "e10f8cfec76195d2",
-   "title": "Why editors picked U.S. tariffs as the top news story of 2026",
-   "summary": "OTTAWA - The trade conflict with the United States was the one story every Canadian followed in 2026, according to news editors across the country.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/news/why-editors-picked-u-s-tariffs-as-the-top-news-story-of-2026/article_d818d695-888c-57d1-9631-487dc13f14bc.html",
-   "date": "2026-12-22T15:04:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "trade"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/0d/40d90baf-a857-529b-af40-f12ebc86d0ef/6b2a92c94d104.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/0d/40d90baf-a857-529b-af40-f12ebc86d0ef/6b2a92c94d104.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T21:34:13+00:00"
-  },
-  {
-   "id": "f74435f9df480597",
-   "title": "‘Cultural vandalism’: anger at Reform plan to shut town’s museum and gallery",
-   "summary": "Hartlepool council’s money-saving measures could also close a cafe run by young people with special needs A Reform UK council has been accused of “cultural vandalism” after it set in motion plans to shut a town’s museum, art gallery and a cafe run by young…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/22/cultural-vandalism-anger-reform-plan-shut-hartlepool-museum-gallery",
-   "date": "2026-12-22T15:03:49+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mark Brown/The Guardian",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/9fd454027623acd13f9428bdc2ce9d0e428d2f27/206_0_3780_3024/master/3780.jpg?width=700&quality=85&auto=format&fit=max&s=8783ae5461539e72bc7f36ea84b3e47b",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T15:24:01+00:00"
   }
  ]
 }

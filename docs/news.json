@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T21:27:10+00:00",
+ "generatedAt": "2026-12-25T21:36:26+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-25T21:27:10+00:00"
@@ -5311,48 +5311,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-22T22:12:04+00:00"
-  },
-  {
-   "id": "b2c6af96c7878b0c",
-   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T21:32:03+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T15:33:24+00:00"
-  },
-  {
-   "id": "fa578f09cec28edd",
-   "title": "Father tries to build a life in Spain after Israel killed his wife and son",
-   "summary": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-   "date": "2026-12-22T21:31:52+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797974910.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797974910.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T21:43:58+00:00"
   }
  ]
 }

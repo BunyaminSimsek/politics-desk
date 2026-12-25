@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T20:31:42+00:00",
+ "generatedAt": "2026-12-25T20:41:00+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798229693.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798229693.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798229693.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798229693.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-25T20:31:42+00:00"
@@ -199,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2de5ac44b5d-1798170028.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2de5ac44b5d-1798170028.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2de5ac44b5d-1798170028.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2de5ac44b5d-1798170028.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-25T20:31:42+00:00"
@@ -5433,25 +5433,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T21:15:29+00:00"
-  },
-  {
-   "id": "83966beb0e635ace",
-   "title": "Health Canada investigates progesterone pill Prometrium after thousands of complaints",
-   "summary": "While the maker of Prometrium says it has found no issues with the pill, women whose disruptive menopausal symptoms have suddenly returned while taking the medication are demanding answers from health authorities.",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/health/health-canada-investigates-prometrium-progesterone-pill-9.7472171?cmp=rss",
-   "date": "2026-12-22T20:40:53+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/9ca92b3c-e109-4736-9056-6a6db89d5346,1797035113599/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2625%2C1476%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T20:46:38+00:00"
   }
  ]
 }

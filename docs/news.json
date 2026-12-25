@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T04:26:40+00:00",
+ "generatedAt": "2026-12-25T04:35:59+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "c3d252ea22acde81",
+   "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+   "summary": "Cuba denounces Trinidad's decision to downgrade ties, calling it 'total submission' to US policy.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+   "date": "2026-12-25T04:16:29+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2de50d-1798169869.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2de50d-1798169869.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-25T04:35:59+00:00"
+  },
+  {
    "id": "73e33dd25801af2a",
    "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
    "summary": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
@@ -179,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798171092.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798171092.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798171092.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798171092.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-25T04:26:40+00:00"

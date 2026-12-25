@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T12:25:06+00:00",
+ "generatedAt": "2026-12-25T12:34:40+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -5788,7 +5788,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "economy"
@@ -6145,28 +6145,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T14:55:17+00:00"
-  },
-  {
-   "id": "976321b3fca5413a",
-   "title": "UK living standards stagnated in third quarter of year – ONS",
-   "summary": "Figures underline extent of challenge facing Andy Burnham in tackling cost of living crisis Living standards in the UK stagnated in the third quarter of this year, official figures show, underlining the challenge facing Andy Burnham in tackling the cost of…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/22/uk-living-standards-stagnated-in-third-quarter-of-year-ons",
-   "date": "2026-12-22T12:26:31+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Martin Lee/Alamy",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/3172af30eef264bc61c6f7a2080329ce57527524/471_0_4708_3767/master/4708.jpg?width=700&quality=85&auto=format&fit=max&s=59068cffc2130781ed20af7de055ad06",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T12:41:20+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T20:22:19+00:00",
+ "generatedAt": "2026-12-25T20:31:42+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,48 @@
   }
  ],
  "items": [
+  {
+   "id": "34b2e37cd4f12b31",
+   "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+   "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+   "date": "2026-12-25T20:18:38+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798229693.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798229693.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-25T20:31:42+00:00"
+  },
+  {
+   "id": "123cf9b62dcf1388",
+   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+   "date": "2026-12-25T20:12:52+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2de5ac44b5d-1798170028.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2de5ac44b5d-1798170028.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-25T20:31:42+00:00"
+  },
   {
    "id": "5148e8726ec2d0f6",
    "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",

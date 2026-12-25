@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T14:07:18+00:00",
+ "generatedAt": "2026-12-25T14:17:02+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f4a8/live/74032840-0059-11f2-a018-bd4753dcd909.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
     "w": 1200,
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f4a8/live/74032840-0059-11f2-a018-bd4753dcd909.jpg"
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-25T14:07:18+00:00"
@@ -199,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/fe5d6ddc24e1db48fb4fdcc677b6fed82bbcd27b/456_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=50043e254e370f2fea4f3734cedda870",
-    "w": 700,
+    "credit": "Photograph: Geoffrey Swaine/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Geoffrey Swaine/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/fe5d6ddc24e1db48fb4fdcc677b6fed82bbcd27b/456_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=50043e254e370f2fea4f3734cedda870",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-25T14:07:18+00:00"
@@ -219,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/ec5ab098a009cfc494078bde569d8390feed7a99/332_0_4343_3475/master/4343.jpg?width=700&quality=85&auto=format&fit=max&s=3b74ca7afe1061cf17a905ae93b20ff6",
-    "w": 700,
+    "credit": "Photograph: Hollie Adams/Reuters",
     "h": 560,
-    "credit": "Photograph: Hollie Adams/Reuters"
+    "url": "https://i.guim.co.uk/img/media/ec5ab098a009cfc494078bde569d8390feed7a99/332_0_4343_3475/master/4343.jpg?width=700&quality=85&auto=format&fit=max&s=3b74ca7afe1061cf17a905ae93b20ff6",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-25T14:07:18+00:00"
@@ -239,10 +239,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/736c409121061e6b489607ca30bc516f856cadc467b1c87b197062589977180f_0d1582.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 672,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/736c409121061e6b489607ca30bc516f856cadc467b1c87b197062589977180f_0d1582.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/736c409121061e6b489607ca30bc516f856cadc467b1c87b197062589977180f_0d1582.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/736c409121061e6b489607ca30bc516f856cadc467b1c87b197062589977180f_0d1582.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-12-25T14:07:18+00:00"
@@ -5964,26 +5964,6 @@
     "credit": "Photograph: Raul Rubiera/Miami Herald via Getty Images",
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/8153d45380ba2e9572400d5e5e183b59644bb4e3/315_0_2431_1945/master/2431.jpg?width=700&quality=85&auto=format&fit=max&s=e13b701a78ca12aa3e05fb6d2ad23aa1",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-22T14:26:47+00:00"
-  },
-  {
-   "id": "79491d94252154d0",
-   "title": "Sadiq Khan takes powers to overrule councils that block live music venues",
-   "summary": "Exclusive: London mayor says grassroots music venues and pubs have been ‘held back by complex licensing processes’ for too long UK politics live – latest updates London councils could be blocked from banning live music venues under plans from Sadiq Khan to…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/22/sadiq-khan-takes-powers-to-overrule-councils-that-block-live-music-venues",
-   "date": "2026-12-22T14:12:50+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Dan Kitwood/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/074fd54838debfabcbc595ef5373651c84e53462/1509_0_5525_4420/master/5525.jpg?width=700&quality=85&auto=format&fit=max&s=d02ec8e4cacafd08815a5af7a62eb7cc",
     "w": 700
    },
    "breaking": false,

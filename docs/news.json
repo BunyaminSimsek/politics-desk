@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T00:05:10+00:00",
+ "generatedAt": "2026-12-25T00:14:24+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "c81ff290f6882aee",
+   "title": "ICE must disclose location of detainees subject to final removal, judge rules",
+   "summary": "Agency, in an unannounced move, had stopped reporting in September where it was holding those in custody US Immigration and Customs Enforcement (ICE) must disclose where it is holding thousands of detainees who are subject to final deportation orders, a judge…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal",
+   "date": "2026-12-25T00:02:41+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/8fb428c7ed445c41bfb3e363344f324cb5321463/106_0_1235_988/master/1235.jpg?width=700&quality=85&auto=format&fit=max&s=2f5caaa8b906dc468247d0e30c91b667",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Leah Millis/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-25T00:14:24+00:00"
+  },
   {
    "id": "a23bbc384b17f775",
    "title": "In call with Macron, Iranian president rejects cyberattack accusations",
@@ -5171,7 +5193,7 @@
    "source": "The Conversation",
    "url": "https://theconversation.com/build-first-assess-later-the-hidden-risks-of-canadas-rush-to-fast-track-infrastructure-298461",
    "date": "2026-12-22T14:49:41+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [
     "economy"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T15:12:30+00:00",
+ "generatedAt": "2026-12-25T15:21:44+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 6
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -166,6 +166,68 @@
  ],
  "items": [
   {
+   "id": "b2a828b9c7566c7b",
+   "title": "Europe’s far right says it is saving Christmas; but from whom?",
+   "summary": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+   "date": "2026-12-25T15:11:51+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2e0f6a2b-1798180714.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2e0f6a2b-1798180714.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-25T15:21:44+00:00"
+  },
+  {
+   "id": "580f76ca21d6cf1f",
+   "title": "Finland says it likely shot down an armed Russian cruise missile",
+   "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+   "date": "2026-12-25T15:10:00+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T112831Z_1875917162_RC2QDPAZCQN9_RTRMADP_3_UKRAINE-CRISIS-FINLAND-RUSSIA-1798205996.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T112831Z_1875917162_RC2QDPAZCQN9_RTRMADP_3_UKRAINE-CRISIS-FINLAND-RUSSIA-1798205996.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-25T15:21:44+00:00"
+  },
+  {
+   "id": "56be1ab1f4204f5b",
+   "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+   "summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+   "date": "2026-12-25T15:02:20+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e860c8a37-1798211084.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e860c8a37-1798211084.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-25T15:21:44+00:00"
+  },
+  {
    "id": "654caadd14ec1516",
    "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
    "summary": "Pontiff decries civilian suffering in Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” during his traditional Christmas message while reiterating warnings over the risks associated with…",
@@ -177,10 +239,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/88cb9226c11a92b9df759fe2717a21e09d5c4adf/1448_423_1764_1411/master/1764.jpg?width=700&quality=85&auto=format&fit=max&s=7602bface06e9b4ea0e0c5fe45c09f21",
-    "w": 700,
+    "credit": "Photograph: Grzegorz Gałązka/SIPA/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Grzegorz Gałązka/SIPA/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/88cb9226c11a92b9df759fe2717a21e09d5c4adf/1448_423_1764_1411/master/1764.jpg?width=700&quality=85&auto=format&fit=max&s=7602bface06e9b4ea0e0c5fe45c09f21",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-25T15:12:30+00:00"
@@ -330,8 +392,29 @@
    "addedAt": "2026-12-25T13:11:44+00:00"
   },
   {
+   "id": "f4d66383e5f1431d",
+   "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+   "summary": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss",
+   "date": "2026-12-25T12:11:28+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/875cca3d-2621-40e8-a1f7-713a623d14f8,1798199023909/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C316%2C5387%2C3030%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-25T15:21:44+00:00"
+  },
+  {
    "id": "40784f2b002436c9",
-   "title": "Epstein scandal to continue in 2027 with Democrats on attack and Republicans rejecting Trump, experts say",
+   "title": "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
    "summary": "Political and legal experts say voters will want concrete results after passage of Epstein Files Transparency Act II The Jeffrey Epstein controversy is set to continue in 2027 with Democrats going on the offensive and Republicans potentially rejecting an…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",

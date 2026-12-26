@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T15:13:48+00:00",
+ "generatedAt": "2026-12-26T15:23:32+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,9 +177,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/5b4e4f5f-4507-4d47-bb25-67bd93956b59,1798295274246/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C390%2C8325%2C4682%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/5b4e4f5f-4507-4d47-bb25-67bd93956b59,1798295274246/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C390%2C8325%2C4682%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-26T15:13:48+00:00"
@@ -198,13 +198,33 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/3d5e706e85050ec0ca23b6477ce6ec11fa32416e/218_0_2181_1744/master/2181.jpg?width=700&quality=85&auto=format&fit=max&s=969894214026df8999af003b9ab1db79",
-    "w": 700,
+    "credit": "Photograph: Thomas Krych/ZUMA Press Wire/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Thomas Krych/ZUMA Press Wire/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/3d5e706e85050ec0ca23b6477ce6ec11fa32416e/218_0_2181_1744/master/2181.jpg?width=700&quality=85&auto=format&fit=max&s=969894214026df8999af003b9ab1db79",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-26T15:13:48+00:00"
+  },
+  {
+   "id": "079447ef90abf9e1",
+   "title": "John Wayne airport? 90s move to honor Reagan gave foretaste of controversy",
+   "summary": "Trump is furious with Orange county for stripping the western actor’s name for an airport. We’ve been here before Donald Trump is furious at the Orange county board of supervisors for taking John Wayne’s name off a California regional airport.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/27/john-wayne-airport-ronald-reagan-controversy",
+   "date": "2026-12-26T15:00:25+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/600414d3d9957ddfb37b27d58981ed7f90b88f54/389_0_3891_3112/master/3891.jpg?width=700&quality=85&auto=format&fit=max&s=b04e3eb040bf8ce1f32af09491684d03",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Jae C Hong/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-26T15:23:32+00:00"
   },
   {
    "id": "b6f713b0f20844a3",
@@ -785,9 +805,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-26T15:13:48+00:00"
@@ -4844,44 +4864,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T05:36:51+00:00"
-  },
-  {
-   "id": "f3791c94091971ef",
-   "title": "From Milwaukee to Québec City: How the ‘Great Replacement’ conspiracy theory fuels anti-Muslim violence",
-   "summary": "A 19-year-old gunman wearing body armour marked with a swastika recently opened fire on a congregation and shot and killed a volunteer security guard at an Islamic centre in Milwaukee, Wis. He live-streamed his deadly act of violence.",
-   "source": "The Conversation",
-   "url": "https://theconversation.com/from-milwaukee-to-quebec-city-how-the-great-replacement-conspiracy-theory-fuels-anti-muslim-violence-299338",
-   "date": "2026-12-23T15:20:54+00:00",
-   "topic": "toronto",
-   "region": "local",
-   "tags": [
-    "elections",
-    "immigration"
-   ],
-   "kind": "analysis",
-   "image": {
-    "h": 600,
-    "small": "https://images.theconversation.com/files/779963/original/file-20261221-76-2bsurm.jpeg?ixlib=rb-4.1.1&rect=0%2C100%2C1200%2C600&q=45&auto=format&h=668&w=640&fit=clip",
-    "url": "https://images.theconversation.com/files/779963/original/file-20261221-76-2bsurm.jpeg?ixlib=rb-4.1.1&rect=0%2C100%2C1200%2C600&q=45&auto=format&h=668&w=1200&fit=clip",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-23T15:21:07+00:00"
-  },
-  {
-   "id": "2c158ff704a845d5",
-   "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-   "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
-   "date": "2026-12-23T15:15:40+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-23T15:21:07+00:00"
   }
  ]
 }

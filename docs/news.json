@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T13:02:02+00:00",
+ "generatedAt": "2026-12-26T13:11:16+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 24
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -166,9 +166,51 @@
  ],
  "items": [
   {
+   "id": "d641aa3fbebdb68b",
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T13:05:14+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 673,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-25T21:27:10+00:00"
+  },
+  {
+   "id": "88a7d5eb64927db1",
+   "title": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
+   "summary": "Ban comes after government anger over broadcaster’s reporting of attack on Reko Diq mining project Al Jazeera has said the Pakistani government has closed down its bureau in Islamabad, after authorities took issue with the Qatari-owned network’s coverage of a…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+   "date": "2026-12-26T12:58:01+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/2f5e81fa11dcca25d74843fe33dc58f1768158b3/332_0_1666_1333/master/1666.jpg?width=700&quality=85&auto=format&fit=max&s=6c92cd83fda8d659a5ceb370f493f48c",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Muhammad Yousuf/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-26T13:11:16+00:00"
+  },
+  {
    "id": "c73ca9d23d87f4d4",
    "title": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
-   "summary": "Interior minister orders security units to deploy after the Iran-backed group warns residents to stay away from area.",
+   "summary": "Interior minister orders security units to deploy after Iran-backed armed group warns residents to stay away from area.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
    "date": "2026-12-26T12:38:46+00:00",
@@ -177,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-26T13:02:02+00:00"
@@ -530,28 +572,6 @@
    "addedAt": "2026-12-26T09:54:11+00:00"
   },
   {
-   "id": "d641aa3fbebdb68b",
-   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-26T09:35:19+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 673,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-25T21:27:10+00:00"
-  },
-  {
    "id": "6c7c9d769820ed16",
    "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
    "summary": "Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubs Unregulated gambling companies will be banned from sponsoring Premier League clubs as part of a government crackdown on “irresponsible and unaccountable”…",
@@ -583,9 +603,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/aa41a17d-d08f-4abc-8a7a-06b9033c5217,1797370400677/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2768%2C1557%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/aa41a17d-d08f-4abc-8a7a-06b9033c5217,1797370400677/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2768%2C1557%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-26T09:07:14+00:00"

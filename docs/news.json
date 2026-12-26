@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T12:05:35+00:00",
+ "generatedAt": "2026-12-26T12:15:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -180,13 +180,55 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=0de8dfa1dc8001fefe2613b7e11439fc",
-    "w": 700,
+    "credit": "Photograph: Bloomberg/Getty Images",
     "h": 560,
-    "credit": "Photograph: Bloomberg/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=0de8dfa1dc8001fefe2613b7e11439fc",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-26T12:05:35+00:00"
+  },
+  {
+   "id": "2378a4a121f98651",
+   "title": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
+   "summary": "Fox News and Wall Street Journal have ramped up attacks on vice-president – could that open the door to Marco Rubio?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
+   "date": "2026-12-26T12:00:21+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/7c2891253efc3810e6d6a98eec395842925f5313/114_0_4240_3392/master/4240.jpg?width=700&quality=85&auto=format&fit=max&s=2be4abc40615943f716c22dc4bada921",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Kylie Cooper/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-26T12:15:09+00:00"
+  },
+  {
+   "id": "3548b4abe2302185",
+   "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+   "summary": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
+   "date": "2026-12-26T11:50:13+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2305662121-1798284272.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2305662121-1798284272.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-26T12:15:09+00:00"
   },
   {
    "id": "9b05422579fdb08f",
@@ -4936,21 +4978,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T12:11:59+00:00"
-  },
-  {
-   "id": "814476ddf10b918c",
-   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-   "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-   "date": "2026-12-23T12:14:37+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-23T12:21:23+00:00"
   }
  ]
 }

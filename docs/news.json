@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T12:33:53+00:00",
+ "generatedAt": "2026-12-26T12:43:03+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,36 @@
  ],
  "items": [
   {
+   "id": "eedd97e5e8ff7a8d",
+   "title": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
+   "summary": "",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
+   "date": "2026-12-26T12:38:21+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-26T12:43:03+00:00"
+  },
+  {
+   "id": "119e76fcbd4041aa",
+   "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
+   "summary": "The 119th Congress ends with a unanimous passage of a chips export bill and marks the close for the notable legislative careers of Rep. Nancy Pelosi (D-Calif.) and Sen. Mitch McConnell (R-Ky.).",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
+   "date": "2026-12-26T12:38:18+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-26T12:43:03+00:00"
+  },
+  {
    "id": "d49a31c26c12c4b2",
    "title": "As the US threatens Cuba, what are the possible scenarios?",
    "summary": "Analysts say the possibility of US military action against the communist-led country in the near future is 'very real'.",
@@ -177,10 +207,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fa3b2-1798284210.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fa3b2-1798284210.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fa3b2-1798284210.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fa3b2-1798284210.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-26T12:33:53+00:00"
@@ -4916,48 +4946,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T13:18:15+00:00"
-  },
-  {
-   "id": "f7e070f7da68712b",
-   "title": "Israeli forces intensify occupied West Bank raids, arrest dozens",
-   "summary": "Palestinian Prisoners Club says the arrest campaign targeted released prisoners and other citizens.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
-   "date": "2026-12-23T12:42:18+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2adf8296ab-1797971842.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2adf8296ab-1797971842.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-23T13:08:29+00:00"
-  },
-  {
-   "id": "26f6378aa75d3c56",
-   "title": "Voters urged to take caution when taking election advice from AI",
-   "summary": "Canada’s chief electrical officer said Canadians are using AI chatbots to seek information about the electoral process or compare party platforms.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12204079/election-advice-ai/",
-   "date": "2026-12-23T12:36:34+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/7d77cdca1cea0effd39e08aff92da31366cd8ed2a3966892914065d495ce2d99.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/7d77cdca1cea0effd39e08aff92da31366cd8ed2a3966892914065d495ce2d99.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024
-   },
-   "breaking": false,
-   "addedAt": "2026-12-23T12:40:36+00:00"
   }
  ]
 }

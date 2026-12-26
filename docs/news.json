@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T05:04:53+00:00",
+ "generatedAt": "2026-12-26T05:14:12+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -199,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2f3b44672c-1798257476.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2f3b44672c-1798257476.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2f3b44672c-1798257476.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2f3b44672c-1798257476.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-26T05:04:53+00:00"
@@ -5134,28 +5134,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T09:31:30+00:00"
-  },
-  {
-   "id": "cc6e3f7cc8c922e1",
-   "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
-   "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
-   "date": "2026-12-23T05:12:59+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: KCNA VIA KNS/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/eab6e977f5cfc7dc15d7168ca557da03d0bcda9a/0_856_3373_2696/master/3373.jpg?width=700&quality=85&auto=format&fit=max&s=3ebbcd9071baee5b955d2967fc55fd17",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-23T05:27:07+00:00"
   }
  ]
 }

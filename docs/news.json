@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T19:10:31+00:00",
+ "generatedAt": "2026-12-26T19:19:49+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -401,10 +401,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/06/c06220c7-b3f9-5909-8d75-e9353207f365/6b2fe4834a0b1.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/06/c06220c7-b3f9-5909-8d75-e9353207f365/6b2fe4834a0b1.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/06/c06220c7-b3f9-5909-8d75-e9353207f365/6b2fe4834a0b1.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/06/c06220c7-b3f9-5909-8d75-e9353207f365/6b2fe4834a0b1.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-26T19:10:31+00:00"
@@ -463,9 +463,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/5b4e4f5f-4507-4d47-bb25-67bd93956b59,1798295274246/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C390%2C8325%2C4682%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/5b4e4f5f-4507-4d47-bb25-67bd93956b59,1798295274246/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C390%2C8325%2C4682%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-26T15:13:48+00:00"
@@ -1069,9 +1069,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-26T15:13:48+00:00"
@@ -4554,25 +4554,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T19:28:06+00:00"
-  },
-  {
-   "id": "872ae16d946f4cb6",
-   "title": "Spain boycotts 2027 Eurovision contest over Israel's presence",
-   "summary": "Spain will not take part in next year's edition of the Eurovision Song Contest to protest Israel's participation in the event, public broadcaster RTVE said on ‌Wednesday.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/entertainment/spain-boycotts-eurovision-israel-9.7473429?cmp=rss",
-   "date": "2026-12-23T19:12:41+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/8743ad46-905c-454c-970c-71afb98c8ea5,1798051667044/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C282%2C5416%2C3046%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-23T19:18:23+00:00"
   }
  ]
 }

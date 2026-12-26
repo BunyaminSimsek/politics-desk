@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T02:16:32+00:00",
+ "generatedAt": "2026-12-26T02:25:58+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 25
+   "kept": 26
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "50e1ad26ed45185a",
+   "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+   "summary": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+   "date": "2026-12-26T02:14:08+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/049ead7a0d7e01c956d29a0cdff9aee6282467d6/301_0_7212_5773/master/7212.jpg?width=700&quality=85&auto=format&fit=max&s=fb843914f750d54cfe3148aecf25bfd3",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Tomohiro Ohsumi/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-26T02:25:58+00:00"
+  },
   {
    "id": "d641aa3fbebdb68b",
    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",

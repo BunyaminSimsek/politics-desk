@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T13:21:14+00:00",
+ "generatedAt": "2026-12-26T13:30:30+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "Global News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,47 @@
  ],
  "items": [
   {
+   "id": "5df68199cdc84eaa",
+   "title": "Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach",
+   "summary": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971?cmp=rss",
+   "date": "2026-12-26T13:22:13+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/ad4dc5d3-b031-4b1e-93ef-6c00b84eb30e,1798288495000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-26T13:30:30+00:00"
+  },
+  {
+   "id": "88a7d5eb64927db1",
+   "title": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
+   "summary": "Ban comes after government anger over broadcaster’s reporting of attack on Reko Diq mining project Al Jazeera has said the Pakistani government has closed down its bureau in Islamabad, after authorities took issue with the Qatari-owned network’s coverage of a…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+   "date": "2026-12-26T13:18:05+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Muhammad Yousuf/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/2f5e81fa11dcca25d74843fe33dc58f1768158b3/332_0_1666_1333/master/1666.jpg?width=700&quality=85&auto=format&fit=max&s=6c92cd83fda8d659a5ceb370f493f48c",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-26T13:11:16+00:00"
+  },
+  {
    "id": "d641aa3fbebdb68b",
    "title": "Russia resumes strikes across Ukraine after ceasefire ends",
    "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
@@ -199,38 +240,18 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/0d114ef610d60e2017ab22b555831eaa16ac51c4/234_0_2532_2027/master/2532.jpg?width=700&quality=85&auto=format&fit=max&s=1d6e5505cf8c59d8de0b3c716e2de52f",
-    "w": 700,
+    "credit": "Photograph: Austin American-Statesman/Hearst Newspapers/Getty Images",
     "h": 560,
-    "credit": "Photograph: Austin American-Statesman/Hearst Newspapers/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/0d114ef610d60e2017ab22b555831eaa16ac51c4/234_0_2532_2027/master/2532.jpg?width=700&quality=85&auto=format&fit=max&s=1d6e5505cf8c59d8de0b3c716e2de52f",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-26T13:21:14+00:00"
   },
   {
-   "id": "88a7d5eb64927db1",
-   "title": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
-   "summary": "Ban comes after government anger over broadcaster’s reporting of attack on Reko Diq mining project Al Jazeera has said the Pakistani government has closed down its bureau in Islamabad, after authorities took issue with the Qatari-owned network’s coverage of a…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-   "date": "2026-12-26T12:58:01+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Muhammad Yousuf/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/2f5e81fa11dcca25d74843fe33dc58f1768158b3/332_0_1666_1333/master/1666.jpg?width=700&quality=85&auto=format&fit=max&s=6c92cd83fda8d659a5ceb370f493f48c",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T13:11:16+00:00"
-  },
-  {
    "id": "c73ca9d23d87f4d4",
    "title": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
-   "summary": "Interior minister orders security units to deploy after the Iran-backed group warns residents to stay away from area.",
+   "summary": "Interior minister orders security units to deploy after Iran-backed armed group warns residents to stay away from area.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
    "date": "2026-12-26T12:38:46+00:00",
@@ -4906,46 +4927,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T13:36:54+00:00"
-  },
-  {
-   "id": "4d3b0d7ad4c09e5d",
-   "title": "Home Bargains pays out near £60m dividend to one of Britain’s richest families",
-   "summary": "Majority of £58m went to billionaire founder Tom Morris, who set up first store in Liverpool in 1976 One of Britain’s richest families has received a near £60m dividend from Home Bargains, the Liverpool-based budget retailer which has thrived while rivals…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
-   "date": "2026-12-23T13:28:20+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Matthew Ashmore/Alamy",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/dba08bc7fda0610bade1565cbd1135b27cbba1cf/359_0_4799_3840/master/4799.jpg?width=700&quality=85&auto=format&fit=max&s=db81d84ee15e75ff339cb3ef7d1af7d5",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-23T13:36:54+00:00"
-  },
-  {
-   "id": "d03ac56a6e999633",
-   "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
-   "summary": "Beirut is gripped by mounting unrest, with roadblocks, burning tires and escalating political tensions",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
-   "date": "2026-12-23T13:27:48+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/Sequence-99.00_02_23_04.Still001-1798032458.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Sequence-99.00_02_23_04.Still001-1798032458.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-23T13:46:07+00:00"
   }
  ]
 }

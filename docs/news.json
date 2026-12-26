@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T21:22:32+00:00",
+ "generatedAt": "2026-12-26T21:31:45+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "f540fec10f9acd8a",
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T21:21:45+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-26T21:31:45+00:00"
+  },
   {
    "id": "ffa2e99f98af0014",
    "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
@@ -4429,26 +4451,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T21:49:07+00:00"
-  },
-  {
-   "id": "9001110868710e38",
-   "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
-   "summary": "Letter by over 20 Democrats is delivered day after Israel’s new prime minister met with Trump More than 20 Democratic senators are calling on Israel’s new prime minister, Gadi Eisenkot, to lift a ban that keeps critically ill Palestinians in Gaza from…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
-   "date": "2026-12-23T21:29:06+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mahmoud Abu Hamda/Anadolu/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/f5350990aee10429efc0e401151aff0861af1cdd/1052_898_2676_2140/master/2676.jpg?width=700&quality=85&auto=format&fit=max&s=711483e43896f4b663906a3dab1e5a0d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-23T21:39:48+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T17:26:51+00:00",
+ "generatedAt": "2026-12-26T17:36:10+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 49
   },
   {
    "source": "BBC News",
@@ -165,6 +165,25 @@
   }
  ],
  "items": [
+  {
+   "id": "0f6ad2d37a5f17ae",
+   "title": "A wave of local moratoriums is testing Ontario's AI data centre push",
+   "summary": "Seven in 10 Ontarians support a limit on data centres, according to poll by the Angus Reid Institute, while Doug Ford's provincial government is pushing to build more.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/news/canada/toronto/local-moratoriums-testing-data-centre-push-9.7475026?cmp=rss",
+   "date": "2026-12-26T17:29:41+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/3d43ba55-54f7-4c9b-b05f-15e520800bcb,1798301304794/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C374%2C7156%2C4025%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-26T17:36:10+00:00"
+  },
   {
    "id": "50d3954eb49b7d54",
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -509,9 +528,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/ad4dc5d3-b031-4b1e-93ef-6c00b84eb30e,1798288495000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/ad4dc5d3-b031-4b1e-93ef-6c00b84eb30e,1798288495000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-26T13:30:30+00:00"

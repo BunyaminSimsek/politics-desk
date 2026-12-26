@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T10:41:03+00:00",
+ "generatedAt": "2026-12-26T10:50:18+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f9159acff-1798279513.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f9159acff-1798279513.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f9159acff-1798279513.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f9159acff-1798279513.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-26T10:41:03+00:00"
@@ -518,7 +518,7 @@
   },
   {
    "id": "895bc756ad2dcced",
-   "title": "Japan's defence minister admits communication failures over soldier's death",
+   "title": "Japan's defence minister admits failures over soldier's death",
    "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
@@ -4955,26 +4955,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-22T12:41:20+00:00"
-  },
-  {
-   "id": "3664c5095d12e83c",
-   "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
-   "summary": "Albania’s PM Edi Rama tells Reform UK leader to ‘drop the lazy scapegoating’, saying he can ‘feel your stress’ UK politics live – latest updates Nigel Farage has become embroiled in a row with the prime minister of Albania, who accused him of trying to revive…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
-   "date": "2026-12-23T10:47:26+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Composite: Thomas Krych/ZUMA Press Wire/Shutterstock; Dursun Aydemir/Anadolu/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/98244593a6cedef703b8c886478b075b7e3fff3d/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=111ae90bfce7b6bfe8556642916e7bdd",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-23T11:05:49+00:00"
   }
  ]
 }

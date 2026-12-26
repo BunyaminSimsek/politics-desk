@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T14:45:54+00:00",
+ "generatedAt": "2026-12-26T14:55:18+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 49
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -168,7 +168,7 @@
   {
    "id": "b6f713b0f20844a3",
    "title": "Rogers says customer data may have been accessed in cyberattack",
-   "summary": "Rogers says it has identified a cyber security incident that may impact some of its internet and television customers.",
+   "summary": "Rogers says a third party gained unauthorized access to an internal system used by employees serving customers in Ontario, New Brunswick and Newfoundland and Labrador.",
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/",
    "date": "2026-12-26T14:44:14+00:00",
@@ -177,13 +177,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/b12a979a8f5c72254b32186d4f31cac1862625289673597e2b9b9de6a1b97424.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/b12a979a8f5c72254b32186d4f31cac1862625289673597e2b9b9de6a1b97424.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/b12a979a8f5c72254b32186d4f31cac1862625289673597e2b9b9de6a1b97424.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/b12a979a8f5c72254b32186d4f31cac1862625289673597e2b9b9de6a1b97424.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-12-26T14:45:54+00:00"
+  },
+  {
+   "id": "9b05422579fdb08f",
+   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+   "summary": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least a dozen more shortly after a 48-hour Christmas ceasefire ended with…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+   "date": "2026-12-26T14:39:23+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Nikos Kanistras/ZUMA Press Wire/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=700&quality=85&auto=format&fit=max&s=a05b12b9fc6dc241e1f092bda5a30e46",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-26T05:23:25+00:00"
   },
   {
    "id": "8880e91fd7ac62ae",
@@ -444,28 +466,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-26T12:15:09+00:00"
-  },
-  {
-   "id": "9b05422579fdb08f",
-   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-   "summary": "One killed and at least 12 people reported injured after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least a dozen more shortly after a 48-hour Christmas ceasefire ended with Moscow…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-   "date": "2026-12-26T11:31:04+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Nikos Kanistras/ZUMA Press Wire/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=700&quality=85&auto=format&fit=max&s=a05b12b9fc6dc241e1f092bda5a30e46",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T05:23:25+00:00"
   },
   {
    "id": "88e1372a48a79704",
@@ -754,8 +754,8 @@
   },
   {
    "id": "3c322f28f9314da9",
-   "title": "Sudan says Ethiopia ‘aggression’ through RSF is a ‘declaration of war’",
-   "summary": "Ethiopia denies involvement in the war as fighting continues near the Al-Qallabat border crossing in eastern Sudan.",
+   "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+   "summary": "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
    "date": "2026-12-26T07:55:15+00:00",

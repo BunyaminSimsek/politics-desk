@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T13:44:17+00:00",
+ "generatedAt": "2026-12-27T13:53:59+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-27T13:44:17+00:00"
@@ -197,9 +197,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/64960125-6f53-4660-bee1-f41b367df113,1798339198123/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C271%2C5216%2C2934%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/64960125-6f53-4660-bee1-f41b367df113,1798339198123/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C271%2C5216%2C2934%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-27T13:44:17+00:00"
@@ -231,10 +231,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b30e738182c-1798367032.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b30e738182c-1798367032.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b30e738182c-1798367032.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b30e738182c-1798367032.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-27T13:44:17+00:00"
@@ -4262,26 +4262,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-24T14:09:32+00:00"
-  },
-  {
-   "id": "5934d3c30e043bd9",
-   "title": "Trump signs sweeping farm bill into law as Snap cuts delayed",
-   "summary": "President hails legislation that aims to shore up federal safety net for farmers and low-income families Donald Trump has signed a five-year farm bill that aims to expand the use of corn-derived ethanol in gasoline and shore up the federal safety net for…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
-   "date": "2026-12-24T13:49:53+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Saul Loeb/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/2c56e9ac6e12a818572d4d1f49e558efae4efac8/346_0_3459_2767/master/3459.jpg?width=700&quality=85&auto=format&fit=max&s=a34a2867e22b3e83398bdf9e9ebcb55a",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-24T13:50:53+00:00"
   }
  ]
 }

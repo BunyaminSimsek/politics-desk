@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T18:16:03+00:00",
+ "generatedAt": "2026-12-27T18:25:15+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,68 @@
  ],
  "items": [
   {
+   "id": "d2a11d8dc79d9705",
+   "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+   "summary": "Officials said arms store was among targets in Bekaa region, and strikes followed earlier ones against militant group Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation in Israeli…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+   "date": "2026-12-27T18:18:58+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/b55fec81ae2bf88c8955a2ff3b28498fec9a4d3c/1_19_2343_1875/master/2343.jpg?width=700&quality=85&auto=format&fit=max&s=71f91148a793b0fad552142e230bb2db",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-27T18:25:15+00:00"
+  },
+  {
+   "id": "84a82f9be5ea98ef",
+   "title": "Ella Baron on Donald Trump and Cuba – cartoon",
+   "summary": "Continue reading...",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/27/ella-baron-donald-trump-cuba-cartoon",
+   "date": "2026-12-27T18:13:06+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/966888906e41724957a930ff6c5e512033f6d89e/0_9_5996_4798/master/5996.jpg?width=700&quality=85&auto=format&fit=max&s=7656ce6c0f960d09536c1f8d79fdad01",
+    "w": 700,
+    "h": 560,
+    "credit": "Illustration: Ella Baron/The Guardian"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-27T18:25:15+00:00"
+  },
+  {
+   "id": "549a3151e6889afa",
+   "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+   "summary": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+   "date": "2026-12-27T18:04:36+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798394624.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798394624.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-27T18:25:15+00:00"
+  },
+  {
    "id": "96709f96b6a1e58e",
    "title": "Wartime budget leaves Iranian workers facing runaway inflation",
    "summary": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
@@ -179,10 +241,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b31240b4de42-1798382603.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b31240b4de42-1798382603.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b31240b4de42-1798382603.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b31240b4de42-1798382603.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-27T18:16:03+00:00"

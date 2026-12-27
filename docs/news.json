@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T18:25:15+00:00",
+ "generatedAt": "2026-12-27T18:34:42+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b55fec81ae2bf88c8955a2ff3b28498fec9a4d3c/1_19_2343_1875/master/2343.jpg?width=700&quality=85&auto=format&fit=max&s=71f91148a793b0fad552142e230bb2db",
-    "w": 700,
+    "credit": "Photograph: AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/b55fec81ae2bf88c8955a2ff3b28498fec9a4d3c/1_19_2343_1875/master/2343.jpg?width=700&quality=85&auto=format&fit=max&s=71f91148a793b0fad552142e230bb2db",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-27T18:25:15+00:00"
@@ -199,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/966888906e41724957a930ff6c5e512033f6d89e/0_9_5996_4798/master/5996.jpg?width=700&quality=85&auto=format&fit=max&s=7656ce6c0f960d09536c1f8d79fdad01",
-    "w": 700,
+    "credit": "Illustration: Ella Baron/The Guardian",
     "h": 560,
-    "credit": "Illustration: Ella Baron/The Guardian"
+    "url": "https://i.guim.co.uk/img/media/966888906e41724957a930ff6c5e512033f6d89e/0_9_5996_4798/master/5996.jpg?width=700&quality=85&auto=format&fit=max&s=7656ce6c0f960d09536c1f8d79fdad01",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-27T18:25:15+00:00"
@@ -219,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798394624.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798394624.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798394624.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798394624.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-27T18:25:15+00:00"

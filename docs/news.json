@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T08:26:03+00:00",
+ "generatedAt": "2026-12-27T08:35:28+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "f540fec10f9acd8a",
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T08:33:11+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-26T21:31:45+00:00"
+  },
   {
    "id": "706be9c11187cb06",
    "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -281,10 +303,10 @@
    ],
    "kind": "news",
    "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
+    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
-    "w": 1200
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-26T21:50:38+00:00"
@@ -452,28 +474,6 @@
    "addedAt": "2026-12-27T02:49:03+00:00"
   },
   {
-   "id": "f540fec10f9acd8a",
-   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-27T02:07:06+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T21:31:45+00:00"
-  },
-  {
    "id": "09781ebd3ef45923",
    "title": "Large protest against new government in Israel erupts into ‘severe violence’",
    "summary": "Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials and ‘plotting murder’ Israeli police reported “severe violence” as they struggled to calm a large protest against the new Eisenkot government…",
@@ -636,7 +636,7 @@
   },
   {
    "id": "28c784b0fdbae4eb",
-   "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+   "title": "Beirut suspends all flights as protests block roads after Christmas pause",
    "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",

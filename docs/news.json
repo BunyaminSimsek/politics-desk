@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T12:56:44+00:00",
+ "generatedAt": "2026-12-27T13:06:01+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/77bba463057f15d31c548acefdba8ed93b11d5fc/951_0_4733_3789/master/4733.jpg?width=700&quality=85&auto=format&fit=max&s=96329979d00309799d876b373c20d80e",
-    "w": 700,
+    "credit": "Photograph: Nikos Kanistras/ZUMA Press Wire/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Nikos Kanistras/ZUMA Press Wire/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/77bba463057f15d31c548acefdba8ed93b11d5fc/951_0_4733_3789/master/4733.jpg?width=700&quality=85&auto=format&fit=max&s=96329979d00309799d876b373c20d80e",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-27T12:56:44+00:00"
@@ -217,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2023/05/AP23127424791913-1683532561.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2023/05/AP23127424791913-1683532561.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2023/05/AP23127424791913-1683532561.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2023/05/AP23127424791913-1683532561.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-27T12:56:44+00:00"
@@ -548,9 +548,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/25ceecd1-e48a-4494-aa77-f9ebf1a76e79,1797975628167/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/25ceecd1-e48a-4494-aa77-f9ebf1a76e79,1797975628167/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-27T09:03:13+00:00"
@@ -4217,26 +4217,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-24T14:37:40+00:00"
-  },
-  {
-   "id": "fa4845bbad8e1dd8",
-   "title": "They were promised student loan forgiveness. Then nothing happened",
-   "summary": "Despite qualifying for a government program, bureaucratic delays mean public service workers across the country must keep paying Teachers, nurses, social workers and other public service workers across the country who believed they qualified for student loan…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened",
-   "date": "2026-12-24T13:00:25+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Anna Rose Layden/Bloomberg via Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/cefce4a819921887076a7d260999b66bc2b038d0/154_0_2501_2000/master/2501.jpg?width=700&quality=85&auto=format&fit=max&s=963f4c294907f1da03450dbc4e95a926",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-24T13:12:54+00:00"
   }
  ]
 }

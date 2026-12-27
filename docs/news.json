@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T08:54:01+00:00",
+ "generatedAt": "2026-12-27T09:03:13+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,27 @@
   }
  ],
  "items": [
+  {
+   "id": "b786e853ce2c23a5",
+   "title": "Canadian Army testing use of robot dogs for bomb disposal",
+   "summary": "Hunters and their dogs frequent the woods in Central New Brunswick in the fall. But during an exercise in October at CFB Gagetown, Spot the robot dog showed off different skills than a well-bred retriever or beagle.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960?cmp=rss",
+   "date": "2026-12-27T09:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/25ceecd1-e48a-4494-aa77-f9ebf1a76e79,1797975628167/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-27T09:03:13+00:00"
+  },
   {
    "id": "f540fec10f9acd8a",
    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
@@ -4293,27 +4314,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-23T20:25:09+00:00"
-  },
-  {
-   "id": "46d4dfe17a9bba10",
-   "title": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
-   "summary": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184?cmp=rss",
-   "date": "2026-12-24T09:00:00+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/4e32ae00-9b9f-43e3-8e52-a7a3f3bba1e1,1798038711120/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C387%2C5070%2C2851%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-24T11:00:29+00:00"
   }
  ]
 }

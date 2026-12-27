@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T13:06:01+00:00",
+ "generatedAt": "2026-12-27T13:16:00+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,36 @@
  ],
  "items": [
   {
+   "id": "3c8dd16e1023a611",
+   "title": "Rep. Jim Hines discusses the possibility of a U.S. invasion of Cuba",
+   "summary": "NPR's Tamara Keith asks Rep. Jim Himes, D-Conn., about U.S. military exercises near Cuba and the possibility of a U.S. invasion.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-hines-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
+   "date": "2026-12-27T13:01:26+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-27T13:16:00+00:00"
+  },
+  {
+   "id": "a69e3a2d2ae3efc5",
+   "title": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
+   "summary": "Presidents tend to turn to foreign policy in their last years in office. Currently President Trump seems to be focusing on Cuba.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba",
+   "date": "2026-12-27T13:01:23+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-27T13:16:00+00:00"
+  },
+  {
    "id": "e0673e17422fc860",
    "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
@@ -177,10 +207,10 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
-    "w": 1200
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-26T21:50:38+00:00"
@@ -548,9 +578,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/25ceecd1-e48a-4494-aa77-f9ebf1a76e79,1797975628167/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/25ceecd1-e48a-4494-aa77-f9ebf1a76e79,1797975628167/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-27T09:03:13+00:00"

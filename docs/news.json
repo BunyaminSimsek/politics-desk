@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T07:21:04+00:00",
+ "generatedAt": "2026-12-27T07:30:21+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,66 @@
   }
  ],
  "items": [
+  {
+   "id": "00a9f6bf51d2eb9f",
+   "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+   "summary": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+   "date": "2026-12-27T07:17:03+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fb051e6cd-1798287441.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fb051e6cd-1798287441.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-27T07:30:21+00:00"
+  },
+  {
+   "id": "123bb48366d639dd",
+   "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns, prosecutor warns",
+   "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+   "date": "2026-12-27T07:15:17+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/99f1653edf3b97b1bed4d2f8ae16617707ada48f/708_986_2005_1605/master/2005.jpg?width=700&quality=85&auto=format&fit=max&s=87866fade0dfa6b4cd66aae4cf4ded95",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Mohammad Ponir Hossain/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-27T07:30:21+00:00"
+  },
+  {
+   "id": "bea49c1ec8fea12a",
+   "title": "Trump has not lost his power to shape US politics",
+   "summary": "Even as a lame-duck president, he has the capacity to determine the future of the GOP.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
+   "date": "2026-12-27T07:04:44+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2da3a7b92f-1798153127_d96f6f-1798355072.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2da3a7b92f-1798153127_d96f6f-1798355072.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-27T07:30:21+00:00"
+  },
   {
    "id": "a1eeda6c5ad496fd",
    "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
@@ -351,7 +411,7 @@
   },
   {
    "id": "1a37ab14d0f125d7",
-   "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+   "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
    "summary": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",

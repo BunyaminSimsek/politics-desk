@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T23:26:15+00:00",
+ "generatedAt": "2026-12-27T23:35:25+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "f04d63d4d1394592",
+   "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+   "summary": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+   "date": "2026-12-27T23:30:10+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b318e9ead33-1798409886.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b318e9ead33-1798409886.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-27T23:35:25+00:00"
+  },
   {
    "id": "93e9c341a7611600",
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -4296,28 +4316,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-24T23:46:25+00:00"
-  },
-  {
-   "id": "215cb38150293377",
-   "title": "Libya’s eastern commander hands military command to son in succession move",
-   "summary": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-   "date": "2026-12-24T23:28:18+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798154854.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798154854.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-24T23:37:06+00:00"
   }
  ]
 }

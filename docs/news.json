@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T12:19:21+00:00",
+ "generatedAt": "2026-12-27T12:28:34+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -199,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/c26ee4ac17e76cccfb71b9b507cffa752ecda604/2873_1481_5028_4023/master/5028.jpg?width=700&quality=85&auto=format&fit=max&s=b9e87e8bf6b84aef52eb6f60dfb8af9f",
-    "w": 700,
+    "credit": "Photograph: Ronaldo Schemidt/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Ronaldo Schemidt/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/c26ee4ac17e76cccfb71b9b507cffa752ecda604/2873_1481_5028_4023/master/5028.jpg?width=700&quality=85&auto=format&fit=max&s=b9e87e8bf6b84aef52eb6f60dfb8af9f",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-27T12:19:21+00:00"
@@ -4237,28 +4237,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-24T12:44:24+00:00"
-  },
-  {
-   "id": "37762214c3e0f5be",
-   "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-   "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T12:22:55+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3b14/live/d95f6bd0-ff97-11f1-857b-116d6e26972c.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3b14/live/d95f6bd0-ff97-11f1-857b-116d6e26972c.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-24T12:25:37+00:00"
   }
  ]
 }

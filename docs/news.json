@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T12:00:42+00:00",
+ "generatedAt": "2026-12-27T12:10:01+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,48 @@
   }
  ],
  "items": [
+  {
+   "id": "c6c5400cf5e94266",
+   "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+   "summary": "Faster growth, stronger rights, lower energy prices, better productivity and poverty alleviation have offset harsh global forces The UK economy was battered by harsh global forces in 2026, from Donald Trump’s war against Iran to yo-yoing bond markets.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+   "date": "2026-12-27T12:00:52+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/25ead1d38529a6b39cf27833dfd38c5148502507/495_0_4893_3915/master/4893.jpg?width=700&quality=85&auto=format&fit=max&s=1f8f20e57c66373ea51420d548384db8",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Richard A Brooks/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-27T12:10:01+00:00"
+  },
+  {
+   "id": "7ea008eaf5c9777e",
+   "title": "Canada wants a new police force to fight AI-driven financial crimes. Will it help solve our 'dirty money' problem?",
+   "summary": "Bill C-29 aims to create what amounts to a new police force that would focus strictly on crimes committed in cyberspace.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/canada-wants-a-new-police-force-to-fight-ai-driven-financial-crimes-will-it-help-solve-our-dirty-money-problem/article_3b187006-52a2-430b-b0e0-57ebb750882d.html",
+   "date": "2026-12-27T12:00:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/aa/1aabc3b7-bfc3-5c2c-add2-7ae8692224cd/6b2c024cc8e52.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 801,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/aa/1aabc3b7-bfc3-5c2c-add2-7ae8692224cd/6b2c024cc8e52.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-27T12:10:01+00:00"
+  },
   {
    "id": "dbf991f6e4b9941f",
    "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
@@ -4197,26 +4239,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-24T12:25:37+00:00"
-  },
-  {
-   "id": "48538d53237a2d6e",
-   "title": "Nigel Farage to be given taxpayer-funded armed security",
-   "summary": "Move is first time Reform UK leader will have armed protection and comes after he repeatedly said he faced serious threats Nigel Farage will be protected by taxpayer-funded armed security after he repeatedly said he faced serious threats.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security",
-   "date": "2026-12-24T12:02:41+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Carl Court/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/afe059a509e5fc42d170c96aead46d04daac06eb/643_0_6942_5553/master/6942.jpg?width=700&quality=85&auto=format&fit=max&s=71c0a58fc49585e83977a40d4ae73335",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-24T12:06:50+00:00"
   }
  ]
 }

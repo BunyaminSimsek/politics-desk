@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T12:28:34+00:00",
+ "generatedAt": "2026-12-27T12:38:03+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,48 @@
   }
  ],
  "items": [
+  {
+   "id": "e0673e17422fc860",
+   "title": "Hezbollah's top military commander killed in Israeli air strike",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T12:36:21+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-26T21:50:38+00:00"
+  },
+  {
+   "id": "d9f405bed87963eb",
+   "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+   "summary": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
+   "date": "2026-12-27T12:13:07+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2db2141d50c-1798156820.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2db2141d50c-1798156820.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-27T12:38:03+00:00"
+  },
   {
    "id": "c6c5400cf5e94266",
    "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
@@ -598,28 +640,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-27T07:11:50+00:00"
-  },
-  {
-   "id": "e0673e17422fc860",
-   "title": "Hezbollah's top military commander killed in Israeli air strike",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-27T06:48:17+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T21:50:38+00:00"
   },
   {
    "id": "1fefefc8fd97cd11",
@@ -4217,26 +4237,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-24T16:50:54+00:00"
-  },
-  {
-   "id": "f311fa3cf9d58973",
-   "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-   "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T12:35:23+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-24T12:44:24+00:00"
   }
  ]
 }

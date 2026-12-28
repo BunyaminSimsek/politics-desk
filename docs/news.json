@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T17:46:43+00:00",
+ "generatedAt": "2026-12-28T17:55:56+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "Global News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 22
   },
   {
    "source": "The Guardian",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/8099853c06e02d649ed570a425ed6cb366efe74b/744_66_3291_2632/master/3291.jpg?width=700&quality=85&auto=format&fit=max&s=3f1009b49592cd9792bcf67867c9c1ea",
-    "w": 700,
+    "credit": "Photograph: Tasos Katopodis/Getty Images",
     "h": 560,
-    "credit": "Photograph: Tasos Katopodis/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/8099853c06e02d649ed570a425ed6cb366efe74b/744_66_3291_2632/master/3291.jpg?width=700&quality=85&auto=format&fit=max&s=3f1009b49592cd9792bcf67867c9c1ea",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-28T14:00:07+00:00"
@@ -199,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e4b8/live/3046fca0-02c8-11f2-abcf-c1c05d62fe1b.jpg",
-    "w": 1200,
     "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e4b8/live/3046fca0-02c8-11f2-abcf-c1c05d62fe1b.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e4b8/live/3046fca0-02c8-11f2-abcf-c1c05d62fe1b.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e4b8/live/3046fca0-02c8-11f2-abcf-c1c05d62fe1b.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-28T17:46:43+00:00"
@@ -690,10 +690,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/42977a9712a4be149140a8f88cbe7a9f132f8fce/993_446_4603_3682/master/4603.jpg?width=700&quality=85&auto=format&fit=max&s=f94bd515942ed6bd80ed331bc560de42",
-    "w": 700,
+    "credit": "Photograph: Imago/Alamy",
     "h": 560,
-    "credit": "Photograph: Imago/Alamy"
+    "url": "https://i.guim.co.uk/img/media/42977a9712a4be149140a8f88cbe7a9f132f8fce/993_446_4603_3682/master/4603.jpg?width=700&quality=85&auto=format&fit=max&s=f94bd515942ed6bd80ed331bc560de42",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-28T14:47:47+00:00"
@@ -5024,26 +5024,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-25T19:26:05+00:00"
-  },
-  {
-   "id": "c31017e66d7b63ce",
-   "title": "Air attack kills two at Yemen fuel port",
-   "summary": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-   "date": "2026-12-25T17:51:58+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T142840Z_1383231651_RC20FPAES29C_RTRMADP_3_IRAN-CRISIS-YEMEN-TAIZ-1798216165.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T142840Z_1383231651_RC20FPAES29C_RTRMADP_3_IRAN-CRISIS-YEMEN-TAIZ-1798216165.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-25T18:20:24+00:00"
   }
  ]
 }

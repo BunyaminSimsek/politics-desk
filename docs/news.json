@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T14:38:30+00:00",
+ "generatedAt": "2026-12-28T14:47:47+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 25
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -184,6 +184,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T09:17:35+00:00"
+  },
+  {
+   "id": "1512a7422aea16e5",
+   "title": "Bayer to resume early UK access to cancer drugs after VAT lifted",
+   "summary": "Treasury decision to lift tax on free ‘innovative treatments’ comes as UK seeks to attract pharma investment The drug company Bayer has said it will start accepting new patients again on a scheme to give free early access to medicines, after the government…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+   "date": "2026-12-28T14:22:56+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/62054d64e9f984a6463baa547a6b139bf15be537/451_0_3908_3126/master/3908.jpg?width=700&quality=85&auto=format&fit=max&s=9b80cd4d4d09ca5ef99b5566e0921255",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Ina Fassbender/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T14:47:47+00:00"
   },
   {
    "id": "8c9c35a8fcc065a6",
@@ -628,10 +648,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-28T14:38:30+00:00"

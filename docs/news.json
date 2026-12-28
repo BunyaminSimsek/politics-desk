@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T21:15:09+00:00",
+ "generatedAt": "2026-12-28T21:24:51+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "351fff8460b7a3fc",
+   "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+   "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+   "date": "2026-12-28T21:19:24+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Tasos Katopodis/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/8099853c06e02d649ed570a425ed6cb366efe74b/317_0_3402_2721/master/3402.jpg?width=700&quality=85&auto=format&fit=max&s=d0980ed0cbe8082f6ee27476d19debd2",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T14:00:07+00:00"
+  },
   {
    "id": "6726507ac34bc537",
    "title": "Fact check: Old video does not show U.S. strikes on Cuba",
@@ -216,10 +238,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798486778.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798486778.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798486778.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798486778.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-28T21:15:09+00:00"
@@ -442,9 +464,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/d52789cd-c532-4721-bf53-4917176be459,1798482954496/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C519%2C6144%2C3456%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/d52789cd-c532-4721-bf53-4917176be459,1798482954496/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C519%2C6144%2C3456%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-28T19:21:54+00:00"
@@ -650,28 +672,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T18:14:49+00:00"
-  },
-  {
-   "id": "351fff8460b7a3fc",
-   "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-   "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-   "date": "2026-12-28T17:40:38+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Tasos Katopodis/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/8099853c06e02d649ed570a425ed6cb366efe74b/317_0_3402_2721/master/3402.jpg?width=700&quality=85&auto=format&fit=max&s=d0980ed0cbe8082f6ee27476d19debd2",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T14:00:07+00:00"
   },
   {
    "id": "26cf87c73fa284cd",
@@ -1014,9 +1014,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/0a835891-6d17-4239-8653-86feac86a783,1798473935169/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C288%2C5532%2C3111%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/0a835891-6d17-4239-8653-86feac86a783,1798473935169/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C288%2C5532%2C3111%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-28T17:08:38+00:00"
@@ -1756,9 +1756,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/c5efecc4-86b0-466d-8603-d59c48c52785,1798213094557/full/max/0/default.jpg?im=Crop%2Crect%3D%28145%2C169%2C6118%2C3441%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/c5efecc4-86b0-466d-8603-d59c48c52785,1798213094557/full/max/0/default.jpg?im=Crop%2Crect%3D%28145%2C169%2C6118%2C3441%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-28T17:08:38+00:00"

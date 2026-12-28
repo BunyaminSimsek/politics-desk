@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T15:44:05+00:00",
+ "generatedAt": "2026-12-28T15:53:34+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,13 +177,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/e82f41fc8cfdc12120a99acdf8870fd21858bb81/552_0_4229_3384/master/4229.jpg?width=700&quality=85&auto=format&fit=max&s=9527b05d2ef7a0e056a2f442d84dabcf",
-    "w": 700,
+    "credit": "Photograph: Yamil Lage/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Yamil Lage/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/e82f41fc8cfdc12120a99acdf8870fd21858bb81/552_0_4229_3384/master/4229.jpg?width=700&quality=85&auto=format&fit=max&s=9527b05d2ef7a0e056a2f442d84dabcf",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-28T15:44:05+00:00"
+  },
+  {
+   "id": "4daf5c93928443ac",
+   "title": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
+   "summary": "The US has long maintained an anti-Cuba policy and also sought control over the island.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
+   "date": "2026-12-28T15:34:24+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T105000Z_1059004119_RC2XGPABF73V_RTRMADP_3_CUBA-CRISIS-USA-REACTIONS-1798455798.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T105000Z_1059004119_RC2XGPABF73V_RTRMADP_3_CUBA-CRISIS-USA-REACTIONS-1798455798.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T15:53:34+00:00"
   },
   {
    "id": "ef2471ac9801a802",
@@ -421,10 +441,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg",
-    "w": 1200
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-28T09:17:35+00:00"

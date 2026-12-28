@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T07:24:57+00:00",
+ "generatedAt": "2026-12-28T07:34:14+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,88 @@
   }
  ],
  "items": [
+  {
+   "id": "f750d64cc1b4ae88",
+   "title": "Why Netanyahu needs chaos",
+   "summary": "The goal is to bring down the new government but not hold new elections.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
+   "date": "2026-12-28T07:21:08+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T012811Z_508327381_RC2WFPALNHRW_RTRMADP_3_ISRAEL-PROTESTS-1798442346.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T012811Z_508327381_RC2WFPALNHRW_RTRMADP_3_ISRAEL-PROTESTS-1798442346.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T07:34:14+00:00"
+  },
+  {
+   "id": "75085b094d34869a",
+   "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+   "summary": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
+   "date": "2026-12-28T07:20:59+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798442430.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798442430.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T07:34:14+00:00"
+  },
+  {
+   "id": "0e890b89c8744476",
+   "title": "LIVE: Trump says US launched strike against Cuba",
+   "summary": "US President Donald Trump has said the United States has launched a strike against Cuba.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+   "date": "2026-12-28T07:15:58+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3150d8c7bc-1798394072.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3150d8c7bc-1798394072.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T07:34:14+00:00"
+  },
+  {
+   "id": "dedb0708305440b5",
+   "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+   "summary": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+   "date": "2026-12-28T07:11:29+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/hasina-1798441868.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/hasina-1798441868.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T07:34:14+00:00"
+  },
   {
    "id": "93e9c341a7611600",
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -4201,28 +4283,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-25T08:04:08+00:00"
-  },
-  {
-   "id": "9a37798205146c0b",
-   "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-   "summary": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
-   "date": "2026-12-25T07:26:31+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T194514Z_1803686259_RC2GEPAJN6B0_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1798176605.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T194514Z_1803686259_RC2GEPAJN6B0_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1798176605.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-25T07:33:06+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T01:46:31+00:00",
+ "generatedAt": "2026-12-28T01:55:49+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -343,9 +343,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/dc571c91-3e01-4297-8cab-0a1b8c91018d,1798409377545/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C195%2C3742%2C2104%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/dc571c91-3e01-4297-8cab-0a1b8c91018d,1798409377545/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C195%2C3742%2C2104%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-27T23:53:53+00:00"
@@ -671,6 +671,27 @@
    },
    "breaking": false,
    "addedAt": "2026-12-26T21:50:38+00:00"
+  },
+  {
+   "id": "f3c06ab22d8d4f16",
+   "title": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries",
+   "summary": "Ukrainian President Volodymyr Zelenskyy said Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included a 48-hour ceasefire that ended on Christmas Day.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319?cmp=rss",
+   "date": "2026-12-27T17:21:07+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/8fa6c633-1c34-4a39-817f-7e538fd9cf82,1798389906004/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C80%2C4000%2C2250%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T01:55:49+00:00"
   },
   {
    "id": "09781ebd3ef45923",

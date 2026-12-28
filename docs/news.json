@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T11:29:35+00:00",
+ "generatedAt": "2026-12-28T11:38:51+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -65,13 +65,13 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -166,9 +166,29 @@
  ],
  "items": [
   {
+   "id": "4401484799edaf3b",
+   "title": "Bernie Sanders calls for urgent guardrails on AI",
+   "summary": "Senator Bernie Sanders has renewed his calls for the US Congress to pass an immediate AI ‘guardrail regulation’ bill.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
+   "date": "2026-12-28T11:24:12+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798456908.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798456908.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T11:38:51+00:00"
+  },
+  {
    "id": "923da9d9b320de91",
    "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
-   "summary": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the Port of Havana…",
+   "summary": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the port of Havana…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
    "date": "2026-12-28T11:09:04+00:00",
@@ -199,10 +219,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/6d11671ecd87f4852f94051f0d8b063d1e84039f/134_0_526_421/master/526.jpg?width=700&quality=85&auto=format&fit=max&s=6d092536915bfb0b5f40e808903feb27",
-    "w": 700,
+    "credit": "Photograph: @EmbassyCubaAus",
     "h": 560,
-    "credit": "Photograph: @EmbassyCubaAus"
+    "url": "https://i.guim.co.uk/img/media/6d11671ecd87f4852f94051f0d8b063d1e84039f/134_0_526_421/master/526.jpg?width=700&quality=85&auto=format&fit=max&s=6d092536915bfb0b5f40e808903feb27",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-28T11:29:35+00:00"
@@ -239,10 +259,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-28T11:29:35+00:00"
@@ -4395,26 +4415,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-25T12:06:31+00:00"
-  },
-  {
-   "id": "f41d45ff23525632",
-   "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-   "summary": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-   "date": "2026-12-25T11:32:57+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e48e189a9-1798195425.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e48e189a9-1798195425.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-25T11:38:37+00:00"
   }
  ]
 }

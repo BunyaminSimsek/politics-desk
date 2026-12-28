@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T14:28:27+00:00",
+ "generatedAt": "2026-12-28T14:38:30+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -199,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/93a9369842df1323be8b777415e963d56dee0139/509_0_3885_3110/master/3885.jpg?width=700&quality=85&auto=format&fit=max&s=f3cc49e2170f57f4abbd56b6c7b9c794",
-    "w": 700,
+    "credit": "Photograph: Chris McGrath/Getty Images",
     "h": 560,
-    "credit": "Photograph: Chris McGrath/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/93a9369842df1323be8b777415e963d56dee0139/509_0_3885_3110/master/3885.jpg?width=700&quality=85&auto=format&fit=max&s=f3cc49e2170f57f4abbd56b6c7b9c794",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-28T14:28:27+00:00"
@@ -219,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798467057.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798467057.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798467057.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798467057.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-28T14:28:27+00:00"
@@ -292,7 +292,7 @@
   {
    "id": "351fff8460b7a3fc",
    "title": "Cuba’s president accuses US of ‘unjustified’ attack as world leaders condemn strike",
-   "summary": "Miguel Díaz-Canel says his country will ‘do everything in its power to prevent a military escalation’ as he seeks to defuse tensions US attacks Cuba – live updates Why has the US attacked Cuba, and what might happen next?",
+   "summary": "Miguel Díaz-Canel says Havana will ‘do everything in its power’ to prevent escalation as he seeks to defuse tensions US attacks Cuba – live updates Why has the US attacked Cuba?",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
    "date": "2026-12-28T13:51:09+00:00",
@@ -325,9 +325,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/92f66585-f6d1-4458-9f9b-d3f58b8b335a,1798462753395/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C209%2C4025%2C2264%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/92f66585-f6d1-4458-9f9b-d3f58b8b335a,1798462753395/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C209%2C4025%2C2264%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-28T14:28:27+00:00"
@@ -615,6 +615,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T12:25:50+00:00"
+  },
+  {
+   "id": "8164ee95b8e1161e",
+   "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+   "summary": "Israel continues to attack the strip despite the 'ceasefire' as fuel shortages shut off generators at two hospitals.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+   "date": "2026-12-28T11:53:44+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T14:38:30+00:00"
   },
   {
    "id": "f1c3451bf730c00f",

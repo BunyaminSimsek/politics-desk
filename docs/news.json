@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T15:25:25+00:00",
+ "generatedAt": "2026-12-28T15:34:35+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -177,13 +177,55 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/9189a49be6eb4db17d415a23c323b38c59c62d9fe480a9dd79972c32269f099f.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/9189a49be6eb4db17d415a23c323b38c59c62d9fe480a9dd79972c32269f099f.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/9189a49be6eb4db17d415a23c323b38c59c62d9fe480a9dd79972c32269f099f.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/9189a49be6eb4db17d415a23c323b38c59c62d9fe480a9dd79972c32269f099f.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-12-28T15:25:25+00:00"
+  },
+  {
+   "id": "d1be849816d90aea",
+   "title": "US launches strike on Cuba: What we know",
+   "summary": "Cuban officials denounce US strike as unjustified, assert military readiness to repel aggression and defend sovereignty.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
+   "date": "2026-12-28T15:22:57+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261228__E3H88KE__v2__HighRes__TopshotCubaUsPoliticsAttack-1798446218.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261228__E3H88KE__v2__HighRes__TopshotCubaUsPoliticsAttack-1798446218.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T15:34:35+00:00"
+  },
+  {
+   "id": "29aa499d80c0c620",
+   "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+   "summary": "There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attack US attacks Cuba - live updates Why has the US attacked Cuba, and what might happen next?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+   "date": "2026-12-28T15:06:29+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/b8ea7523e34f9d7b48ad7ae32b12ac6ba4e323a2/1009_0_4383_3507/master/4383.jpg?width=700&quality=85&auto=format&fit=max&s=2fb70684eb83a2fa0032a09da0ada8d2",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Yamil Lage/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T15:34:35+00:00"
   },
   {
    "id": "354b82b7a6879912",
@@ -208,7 +250,7 @@
   {
    "id": "14f474f5c3e88498",
    "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-   "summary": "From US ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+   "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
    "source": "NPR",
    "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
    "date": "2026-12-28T15:00:24+00:00",
@@ -259,10 +301,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/ad24915a403eba1652c786cfdc91ec8cf23c395a/103_0_2424_1939/master/2424.jpg?width=700&quality=85&auto=format&fit=max&s=55453744d76a5b5fd8000c8f1ba163d5",
-    "w": 700,
+    "credit": "Photograph: Visions of America, LLC/Alamy",
     "h": 560,
-    "credit": "Photograph: Visions of America, LLC/Alamy"
+    "url": "https://i.guim.co.uk/img/media/ad24915a403eba1652c786cfdc91ec8cf23c395a/103_0_2424_1939/master/2424.jpg?width=700&quality=85&auto=format&fit=max&s=55453744d76a5b5fd8000c8f1ba163d5",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-28T15:25:25+00:00"

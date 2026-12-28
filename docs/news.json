@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T21:05:17+00:00",
+ "generatedAt": "2026-12-28T21:15:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,9 +177,9 @@
    "tags": [],
    "kind": "analysis",
    "image": {
-    "url": "https://i.cbc.ca/ais/b7c90cd8-eb14-41d4-8b54-7c7bf0c0836c,1798491205186/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/b7c90cd8-eb14-41d4-8b54-7c7bf0c0836c,1798491205186/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-28T21:05:17+00:00"
@@ -203,6 +203,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T09:17:35+00:00"
+  },
+  {
+   "id": "6be292d9ba6a4a89",
+   "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+   "summary": "Ousted prime minister seeks to return despite facing death sentence at home.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+   "date": "2026-12-28T20:28:14+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798486778.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798486778.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T21:15:09+00:00"
   },
   {
    "id": "d8f96270d5fb6be1",
@@ -727,9 +747,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/bb6bf26e-de53-49c8-becc-a871a8b87b42,1798465504181/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C542%2C5532%2C3111%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/bb6bf26e-de53-49c8-becc-a871a8b87b42,1798465504181/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C542%2C5532%2C3111%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-28T19:02:19+00:00"
@@ -994,9 +1014,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/0a835891-6d17-4239-8653-86feac86a783,1798473935169/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C288%2C5532%2C3111%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/0a835891-6d17-4239-8653-86feac86a783,1798473935169/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C288%2C5532%2C3111%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-28T17:08:38+00:00"
@@ -1736,9 +1756,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/c5efecc4-86b0-466d-8603-d59c48c52785,1798213094557/full/max/0/default.jpg?im=Crop%2Crect%3D%28145%2C169%2C6118%2C3441%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/c5efecc4-86b0-466d-8603-d59c48c52785,1798213094557/full/max/0/default.jpg?im=Crop%2Crect%3D%28145%2C169%2C6118%2C3441%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-28T17:08:38+00:00"

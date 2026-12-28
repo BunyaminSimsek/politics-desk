@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T18:53:05+00:00",
+ "generatedAt": "2026-12-28T19:02:19+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/a7c1520c6ebeb9b109cb34aaa1ceffa9a27d5344/623_0_6229_4983/master/6229.jpg?width=700&quality=85&auto=format&fit=max&s=5c72a0392bd71de0329a3c8841d19306",
-    "w": 700,
+    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Mandel Ngan/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/a7c1520c6ebeb9b109cb34aaa1ceffa9a27d5344/623_0_6229_4983/master/6229.jpg?width=700&quality=85&auto=format&fit=max&s=5c72a0392bd71de0329a3c8841d19306",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-28T18:53:05+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/2acf45f2cfbf2042b7728d1aede4f5460bfd3433/366_0_3658_2926/master/3658.jpg?width=700&quality=85&auto=format&fit=max&s=3af1f8e43e85e6b754fc4a095c11c244",
-    "w": 700,
+    "credit": "Photograph: DA Varela/EPA",
     "h": 560,
-    "credit": "Photograph: DA Varela/EPA"
+    "url": "https://i.guim.co.uk/img/media/2acf45f2cfbf2042b7728d1aede4f5460bfd3433/366_0_3658_2926/master/3658.jpg?width=700&quality=85&auto=format&fit=max&s=3af1f8e43e85e6b754fc4a095c11c244",
+    "w": 700
    },
    "breaking": true,
    "addedAt": "2026-12-28T18:53:05+00:00"
@@ -490,6 +490,25 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T16:59:21+00:00"
+  },
+  {
+   "id": "1c8e316f326477fc",
+   "title": "What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?",
+   "summary": "As world leaders react to U.S. military strikes on Cuba, U.S. President Donald Trump has cited his administration's push to exert American dominance in the western hemisphere as part of his reasoning for the attack.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/us-strikes-cuba-donroe-doctrine-9.7475552?cmp=rss",
+   "date": "2026-12-28T16:43:33+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/bb6bf26e-de53-49c8-becc-a871a8b87b42,1798465504181/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C542%2C5532%2C3111%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T19:02:19+00:00"
   },
   {
    "id": "db1c5dfefe4330f4",

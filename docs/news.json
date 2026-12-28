@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T10:41:48+00:00",
+ "generatedAt": "2026-12-28T10:51:32+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -143,7 +143,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/americas/rss",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "a60a064d8df0cd39",
+   "title": "US launches ‘precision strike’ against Cuba, Trump says",
+   "summary": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services US attacks Cuba – latest updates Donald Trump has said the ⁠US ​military launched a precision strike on Cuba to “eliminate” the country’s drone…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+   "date": "2026-12-28T10:49:45+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Ramón Espinosa/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/c606f8f0282069346120534e59763c4d7095e2c6/481_0_3872_3098/master/3872.jpg?width=700&quality=85&auto=format&fit=max&s=2f89c2253569e2126cd45dfa1ea54065",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T08:02:14+00:00"
+  },
+  {
    "id": "b9995de1eec15152",
    "title": "Trump says the U.S. has carried out a 'precision strike' on Cuba",
    "summary": "President Donald Trump says the U.S. has launched a military strike on Cuba, a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that has dramatically worsened living conditions for ordinary…",
@@ -177,12 +199,32 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/6fc580f8-2127-4f99-814b-5af8a0e3e8e2,1798452954632/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C23%2C4896%2C2754%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/6fc580f8-2127-4f99-814b-5af8a0e3e8e2,1798452954632/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C23%2C4896%2C2754%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-28T10:41:48+00:00"
+  },
+  {
+   "id": "6016a272b7424989",
+   "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+   "summary": "Cuba’s ambassador to Qatar tells Al Jazeera he strongly condemns US military strikes on Cuba as a ‘crime'.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+   "date": "2026-12-28T10:29:32+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798453749.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798453749.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T10:51:32+00:00"
   },
   {
    "id": "9aec9796a8e0e01d",
@@ -218,10 +260,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26281599040977-1798439195.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26281599040977-1798439195.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26281599040977-1798439195.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26281599040977-1798439195.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-28T10:41:48+00:00"
@@ -280,28 +322,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-28T09:54:52+00:00"
-  },
-  {
-   "id": "a60a064d8df0cd39",
-   "title": "US launches ‘precision strike’ against Cuba, Trump says",
-   "summary": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services US attacks Cuba – latest udpates Donald Trump has said the ⁠US ​military launched a precision strike on Cuba to “eliminate” the country’s drone…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
-   "date": "2026-12-28T09:04:27+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Ramón Espinosa/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/c606f8f0282069346120534e59763c4d7095e2c6/481_0_3872_3098/master/3872.jpg?width=700&quality=85&auto=format&fit=max&s=2f89c2253569e2126cd45dfa1ea54065",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T08:02:14+00:00"
   },
   {
    "id": "165fefaba3ceef46",

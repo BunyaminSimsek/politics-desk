@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T09:36:13+00:00",
+ "generatedAt": "2026-12-28T09:45:30+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -199,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/c606f8f0282069346120534e59763c4d7095e2c6/481_0_3872_3098/master/3872.jpg?width=700&quality=85&auto=format&fit=max&s=2f89c2253569e2126cd45dfa1ea54065",
-    "w": 700,
+    "credit": "Photograph: Ramón Espinosa/AP",
     "h": 560,
-    "credit": "Photograph: Ramón Espinosa/AP"
+    "url": "https://i.guim.co.uk/img/media/c606f8f0282069346120534e59763c4d7095e2c6/481_0_3872_3098/master/3872.jpg?width=700&quality=85&auto=format&fit=max&s=2f89c2253569e2126cd45dfa1ea54065",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-28T08:02:14+00:00"

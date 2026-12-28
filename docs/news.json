@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T06:00:00+00:00",
+ "generatedAt": "2026-12-28T06:09:51+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -733,9 +733,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/8fa6c633-1c34-4a39-817f-7e538fd9cf82,1798389906004/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C80%2C4000%2C2250%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/8fa6c633-1c34-4a39-817f-7e538fd9cf82,1798389906004/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C80%2C4000%2C2250%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-28T01:55:49+00:00"
@@ -4161,26 +4161,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-25T06:46:47+00:00"
-  },
-  {
-   "id": "e1ab7434c1e85e02",
-   "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
-   "summary": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
-   "date": "2026-12-25T06:00:44+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Ohad Zwigenberg/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/a7274c9ab9dac17eb1009b03fd106a7ef8be2bdc/283_0_4104_3285/master/4104.jpg?width=700&quality=85&auto=format&fit=max&s=75e09977ae9f4ba2a4e738eb30ec4d30",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-25T06:09:13+00:00"
   }
  ]
 }

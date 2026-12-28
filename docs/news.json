@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T22:22:29+00:00",
+ "generatedAt": "2026-12-28T22:31:48+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 21
+   "kept": 22
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,43 @@
  ],
  "items": [
   {
+   "id": "221a1d99d0ed8448",
+   "title": "‘We do not want to see another war’: Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba",
+   "summary": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking news email , free app or daily news podcast Australia has opposed Donald Trump’s…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+   "date": "2026-12-28T22:24:45+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/e0b5e7f06f285f12eb09abc2e5104dbd31c42acb/0_376_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=8e4bdd777a281871f97e8b1407fb9d25",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: 2026 Planet Labs PBC/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T22:31:48+00:00"
+  },
+  {
+   "id": "aa48fc3b01de02b6",
+   "title": "Trump made his case for Cuba strikes in press conference",
+   "summary": "In a press conference on Monday, President Trump said that Cuba's weapons arsenal made it an imminent threat, despite lawmakers' arguments to the contrary.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference",
+   "date": "2026-12-28T22:23:02+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-28T22:31:48+00:00"
+  },
+  {
    "id": "5154531f9a08d322",
    "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
    "summary": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
@@ -177,10 +214,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798495120.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798495120.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798495120.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798495120.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-28T22:22:29+00:00"
@@ -197,10 +234,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798494827.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798494827.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798494827.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798494827.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-28T22:22:29+00:00"
@@ -350,7 +387,7 @@
   },
   {
    "id": "716fb665e9b6e0f1",
-   "title": "Pro-Cuba rallies planned across Australia and calls to end Aukus after US strikes on Havana",
+   "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
    "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba?",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
@@ -590,7 +627,7 @@
     "url": "https://i.guim.co.uk/img/media/2acf45f2cfbf2042b7728d1aede4f5460bfd3433/366_0_3658_2926/master/3658.jpg?width=700&quality=85&auto=format&fit=max&s=3af1f8e43e85e6b754fc4a095c11c244",
     "w": 700
    },
-   "breaking": false,
+   "breaking": true,
    "addedAt": "2026-12-28T18:53:05+00:00"
   },
   {

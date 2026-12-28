@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T20:56:00+00:00",
+ "generatedAt": "2026-12-28T21:05:17+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,25 @@
   }
  ],
  "items": [
+  {
+   "id": "6726507ac34bc537",
+   "title": "Fact check: Old video does not show U.S. strikes on Cuba",
+   "summary": "The U.S. launched a military strike on Cuba early Monday morning, but that's not what this video shows. CBC's Fact Check team reviews the old video circulating online and verifies real videos filmed in Havana.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/player/play/9.7475864?cmp=rss",
+   "date": "2026-12-28T20:53:52+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "analysis",
+   "image": {
+    "url": "https://i.cbc.ca/ais/b7c90cd8-eb14-41d4-8b54-7c7bf0c0836c,1798491205186/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-28T21:05:17+00:00"
+  },
   {
    "id": "9aec9796a8e0e01d",
    "title": "Why has the US struck Cuba and what do we know so far?",
@@ -487,7 +506,7 @@
     "url": "https://i.guim.co.uk/img/media/2acf45f2cfbf2042b7728d1aede4f5460bfd3433/366_0_3658_2926/master/3658.jpg?width=700&quality=85&auto=format&fit=max&s=3af1f8e43e85e6b754fc4a095c11c244",
     "w": 700
    },
-   "breaking": true,
+   "breaking": false,
    "addedAt": "2026-12-28T18:53:05+00:00"
   },
   {
@@ -708,9 +727,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/bb6bf26e-de53-49c8-becc-a871a8b87b42,1798465504181/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C542%2C5532%2C3111%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/bb6bf26e-de53-49c8-becc-a871a8b87b42,1798465504181/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C542%2C5532%2C3111%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-28T19:02:19+00:00"
@@ -1178,10 +1197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/dbab5620dc05efb994bb8cdc88ce98be429b2e79/503_30_4341_3472/master/4341.jpg?width=700&quality=85&auto=format&fit=max&s=9277e90c4ada89f1bb29bedc74af8328",
-    "w": 700,
+    "credit": "Photograph: Darren England/AAP",
     "h": 560,
-    "credit": "Photograph: Darren England/AAP"
+    "url": "https://i.guim.co.uk/img/media/dbab5620dc05efb994bb8cdc88ce98be429b2e79/503_30_4341_3472/master/4341.jpg?width=700&quality=85&auto=format&fit=max&s=9277e90c4ada89f1bb29bedc74af8328",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-28T20:56:00+00:00"

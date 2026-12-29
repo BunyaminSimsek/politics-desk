@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T18:56:27+00:00",
+ "generatedAt": "2026-12-29T19:05:59+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "c0f8fc4de1397350",
+   "title": "‘The Americans attacking us won’t help’: Cubans fear bombs will make their lives even harder",
+   "summary": "On the streets of Havana some small entrepreneurs have benefited as state enterprises buckle under US sanctions, but even they are wary of Trump’s intentions In the cool morning breeze flowing off Havana Bay, not far from where a day earlier the US had…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/29/cuba-market-traders-fear-bombs-lives-harder",
+   "date": "2026-12-29T19:04:20+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/b3dcc4ae21ab650cadd9d4fa8a556c79a9a3bdf4/50_0_960_768/master/960.jpg?width=700&quality=85&auto=format&fit=max&s=a3eed63980e60b2bacbbdfbe2f04adb5",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Ruaridh Nicoll/The Guardian"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T19:05:59+00:00"
+  },
+  {
+   "id": "f7240dfc5e2e60c4",
+   "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+   "summary": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+   "date": "2026-12-29T18:57:39+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Henry Nicholls/PA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=37c2176ec850c2760a482a5b48ac3dcc",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T08:49:07+00:00"
+  },
+  {
    "id": "da51f8c07fa1c629",
    "title": "‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US",
    "summary": "Rudimentary weapons would struggle to even reach country defended by world’s most powerful military, experts say US attack on Cuba – latest updates There is a long history of US administrations presenting satellite and photographic evidence to justify…",
@@ -179,13 +221,33 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/88cb3b79c5735eeb7357c066912f99f38c74eff0/622_0_3980_3184/master/3980.jpg?width=700&quality=85&auto=format&fit=max&s=94c6faf0277b5690e20352e821e9e99c",
-    "w": 700,
+    "credit": "Photograph: Leonardo Muñoz/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Leonardo Muñoz/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/88cb3b79c5735eeb7357c066912f99f38c74eff0/622_0_3980_3184/master/3980.jpg?width=700&quality=85&auto=format&fit=max&s=94c6faf0277b5690e20352e821e9e99c",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-29T18:56:27+00:00"
+  },
+  {
+   "id": "f84dcc7b8fd86e1d",
+   "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+   "summary": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+   "date": "2026-12-29T18:52:52+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798570307.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798570307.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T19:05:59+00:00"
   },
   {
    "id": "fe13eb4177b19903",
@@ -193,7 +255,7 @@
    "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Divided and evasive: allies’ response fails credibility test again Are you Cuban?",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "date": "2026-12-29T18:32:35+00:00",
+   "date": "2026-12-29T18:51:19+00:00",
    "topic": "latam",
    "region": "world",
    "tags": [],
@@ -206,6 +268,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T07:25:18+00:00"
+  },
+  {
+   "id": "f706cdee99690a34",
+   "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+   "summary": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+   "date": "2026-12-29T18:51:11+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T111507Z_2111350014_RC2YGPA4J5XM_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798558771.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T111507Z_2111350014_RC2YGPA4J5XM_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798558771.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T19:05:59+00:00"
   },
   {
    "id": "26b295a4abdcf81d",
@@ -383,9 +465,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/c31e3823-a054-4a8c-8563-6c3c3a3776dd,1798557730177/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/c31e3823-a054-4a8c-8563-6c3c3a3776dd,1798557730177/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-29T17:04:16+00:00"
@@ -568,28 +650,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T15:20:45+00:00"
-  },
-  {
-   "id": "f7240dfc5e2e60c4",
-   "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
-   "summary": "Prime minister says UK ‘can’t support’ Trump’s military strikes and is focusing on de-escalation and diplomacy US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba while stopping short of saying…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-   "date": "2026-12-29T14:57:07+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Henry Nicholls/PA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=37c2176ec850c2760a482a5b48ac3dcc",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T08:49:07+00:00"
   },
   {
    "id": "49bcca1c54864390",
@@ -5836,26 +5896,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-26T21:03:47+00:00"
-  },
-  {
-   "id": "d46119c7f25b5568",
-   "title": "Can the US block China’s access to AI chips?",
-   "summary": "Trump says he will sign a bill tightening export controls.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-   "date": "2026-12-26T19:04:00+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798310873.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798310873.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T19:29:30+00:00"
   }
  ]
 }

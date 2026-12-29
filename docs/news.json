@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T16:17:29+00:00",
+ "generatedAt": "2026-12-29T16:27:02+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 6
+   "kept": 4
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -171,7 +171,7 @@
    "summary": "UN secretary general Antonio Guterres says Trump’s use of military force against Cuba is ‘a violation of international law’ Explainer: what next for Cuba’s government? Are you Cuban?",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "date": "2026-12-29T16:03:52+00:00",
+   "date": "2026-12-29T16:21:43+00:00",
    "topic": "latam",
    "region": "world",
    "tags": [],
@@ -186,6 +186,26 @@
    "addedAt": "2026-12-29T07:25:18+00:00"
   },
   {
+   "id": "2322d4560697b4fa",
+   "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
+   "summary": "Analysts say PM Dbeibah and eastern military chief Saddam Haftar are acting to strengthen their own power.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
+   "date": "2026-12-29T16:15:34+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/06/AP26166348007107-1782765981.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/06/AP26166348007107-1782765981.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T16:27:02+00:00"
+  },
+  {
    "id": "2d763a32362f4686",
    "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
    "summary": "Three years after council’s claim led to widespread cuts, revelation that financial projections were wrong has left residents horrified Des Conway recalls the moment Nottingham’s Labour-run city council decided to in effect declare itself bankrupt in November…",
@@ -197,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/aac694b53a356c8d8c3e2c4f577dfa0a4cfbc1f4/809_1190_5050_4042/master/5050.jpg?width=700&quality=85&auto=format&fit=max&s=482677bc68f4ceb4dac234a9d9feb5cf",
-    "w": 700,
+    "credit": "Photograph: Fabio De Paola/The Guardian",
     "h": 560,
-    "credit": "Photograph: Fabio De Paola/The Guardian"
+    "url": "https://i.guim.co.uk/img/media/aac694b53a356c8d8c3e2c4f577dfa0a4cfbc1f4/809_1190_5050_4042/master/5050.jpg?width=700&quality=85&auto=format&fit=max&s=482677bc68f4ceb4dac234a9d9feb5cf",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-29T16:17:29+00:00"
@@ -5734,28 +5754,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-26T16:58:34+00:00"
-  },
-  {
-   "id": "5d35c3f20efe13d1",
-   "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-   "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-   "date": "2026-12-26T16:23:08+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Ahmad Al-Basha/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/9891ce70e9f80f65074ded66062c735a7f2fd3b8/331_0_3308_2647/master/3308.jpg?width=700&quality=85&auto=format&fit=max&s=706eaec7b5c8bfbd2161ec10ee8a13aa",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T16:39:28+00:00"
   }
  ]
 }

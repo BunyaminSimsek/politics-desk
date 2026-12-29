@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T14:05:18+00:00",
+ "generatedAt": "2026-12-29T14:14:44+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "88ae79baa672c7d8",
+   "title": "UK electric car charger rollout slows for second year in a row",
+   "summary": "Firms focus on most profitable locations amid uncertainty over government’s plans for EV sales targets Britain’s rollout of electric car chargers slowed for the second year in a row in 2026, according to data which has raised concerns over the infrastructure…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/dec/29/uk-electric-car-charger-rollout-ev-sales-targets",
+   "date": "2026-12-29T14:00:53+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/9dd26bf5dbf5412c246ddc134adcd0bca751c518/0_0_5806_4645/master/5806.jpg?width=700&quality=85&auto=format&fit=max&s=8bf4362b0856e323a9433cd713099a12",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Christopher Furlong/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T14:14:44+00:00"
+  },
   {
    "id": "fe13eb4177b19903",
    "title": "US attack on Cuba draws global condemnation as Trump threatens further strikes – live",

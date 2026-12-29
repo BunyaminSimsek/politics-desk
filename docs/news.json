@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:36:42+00:00",
+ "generatedAt": "2026-12-29T10:46:07+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,12 +166,32 @@
  ],
  "items": [
   {
+   "id": "467805c2ae773d9b",
+   "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+   "summary": "Households face record annual bill to cover firing up gas plants and turning off windfarms to rebalance network The government’s crisis-hit grid operator is poised to spend almost £5bn to keep the lights on this year after paying high-cost gas plants to take…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+   "date": "2026-12-29T10:36:47+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/f273764fc8fe5f614f905183169177de7997ef5c/462_0_2973_2378/master/2973.jpg?width=700&quality=85&auto=format&fit=max&s=9c639e78c40ca626bd67f7b839e7b4b8",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Richard Saker/The Guardian"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T10:46:07+00:00"
+  },
+  {
    "id": "fe13eb4177b19903",
    "title": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
    "summary": "British foreign secretary says he has seen no evidence to ‘justify this military action in terms of international law’ Explainer: what next for Cuba’s government? Podcast: how far will Trump go? Are you Cuban?",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "date": "2026-12-29T10:18:32+00:00",
+   "date": "2026-12-29T10:27:06+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -239,10 +259,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/f6b166d09158048f47e4b4d2871f9bcccb5278cb/167_2791_3386_2709/master/3386.jpg?width=700&quality=85&auto=format&fit=max&s=ba87562bda29edb7b5b3458ae7b55ba4",
-    "w": 700,
+    "credit": "Photograph: Eric Lee/Reuters",
     "h": 560,
-    "credit": "Photograph: Eric Lee/Reuters"
+    "url": "https://i.guim.co.uk/img/media/f6b166d09158048f47e4b4d2871f9bcccb5278cb/167_2791_3386_2709/master/3386.jpg?width=700&quality=85&auto=format&fit=max&s=ba87562bda29edb7b5b3458ae7b55ba4",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-29T10:05:21+00:00"

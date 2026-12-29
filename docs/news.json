@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T00:31:39+00:00",
+ "generatedAt": "2026-12-29T00:41:04+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/421990957a20e0e374dd3454160506c697b82392/182_0_6155_4924/master/6155.jpg?width=700&quality=85&auto=format&fit=max&s=3d52ed36cd2f39277da04418b6d64fd4",
-    "w": 700,
+    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Mandel Ngan/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/421990957a20e0e374dd3454160506c697b82392/182_0_6155_4924/master/6155.jpg?width=700&quality=85&auto=format&fit=max&s=3d52ed36cd2f39277da04418b6d64fd4",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-29T00:31:39+00:00"
@@ -423,6 +423,23 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T22:22:29+00:00"
+  },
+  {
+   "id": "28ac02a0e9ebe45c",
+   "title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
+   "summary": "NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+   "date": "2026-12-28T21:56:21+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-29T00:41:04+00:00"
   },
   {
    "id": "d03eb077657146b4",
@@ -829,7 +846,7 @@
     "url": "https://i.guim.co.uk/img/media/2acf45f2cfbf2042b7728d1aede4f5460bfd3433/366_0_3658_2926/master/3658.jpg?width=700&quality=85&auto=format&fit=max&s=3af1f8e43e85e6b754fc4a095c11c244",
     "w": 700
    },
-   "breaking": true,
+   "breaking": false,
    "addedAt": "2026-12-28T18:53:05+00:00"
   },
   {
@@ -1263,7 +1280,7 @@
   },
   {
    "id": "414e8f75ab12568e",
-   "title": "Is St Louis a test case for federal oversight of municipal police departments?",
+   "title": "Is St Louis a test case for federal control of city police departments?",
    "summary": "The city is getting $68m it didn’t ask for from the federal government, to fight crime under terms it didn’t agree to St Louis is getting $68m it didn’t ask for from the federal government, to fight crime using equipment it doesn’t want, under terms it didn’t…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/28/st-louis-policing-model-cities-initiative",

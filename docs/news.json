@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T14:23:59+00:00",
+ "generatedAt": "2026-12-29T14:33:17+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/d650960e98cb8a1c46931d80b9ba1265eaf0a15ae0094017aec466fa43ab1818.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/d650960e98cb8a1c46931d80b9ba1265eaf0a15ae0094017aec466fa43ab1818.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/d650960e98cb8a1c46931d80b9ba1265eaf0a15ae0094017aec466fa43ab1818.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/d650960e98cb8a1c46931d80b9ba1265eaf0a15ae0094017aec466fa43ab1818.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-12-29T14:23:59+00:00"
@@ -199,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/2204df87d816a4b71e98ddc3422c947fb985fa75/0_522_2400_1919/master/2400.jpg?width=700&quality=85&auto=format&fit=max&s=9ae4596480d5521580973beeaa71b20a",
-    "w": 700,
+    "credit": "Illustration: Mark Harris/The Guardian",
     "h": 560,
-    "credit": "Illustration: Mark Harris/The Guardian"
+    "url": "https://i.guim.co.uk/img/media/2204df87d816a4b71e98ddc3422c947fb985fa75/0_522_2400_1919/master/2400.jpg?width=700&quality=85&auto=format&fit=max&s=9ae4596480d5521580973beeaa71b20a",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-29T14:23:59+00:00"
@@ -299,10 +299,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Ramón Espinosa/AP",
+    "url": "https://i.guim.co.uk/img/media/3925fb4fe450b022925f3c50bbfa65ed4c213d08/803_400_4180_3344/master/4180.jpg?width=700&quality=85&auto=format&fit=max&s=dc9766069b8ed7e7a6430c29b5ab2fef",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/3c30d0ead2ec3e5b912bb305f84e647766bb6ff1/799_0_4285_3430/master/4285.jpg?width=700&quality=85&auto=format&fit=max&s=ce4f77946b4631f75c77c484dc33e277",
-    "w": 700
+    "credit": "Photograph: Ramón Espinosa/AP"
    },
    "breaking": false,
    "addedAt": "2026-12-29T13:08:00+00:00"

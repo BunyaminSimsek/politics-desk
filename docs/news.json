@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T05:32:21+00:00",
+ "generatedAt": "2026-12-29T05:41:33+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 21
+   "kept": 22
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -143,7 +143,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/americas/rss",
    "ok": true,
-   "kept": 18
+   "kept": 19
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,46 @@
   }
  ],
  "items": [
+  {
+   "id": "9ec746bbfb84c320",
+   "title": "The world reacts to US strikes on Cuba – video",
+   "summary": "In Havana, thousands of Cubans took to the streets to denounce Monday's US strike on a military facility and vow to resist any further military action by Washington.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/video/2026/dec/29/the-world-reacts-to-us-strikes-on-cuba-video",
+   "date": "2026-12-29T05:35:03+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/d7646ac65c00b764be3e33faa627adb1e581862b/464_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=d4fb5bedfb9c2ad50692722d5abf31c0",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: NurPhoto/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T05:41:33+00:00"
+  },
+  {
+   "id": "f5fd289000c9cb86",
+   "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+   "summary": "China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+   "date": "2026-12-29T05:34:15+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/7423bf7599e741454ececadb104bc2fb63049b3f/573_0_2232_1786/master/2232.jpg?width=700&quality=85&auto=format&fit=max&s=af304a455cce90397e37041cd9959af2",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Ernesto Mastrascusa/EPA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T05:41:33+00:00"
+  },
   {
    "id": "9aec9796a8e0e01d",
    "title": "Why has the US struck Cuba and what do we know so far?",
@@ -207,8 +247,8 @@
   },
   {
    "id": "206b8fc0d6e0e469",
-   "title": "Temperatures soar past 40C as Victoria and SA face catastrophic fire conditions ahead of cool change",
-   "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Temperatures have climbed above 40C, with damaging winds over 100km/h, as Victoria and…",
+   "title": "‘Take shelter now’: out-of-control bushfires rage in Victoria and SA as temperatures soar",
+   "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
    "date": "2026-12-29T04:09:26+00:00",
@@ -217,10 +257,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Michael Currie/AAP",
+    "url": "https://i.guim.co.uk/img/media/5de8cd44b307862178318e3855b593a477059d4b/388_0_3883_3107/master/3883.jpg?width=700&quality=85&auto=format&fit=max&s=4d22f727391025685cebeb25e6a7c47f",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/26b7c32483f8d0bd8e2e12ab518e289469ab0907/824_74_3946_3159/master/3946.jpg?width=700&quality=85&auto=format&fit=max&s=55fb97b0afc1136133b7ae39865f4068",
-    "w": 700
+    "credit": "Photograph: Michael Currie/SOPA Images/Shutterstock"
    },
    "breaking": false,
    "addedAt": "2026-12-28T23:09:13+00:00"
@@ -281,10 +321,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/dfba/live/dd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg",
-    "w": 1200,
     "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/dfba/live/dd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/dfba/live/dd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/dfba/live/dd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-29T05:32:21+00:00"
@@ -382,10 +422,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ee53/live/c304cdb0-0322-11f2-b462-6bbda1ac84cb.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ee53/live/c304cdb0-0322-11f2-b462-6bbda1ac84cb.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ee53/live/c304cdb0-0322-11f2-b462-6bbda1ac84cb.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ee53/live/c304cdb0-0322-11f2-b462-6bbda1ac84cb.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-29T05:32:21+00:00"
@@ -798,10 +838,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-29T05:32:21+00:00"

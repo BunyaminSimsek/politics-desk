@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T20:23:29+00:00",
+ "generatedAt": "2026-12-29T20:33:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,13 +177,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/e486f651ee3c5a0507021e56e1c2b0eeb1080cfa405a866eb3e3d18beb63e8de.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/e486f651ee3c5a0507021e56e1c2b0eeb1080cfa405a866eb3e3d18beb63e8de.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/e486f651ee3c5a0507021e56e1c2b0eeb1080cfa405a866eb3e3d18beb63e8de.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/e486f651ee3c5a0507021e56e1c2b0eeb1080cfa405a866eb3e3d18beb63e8de.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-12-29T20:23:29+00:00"
+  },
+  {
+   "id": "fe13eb4177b19903",
+   "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+   "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack on Cuba Are you Cuban?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+   "date": "2026-12-29T20:20:29+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Spencer Platt/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=700&quality=85&auto=format&fit=max&s=6d327d5f0e040748174aee6b0ffa9d0a",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T07:25:18+00:00"
   },
   {
    "id": "e07cd53654b58d4b",
@@ -197,9 +217,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/6dc284df-c633-4fe7-8e57-942cc2169da9,1798574893330/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C7256%2C4081%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/6dc284df-c633-4fe7-8e57-942cc2169da9,1798574893330/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C7256%2C4081%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-29T20:23:29+00:00"
@@ -216,10 +236,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/e0f73c8af45a1d8c850e4c7a468a5b4846b7e4ec/407_0_4169_3334/master/4169.jpg?width=700&quality=85&auto=format&fit=max&s=82c5ac5bc2ce3a849c70944aa612a7c8",
-    "w": 700,
+    "credit": "Photograph: J Scott Applewhite/AP",
     "h": 560,
-    "credit": "Photograph: J Scott Applewhite/AP"
+    "url": "https://i.guim.co.uk/img/media/e0f73c8af45a1d8c850e4c7a468a5b4846b7e4ec/407_0_4169_3334/master/4169.jpg?width=700&quality=85&auto=format&fit=max&s=82c5ac5bc2ce3a849c70944aa612a7c8",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-29T20:23:29+00:00"
@@ -236,9 +256,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/053e5bdc-481f-49b0-ba48-fe8b1a28d183,1798573797327/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/053e5bdc-481f-49b0-ba48-fe8b1a28d183,1798573797327/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-29T20:23:29+00:00"
@@ -255,33 +275,13 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798574437.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798574437.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798574437.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798574437.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-29T20:23:29+00:00"
-  },
-  {
-   "id": "fe13eb4177b19903",
-   "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
-   "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack on Cuba Are you Cuban?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "date": "2026-12-29T19:57:08+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Spencer Platt/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=700&quality=85&auto=format&fit=max&s=6d327d5f0e040748174aee6b0ffa9d0a",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T07:25:18+00:00"
   },
   {
    "id": "519e518a2229ac30",
@@ -295,10 +295,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-29T20:23:29+00:00"
@@ -529,7 +529,7 @@
   {
    "id": "6fb007e68411fe8f",
    "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
-   "summary": "Ben Shapiro and Steve Bannon question US military action, though Fox News conservatives remain supportive Prominent conservative media personalities, many of whom have broken with Donald Trump over his ongoing and unpopular war against Iran , reacted…",
+   "summary": "Ben Shapiro and Steve Bannon question US military action, though Fox News conservatives remain supportive US attack on Cuba – latest updates Prominent conservative media personalities, many of whom have broken with Donald Trump over his ongoing and unpopular…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response",
    "date": "2026-12-29T18:55:49+00:00",
@@ -984,7 +984,7 @@
     "credit": "",
     "url": "https://i.cbc.ca/ais/77cfeafd-304b-41db-ae56-8d240b1d37c2,1798558749547/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C62%2C1024%2C576%29%3B"
    },
-   "breaking": true,
+   "breaking": false,
    "addedAt": "2026-12-29T16:07:42+00:00"
   },
   {

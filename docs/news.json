@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T07:53:21+00:00",
+ "generatedAt": "2026-12-29T08:02:42+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -171,16 +171,16 @@
    "summary": "Some world leaders frame strikes a violation of international law as attacks trigger celebrations in Miami and protests in other cities Full report: Cuba’s leader says country will not surrender Explainer: what next for Cuba’s government?",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "date": "2026-12-29T07:39:45+00:00",
+   "date": "2026-12-29T07:42:52+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Chandan Khanna/AFP/Getty Images",
+    "url": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=700&quality=85&auto=format&fit=max&s=6e4e72f761c09aa35bc58e8d5fb211c6",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/f6a8f13f6609f4ef05a9c3f13a147916b2cf6c02/170_0_3151_2521/master/3151.jpg?width=700&quality=85&auto=format&fit=max&s=1e71f2c3749e2caaa64526ec2c55db17",
-    "w": 700
+    "credit": "Photograph: Sven Creutzmann/Mambo Photo/Getty Images"
    },
    "breaking": false,
    "addedAt": "2026-12-29T07:25:18+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b32c170-1798488433.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b32c170-1798488433.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b32c170-1798488433.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b32c170-1798488433.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-29T07:53:21+00:00"
@@ -5580,26 +5580,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-26T09:07:14+00:00"
-  },
-  {
-   "id": "3c322f28f9314da9",
-   "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
-   "summary": "Ethiopia denies involvement in the war as fighting continues near the al-Qallabat border crossing in eastern Sudan.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-   "date": "2026-12-26T07:55:15+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f6eeedcff-1798270702.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f6eeedcff-1798270702.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T08:20:35+00:00"
   }
  ]
 }

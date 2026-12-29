@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T15:10:42+00:00",
+ "generatedAt": "2026-12-29T15:20:45+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -197,13 +197,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/14d0/live/829f7f80-0373-11f2-b462-6bbda1ac84cb.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/14d0/live/829f7f80-0373-11f2-b462-6bbda1ac84cb.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/14d0/live/829f7f80-0373-11f2-b462-6bbda1ac84cb.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/14d0/live/829f7f80-0373-11f2-b462-6bbda1ac84cb.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-29T15:10:42+00:00"
+  },
+  {
+   "id": "a3c30e6f1389c301",
+   "title": "‘It teaches you patience’: the identical twins taking over the US Senate in 2027",
+   "summary": "Four legislators who are identical twins will be in the Senate next year. Did their twin status give them an electoral advantage?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/29/identical-twins-senate-2027",
+   "date": "2026-12-29T15:00:02+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/8c304ecccb0933d7d7ce4cd434d2736fb76d4b54/0_432_2400_1919/master/2400.jpg?width=700&quality=85&auto=format&fit=max&s=a6b57616bca52a85a0a5b9a2948286b8",
+    "w": 700,
+    "h": 560,
+    "credit": "Illustration: Guardian Design / Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T15:20:45+00:00"
   },
   {
    "id": "f7240dfc5e2e60c4",
@@ -846,7 +866,7 @@
   {
    "id": "61864d285a15fc22",
    "title": "Trump faces pressure to provide evidence Cuba posed enough threat to justify strikes",
-   "summary": "The White House faces renewed pressure to provide evidence that Cuba posed a threat to the United States serious enough to justify Monday's airstrikes, as Democrats challenge President Donald Trump's rationale and American allies call for restraint.",
+   "summary": "The White House faces renewed pressure to provide evidence that Cuba posed a threat to the United States serious enough to justify Monday's airstrikes, as Democrats challenge U.S. President Donald Trump's rationale and American allies call for restraint.",
    "source": "CBC World",
    "url": "https://www.cbc.ca/news/world/trumps-faces-mounting-questions-cuba-9.7476144?cmp=rss",
    "date": "2026-12-29T09:35:37+00:00",
@@ -5716,26 +5736,6 @@
     "h": 800,
     "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_0618-1797629280.jpeg?resize=640%2C427",
     "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_0618-1797629280.jpeg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T15:42:29+00:00"
-  },
-  {
-   "id": "75ad73475198c7b6",
-   "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-   "summary": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-   "date": "2026-12-26T15:13:38+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798298035.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798298035.jpg?quality=80&resize=1200%2C800",
     "w": 1200
    },
    "breaking": false,

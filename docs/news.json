@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T20:03:05+00:00",
+ "generatedAt": "2026-12-29T20:13:45+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -168,10 +168,10 @@
   {
    "id": "fe13eb4177b19903",
    "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
-   "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Divided and evasive: allies’ response fails credibility test again Are you Cuban?",
+   "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack on Cuba Are you Cuban?",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "date": "2026-12-29T19:42:25+00:00",
+   "date": "2026-12-29T19:57:08+00:00",
    "topic": "latam",
    "region": "world",
    "tags": [],
@@ -289,7 +289,7 @@
   {
    "id": "af9e01cae359fdc1",
    "title": "UN Security Council members spar over US strike on Cuba, international law",
-   "summary": "China and Russia were among the members warning that the US was destabilising the international order with Cuba attack.",
+   "summary": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
    "date": "2026-12-29T19:15:05+00:00",
@@ -329,7 +329,7 @@
   {
    "id": "762137993d868c7e",
    "title": "US isolated as UN security council members condemn attack on Cuba",
-   "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of…",
+   "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
    "date": "2026-12-29T19:06:27+00:00",
@@ -348,8 +348,8 @@
   },
   {
    "id": "c0f8fc4de1397350",
-   "title": "‘The Americans attacking us won’t help’: Cubans fear bombs will make their lives even harder",
-   "summary": "On the streets of Havana some small entrepreneurs have benefited as state enterprises buckle under US sanctions, but even they are wary of Trump’s intentions In the cool morning breeze flowing off Havana Bay, not far from where a day earlier the US had…",
+   "title": "‘Attacking doesn’t mean help’: Cubans fear bombs will make their lives even harder",
+   "summary": "On the streets of Havana some small entrepreneurs have benefited as state enterprises buckle under US sanctions, but even they are wary of Trump’s intentions • US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/29/cuba-market-traders-fear-bombs-lives-harder",
    "date": "2026-12-29T19:04:20+00:00",
@@ -725,10 +725,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/8808fe7cb2b7185eb253c5f19d7b164d2aad4cb9/53_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=7d9278c7d1e73885a4e7668d0cdd0ef5",
-    "w": 700,
+    "credit": "Photograph: Fabio De Paola/The Guardian",
     "h": 560,
-    "credit": "Photograph: Fabio De Paola/The Guardian"
+    "url": "https://i.guim.co.uk/img/media/8808fe7cb2b7185eb253c5f19d7b164d2aad4cb9/53_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=7d9278c7d1e73885a4e7668d0cdd0ef5",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-29T16:17:29+00:00"
@@ -862,9 +862,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/77cfeafd-304b-41db-ae56-8d240b1d37c2,1798558749547/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C62%2C1024%2C576%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/77cfeafd-304b-41db-ae56-8d240b1d37c2,1798558749547/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C62%2C1024%2C576%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-29T16:07:42+00:00"
@@ -1155,20 +1155,20 @@
   },
   {
    "id": "604172a0e09d13f6",
-   "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-   "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+   "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+   "summary": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
    "source": "NPR",
    "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
    "date": "2026-12-29T11:20:54+00:00",
-   "topic": "us",
+   "topic": "latam",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4270x2847+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F01%2F8896809b44e19dbfae40e16bf788%2Fap26363593997932.jpg",
+    "w": 1200,
     "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4896x3264+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F74%2F55%2Fa8f4818748288e88b537ed6bd102%2Fap26362544665398.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4896x3264+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F74%2F55%2Fa8f4818748288e88b537ed6bd102%2Fap26362544665398.jpg",
-    "w": 1200
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4270x2847+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F01%2F8896809b44e19dbfae40e16bf788%2Fap26363593997932.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-29T11:33:14+00:00"
@@ -2361,9 +2361,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/1.7520322,1745851075000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C4032%2C2268%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/1.7520322,1745851075000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C4032%2C2268%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-29T16:07:42+00:00"

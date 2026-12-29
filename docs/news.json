@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T21:20:34+00:00",
+ "generatedAt": "2026-12-29T21:29:55+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "ecbcb05fb2db8ca0",
+   "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+   "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+   "date": "2026-12-29T21:16:47+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/59d950df6de16ea1d95151d808a5f653b4586da4/1336_385_5500_4402/master/5500.jpg?width=700&quality=85&auto=format&fit=max&s=5a5c7915b0ed4c93068e467643330bc3",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Omar Ashtawy/HL/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T17:13:57+00:00"
+  },
   {
    "id": "fe13eb4177b19903",
    "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
@@ -745,26 +765,6 @@
     "credit": "Photograph: Patrick T Fallon/AFP/Getty Images",
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/b86cf5e8fefa7e59ccead46dea02cc56c32aa3b0/1205_0_6025_4820/master/6025.jpg?width=700&quality=85&auto=format&fit=max&s=5b670d4c9e522ecc886e904c531ffbbc",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T17:13:57+00:00"
-  },
-  {
-   "id": "ecbcb05fb2db8ca0",
-   "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-   "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-   "date": "2026-12-29T16:58:14+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Eyad Baba/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/3ac05992266094b0bfba72bcf7d0f70607a9051b/480_0_4800_3840/master/4800.jpg?width=700&quality=85&auto=format&fit=max&s=85cef7cbd89c9ecc8f6638c4740b4865",
     "w": 700
    },
    "breaking": false,
@@ -6151,28 +6151,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-26T22:55:39+00:00"
-  },
-  {
-   "id": "d4d2be5c086cc3de",
-   "title": "Poland and Finland report new Russian military airspace violations",
-   "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-   "date": "2026-12-26T21:25:48+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b29bfb9-1797898169.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b29bfb9-1797898169.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T21:40:57+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T05:03:58+00:00",
+ "generatedAt": "2026-12-29T05:13:53+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 21
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -168,7 +168,7 @@
   {
    "id": "692a252905535e7f",
    "title": "What next for Cuba’s government?",
-   "summary": "Trump has made no secret of his desire for regime change – but that may be more difficult to achieve than he thinks For decades the bearded, cigar-puffing revolutionary Fidel Castro was the most powerful and recognisable face of Cuba’s communist regime, and…",
+   "summary": "Trump has made no secret of his desire for regime change – but that may be more difficult to achieve than he thinks US attacks Cuba – live updates For decades the bearded, cigar-puffing revolutionary Fidel Castro was the most powerful and recognisable face of…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/29/what-next-cuba-government-usa-trump-miguel-diaz-canel",
    "date": "2026-12-29T05:00:41+00:00",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/8b8992ac774b34b8ebb3eb6af5588b91d7534c5d/659_27_3797_3039/master/3797.jpg?width=700&quality=85&auto=format&fit=max&s=54967e839bedecf83223a972f379cc39",
-    "w": 700,
+    "credit": "Photograph: Adalberto Roque/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Adalberto Roque/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/8b8992ac774b34b8ebb3eb6af5588b91d7534c5d/659_27_3797_3039/master/3797.jpg?width=700&quality=85&auto=format&fit=max&s=54967e839bedecf83223a972f379cc39",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-29T05:03:58+00:00"
@@ -5414,28 +5414,6 @@
     "h": 800,
     "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798262159.jpg?quality=80&resize=640%2C427",
     "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798262159.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T05:51:32+00:00"
-  },
-  {
-   "id": "895bc756ad2dcced",
-   "title": "Japan's defence minister admits failures over soldier's death",
-   "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-26T05:10:00+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg",
     "w": 1200
    },
    "breaking": false,

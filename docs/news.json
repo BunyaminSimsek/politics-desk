@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T07:06:47+00:00",
+ "generatedAt": "2026-12-29T07:16:05+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -53,7 +53,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
    "ok": true,
-   "kept": 10
+   "kept": 12
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "4fb9e9e28be89d55",
+   "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+   "summary": "Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington's military actions.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
+   "date": "2026-12-29T07:05:12+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261229__E3KB8C3__v1__HighRes__PhilippinesUsCubaConflictAttackProtest-1798523245.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261229__E3KB8C3__v1__HighRes__PhilippinesUsCubaConflictAttackProtest-1798523245.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T07:16:05+00:00"
+  },
   {
    "id": "35a15b7fc7810d6b",
    "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
@@ -504,10 +524,10 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b248/live/7bad9c00-0357-11f2-b462-6bbda1ac84cb.jpg",
+    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ee53/live/c304cdb0-0322-11f2-b462-6bbda1ac84cb.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ee53/live/c304cdb0-0322-11f2-b462-6bbda1ac84cb.jpg",
-    "w": 1200
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b248/live/7bad9c00-0357-11f2-b462-6bbda1ac84cb.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-29T05:32:21+00:00"
@@ -1481,6 +1501,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T15:53:34+00:00"
+  },
+  {
+   "id": "b21dacf7c82e82de",
+   "title": "What Russia thinks of US strikes on Cuba",
+   "summary": "BBC's Steve Rosenberg breaks down Moscow's response to US strikes on Cuba, which President Trump has described as a \"precision strike\".",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-28T15:26:43+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/89fe/live/26e3d5c0-02d2-11f2-857b-116d6e26972c.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/89fe/live/26e3d5c0-02d2-11f2-857b-116d6e26972c.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T07:16:05+00:00"
   },
   {
    "id": "ef2471ac9801a802",
@@ -5500,28 +5540,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-26T07:52:38+00:00"
-  },
-  {
-   "id": "ec64b96615ce0da8",
-   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-   "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-   "date": "2026-12-26T07:15:27+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Audu Marte/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=700&quality=85&auto=format&fit=max&s=23961ab9d7b2a1cafcc22d6a5b1a14be",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T07:24:44+00:00"
   }
  ]
 }

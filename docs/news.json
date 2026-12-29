@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:46:07+00:00",
+ "generatedAt": "2026-12-29T10:55:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 24
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -166,24 +166,46 @@
  ],
  "items": [
   {
-   "id": "467805c2ae773d9b",
-   "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
-   "summary": "Households face record annual bill to cover firing up gas plants and turning off windfarms to rebalance network The government’s crisis-hit grid operator is poised to spend almost £5bn to keep the lights on this year after paying high-cost gas plants to take…",
+   "id": "fe1d756f51e5d37e",
+   "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+   "summary": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare.",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
-   "date": "2026-12-29T10:36:47+00:00",
+   "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+   "date": "2026-12-29T10:51:44+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/680ac02a363b1eac77ce47bc2f1f96e0ff7e7afc/89_0_4804_3846/master/4804.jpg?width=700&quality=85&auto=format&fit=max&s=175c4894e233e77b32e4b3cf74e362d2",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Mikhail Metzel/SPUTNIK/KREMLIN POOL/EPA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T10:55:27+00:00"
+  },
+  {
+   "id": "55af63c8fa960c06",
+   "title": "UK must break reliance on fossil fuels, energy minister says ahead of Rosebank decision",
+   "summary": "Michael Shanks says government is ‘facing a line in the sand’ as decision on Rosebank oilfield approaches The government is determined to break Britain’s reliance on volatile fossil fuel markets “once and for all”, an energy minister has said, ahead of a…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+   "date": "2026-12-29T10:45:23+00:00",
    "topic": "europe",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/f273764fc8fe5f614f905183169177de7997ef5c/462_0_2973_2378/master/2973.jpg?width=700&quality=85&auto=format&fit=max&s=9c639e78c40ca626bd67f7b839e7b4b8",
+    "url": "https://i.guim.co.uk/img/media/b64c3fe1aefbebe79aeb4eb915b234fbdc01f2ad/628_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=b1ffce4de506c7538906276e03b647aa",
     "w": 700,
     "h": 560,
-    "credit": "Photograph: Richard Saker/The Guardian"
+    "credit": "Photograph: Wiktor Szymanowicz/Future Publishing/Getty Images"
    },
    "breaking": false,
-   "addedAt": "2026-12-29T10:46:07+00:00"
+   "addedAt": "2026-12-29T10:55:27+00:00"
   },
   {
    "id": "fe13eb4177b19903",
@@ -191,7 +213,7 @@
    "summary": "British foreign secretary says he has seen no evidence to ‘justify this military action in terms of international law’ Explainer: what next for Cuba’s government? Podcast: how far will Trump go? Are you Cuban?",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "date": "2026-12-29T10:27:06+00:00",
+   "date": "2026-12-29T10:44:34+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -204,6 +226,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T07:25:18+00:00"
+  },
+  {
+   "id": "467805c2ae773d9b",
+   "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+   "summary": "Households face record annual bill to cover firing up gas plants and turning off windfarms to rebalance network The government’s crisis-hit grid operator is poised to spend almost £5bn to keep the lights on this year after paying high-cost gas plants to take…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+   "date": "2026-12-29T10:36:47+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Richard Saker/The Guardian",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/f273764fc8fe5f614f905183169177de7997ef5c/462_0_2973_2378/master/2973.jpg?width=700&quality=85&auto=format&fit=max&s=9c639e78c40ca626bd67f7b839e7b4b8",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T10:46:07+00:00"
   },
   {
    "id": "1b63593dbf553965",
@@ -5752,25 +5794,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-26T22:18:33+00:00"
-  },
-  {
-   "id": "6130351ab45920ed",
-   "title": "Boko Haram militants fled to Niger after killing 56 soldiers, Chadian president says",
-   "summary": "The president of Chad, Mahamat Idriss Déby, said on Saturday that Boko Haram militants who killed 56 Chadian soldiers and wounded 145 others had fled to Niger.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969?cmp=rss",
-   "date": "2026-12-26T10:49:05+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/8e59c15f-09de-41b1-b7c0-ebc3c6aaf608,1798276574601/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C115%2C2200%2C1237%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T14:26:55+00:00"
   }
  ]
 }

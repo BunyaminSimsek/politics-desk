@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T14:33:17+00:00",
+ "generatedAt": "2026-12-29T14:42:48+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -53,7 +53,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "fe13eb4177b19903",
+   "title": "US attack on Cuba draws global condemnation as Trump threatens further strikes – live",
+   "summary": "UK and China among nations to criticise US use of military force against Cuba Explainer: what next for Cuba’s government? Are you Cuban?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+   "date": "2026-12-29T14:35:04+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Sven Creutzmann/Mambo Photo/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=700&quality=85&auto=format&fit=max&s=6e4e72f761c09aa35bc58e8d5fb211c6",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T07:25:18+00:00"
+  },
+  {
    "id": "81c13290abf45793",
    "title": "Canadian Forces says no military members in Cuba or part of U.S. airstrikes",
    "summary": "In a statement, the Canadian Armed Forces said none of its personnel on exchange with the U.S. were involved in the planning or execution of Cuban strikes.",
@@ -228,26 +248,6 @@
    "addedAt": "2026-12-29T14:14:44+00:00"
   },
   {
-   "id": "fe13eb4177b19903",
-   "title": "US attack on Cuba draws global condemnation as Trump threatens further strikes – live",
-   "summary": "UK and China among nations to criticise US use of military force against Cuba Explainer: what next for Cuba’s government? Podcast: how far will Trump go? Are you Cuban?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "date": "2026-12-29T13:50:00+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Sven Creutzmann/Mambo Photo/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=700&quality=85&auto=format&fit=max&s=6e4e72f761c09aa35bc58e8d5fb211c6",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T07:25:18+00:00"
-  },
-  {
    "id": "d46aa09ed2d04c49",
    "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
    "summary": "Many countries call for need to uphold international law but are unwilling to explicitly state strikes were illegal US attack on Cuba – latest updates Faced with what has been widely described by international lawyers as a self-evident act of unlawful…",
@@ -299,10 +299,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/3925fb4fe450b022925f3c50bbfa65ed4c213d08/803_400_4180_3344/master/4180.jpg?width=700&quality=85&auto=format&fit=max&s=dc9766069b8ed7e7a6430c29b5ab2fef",
-    "w": 700,
+    "credit": "Photograph: Ramón Espinosa/AP",
     "h": 560,
-    "credit": "Photograph: Ramón Espinosa/AP"
+    "url": "https://i.guim.co.uk/img/media/3925fb4fe450b022925f3c50bbfa65ed4c213d08/803_400_4180_3344/master/4180.jpg?width=700&quality=85&auto=format&fit=max&s=dc9766069b8ed7e7a6430c29b5ab2fef",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-29T13:08:00+00:00"
@@ -1066,6 +1066,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T06:19:23+00:00"
+  },
+  {
+   "id": "ca2480858acf657f",
+   "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+   "summary": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-29T05:48:49+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9b7c/live/559ae600-02ce-11f2-abcf-c1c05d62fe1b.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9b7c/live/559ae600-02ce-11f2-abcf-c1c05d62fe1b.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T14:42:48+00:00"
   },
   {
    "id": "1cec2484c3bdceaa",
@@ -5779,28 +5799,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-26T14:45:54+00:00"
-  },
-  {
-   "id": "9b05422579fdb08f",
-   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-   "summary": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-   "date": "2026-12-26T14:39:23+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Nikos Kanistras/ZUMA Press Wire/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=700&quality=85&auto=format&fit=max&s=a05b12b9fc6dc241e1f092bda5a30e46",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T05:23:25+00:00"
   }
  ]
 }

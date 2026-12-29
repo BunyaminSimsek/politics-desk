@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T08:21:12+00:00",
+ "generatedAt": "2026-12-29T08:30:42+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,12 +166,34 @@
  ],
  "items": [
   {
+   "id": "d900bc029b7733e1",
+   "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
+   "summary": "Hundreds gather in Sydney on Tuesday night chanting ‘no war on Cuba’, as Anthony Albanese criticises US action Get our breaking news email , free app or daily news podcast As in cities around the globe, Australia hosted rallies across the country in support…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
+   "date": "2026-12-29T08:19:45+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/3465267da8e4a265c490c9a2c9c095329b10bdb4/126_0_3779_3024/master/3779.jpg?width=700&quality=85&auto=format&fit=max&s=6a6031f7c7cc5b7831ab852f7b693f3a",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Zeina Khochaiche/The Guardian"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T08:30:42+00:00"
+  },
+  {
    "id": "fe13eb4177b19903",
-   "title": "Trump claims ‘we’re not finished’ after Cuba strikes; UN security council to hold emergency talks – live",
-   "summary": "Some world leaders frame strikes a violation of international law as attacks trigger celebrations in Miami and protests in other cities Full report: Cuba’s leader says country will not surrender Explainer: what next for Cuba’s government?",
+   "title": "Cuba says ‘nobody here surrenders’ as Trump threatens further attacks – live",
+   "summary": "UN security council to hold emergency talks later as some world leaders call strikes a violation of international law Full report: Cuba’s leader says country will not surrender Explainer: what next for Cuba’s government?",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "date": "2026-12-29T07:54:05+00:00",
+   "date": "2026-12-29T08:17:58+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],

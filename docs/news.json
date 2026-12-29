@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T18:09:42+00:00",
+ "generatedAt": "2026-12-29T18:19:18+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "fe13eb4177b19903",
+   "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+   "summary": "US envoy to the UN claims Cuba presented ‘growing offensive military threat’ as UN chief says Trump’s use of military force violates international law Divided and evasive: allies’ response fails credibility test again Are you Cuban?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+   "date": "2026-12-29T18:05:49+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Heather Khalifa/AP",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/6a21e5a51ddb990e1e58e55c0ba5b2e359e80aca/566_130_4613_3690/master/4613.jpg?width=700&quality=85&auto=format&fit=max&s=4575c75516603f8ba332a5821e62c45e",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T07:25:18+00:00"
+  },
+  {
    "id": "72f7695860e94b11",
    "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
    "summary": "The statement, signed by each country's top diplomat, signals deepening ties amid growing global uncertainty.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b33d09f-1798557855.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b33d09f-1798557855.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b33d09f-1798557855.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b33d09f-1798557855.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-29T18:09:42+00:00"
@@ -204,26 +224,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T18:00:29+00:00"
-  },
-  {
-   "id": "fe13eb4177b19903",
-   "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
-   "summary": "US envoy to the UN claims Cuba presented ‘growing offensive military threat’ as UN chief says Trump’s use of military force violates international law Divided and evasive: allies’ response fails credibility test again Are you Cuban?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "date": "2026-12-29T17:50:37+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Heather Khalifa/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/6a21e5a51ddb990e1e58e55c0ba5b2e359e80aca/566_130_4613_3690/master/4613.jpg?width=700&quality=85&auto=format&fit=max&s=4575c75516603f8ba332a5821e62c45e",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T07:25:18+00:00"
   },
   {
    "id": "c84ae6f2c24f6bc7",
@@ -563,9 +563,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/77cfeafd-304b-41db-ae56-8d240b1d37c2,1798558749547/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C62%2C1024%2C576%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/77cfeafd-304b-41db-ae56-8d240b1d37c2,1798558749547/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C62%2C1024%2C576%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-29T16:07:42+00:00"
@@ -2082,9 +2082,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1.7520322,1745851075000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C4032%2C2268%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1.7520322,1745851075000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C4032%2C2268%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-29T16:07:42+00:00"

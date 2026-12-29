@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T17:23:17+00:00",
+ "generatedAt": "2026-12-29T17:32:41+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/ce270d27341cd4286aaad1c26af16e1b99eaf892/307_0_3154_2524/master/3154.jpg?width=700&quality=85&auto=format&fit=max&s=bd136e274f19be4efe9962249eedb277",
-    "w": 700,
+    "credit": "Photograph: Theo Marie-Courtois/AFP via Getty Images",
     "h": 560,
-    "credit": "Photograph: Theo Marie-Courtois/AFP via Getty Images"
+    "url": "https://i.guim.co.uk/img/media/ce270d27341cd4286aaad1c26af16e1b99eaf892/307_0_3154_2524/master/3154.jpg?width=700&quality=85&auto=format&fit=max&s=bd136e274f19be4efe9962249eedb277",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-29T17:23:17+00:00"
@@ -199,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2021/06/AP21032714805727.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2021/06/AP21032714805727.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2021/06/AP21032714805727.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2021/06/AP21032714805727.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-29T17:23:17+00:00"
@@ -232,7 +232,7 @@
   {
    "id": "ecbcb05fb2db8ca0",
    "title": "Death toll keeps rising in Gaza despite Israel’s change of leadership",
-   "summary": "About 85 people have been killed in airstrikes, bombardments and shootings since Gadi Eisenkot took power More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s…",
+   "summary": "About 85 people have been killed in airstrikes and shootings since Gadi Eisenkot took power, with more than 75,000 Palestinians dead since 2023 More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
    "date": "2026-12-29T16:58:14+00:00",
@@ -5776,45 +5776,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-26T20:07:37+00:00"
-  },
-  {
-   "id": "0f6ad2d37a5f17ae",
-   "title": "A wave of local moratoriums is testing Ontario's AI data centre push",
-   "summary": "Seven in 10 Ontarians support a limit on data centres, according to poll by the Angus Reid Institute, while Doug Ford's provincial government is pushing to build more.",
-   "source": "CBC Toronto",
-   "url": "https://www.cbc.ca/news/canada/toronto/local-moratoriums-testing-data-centre-push-9.7475026?cmp=rss",
-   "date": "2026-12-26T17:29:41+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/3d43ba55-54f7-4c9b-b05f-15e520800bcb,1798301304794/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C374%2C7156%2C4025%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T17:36:10+00:00"
-  },
-  {
-   "id": "e7f40e01b7063544",
-   "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
-   "summary": "Robert Garcia accuses Trump administration of ‘clear intent to double down on its illegal White House cover-up’ Prominent Democratic lawmakers are ramping up pressure on the justice department to release additional documents related to sex offender Jeffrey…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
-   "date": "2026-12-26T17:24:42+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Annabelle Gordon/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/3443ceb43a905725bdcb505c9896b8253144582c/295_0_6459_5170/master/6459.jpg?width=700&quality=85&auto=format&fit=max&s=b0c130c155fd2ddd0d504b1fcc7b06ca",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T17:46:04+00:00"
   }
  ]
 }

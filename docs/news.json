@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T19:05:59+00:00",
+ "generatedAt": "2026-12-29T19:15:41+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "762137993d868c7e",
+   "title": "US isolated as UN security council members condemn attack on Cuba",
+   "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+   "date": "2026-12-29T19:06:27+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=1095eabedfb74402ed92d40466fa997b",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Spencer Platt/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T19:15:41+00:00"
+  },
+  {
+   "id": "fe13eb4177b19903",
+   "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+   "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Divided and evasive: allies’ response fails credibility test again Are you Cuban?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+   "date": "2026-12-29T19:05:32+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=700&quality=85&auto=format&fit=max&s=6d327d5f0e040748174aee6b0ffa9d0a",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Spencer Platt/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T07:25:18+00:00"
+  },
+  {
    "id": "c0f8fc4de1397350",
    "title": "‘The Americans attacking us won’t help’: Cubans fear bombs will make their lives even harder",
    "summary": "On the streets of Havana some small entrepreneurs have benefited as state enterprises buckle under US sanctions, but even they are wary of Trump’s intentions In the cool morning breeze flowing off Havana Bay, not far from where a day earlier the US had…",
@@ -177,13 +217,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b3dcc4ae21ab650cadd9d4fa8a556c79a9a3bdf4/50_0_960_768/master/960.jpg?width=700&quality=85&auto=format&fit=max&s=a3eed63980e60b2bacbbdfbe2f04adb5",
-    "w": 700,
+    "credit": "Photograph: Ruaridh Nicoll/The Guardian",
     "h": 560,
-    "credit": "Photograph: Ruaridh Nicoll/The Guardian"
+    "url": "https://i.guim.co.uk/img/media/b3dcc4ae21ab650cadd9d4fa8a556c79a9a3bdf4/50_0_960_768/master/960.jpg?width=700&quality=85&auto=format&fit=max&s=a3eed63980e60b2bacbbdfbe2f04adb5",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-29T19:05:59+00:00"
+  },
+  {
+   "id": "ebb8e3f0b0fc7aed",
+   "title": "'Stop being a bully': Americans protest overnight against Cuba strikes",
+   "summary": "From Los Angeles to New York and Washington DC, Americans protested the strikes on Cuba.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c5y44vxzvd3eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-29T19:03:56+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4573/live/b66852b0-03b9-11f2-b462-6bbda1ac84cb.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4573/live/b66852b0-03b9-11f2-b462-6bbda1ac84cb.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T19:15:41+00:00"
   },
   {
    "id": "f7240dfc5e2e60c4",
@@ -206,6 +266,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T08:49:07+00:00"
+  },
+  {
+   "id": "6fb007e68411fe8f",
+   "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
+   "summary": "Ben Shapiro and Steve Bannon question US military action, though Fox News conservatives remain supportive Prominent conservative media personalities, many of whom have broken with Donald Trump over his ongoing and unpopular war against Iran , reacted…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response",
+   "date": "2026-12-29T18:55:49+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/581f15a7a58744c235821196c7e667022d286bd9/0_124_2744_2195/master/2744.jpg?width=700&quality=85&auto=format&fit=max&s=bacae50a44e92569578fc53508df6b66",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: John Sciulli/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T19:15:41+00:00"
   },
   {
    "id": "da51f8c07fa1c629",
@@ -241,33 +321,13 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798570307.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798570307.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798570307.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798570307.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-29T19:05:59+00:00"
-  },
-  {
-   "id": "fe13eb4177b19903",
-   "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
-   "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Divided and evasive: allies’ response fails credibility test again Are you Cuban?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "date": "2026-12-29T18:51:19+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Heather Khalifa/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/6a21e5a51ddb990e1e58e55c0ba5b2e359e80aca/566_130_4613_3690/master/4613.jpg?width=700&quality=85&auto=format&fit=max&s=4575c75516603f8ba332a5821e62c45e",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T07:25:18+00:00"
   },
   {
    "id": "f706cdee99690a34",
@@ -281,10 +341,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T111507Z_2111350014_RC2YGPA4J5XM_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798558771.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T111507Z_2111350014_RC2YGPA4J5XM_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798558771.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T111507Z_2111350014_RC2YGPA4J5XM_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798558771.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T111507Z_2111350014_RC2YGPA4J5XM_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798558771.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-29T19:05:59+00:00"
@@ -465,9 +525,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/c31e3823-a054-4a8c-8563-6c3c3a3776dd,1798557730177/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/c31e3823-a054-4a8c-8563-6c3c3a3776dd,1798557730177/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-29T17:04:16+00:00"

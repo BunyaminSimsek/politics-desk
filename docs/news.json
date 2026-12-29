@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T22:17:53+00:00",
+ "generatedAt": "2026-12-29T22:27:19+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "fe13eb4177b19903",
+   "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+   "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack on Cuba Are you Cuban?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+   "date": "2026-12-29T22:17:46+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Spencer Platt/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=700&quality=85&auto=format&fit=max&s=6d327d5f0e040748174aee6b0ffa9d0a",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T07:25:18+00:00"
+  },
+  {
    "id": "5e4475b35ad9792b",
    "title": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
    "summary": "Scholars say President Trump is unique among leaders of superpowers in undermining the sources of his nation's global strength.",
@@ -192,33 +212,13 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "credit": "Photograph: Eric Lee/Reuters",
+    "h": 560,
     "url": "https://i.guim.co.uk/img/media/ed8a0d9daef6517e50fe6da388de7a74c021f57e/578_0_3993_3194/master/3993.jpg?width=700&quality=85&auto=format&fit=max&s=a06a42aff0660fffe7a363be565cd1f6",
-    "w": 700,
-    "h": 560,
-    "credit": "Photograph: Eric Lee/Reuters"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T22:17:53+00:00"
-  },
-  {
-   "id": "fe13eb4177b19903",
-   "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
-   "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack on Cuba Are you Cuban?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "date": "2026-12-29T21:58:32+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Spencer Platt/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=700&quality=85&auto=format&fit=max&s=6d327d5f0e040748174aee6b0ffa9d0a",
     "w": 700
    },
    "breaking": false,
-   "addedAt": "2026-12-29T07:25:18+00:00"
+   "addedAt": "2026-12-29T22:17:53+00:00"
   },
   {
    "id": "41d26c3ecfe8dbe1",
@@ -376,19 +376,19 @@
   },
   {
    "id": "e07cd53654b58d4b",
-   "title": "Canada should review ties with U.S. Southern Command after Cuba strikes: ex-Trudeau adviser",
+   "title": "Canada's ties with U.S. Southern Command called into question after Cuba strikes",
    "summary": "A former top foreign policy adviser to Justin Trudeau says Prime Minister Mark Carney's government should review its military co-operation with U.S. Southern Command in the wake of President Donald Trump's airstrikes on Cuba.",
    "source": "CBC World",
    "url": "https://www.cbc.ca/news/politics/canada-defence-military-ties-us-cuba-strikes-9.7476622?cmp=rss",
    "date": "2026-12-29T20:17:10+00:00",
-   "topic": "latam",
-   "region": "world",
+   "topic": "federal",
+   "region": "local",
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/6dc284df-c633-4fe7-8e57-942cc2169da9,1798574893330/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C7256%2C4081%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/6dc284df-c633-4fe7-8e57-942cc2169da9,1798574893330/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C7256%2C4081%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-29T20:23:29+00:00"
@@ -425,9 +425,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/053e5bdc-481f-49b0-ba48-fe8b1a28d183,1798573797327/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/053e5bdc-481f-49b0-ba48-fe8b1a28d183,1798573797327/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-29T20:23:29+00:00"

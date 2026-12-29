@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T12:11:31+00:00",
+ "generatedAt": "2026-12-29T12:21:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "f7240dfc5e2e60c4",
+   "title": "Andy Burnham says UK cannot support US strikes against Cuba",
+   "summary": "Prime minister says Britain is focusing on de-escalation and diplomacy and is in touch with the US and partners US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba and has seen no evidence to…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+   "date": "2026-12-29T12:12:57+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=37c2176ec850c2760a482a5b48ac3dcc",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Henry Nicholls/PA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T08:49:07+00:00"
+  },
   {
    "id": "fe1d756f51e5d37e",
    "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
@@ -219,10 +239,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/28993c31dbdf9537ce249ecc4935b2deda4cb689/250_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=880481f619ec94be32544ae6885256a1",
-    "w": 700,
+    "credit": "Photograph: Bloomberg Creative/Getty Images/Bloomberg Creative Photos",
     "h": 560,
-    "credit": "Photograph: Bloomberg Creative/Getty Images/Bloomberg Creative Photos"
+    "url": "https://i.guim.co.uk/img/media/28993c31dbdf9537ce249ecc4935b2deda4cb689/250_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=880481f619ec94be32544ae6885256a1",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-29T12:11:31+00:00"
@@ -672,26 +692,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T09:36:16+00:00"
-  },
-  {
-   "id": "f7240dfc5e2e60c4",
-   "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
-   "summary": "Foreign secretary says he has not seen evidence to ‘justify this military action in international law’ US attack on Cuba – live updates Ed Miliband says the UK government “can’t support” Donald Trump’s strike against Cuba and it has not seen any evidence to…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-   "date": "2026-12-29T09:05:45+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Tobias Schwarz/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/7e3f4286894c0d7bc1033696c12da3820a9ae07f/1131_0_6465_5172/master/6465.jpg?width=700&quality=85&auto=format&fit=max&s=0c15f99bd4d7785ecf07fab7cec5dc40",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T08:49:07+00:00"
   },
   {
    "id": "9227b3c9bdb828b4",
@@ -5747,26 +5747,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-26T12:43:03+00:00"
-  },
-  {
-   "id": "d49a31c26c12c4b2",
-   "title": "As the US threatens Cuba, what are the possible scenarios?",
-   "summary": "Analysts say the possibility of US military action against the communist-led country in the near future is 'very real'.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
-   "date": "2026-12-26T12:17:42+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fa3b2-1798284210.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fa3b2-1798284210.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T12:33:53+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T07:43:48+00:00",
+ "generatedAt": "2026-12-29T07:53:21+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -184,6 +184,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T07:25:18+00:00"
+  },
+  {
+   "id": "6c39003ead47e6d3",
+   "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
+   "summary": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
+   "date": "2026-12-29T07:39:20+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b32c170-1798488433.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b32c170-1798488433.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T07:53:21+00:00"
   },
   {
    "id": "206b8fc0d6e0e469",
@@ -721,10 +741,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/27f9/live/16b79a60-0313-11f2-b462-6bbda1ac84cb.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/27f9/live/16b79a60-0313-11f2-b462-6bbda1ac84cb.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/27f9/live/16b79a60-0313-11f2-b462-6bbda1ac84cb.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/27f9/live/16b79a60-0313-11f2-b462-6bbda1ac84cb.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-29T07:43:48+00:00"
@@ -783,10 +803,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/8b2e/live/e2cae580-030e-11f2-857b-116d6e26972c.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8b2e/live/e2cae580-030e-11f2-857b-116d6e26972c.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8b2e/live/e2cae580-030e-11f2-857b-116d6e26972c.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/8b2e/live/e2cae580-030e-11f2-857b-116d6e26972c.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-29T07:43:48+00:00"

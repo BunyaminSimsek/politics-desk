@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T16:54:58+00:00",
+ "generatedAt": "2026-12-29T17:04:16+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 13
+   "kept": 14
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,45 @@
  ],
  "items": [
   {
+   "id": "ebe37b9557eb448e",
+   "title": "South Korea set to end year without any foreign adoptions for 1st time in decades",
+   "summary": "South Korea is set to end 2026 without sending a single child abroad for adoption, a first in seven decades, government officials said Tuesday, as it moves to shut down a foreign adoption program tarnished by widespread fraud and wrongful family separations.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/south-korea-foreign-adoptions-drop-9.7476363?cmp=rss",
+   "date": "2026-12-29T16:55:00+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/c31e3823-a054-4a8c-8563-6c3c3a3776dd,1798557730177/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T17:04:16+00:00"
+  },
+  {
+   "id": "fe13eb4177b19903",
+   "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+   "summary": "US envoy to the UN claims Cuba presented ‘growing offensive military threat’ as UN chief says Trump’s use of military force violates international law Explainer: what next for Cuba’s government? Are you Cuban?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+   "date": "2026-12-29T16:53:44+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/6a21e5a51ddb990e1e58e55c0ba5b2e359e80aca/566_130_4613_3690/master/4613.jpg?width=700&quality=85&auto=format&fit=max&s=4575c75516603f8ba332a5821e62c45e",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Heather Khalifa/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T07:25:18+00:00"
+  },
+  {
    "id": "0f8809cd5e5a7bd8",
    "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
    "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
@@ -179,33 +218,13 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-29T16:54:58+00:00"
-  },
-  {
-   "id": "fe13eb4177b19903",
-   "title": "UN chief condemns US strikes on Cuba and warns of ‘real’ risk of escalation – live",
-   "summary": "UN secretary general Antonio Guterres says Trump’s use of military force against Cuba is ‘a violation of international law’ Explainer: what next for Cuba’s government? Are you Cuban?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "date": "2026-12-29T16:30:12+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Sven Creutzmann/Mambo Photo/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=700&quality=85&auto=format&fit=max&s=6e4e72f761c09aa35bc58e8d5fb211c6",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T07:25:18+00:00"
   },
   {
    "id": "2322d4560697b4fa",

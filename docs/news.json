@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:55:27+00:00",
+ "generatedAt": "2026-12-29T11:04:45+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -29,7 +29,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/toronto/feed/",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "CTV News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -143,7 +143,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/americas/rss",
    "ok": true,
-   "kept": 19
+   "kept": 18
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "52ac8d4d37c17465",
+   "title": "Toronto’s mayor warns of cuts and challenges in year ahead without funding help",
+   "summary": "The political year may have been taken up by the election, but as 2026 closes out, Toronto Mayor Olivia Chow tells Global News battles for funding will dominate the year ahead.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12202005/torontos-mayor-warns-of-cuts-and-challenges-in-year-ahead-without-funding-help/",
+   "date": "2026-12-29T11:00:15+00:00",
+   "topic": "toronto",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/chow-year-ender-2026.png?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/chow-year-ender-2026.png?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T11:04:45+00:00"
+  },
+  {
    "id": "fe1d756f51e5d37e",
    "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
    "summary": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare.",
@@ -179,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/680ac02a363b1eac77ce47bc2f1f96e0ff7e7afc/89_0_4804_3846/master/4804.jpg?width=700&quality=85&auto=format&fit=max&s=175c4894e233e77b32e4b3cf74e362d2",
-    "w": 700,
+    "credit": "Photograph: Mikhail Metzel/SPUTNIK/KREMLIN POOL/EPA",
     "h": 560,
-    "credit": "Photograph: Mikhail Metzel/SPUTNIK/KREMLIN POOL/EPA"
+    "url": "https://i.guim.co.uk/img/media/680ac02a363b1eac77ce47bc2f1f96e0ff7e7afc/89_0_4804_3846/master/4804.jpg?width=700&quality=85&auto=format&fit=max&s=175c4894e233e77b32e4b3cf74e362d2",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-29T10:55:27+00:00"
@@ -199,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b64c3fe1aefbebe79aeb4eb915b234fbdc01f2ad/628_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=b1ffce4de506c7538906276e03b647aa",
-    "w": 700,
+    "credit": "Photograph: Wiktor Szymanowicz/Future Publishing/Getty Images",
     "h": 560,
-    "credit": "Photograph: Wiktor Szymanowicz/Future Publishing/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/b64c3fe1aefbebe79aeb4eb915b234fbdc01f2ad/628_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=b1ffce4de506c7538906276e03b647aa",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-29T10:55:27+00:00"
@@ -5691,109 +5711,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-26T11:56:20+00:00"
-  },
-  {
-   "id": "3ae279782a721e14",
-   "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-   "summary": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-   "date": "2026-12-26T11:00:21+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Chandan Khanna/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=700&quality=85&auto=format&fit=max&s=2bfda964001d97ef2cc83063644daaa9",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T11:08:52+00:00"
-  },
-  {
-   "id": "d1dcc2424a438120",
-   "title": "Year in Patriarchy: Outrageous lobster salads, elusive Epstein files, and widespread misogynymaxxing | Arwa Mahdawi",
-   "summary": "Gloria Steinem said: ‘If you’re not hopeful, you’ve given up.’ Here’s hoping for a better 2027 I tried, OK? I tried very hard to come up with a cheerful way to kick off this 2026 recap. Something uplifting.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/26/2026-year-in-patriarchy",
-   "date": "2026-12-26T11:00:20+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Marta Lavandier/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/1c3dc7f2d598c8f93c8df39a17a951ba5670685f/400_0_4000_3201/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=af64cec1fd2d561137ab751cc96cc534",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T11:18:56+00:00"
-  },
-  {
-   "id": "0ad417ecb8c66ec2",
-   "title": "55% Canadians want delay in U.S. trade deal until Trump’s gone: poll",
-   "summary": "As Canada braces for more U.S. tariffs in the new year, Canadians are not feeling very optimistic about a trade deal with the Trump administration, polling suggests.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/",
-   "date": "2026-12-26T11:00:05+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "trade",
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/canada-us-trade-deal.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/canada-us-trade-deal.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T11:08:52+00:00"
-  },
-  {
-   "id": "0b95c2158691a4b6",
-   "title": "Canadians claimed $460 million in EV rebates through November but EV sales still lag",
-   "summary": "As of the end of November, Ottawa had issued rebates for 105,451 electric vehicles.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag/article_f5aa1f74-ff99-544c-b16a-d1cc3aaf7256.html",
-   "date": "2026-12-26T11:00:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 787,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/0c/f0cf239f-c134-59e9-aad8-ffdc5ddb7f68/6b2f9f5dccf81.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/0c/f0cf239f-c134-59e9-aad8-ffdc5ddb7f68/6b2f9f5dccf81.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T11:18:56+00:00"
-  },
-  {
-   "id": "540bb1b8cd6a92c5",
-   "title": "A wave of local moratoriums is testing Ontario's AI data centre push",
-   "summary": "HAMILTON - Nick Tsergas came home with his asthma flaring, took off the N95 face mask he'd worn against the wildfire smoke turning Hamilton's sky orange and opened his inbox.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/news/ontario/a-wave-of-local-moratoriums-is-testing-ontario-s-ai-data-centre-push/article_15962e89-3428-501c-892d-6c619ea5e874.html",
-   "date": "2026-12-26T11:00:00+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/68/668d9fa5-99b6-5246-b0bb-c01c065d235f/6b2f9f5f334df.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/68/668d9fa5-99b6-5246-b0bb-c01c065d235f/6b2f9f5f334df.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T22:18:33+00:00"
   }
  ]
 }

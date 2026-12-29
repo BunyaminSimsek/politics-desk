@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T17:13:57+00:00",
+ "generatedAt": "2026-12-29T17:23:17+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "c84ae6f2c24f6bc7",
+   "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+   "summary": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+   "date": "2026-12-29T17:22:00+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/ce270d27341cd4286aaad1c26af16e1b99eaf892/307_0_3154_2524/master/3154.jpg?width=700&quality=85&auto=format&fit=max&s=bd136e274f19be4efe9962249eedb277",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Theo Marie-Courtois/AFP via Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T17:23:17+00:00"
+  },
+  {
+   "id": "e0f5b507e8c1ec13",
+   "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
+   "summary": "The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
+   "date": "2026-12-29T17:04:51+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2021/06/AP21032714805727.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2021/06/AP21032714805727.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T17:23:17+00:00"
+  },
+  {
    "id": "255a0f8d15ce8bcc",
    "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
    "summary": "Lower court had earlier denied housing department’s push to reassign funds within the ‘Continuum of Care’ program The Trump administration is asking the supreme court for permission to overhaul a more than $4bn program to combat homelessness after a lower…",
@@ -179,10 +221,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b86cf5e8fefa7e59ccead46dea02cc56c32aa3b0/1205_0_6025_4820/master/6025.jpg?width=700&quality=85&auto=format&fit=max&s=5b670d4c9e522ecc886e904c531ffbbc",
-    "w": 700,
+    "credit": "Photograph: Patrick T Fallon/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Patrick T Fallon/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/b86cf5e8fefa7e59ccead46dea02cc56c32aa3b0/1205_0_6025_4820/master/6025.jpg?width=700&quality=85&auto=format&fit=max&s=5b670d4c9e522ecc886e904c531ffbbc",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-29T17:13:57+00:00"
@@ -199,10 +241,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/3ac05992266094b0bfba72bcf7d0f70607a9051b/480_0_4800_3840/master/4800.jpg?width=700&quality=85&auto=format&fit=max&s=85cef7cbd89c9ecc8f6638c4740b4865",
-    "w": 700,
+    "credit": "Photograph: Eyad Baba/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Eyad Baba/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/3ac05992266094b0bfba72bcf7d0f70607a9051b/480_0_4800_3840/master/4800.jpg?width=700&quality=85&auto=format&fit=max&s=85cef7cbd89c9ecc8f6638c4740b4865",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-29T17:13:57+00:00"
@@ -258,10 +300,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261229__E3K98PK__v1__HighRes__UsCubaPoliticsConflictProtest-1798523237.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261229__E3K98PK__v1__HighRes__UsCubaPoliticsConflictProtest-1798523237.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261229__E3K98PK__v1__HighRes__UsCubaPoliticsConflictProtest-1798523237.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261229__E3K98PK__v1__HighRes__UsCubaPoliticsConflictProtest-1798523237.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-29T17:13:57+00:00"

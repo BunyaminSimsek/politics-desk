@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T23:42:59+00:00",
+ "generatedAt": "2026-12-29T23:52:33+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "d7abaf818ef956d6",
+   "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+   "summary": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+   "date": "2026-12-29T23:42:03+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20090303__Hkg2160206__v2__HighRes__SkoreaSomaliaUnrestPiracy-1795400902.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20090303__Hkg2160206__v2__HighRes__SkoreaSomaliaUnrestPiracy-1795400902.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T23:52:33+00:00"
+  },
   {
    "id": "fe13eb4177b19903",
    "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
@@ -287,9 +307,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/96468480-bcff-4551-bb7b-2df3752ce625,1798558508614/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C189%2C3596%2C2022%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/96468480-bcff-4551-bb7b-2df3752ce625,1798558508614/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C189%2C3596%2C2022%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-29T21:48:54+00:00"
@@ -524,9 +544,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/3f889d8b-8756-4a92-a745-60e669eaaaa2,1798568004058/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C5%2C2048%2C1152%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/3f889d8b-8756-4a92-a745-60e669eaaaa2,1798568004058/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C5%2C2048%2C1152%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-29T19:34:22+00:00"

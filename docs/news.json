@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T09:26:59+00:00",
+ "generatedAt": "2026-12-29T09:36:16+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "adb0618a07542ef7",
+   "title": "CCTV captures moment of US strike on Cuban shipyard – video",
+   "summary": "CCTV footage from a gym near the port of Havana captured the sound of explosions and flashing light on Monday.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/video/2026/dec/29/cctv-captures-moment-of-us-strike-on-cuban-shipyard-video",
+   "date": "2026-12-29T09:29:57+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/534b973dca6ae587711419e1bab35258881dab57/285_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=fc620783226a80967bdf0f88380a0f42",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Reuters/Gym Casa Blanca"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T09:36:16+00:00"
+  },
+  {
    "id": "206b8fc0d6e0e469",
    "title": "Out-of-control bushfires rage in Victoria and SA as Melbourne bakes through hottest Boxing Day Test",
    "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates A cool change sweeping across southern Victoria has brought damaging winds of more than…",
@@ -186,9 +206,29 @@
    "addedAt": "2026-12-28T23:09:13+00:00"
   },
   {
+   "id": "4c529377405faef7",
+   "title": "Seven killed as ethnic violence flares in India’s Manipur",
+   "summary": "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+   "date": "2026-12-29T09:17:09+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-05-03T130613Z_775110828_RC2P1LA0CNZW_RTRMADP_3_INDIA-MANIPUR-1798525189.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-05-03T130613Z_775110828_RC2P1LA0CNZW_RTRMADP_3_INDIA-MANIPUR-1798525189.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T09:36:16+00:00"
+  },
+  {
    "id": "f7240dfc5e2e60c4",
    "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
-   "summary": "Foreign secretary says he has not seen evidence to ‘justify this military action in international law’ US attacks Cuba – live updates Ed Miliband says the UK government “can’t support” Donald Trump’s strike against Cuba and it has not seen evidence to…",
+   "summary": "Foreign secretary says he has not seen evidence to ‘justify this military action in international law’ US attack on Cuba – live updates Ed Miliband says the UK government “can’t support” Donald Trump’s strike against Cuba and it has not seen evidence to…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
    "date": "2026-12-29T09:05:45+00:00",
@@ -204,6 +244,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T08:49:07+00:00"
+  },
+  {
+   "id": "9227b3c9bdb828b4",
+   "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+   "summary": "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
+   "date": "2026-12-29T09:05:38+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798535128.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798535128.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T09:36:16+00:00"
   },
   {
    "id": "dc644013dfa122ca",
@@ -413,7 +475,7 @@
   {
    "id": "f5fd289000c9cb86",
    "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
-   "summary": "China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to…",
+   "summary": "China and EU among those condemning strikes as violation of international law as Trump leaves door open to further attacks US attack on Cuba – latest updates Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
    "date": "2026-12-29T05:34:15+00:00",
@@ -5539,28 +5601,6 @@
     "h": 800,
     "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZE364__v1__HighRes__SudanEthiopiaConflict-1798187194.jpg?resize=640%2C427",
     "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZE364__v1__HighRes__SudanEthiopiaConflict-1798187194.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-26T09:54:11+00:00"
-  },
-  {
-   "id": "a6610a9d498d1bb4",
-   "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-   "summary": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-   "date": "2026-12-26T09:35:41+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26e7e09975-1797711840.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26e7e09975-1797711840.jpg?resize=1200%2C800",
     "w": 1200
    },
    "breaking": false,

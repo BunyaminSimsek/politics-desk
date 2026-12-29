@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T00:06:18+00:00",
+ "generatedAt": "2026-12-29T00:22:18+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,86 @@
   }
  ],
  "items": [
+  {
+   "id": "37ed402e47950011",
+   "title": "Trump blames Cuba for funding Black Lives Matter protests",
+   "summary": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+   "date": "2026-12-29T00:18:06+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798503417.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798503417.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T00:22:18+00:00"
+  },
+  {
+   "id": "1a19c90393254a6d",
+   "title": "Morocco’s Israel ties face public opposition over Gaza war",
+   "summary": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+   "date": "2026-12-29T00:11:14+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/04/000_A8BU6GK-1776617989.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/04/000_A8BU6GK-1776617989.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T00:22:18+00:00"
+  },
+  {
+   "id": "7c8a9938e46f0880",
+   "title": "Cuban president says country won’t be intimidated into talks with US - video",
+   "summary": "Cuba won't negotiate with US 'under coercion or intimidation', says Miguel Díaz-Canel Bermúdez, the president of Cuba , who took part in a protest outside the American embassy in Havana after overnight US airstrikes.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/video/2026/dec/29/cuban-president-says-country-wont-be-intimidated-into-talks-with-us-video",
+   "date": "2026-12-29T00:09:02+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/4706bf5615a9e2c5c51c3f44f3fef585ffc35ab9/526_0_3120_2496/master/3120.jpg?width=700&quality=85&auto=format&fit=max&s=7707ee0bdc4d5e0dedbe40c629fd1933",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Anadolu/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T00:22:18+00:00"
+  },
+  {
+   "id": "a6e89aa6fc5bc52d",
+   "title": "US strikes Cuba live: Havana slams ‘imperial aggression’, vows to prevail",
+   "summary": "Cuba cuts ties with US as President Miguel Diaz-Canel says his government will not make concessions despite pressure.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+   "date": "2026-12-29T00:00:00+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T213051Z_1198043344_RC28HPAFJNMO_RTRMADP_3_CUBA-CRISIS-USA-PROTEST-2-1798502656.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T213051Z_1198043344_RC28HPAFJNMO_RTRMADP_3_CUBA-CRISIS-USA-PROTEST-2-1798502656.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T00:22:18+00:00"
+  },
   {
    "id": "d0cc51a5ca6512e2",
    "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",

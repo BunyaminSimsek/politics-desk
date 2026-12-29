@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T20:51:56+00:00",
+ "generatedAt": "2026-12-29T21:01:17+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,66 @@
  ],
  "items": [
   {
+   "id": "762137993d868c7e",
+   "title": "US isolated as UN security council members condemn attack on Cuba",
+   "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+   "date": "2026-12-29T20:52:58+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Spencer Platt/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=1095eabedfb74402ed92d40466fa997b",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T19:15:41+00:00"
+  },
+  {
+   "id": "fe13eb4177b19903",
+   "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+   "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack on Cuba Are you Cuban?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+   "date": "2026-12-29T20:44:33+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Spencer Platt/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=700&quality=85&auto=format&fit=max&s=6d327d5f0e040748174aee6b0ffa9d0a",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T07:25:18+00:00"
+  },
+  {
+   "id": "0635eca8a0be9daf",
+   "title": "Why has Trump attacked Cuba now?",
+   "summary": "Western allies say the US strike violates international law.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+   "date": "2026-12-29T20:42:46+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798575582.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798575582.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T21:01:17+00:00"
+  },
+  {
    "id": "519e518a2229ac30",
    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
    "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
@@ -204,26 +264,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T20:23:29+00:00"
-  },
-  {
-   "id": "fe13eb4177b19903",
-   "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
-   "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack on Cuba Are you Cuban?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "date": "2026-12-29T20:20:29+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Spencer Platt/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=700&quality=85&auto=format&fit=max&s=6d327d5f0e040748174aee6b0ffa9d0a",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T07:25:18+00:00"
   },
   {
    "id": "e07cd53654b58d4b",
@@ -443,26 +483,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T19:25:03+00:00"
-  },
-  {
-   "id": "762137993d868c7e",
-   "title": "US isolated as UN security council members condemn attack on Cuba",
-   "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-   "date": "2026-12-29T19:06:27+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Spencer Platt/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=1095eabedfb74402ed92d40466fa997b",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T19:15:41+00:00"
   },
   {
    "id": "c0f8fc4de1397350",

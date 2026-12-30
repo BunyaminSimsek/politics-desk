@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T21:37:07+00:00",
+ "generatedAt": "2026-12-30T21:46:30+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,67 @@
  ],
  "items": [
   {
+   "id": "b619b5f3669dff4b",
+   "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+   "summary": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+   "date": "2026-12-30T21:43:14+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: President Cuba Office/UPI/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=7c2123730edfd552eb88c48b7292ab9a",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T09:07:01+00:00"
+  },
+  {
+   "id": "da848ad979f7b211",
+   "title": "Liberal MP Bardish Chagger tabled constituent petition to axe Ukraine aid",
+   "summary": "The petition calls for an end to the $26 billion Canada has provided to Ukraine since 2022, 'despite serious risks of corruption in Ukraine.'",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12210410/liberal-mp-tabled-constituent-petition-to-end-ukraine-aid/",
+   "date": "2026-12-30T21:38:45+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Chagger-e1798665368225.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Chagger-e1798665368225.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T21:46:30+00:00"
+  },
+  {
+   "id": "fad206bee189772e",
+   "title": "How U.S. sanctions and oil restrictions unraveled Cuba's economy long before dropping bombs",
+   "summary": "An oil blockade and U.S. sanctions left Cuba's towering hotels void of tourists, and the economy crumbling.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/business/cuba-economy-collapse-tourism-sanctions-blockade-9.7477332?cmp=rss",
+   "date": "2026-12-30T21:30:25+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/b3bf3466-836e-402d-8181-df701d93f5aa,1798665878666/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C513%2C5472%2C3078%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T21:46:30+00:00"
+  },
+  {
    "id": "3d7a537499796dae",
    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
    "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
@@ -206,26 +267,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T21:08:59+00:00"
-  },
-  {
-   "id": "b619b5f3669dff4b",
-   "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
-   "summary": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-   "date": "2026-12-30T20:52:23+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: President Cuba Office/UPI/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=7c2123730edfd552eb88c48b7292ab9a",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T09:07:01+00:00"
   },
   {
    "id": "37a28831ca9cedff",
@@ -364,9 +405,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/1.4093622,1717187830732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C155%2C3000%2C1687%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/1.4093622,1717187830732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C155%2C3000%2C1687%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-30T19:42:05+00:00"
@@ -4728,11 +4769,11 @@
    "id": "2a7b1ac201690e18",
    "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
    "summary": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said.",
-   "source": "CBC World",
+   "source": "CBC News",
    "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss",
    "date": "2026-12-28T19:13:58+00:00",
-   "topic": "ukraine",
-   "region": "world",
+   "topic": "federal",
+   "region": "local",
    "tags": [
     "defence"
    ],
@@ -6555,26 +6596,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-27T19:59:12+00:00"
-  },
-  {
-   "id": "72655720edfbc007",
-   "title": "Trump says he plans to ban US cash transfers to Somalia",
-   "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-27T21:44:15+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b120/live/497e2630-0250-11f2-b462-6bbda1ac84cb.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b120/live/497e2630-0250-11f2-b462-6bbda1ac84cb.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T22:01:01+00:00"
   }
  ]
 }

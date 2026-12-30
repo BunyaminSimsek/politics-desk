@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T16:33:11+00:00",
+ "generatedAt": "2026-12-30T16:42:31+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "source": "CBC World",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "6b563946bf008c81",
+   "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+   "summary": "Tory and Reform leaders accused of being ‘remarkably relaxed’ about violation of national sovereignty US attack on Cuba – latest updates Kemi Badenoch and Nigel Farage have been criticised for their silence over Donald Trump’s attack on Cuba this Christmas…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+   "date": "2026-12-30T16:34:47+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/66d95439eb583b9dbfca50c1a75684f185a8443f/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=fa30554302e63c89da54d99aff74e11c",
+    "w": 700,
+    "h": 560,
+    "credit": "Composite: Carl Court/Getty Images; Will Colebourne/PA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T16:42:31+00:00"
+  },
   {
    "id": "bea7d6216f2b83cd",
    "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
@@ -6488,26 +6508,6 @@
     "h": 560,
     "url": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=700&quality=85&auto=format&fit=max&s=acf561e2146307d953ef2467dd644318",
     "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T16:52:04+00:00"
-  },
-  {
-   "id": "8b3ef0ba2fd159f4",
-   "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-   "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-27T16:40:24+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-27T16:52:04+00:00"

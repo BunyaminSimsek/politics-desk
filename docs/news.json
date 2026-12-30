@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T04:54:04+00:00",
+ "generatedAt": "2026-12-30T05:03:15+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -149,7 +149,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/africa/rss",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "The Conversation",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "0d295c19286bf5c6",
+   "title": "‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters",
+   "summary": "With more than 16,000 non-Russians recruited to fight in Ukraine this year, especially from Asia and Latin America, many recruits say they were tricked into signing up As Russia’s war against Ukraine nears the end of its fifth year, an increasing number of…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/30/russia-war-ukraine-military-foreign-fighters-recuitment-trafficking",
+   "date": "2026-12-30T05:00:12+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/e8200f02cf13960dba54147dfe79b6716de834bd/0_0_4682_3746/master/4682.jpg?width=700&quality=85&auto=format&fit=max&s=1f20b29b45f5625081015d465cd30f1a",
+    "w": 700,
+    "h": 560,
+    "credit": "Composite: Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T05:03:15+00:00"
+  },
   {
    "id": "bf8f4cecfca78d6b",
    "title": "China nearing completion of new military runway in disputed South China Sea",

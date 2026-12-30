@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T22:34:28+00:00",
+ "generatedAt": "2026-12-30T22:43:47+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -212,10 +212,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/05c60b7bcfe206870b3e56c7d3b7c635d217e96e/110_0_4859_3888/master/4859.jpg?width=700&quality=85&auto=format&fit=max&s=7a1a77720a10758e152d92767228e99b",
-    "w": 700,
+    "credit": "Photograph: James Schwabel/Alamy",
     "h": 560,
-    "credit": "Photograph: James Schwabel/Alamy"
+    "url": "https://i.guim.co.uk/img/media/05c60b7bcfe206870b3e56c7d3b7c635d217e96e/110_0_4859_3888/master/4859.jpg?width=700&quality=85&auto=format&fit=max&s=7a1a77720a10758e152d92767228e99b",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-30T22:34:28+00:00"
@@ -677,7 +677,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -1150,10 +1150,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/673f1c87c616607adfc3c3fcfacc9fb7f73e1acc/83_0_1847_1477/master/1847.jpg?width=700&quality=85&auto=format&fit=max&s=5399a29347cddd6b405adb26eee586c4",
-    "w": 700,
+    "credit": "Photograph: Tiziana Fabi/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Tiziana Fabi/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/673f1c87c616607adfc3c3fcfacc9fb7f73e1acc/83_0_1847_1477/master/1847.jpg?width=700&quality=85&auto=format&fit=max&s=5399a29347cddd6b405adb26eee586c4",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-30T22:34:28+00:00"
@@ -6632,25 +6632,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T02:34:10+00:00"
-  },
-  {
-   "id": "889c994eeada0d9c",
-   "title": "Trump says chips export control bill can become law, but he won't sign it",
-   "summary": "A package of new export controls, including tougher requirements for highly advanced computer chips leaving the U.S., will become law on Jan. 1 after President Donald Trump said Sunday he would refuse to sign the legislation but would allow it to move forward.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394?cmp=rss",
-   "date": "2026-12-27T22:36:33+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/dc571c91-3e01-4297-8cab-0a1b8c91018d,1798409377545/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C195%2C3742%2C2104%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T23:53:53+00:00"
   }
  ]
 }

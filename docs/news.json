@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T23:52:33+00:00",
+ "generatedAt": "2026-12-30T00:02:14+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,32 +166,12 @@
  ],
  "items": [
   {
-   "id": "d7abaf818ef956d6",
-   "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-   "summary": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-   "date": "2026-12-29T23:42:03+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20090303__Hkg2160206__v2__HighRes__SkoreaSomaliaUnrestPiracy-1795400902.jpg?resize=1200%2C800",
-    "w": 1200,
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20090303__Hkg2160206__v2__HighRes__SkoreaSomaliaUnrestPiracy-1795400902.jpg?resize=640%2C427"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T23:52:33+00:00"
-  },
-  {
    "id": "fe13eb4177b19903",
    "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
    "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack on Cuba Are you Cuban?",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "date": "2026-12-29T23:35:29+00:00",
+   "date": "2026-12-29T23:52:21+00:00",
    "topic": "latam",
    "region": "world",
    "tags": [],
@@ -204,6 +184,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T07:25:18+00:00"
+  },
+  {
+   "id": "d7abaf818ef956d6",
+   "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+   "summary": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+   "date": "2026-12-29T23:42:03+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20090303__Hkg2160206__v2__HighRes__SkoreaSomaliaUnrestPiracy-1795400902.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20090303__Hkg2160206__v2__HighRes__SkoreaSomaliaUnrestPiracy-1795400902.jpg?resize=1200%2C800",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T23:52:33+00:00"
   },
   {
    "id": "5e4475b35ad9792b",
@@ -307,9 +307,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/96468480-bcff-4551-bb7b-2df3752ce625,1798558508614/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C189%2C3596%2C2022%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/96468480-bcff-4551-bb7b-2df3752ce625,1798558508614/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C189%2C3596%2C2022%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-29T21:48:54+00:00"
@@ -6138,46 +6138,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-27T00:10:37+00:00"
-  },
-  {
-   "id": "df3eb3fc41ba587a",
-   "title": "Dominican Republic seizes Cuba-bound fuel shipment",
-   "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-   "date": "2026-12-27T00:00:02+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T015010Z_1340071638_RC2REPALJQTL_RTRMADP_3_CHRISTMAS-SEASON-CUBA-1798324854.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T015010Z_1340071638_RC2REPALJQTL_RTRMADP_3_CHRISTMAS-SEASON-CUBA-1798324854.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T00:29:10+00:00"
-  },
-  {
-   "id": "f741c90468715cfb",
-   "title": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
-   "summary": "Strikes on commercial shipping continue as Iran says vessels 'in prohibited zone' hit naval mines in key waterway.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-   "date": "2026-12-27T00:00:00+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T163607Z_694327993_RC2RFPAK8U7U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1798329030.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T163607Z_694327993_RC2RFPAK8U7U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1798329030.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T00:29:10+00:00"
   }
  ]
 }

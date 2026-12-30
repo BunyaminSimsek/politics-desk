@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T13:50:12+00:00",
+ "generatedAt": "2026-12-30T13:59:36+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -171,7 +171,7 @@
    "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-   "date": "2026-12-30T13:38:32+00:00",
+   "date": "2026-12-30T13:55:10+00:00",
    "topic": "latam",
    "region": "world",
    "tags": [
@@ -179,13 +179,32 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b703bd283363c0bf288d0303abcde12da598c49f/486_0_3716_2973/master/3716.jpg?width=700&quality=85&auto=format&fit=max&s=2681257ecd13ceb04ff37e2687b4f270",
-    "w": 700,
+    "credit": "Photograph: Yamil Lage/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Yamil Lage/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/b703bd283363c0bf288d0303abcde12da598c49f/486_0_3716_2973/master/3716.jpg?width=700&quality=85&auto=format&fit=max&s=2681257ecd13ceb04ff37e2687b4f270",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-30T09:07:01+00:00"
+  },
+  {
+   "id": "94d0778b59dfb5a5",
+   "title": "Heads of AI companies to face U.S. Congress in February as Democrats seek regulation",
+   "summary": "Elon Musk, Sam Altman and Dario Amodei are among the CEOs of leading U.S. AI companies who will testify before Congress on Feb. 9, in an early test of how aggressively the incoming Democratic majority intends to regulate the industry.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/artificial-intelligence-congress-company-leaders-9.7477021?cmp=rss",
+   "date": "2026-12-30T13:54:03+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/897e63b7-a217-4946-899f-8924fa89abb5,1798634897317/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1887%2C1061%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T13:59:36+00:00"
   },
   {
    "id": "af7437a912bdb0ce",
@@ -274,7 +293,7 @@
   {
    "id": "d17a077e69516ae6",
    "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
-   "summary": "Retailer sold 6.2m bottles of sparkling wine, 30m mince pies, 47m pigs in blankets and 500,000 fresh turkey items Aldi’s festive takings flatlined this December despite making a record number of transactions, as heavy price cuts to draw in budget-conscious…",
+   "summary": "Retailer sold 6.2m bottles of sparkling wine, 30m mince pies, 47m pigs in blankets and 500,000 fresh turkey items Aldi’s festive takings flatlined this December in Great Britain despite making a record number of transactions, as heavy price cuts to draw in…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
    "date": "2026-12-30T12:53:11+00:00",
@@ -283,10 +302,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b173f32e0e56a794130f790ce244ab2b6410ea34/507_0_4068_3255/master/4068.jpg?width=700&quality=85&auto=format&fit=max&s=78364da580810f780bc422f0f840362a",
-    "w": 700,
+    "credit": "Photograph: ZarkePix/Alamy Stock Photo/Alamy Live News.",
     "h": 560,
-    "credit": "Photograph: ZarkePix/Alamy Stock Photo/Alamy Live News."
+    "url": "https://i.guim.co.uk/img/media/b173f32e0e56a794130f790ce244ab2b6410ea34/507_0_4068_3255/master/4068.jpg?width=700&quality=85&auto=format&fit=max&s=78364da580810f780bc422f0f840362a",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-30T13:02:21+00:00"
@@ -492,8 +511,8 @@
   },
   {
    "id": "fbce8f80e56cffb8",
-   "title": "Russia, Ukraine exchange deadly strikes ahead of 48-hour truce, expected prisoner swap",
-   "summary": "Russian missile and drone ‌attacks across Ukraine have killed at least one person and knocked out power in the capital and several other regions on Wednesday, while Ukraine launched its own deadly strikes, just hours before a U.S.-backed new year ceasefire is…",
+   "title": "Russia, Ukraine start swap of prisoners after exchanging deadly strikes ahead of 48-hour truce",
+   "summary": "Russia and Ukraine ‌each exchanged 350 of ​their military personnel ​in a prisoner swap, the Russian Ministry of Defence said, after the two countries exchanged deadly strikes just hours before a U.S.-backed new year ceasefire is due to take effect.",
    "source": "CBC World",
    "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964?cmp=rss",
    "date": "2026-12-30T11:16:06+00:00",

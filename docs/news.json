@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T20:30:03+00:00",
+ "generatedAt": "2026-12-30T20:39:31+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "73271ca870fa416a",
+   "title": "New Ukraine peace talks possible in January, Kremlin says",
+   "summary": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+   "date": "2026-12-30T20:26:15+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b355f3c-1798659900.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b355f3c-1798659900.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T20:39:31+00:00"
+  },
   {
    "id": "b619b5f3669dff4b",
    "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
@@ -6509,26 +6529,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-27T20:56:05+00:00"
-  },
-  {
-   "id": "1df7d8a0ebd33567",
-   "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
-   "summary": "Donald Trump Jr on a podcast says he is ‘not a fan’ of the Iran war and speaks on Republican losses in the midterms Donald Trump’ s son and namesake has acknowledged that campaigning for his father’s Republican party has become “harder” – admitting that he…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
-   "date": "2026-12-27T20:34:30+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Rebecca Noble/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/0da67b932702c459cce0bdf0f74eb3ca305df3d2/492_0_4916_3933/master/4916.jpg?width=700&quality=85&auto=format&fit=max&s=50a4e4fdf8d4b109c783744a5358e4d4",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T20:46:11+00:00"
   }
  ]
 }

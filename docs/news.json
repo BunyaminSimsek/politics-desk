@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:33:33+00:00",
+ "generatedAt": "2026-12-30T07:42:48+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "519e518a2229ac30",
+   "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+   "summary": "Trump says Marco Rubio is having \"extremely good talks\" with Cuban figures, but warns Washington's patience is not unlimited.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T07:34:28+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T20:23:29+00:00"
+  },
+  {
+   "id": "619555368d491b42",
+   "title": "UK house price growth ground to a halt in 2026 as Iran war drove up inflation – business live",
+   "summary": "Average house price fell in December for fourth month running With the new year almost upon us, what might happen to the UK housing market over the next 12 months?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+   "date": "2026-12-30T07:31:49+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/da8214c91059c188462422f5d2d81109a5837860/189_0_4858_3886/master/4858.jpg?width=700&quality=85&auto=format&fit=max&s=6d2f91279b111909e321cdfcccd6f863",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Amer Ghazzal/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T07:42:48+00:00"
+  },
+  {
    "id": "6dbe028764f804bb",
    "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
    "summary": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that",
@@ -179,33 +221,13 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_2497-1798576613.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_2497-1798576613.jpg?resize=640%2C427"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T07:33:33+00:00"
-  },
-  {
-   "id": "519e518a2229ac30",
-   "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-   "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-30T06:20:15+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_2497-1798576613.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_2497-1798576613.jpg?resize=1200%2C800",
     "w": 1200
    },
    "breaking": false,
-   "addedAt": "2026-12-29T20:23:29+00:00"
+   "addedAt": "2026-12-30T07:33:33+00:00"
   },
   {
    "id": "6362897419873351",
@@ -1142,10 +1164,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d814/live/fd004ee0-038b-11f2-961e-b970dd85c568.jpg",
-    "w": 1200,
     "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d814/live/fd004ee0-038b-11f2-961e-b970dd85c568.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d814/live/fd004ee0-038b-11f2-961e-b970dd85c568.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d814/live/fd004ee0-038b-11f2-961e-b970dd85c568.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-30T07:33:33+00:00"

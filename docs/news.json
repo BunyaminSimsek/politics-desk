@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T12:06:27+00:00",
+ "generatedAt": "2026-12-30T12:15:42+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -53,7 +53,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -171,7 +171,7 @@
    "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-   "date": "2026-12-30T11:49:05+00:00",
+   "date": "2026-12-30T12:12:27+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -184,6 +184,41 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T09:07:01+00:00"
+  },
+  {
+   "id": "0d9231b0d47c42a4",
+   "title": "Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba",
+   "summary": "NPR's Leila Fadel asks Democratic Sen. Mark Warner of Virginia, incoming chair of the Senate Intelligence Committee, about the Trump administration's justification for striking Cuba.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba",
+   "date": "2026-12-30T12:02:54+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-30T12:15:42+00:00"
+  },
+  {
+   "id": "0e070734b7587e29",
+   "title": "New York on the Potomac: Big Apple politicians will have outsize role in DC",
+   "summary": "In 2027, the top federal offices will be held by New Yorkers: Donald Trump, Chuck Schumer and Hakeem Jeffries New York is at the root of political leadership in 2027, with the president, incoming Senate majority leader and incoming speaker of the House all…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/30/new-york-schumer-jeffries-trump-washington",
+   "date": "2026-12-30T12:00:20+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/0e28aa4e437637eadf025b05eabd5849c77b3bec/749_3_1858_1486/master/1858.jpg?width=700&quality=85&auto=format&fit=max&s=364e9b9934f2d5d1f4371d943ed19f16",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Win McNamee/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T12:15:42+00:00"
   },
   {
    "id": "9aec9796a8e0e01d",
@@ -381,10 +416,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b36c51fd3be04e476a266fcf7bbbc8b1906209d8/365_100_4676_3740/master/4676.jpg?width=700&quality=85&auto=format&fit=max&s=e230616b9b0368bb06676bc42b83ed2b",
-    "w": 700,
+    "credit": "Photograph: Walter Fernandes/The Guardian",
     "h": 560,
-    "credit": "Photograph: Walter Fernandes/The Guardian"
+    "url": "https://i.guim.co.uk/img/media/b36c51fd3be04e476a266fcf7bbbc8b1906209d8/365_100_4676_3740/master/4676.jpg?width=700&quality=85&auto=format&fit=max&s=e230616b9b0368bb06676bc42b83ed2b",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-30T10:03:34+00:00"
@@ -6285,26 +6320,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-27T12:56:44+00:00"
-  },
-  {
-   "id": "d9f405bed87963eb",
-   "title": "Why have US lawmakers warned Trump over attacking Cuba?",
-   "summary": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
-   "date": "2026-12-27T12:13:07+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2db2141d50c-1798156820.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2db2141d50c-1798156820.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T12:38:03+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T09:07:01+00:00",
+ "generatedAt": "2026-12-30T09:16:46+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 6
   },
   {
    "source": "The Guardian",
@@ -177,13 +177,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/aa348308bf2f8cbbed9230d34d3b5d5d6256edf5/1820_777_5190_4152/master/5190.jpg?width=700&quality=85&auto=format&fit=max&s=c28d643a6e314acbc32c6fd9a59ee5d1",
-    "w": 700,
+    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Mandel Ngan/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/aa348308bf2f8cbbed9230d34d3b5d5d6256edf5/1820_777_5190_4152/master/5190.jpg?width=700&quality=85&auto=format&fit=max&s=c28d643a6e314acbc32c6fd9a59ee5d1",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-30T09:07:01+00:00"
+  },
+  {
+   "id": "012e3d6494a01b5b",
+   "title": "'A primary objective': Report details Soviet spy quest for Canadian technology",
+   "summary": "OTTAWA - Canada's intelligence service warned half a century ago of a \"pervasive and formidable\" campaign by Russian spies to unlock the secrets of western technological advances, a recently disclosed report reveals.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/a-primary-objective-report-details-soviet-spy-quest-for-canadian-technology/article_41381c1f-90b5-511d-91b3-97e0a36fa57c.html",
+   "date": "2026-12-30T09:00:02+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/92/9927de18-ad1b-5ccc-a246-fdad15c14a5b/6b34c94771f66.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/92/9927de18-ad1b-5ccc-a246-fdad15c14a5b/6b34c94771f66.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T09:16:46+00:00"
   },
   {
    "id": "f91424e6a7e08baa",
@@ -199,9 +221,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/8c85f9f4-9b10-446d-986f-92f196d6a7e3,1798583461789/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C245%2C958%2C538%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/8c85f9f4-9b10-446d-986f-92f196d6a7e3,1798583461789/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C245%2C958%2C538%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-30T09:07:01+00:00"
@@ -6247,26 +6269,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-26T18:33:03+00:00"
-  },
-  {
-   "id": "f51d837a8d0f50fd",
-   "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-   "summary": "The killing of Hajj Abu Issa comes amid the group's widespread protests against the Lebanese government.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-   "date": "2026-12-27T09:15:20+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360447869738-1798356449.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360447869738-1798356449.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T09:31:39+00:00"
   }
  ]
 }

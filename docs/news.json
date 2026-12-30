@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T15:44:56+00:00",
+ "generatedAt": "2026-12-30T15:54:14+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,25 @@
  ],
  "items": [
   {
+   "id": "da197eef31760acf",
+   "title": "WATCH LIVE | Ontario Premier Doug Ford set to speak with reporters",
+   "summary": "Doug Ford is set to hold a news conference in Mississauga at 11 a.m. ET Wednesday. The Ontario premier will be joined by the province's attorney general and solicitor general.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/player/play/9.7476702?cmp=rss",
+   "date": "2026-12-30T16:00:00+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/e711bcb6-515b-4de5-b0c6-48eed8c54b74,1798580031549/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T15:54:14+00:00"
+  },
+  {
    "id": "b619b5f3669dff4b",
    "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
    "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day…",
@@ -197,10 +216,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/883e76fa7c7b4705b8c48750b35ae48b9f6de0ce/360_0_6449_5163/master/6449.jpg?width=700&quality=85&auto=format&fit=max&s=37391e5aa4641d4ad40ac062ddc0f773",
-    "w": 700,
+    "credit": "Photograph: Christopher Furlong/Getty Images",
     "h": 560,
-    "credit": "Photograph: Christopher Furlong/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/883e76fa7c7b4705b8c48750b35ae48b9f6de0ce/360_0_6449_5163/master/6449.jpg?width=700&quality=85&auto=format&fit=max&s=37391e5aa4641d4ad40ac062ddc0f773",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-30T15:44:56+00:00"
@@ -217,10 +236,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/0aa0e53a4fe707f79f1d726a4cdceb736508fe28/961_341_4574_3659/master/4574.jpg?width=700&quality=85&auto=format&fit=max&s=178e6931f48413bdcd90ea9cc5293370",
-    "w": 700,
+    "credit": "Photograph: Angelo Mastrascusa/Anadolu/Getty Images",
     "h": 560,
-    "credit": "Photograph: Angelo Mastrascusa/Anadolu/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/0aa0e53a4fe707f79f1d726a4cdceb736508fe28/961_341_4574_3659/master/4574.jpg?width=700&quality=85&auto=format&fit=max&s=178e6931f48413bdcd90ea9cc5293370",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-30T15:44:56+00:00"

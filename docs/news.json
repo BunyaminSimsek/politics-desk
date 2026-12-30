@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T11:28:27+00:00",
+ "generatedAt": "2026-12-30T11:38:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "bea7d6216f2b83cd",
+   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T11:29:11+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T11:38:09+00:00"
+  },
+  {
+   "id": "0e116ff05427e86d",
+   "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
+   "summary": "Kataib Hezbollah reports 'positive outcomes' but has not agreed to disarm, as Baghdad targets June 30 deadline.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
+   "date": "2026-12-30T11:28:25+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c25b5-1798055349.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c25b5-1798055349.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T11:38:09+00:00"
+  },
+  {
    "id": "b619b5f3669dff4b",
    "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
    "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones…",
@@ -201,9 +243,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/52dc593f-3849-4217-a3bf-7f42e3da1d3a,1798628373220/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C599%2C7988%2C4493%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/52dc593f-3849-4217-a3bf-7f42e3da1d3a,1798628373220/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C599%2C7988%2C4493%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-30T11:28:27+00:00"

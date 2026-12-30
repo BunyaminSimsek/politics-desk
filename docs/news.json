@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T09:35:23+00:00",
+ "generatedAt": "2026-12-30T09:44:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "607a9e9b25d8e981",
+   "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+   "summary": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+   "date": "2026-12-30T09:10:03+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b34a7eff0126-1798612975.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b34a7eff0126-1798612975.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T09:44:37+00:00"
+  },
   {
    "id": "b619b5f3669dff4b",
    "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
@@ -6229,26 +6249,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-27T10:08:38+00:00"
-  },
-  {
-   "id": "7d93788eb2059f82",
-   "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
-   "summary": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
-   "date": "2026-12-27T09:41:08+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2daa9ca06e-1798154908.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2daa9ca06e-1798154908.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T09:50:13+00:00"
   }
  ]
 }

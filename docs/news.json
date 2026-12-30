@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T16:23:19+00:00",
+ "generatedAt": "2026-12-30T16:33:11+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 27
+   "kept": 26
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "bea7d6216f2b83cd",
+   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T16:25:19+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T11:38:09+00:00"
+  },
+  {
    "id": "b619b5f3669dff4b",
    "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
    "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day…",
@@ -188,7 +210,7 @@
   {
    "id": "5de84ffff17fbff3",
    "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-   "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a Cuban shipyard.",
+   "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-30T16:12:12+00:00",
@@ -197,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-30T16:23:19+00:00"
@@ -298,10 +320,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-20T101651Z_161461879_RC2MROAY9LFL_RTRMADP_3_IRAQ-SECURITY-1798637115.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-20T101651Z_161461879_RC2MROAY9LFL_RTRMADP_3_IRAQ-SECURITY-1798637115.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-20T101651Z_161461879_RC2MROAY9LFL_RTRMADP_3_IRAQ-SECURITY-1798637115.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-20T101651Z_161461879_RC2MROAY9LFL_RTRMADP_3_IRAQ-SECURITY-1798637115.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-30T16:23:19+00:00"
@@ -572,28 +594,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T12:43:42+00:00"
-  },
-  {
-   "id": "bea7d6216f2b83cd",
-   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-30T13:14:06+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T11:38:09+00:00"
   },
   {
    "id": "4183bcab76f7f831",
@@ -6507,26 +6507,6 @@
     "h": 675,
     "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg",
     "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T16:52:04+00:00"
-  },
-  {
-   "id": "39ab725db85bb768",
-   "title": "Gaza’s displaced children share their wishes for 2027",
-   "summary": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-   "date": "2026-12-27T16:31:03+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798389033.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798389033.jpg?quality=80&resize=1200%2C800",
     "w": 1200
    },
    "breaking": false,

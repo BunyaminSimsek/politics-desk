@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T23:21:33+00:00",
+ "generatedAt": "2026-12-30T23:31:05+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "56fee2a72263027f",
+   "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+   "summary": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+   "date": "2026-12-30T23:18:16+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Serhii Dilin/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/e0c2ac16fb74bb688fdfc640849f1c00bb1b7d64/610_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=6cef4f00672cca29845609aab2ae0c6b",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T13:11:40+00:00"
+  },
   {
    "id": "ef47afded143fe8d",
    "title": "New Mexico lawmakers call for legal changes after probe into Epstein's Zorro Ranch",
@@ -824,28 +846,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T15:44:56+00:00"
-  },
-  {
-   "id": "56fee2a72263027f",
-   "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-   "summary": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-   "date": "2026-12-30T16:02:46+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Serhii Dilin/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e0c2ac16fb74bb688fdfc640849f1c00bb1b7d64/610_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=6cef4f00672cca29845609aab2ae0c6b",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T13:11:40+00:00"
   },
   {
    "id": "909fa2b9a78679f3",
@@ -6605,26 +6605,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T00:13:03+00:00"
-  },
-  {
-   "id": "f04d63d4d1394592",
-   "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-   "summary": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-   "date": "2026-12-27T23:30:10+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b318e9ead33-1798409886.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b318e9ead33-1798409886.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T23:35:25+00:00"
   }
  ]
 }

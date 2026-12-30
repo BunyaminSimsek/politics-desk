@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T13:11:40+00:00",
+ "generatedAt": "2026-12-30T13:21:29+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -53,7 +53,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "bea7d6216f2b83cd",
+   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T13:14:06+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T11:38:09+00:00"
+  },
+  {
    "id": "4183bcab76f7f831",
    "title": "Burnham ‘downgrading aspirations’ on housebuilding, says former Starmer policy chief",
    "summary": "Stuart Ingham, who led policy unit under last PM, urges Downing Street to do more to meet 1.5m homes pledge ‘Labour must not abandon its 1.5m homes target.",
@@ -177,13 +199,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/67a45c2b61d5bd0f199cc0387597c45768ec7628/713_0_4169_3335/master/4169.jpg?width=700&quality=85&auto=format&fit=max&s=fe9933c76be63af34a2a1a8973d3a121",
-    "w": 700,
+    "credit": "Photograph: Jason Alden/Bloomberg/Getty Images",
     "h": 560,
-    "credit": "Photograph: Jason Alden/Bloomberg/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/67a45c2b61d5bd0f199cc0387597c45768ec7628/713_0_4169_3335/master/4169.jpg?width=700&quality=85&auto=format&fit=max&s=fe9933c76be63af34a2a1a8973d3a121",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-30T13:11:40+00:00"
+  },
+  {
+   "id": "41d2a0fb307c6e10",
+   "title": "A new synthetic opioid is killing on Ohio’s streets. That is a problem for Trump",
+   "summary": "Cychlorphine, up to 10 times deadlier than fentanyl, fuels an overdose crisis as Trump policies imperil at-risk Americans On a typical Friday night, about 30 women who are sex workers come to Esther Flores’s drop-in center for at-risk women in Columbus’s…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/30/cychlorphine-synthetic-opioid-drug-ohio-trump",
+   "date": "2026-12-30T13:00:21+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/b7263a42a854a9a9a6848ef04271445ec1b5abfa/415_0_4151_3321/master/4151.jpg?width=700&quality=85&auto=format&fit=max&s=b833822b4992487cd79c3bf9ce8a23ff",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Angela Weiss/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T13:21:29+00:00"
   },
   {
    "id": "d17a077e69516ae6",
@@ -228,7 +270,7 @@
   {
    "id": "b619b5f3669dff4b",
    "title": "Germany joins growing international criticism of US attack on Cuba, warns against dividing world into ‘spheres of influence’ – live updates",
-   "summary": "Trump claims Rubio held ‘good talks’ with Cuba but gave no more details as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’…",
+   "summary": "Trump claims Rubio held ‘good talks’ with Cuba but gave no more details as he hosted Latin American leaders US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
    "date": "2026-12-30T12:45:20+00:00",
@@ -237,10 +279,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: John MacDougall/AFP/Getty Images",
+    "url": "https://i.guim.co.uk/img/media/321ddd049b0ea6803382d10bafc107ed09a450e5/286_306_4596_3678/master/4596.jpg?width=700&quality=85&auto=format&fit=max&s=20c597533a5bf7a2d681acedef3c1945",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/dc3dd66e59c3b3d134f30634c4e5e536d68fb7c6/722_0_6804_5443/master/6804.jpg?width=700&quality=85&auto=format&fit=max&s=9f296a9c0b41beec2d2163b019d2e91c",
-    "w": 700
+    "credit": "Photograph: Jonas Weiland/SOPA Images/Shutterstock"
    },
    "breaking": false,
    "addedAt": "2026-12-30T09:07:01+00:00"
@@ -292,7 +334,7 @@
   {
    "id": "f661262361243b70",
    "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-   "summary": "",
+   "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
    "source": "NPR",
    "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
    "date": "2026-12-30T12:19:32+00:00",
@@ -343,10 +385,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/e0c2ac16fb74bb688fdfc640849f1c00bb1b7d64/610_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=6cef4f00672cca29845609aab2ae0c6b",
-    "w": 700,
+    "credit": "Photograph: Serhii Dilin/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Serhii Dilin/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/e0c2ac16fb74bb688fdfc640849f1c00bb1b7d64/610_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=6cef4f00672cca29845609aab2ae0c6b",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-30T13:11:40+00:00"
@@ -407,28 +449,6 @@
    "addedAt": "2026-12-28T09:17:35+00:00"
   },
   {
-   "id": "bea7d6216f2b83cd",
-   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-30T11:29:11+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T11:38:09+00:00"
-  },
-  {
    "id": "0e116ff05427e86d",
    "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
    "summary": "Kataib Hezbollah reports 'positive outcomes' but has not agreed to disarm, as Baghdad targets June 30 deadline.",
@@ -481,9 +501,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/d6e73880-502d-4d62-b8b7-9afffee9e3b0,1798626968058/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C141%2C2684%2C1509%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/d6e73880-502d-4d62-b8b7-9afffee9e3b0,1798626968058/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C141%2C2684%2C1509%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-30T11:18:49+00:00"
@@ -768,9 +788,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/8c85f9f4-9b10-446d-986f-92f196d6a7e3,1798583461789/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C245%2C958%2C538%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/8c85f9f4-9b10-446d-986f-92f196d6a7e3,1798583461789/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C245%2C958%2C538%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-30T09:07:01+00:00"
@@ -6344,25 +6364,6 @@
     "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
     "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
     "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T13:44:17+00:00"
-  },
-  {
-   "id": "a5e6b8e95ce889d6",
-   "title": "Senior Hezbollah figure killed in Israeli strike near Beirut",
-   "summary": "Israel's military says it struck a senior member of Hezbollah's military wing near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in months.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205?cmp=rss",
-   "date": "2026-12-27T13:15:32+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/378b013a-ad92-439d-bf1b-07f5f6d46267,1798380217836/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C327%2C6000%2C3375%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-27T13:44:17+00:00"

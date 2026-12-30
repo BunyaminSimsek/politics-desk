@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T18:36:05+00:00",
+ "generatedAt": "2026-12-30T18:45:12+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "source": "CBC World",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "BBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 19
+   "kept": 20
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,69 @@
   }
  ],
  "items": [
+  {
+   "id": "ec69686f585b611f",
+   "title": "Ford's year in review: Spending scandals, private jets and a polling reality check",
+   "summary": "Three political strategists weigh in on the year in Ontario provincial politics, including Premier Doug Ford's major moments, new tariffs rolling in, and the selection of a new Liberal leader.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/player/play/9.7477334?cmp=rss",
+   "date": "2026-12-30T18:35:41+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/7ca10b34-10cc-4fbd-b99d-40a3aa8b5fde,1794327732341/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C100%2C1920%2C1080%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T18:45:12+00:00"
+  },
+  {
+   "id": "5ca7e747a8fc8e7e",
+   "title": "Ukrainians hope for respite ahead of new year ceasefire",
+   "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T18:33:47+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c41f/live/62ff1740-047b-11f2-857b-116d6e26972c.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c41f/live/62ff1740-047b-11f2-857b-116d6e26972c.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T18:45:12+00:00"
+  },
+  {
+   "id": "6b563946bf008c81",
+   "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+   "summary": "Tory and Reform leaders accused of being ‘remarkably relaxed’ about violation of national sovereignty US attack on Cuba – latest updates Kemi Badenoch and Nigel Farage have been criticised for their silence over Donald Trump’s attack on Cuba this Christmas…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+   "date": "2026-12-30T18:30:32+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Composite: Carl Court/Getty Images; Will Colebourne/PA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/66d95439eb583b9dbfca50c1a75684f185a8443f/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=fa30554302e63c89da54d99aff74e11c",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T16:42:31+00:00"
+  },
   {
    "id": "d3f18851af69c8ce",
    "title": "Trump designates site of Tulsa race massacre as a national monument",
@@ -326,26 +389,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T16:51:46+00:00"
-  },
-  {
-   "id": "6b563946bf008c81",
-   "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
-   "summary": "Tory and Reform leaders accused of being ‘remarkably relaxed’ about violation of national sovereignty US attack on Cuba – latest updates Kemi Badenoch and Nigel Farage have been criticised for their silence over Donald Trump’s attack on Cuba this Christmas…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
-   "date": "2026-12-30T16:34:47+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Composite: Carl Court/Getty Images; Will Colebourne/PA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/66d95439eb583b9dbfca50c1a75684f185a8443f/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=fa30554302e63c89da54d99aff74e11c",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T16:42:31+00:00"
   },
   {
    "id": "5de84ffff17fbff3",

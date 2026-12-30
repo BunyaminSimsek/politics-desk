@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T11:09:12+00:00",
+ "generatedAt": "2026-12-30T11:18:49+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,47 @@
  ],
  "items": [
   {
+   "id": "b619b5f3669dff4b",
+   "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+   "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+   "date": "2026-12-30T11:14:59+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/aa348308bf2f8cbbed9230d34d3b5d5d6256edf5/1820_777_5190_4152/master/5190.jpg?width=700&quality=85&auto=format&fit=max&s=c28d643a6e314acbc32c6fd9a59ee5d1",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T09:07:01+00:00"
+  },
+  {
+   "id": "e5c1c3e58bd43044",
+   "title": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
+   "summary": "Urgent talks between the United States and Cuba are needed following U.S.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss",
+   "date": "2026-12-30T11:10:14+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/d6e73880-502d-4d62-b8b7-9afffee9e3b0,1798626968058/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C141%2C2684%2C1509%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T11:18:49+00:00"
+  },
+  {
    "id": "954ea34c542fc8c3",
    "title": "‘They treat us like animals’: ICE detainees accuse ‘Speedway Slammer’ prison of abuse",
    "summary": "Calls for intervention amid allegations of medical neglect and understaffing at facility in which two people have died A state prison in Indiana dubbed the “Speedway Slammer” by the Trump administration and used to detain immigrants in partnership with the…",
@@ -177,10 +218,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/10ad82ec3409c7ec846afc420481b0e6075acd9c/21_0_1460_1168/master/1460.jpg?width=700&quality=85&auto=format&fit=max&s=4ac232f8d103088f34d03271622b12bf",
-    "w": 700,
+    "credit": "Photograph: Google Maps",
     "h": 560,
-    "credit": "Photograph: Google Maps"
+    "url": "https://i.guim.co.uk/img/media/10ad82ec3409c7ec846afc420481b0e6075acd9c/21_0_1460_1168/master/1460.jpg?width=700&quality=85&auto=format&fit=max&s=4ac232f8d103088f34d03271622b12bf",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-30T11:09:12+00:00"
@@ -197,33 +238,13 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/0b6d682fa915c86286e4c34435e8d0f6d83f86c9/17_401_2795_2234/master/2795.jpg?width=700&quality=85&auto=format&fit=max&s=e68207299f500925b5484e0da6884ce2",
-    "w": 700,
+    "credit": "Photograph: Richard Luscombe/The Guardian",
     "h": 559,
-    "credit": "Photograph: Richard Luscombe/The Guardian"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T11:09:12+00:00"
-  },
-  {
-   "id": "b619b5f3669dff4b",
-   "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-   "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-   "date": "2026-12-30T10:46:46+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/aa348308bf2f8cbbed9230d34d3b5d5d6256edf5/1820_777_5190_4152/master/5190.jpg?width=700&quality=85&auto=format&fit=max&s=c28d643a6e314acbc32c6fd9a59ee5d1",
+    "url": "https://i.guim.co.uk/img/media/0b6d682fa915c86286e4c34435e8d0f6d83f86c9/17_401_2795_2234/master/2795.jpg?width=700&quality=85&auto=format&fit=max&s=e68207299f500925b5484e0da6884ce2",
     "w": 700
    },
    "breaking": false,
-   "addedAt": "2026-12-30T09:07:01+00:00"
+   "addedAt": "2026-12-30T11:09:12+00:00"
   },
   {
    "id": "b5b52b40622d2676",
@@ -465,9 +486,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/8c85f9f4-9b10-446d-986f-92f196d6a7e3,1798583461789/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C245%2C958%2C538%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/8c85f9f4-9b10-446d-986f-92f196d6a7e3,1798583461789/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C245%2C958%2C538%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-30T09:07:01+00:00"
@@ -6351,26 +6372,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-27T11:51:26+00:00"
-  },
-  {
-   "id": "ab06fd60b75249ce",
-   "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-   "summary": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
-   "date": "2026-12-27T11:11:06+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2256821155-1798369077.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2256821155-1798369077.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T11:23:43+00:00"
   }
  ]
 }

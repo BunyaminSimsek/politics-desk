@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T13:59:36+00:00",
+ "generatedAt": "2026-12-30T14:09:25+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -199,9 +199,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/897e63b7-a217-4946-899f-8924fa89abb5,1798634897317/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1887%2C1061%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/897e63b7-a217-4946-899f-8924fa89abb5,1798634897317/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1887%2C1061%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-30T13:59:36+00:00"
@@ -6366,28 +6366,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-27T15:09:10+00:00"
-  },
-  {
-   "id": "ac12d22512f90b5e",
-   "title": "Reform UK reported to watchdog amid claims of data harvesting from petitions",
-   "summary": "No 10 says it has no record of receiving petitions promoted by the party, which has been reported to the ICO Reform UK has been reported to the data rights watchdog over claims it has harvested data from online petitions in advance of a general election.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
-   "date": "2026-12-27T14:00:54+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Thomas Krych/ZUMA Press Wire/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/67c8e67982d47767f0c52fdefbeab9781003d11f/789_0_5964_4771/master/5964.jpg?width=700&quality=85&auto=format&fit=max&s=25838760e04c394861dfd3f6745d40c6",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T14:12:27+00:00"
   }
  ]
 }

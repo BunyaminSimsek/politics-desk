@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T10:22:17+00:00",
+ "generatedAt": "2026-12-30T10:31:31+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -171,12 +171,10 @@
    "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-   "date": "2026-12-30T10:18:25+00:00",
+   "date": "2026-12-30T10:29:11+00:00",
    "topic": "us",
    "region": "world",
-   "tags": [
-    "defence"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
     "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
@@ -186,6 +184,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T09:07:01+00:00"
+  },
+  {
+   "id": "dd1d0559856174b4",
+   "title": "Amsterdam protesters condemn US military strikes on Cuba",
+   "summary": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+   "date": "2026-12-30T10:15:46+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798625737.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798625737.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T10:31:31+00:00"
   },
   {
    "id": "bfbf3d32e1a4c909",
@@ -352,10 +372,10 @@
   {
    "id": "012e3d6494a01b5b",
    "title": "'A primary objective': Report details Soviet spy quest for Canadian technology",
-   "summary": "OTTAWA - Canada's intelligence service warned half a century ago of a \"pervasive and formidable\" campaign by Russian spies to unlock the secrets of western technological advances, a recently disclosed report reveals.",
+   "summary": "The Canadian Press obtained the top secret report from 1976 through the Access to Information Act.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/a-primary-objective-report-details-soviet-spy-quest-for-canadian-technology/article_41381c1f-90b5-511d-91b3-97e0a36fa57c.html",
-   "date": "2026-12-30T09:00:02+00:00",
+   "date": "2026-12-30T09:00:00+00:00",
    "topic": "federal",
    "region": "local",
    "tags": [

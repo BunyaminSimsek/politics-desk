@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T15:54:14+00:00",
+ "generatedAt": "2026-12-30T16:03:59+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -143,7 +143,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/americas/rss",
    "ok": true,
-   "kept": 16
+   "kept": 15
   },
   {
    "source": "The Guardian",
@@ -177,12 +177,34 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/e711bcb6-515b-4de5-b0c6-48eed8c54b74,1798580031549/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/e711bcb6-515b-4de5-b0c6-48eed8c54b74,1798580031549/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-30T15:54:14+00:00"
+  },
+  {
+   "id": "56fee2a72263027f",
+   "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+   "summary": "Attacks came as US president said fresh call with Russian counterpart had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a massive missile and drone attack on Ukraine, on the eve of the second of three short ceasefires…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+   "date": "2026-12-30T15:46:36+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Serhii Dilin/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/e0c2ac16fb74bb688fdfc640849f1c00bb1b7d64/610_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=6cef4f00672cca29845609aab2ae0c6b",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T13:11:40+00:00"
   },
   {
    "id": "b619b5f3669dff4b",
@@ -243,6 +265,48 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T15:44:56+00:00"
+  },
+  {
+   "id": "fd83c70f6e519fc6",
+   "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+   "summary": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+   "date": "2026-12-30T15:31:35+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798644606.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798644606.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T16:03:59+00:00"
+  },
+  {
+   "id": "2e214669d97607d8",
+   "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+   "summary": "Sudan's foreign minister told Al Jazeera that they have 'neutralised' the group that attacked its border with Ethiopia.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+   "date": "2026-12-30T15:25:56+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3513ce93bf-1798640590.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3513ce93bf-1798640590.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T16:03:59+00:00"
   },
   {
    "id": "a68762be1798f6ac",
@@ -420,9 +484,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/897e63b7-a217-4946-899f-8924fa89abb5,1798634897317/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1887%2C1061%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/897e63b7-a217-4946-899f-8924fa89abb5,1798634897317/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1887%2C1061%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-30T13:59:36+00:00"
@@ -632,28 +696,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T12:25:06+00:00"
-  },
-  {
-   "id": "56fee2a72263027f",
-   "title": "Ukraine hit by huge missile and drone attack on eve of new year ceasefire",
-   "summary": "Kyiv says Moscow targeted energy, heating and water infrastructure in attack involving more than 50 missiles and 350 drones Russia has launched a massive missile and drone attack on Ukraine, on the eve of the second of three short ceasefires marking the…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-   "date": "2026-12-30T12:12:35+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Serhii Dilin/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e0c2ac16fb74bb688fdfc640849f1c00bb1b7d64/610_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=6cef4f00672cca29845609aab2ae0c6b",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T13:11:40+00:00"
   },
   {
    "id": "0d9231b0d47c42a4",
@@ -6449,26 +6491,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-27T16:33:37+00:00"
-  },
-  {
-   "id": "970eeb54f8fc1e6b",
-   "title": "‘David v Goliath’: mother fights for safer buildings after son’s fatal balcony fall",
-   "summary": "Fiona Garrett launched the No More Falls campaign after her 23-year-old son died when a corroded railing gave way When Fiona Garrett received the news in January that her 23-year-old son had died suddenly, her mind raced through possibilities.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/27/david-v-goliath-mother-fights-for-safer-buildings-after-sons-fatal-balcony-fall",
-   "date": "2026-12-27T16:00:55+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Family handout",
-    "h": 559,
-    "url": "https://i.guim.co.uk/img/media/18c0e7cfbfacea6a3605755f1c0f8799b67ea904/0_87_1307_1044/master/1307.jpg?width=700&quality=85&auto=format&fit=max&s=1bd50af3d18c80cf89c64214d4ebe26e",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T16:14:09+00:00"
   }
  ]
 }

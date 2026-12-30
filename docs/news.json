@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:24:19+00:00",
+ "generatedAt": "2026-12-30T07:33:33+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,14 +118,14 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
    "ok": true,
-   "kept": 7
+   "kept": 10
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "6dbe028764f804bb",
+   "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
+   "summary": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
+   "date": "2026-12-30T07:24:08+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_2497-1798576613.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_2497-1798576613.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T07:33:33+00:00"
+  },
   {
    "id": "519e518a2229ac30",
    "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
@@ -1107,6 +1129,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T19:05:59+00:00"
+  },
+  {
+   "id": "0ba968d71605aa5a",
+   "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
+   "summary": "The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-29T18:35:25+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d814/live/fd004ee0-038b-11f2-961e-b970dd85c568.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d814/live/fd004ee0-038b-11f2-961e-b970dd85c568.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T07:33:33+00:00"
   },
   {
    "id": "26b295a4abdcf81d",
@@ -6166,28 +6208,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-27T14:03:12+00:00"
-  },
-  {
-   "id": "706be9c11187cb06",
-   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-   "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-   "date": "2026-12-27T07:31:29+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x5092+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x5092+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T07:39:30+00:00"
   }
  ]
 }

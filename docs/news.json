@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T06:18:27+00:00",
+ "generatedAt": "2026-12-30T06:27:41+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -131,7 +131,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "519e518a2229ac30",
+   "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+   "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T06:20:15+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-29T20:23:29+00:00"
+  },
   {
    "id": "762137993d868c7e",
    "title": "US isolated as UN security council members condemn attack on Cuba",
@@ -246,26 +266,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T05:40:57+00:00"
-  },
-  {
-   "id": "519e518a2229ac30",
-   "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-   "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-30T05:08:30+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T20:23:29+00:00"
   },
   {
    "id": "0d295c19286bf5c6",
@@ -449,9 +449,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/da386aa9-b518-4108-a5ac-2de1f11310a8,1798596721724/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4120%2C2317%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/da386aa9-b518-4108-a5ac-2de1f11310a8,1798596721724/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4120%2C2317%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-30T02:23:46+00:00"

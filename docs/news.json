@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T17:10:43+00:00",
+ "generatedAt": "2026-12-30T17:20:06+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 26
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "b619b5f3669dff4b",
+   "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+   "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+   "date": "2026-12-30T17:17:26+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: President Cuba Office/UPI/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=7c2123730edfd552eb88c48b7292ab9a",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T09:07:01+00:00"
+  },
+  {
    "id": "3324cdca3a4af550",
    "title": "Ordinary Cubans are caught in the ideological crossfire | Letters",
    "summary": "Readers respond to the US attack on Havana and Guardian reporting about the hardships faced on the island Last week, the Guardian twice portrayed Cuba’s government as a greater threat to its people’s welfare than US hegemony.",
@@ -197,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b352563e98a-1798645091.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b352563e98a-1798645091.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b352563e98a-1798645091.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b352563e98a-1798645091.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-30T17:10:43+00:00"
@@ -224,26 +244,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T16:51:46+00:00"
-  },
-  {
-   "id": "b619b5f3669dff4b",
-   "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-   "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-   "date": "2026-12-30T16:45:53+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: President Cuba Office/UPI/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=7c2123730edfd552eb88c48b7292ab9a",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T09:07:01+00:00"
   },
   {
    "id": "6b563946bf008c81",
@@ -6489,28 +6489,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T01:55:49+00:00"
-  },
-  {
-   "id": "09781ebd3ef45923",
-   "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
-   "summary": "Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who resort to violence, injure people and engage in dangerous…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-   "date": "2026-12-27T17:13:32+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "elections"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/db2e406c1d5fbfa0ae787072a9c2d8f0ae5aeacd/101_0_3619_2895/master/3619.jpg?width=700&quality=85&auto=format&fit=max&s=01da0e0a1d2f5dc43158d46761c09054",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T02:11:56+00:00"
   }
  ]
 }

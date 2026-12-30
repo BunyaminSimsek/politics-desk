@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T04:16:28+00:00",
+ "generatedAt": "2026-12-30T04:25:49+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/ddc7daec542c8a1b58eeb63d60cbddb8745b0272/0_2093_9715_7768/master/9715.jpg?width=700&quality=85&auto=format&fit=max&s=bbe9c1b0e36306e841ec0fab71221d65",
-    "w": 700,
+    "credit": "Photograph: CSIS Asia Maritime Transparency Initiative/Vantor",
     "h": 560,
-    "credit": "Photograph: CSIS Asia Maritime Transparency Initiative/Vantor"
+    "url": "https://i.guim.co.uk/img/media/ddc7daec542c8a1b58eeb63d60cbddb8745b0272/0_2093_9715_7768/master/9715.jpg?width=700&quality=85&auto=format&fit=max&s=bbe9c1b0e36306e841ec0fab71221d65",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-30T04:16:28+00:00"
@@ -305,9 +305,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/da386aa9-b518-4108-a5ac-2de1f11310a8,1798596721724/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4120%2C2317%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/da386aa9-b518-4108-a5ac-2de1f11310a8,1798596721724/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4120%2C2317%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-30T02:23:46+00:00"
@@ -6206,26 +6206,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-27T05:28:43+00:00"
-  },
-  {
-   "id": "9dbf3fa7f6987f09",
-   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-   "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-   "date": "2026-12-27T04:25:20+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F0d%2Fe5d180e34231936c728a20a1bd2e%2Fap26360760612942.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F0d%2Fe5d180e34231936c728a20a1bd2e%2Fap26360760612942.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T04:32:58+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T21:46:30+00:00",
+ "generatedAt": "2026-12-30T21:56:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -47,7 +47,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,21 @@
  ],
  "items": [
   {
+   "id": "ec1a8e8c4743314e",
+   "title": "Judge denies group's motion to stop Trump administration's plan to approve new mines",
+   "summary": "The Trump administration is using an Obama-era transportation law to fast track new mines. A federal judge just denied an environmental group's motion to stop it.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6078862-e1/judge-denies-groups-motion-to-stop-trump-administrations-plan-to-approve-new-mines",
+   "date": "2026-12-30T21:48:19+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": null,
+   "breaking": false,
+   "addedAt": "2026-12-30T21:56:27+00:00"
+  },
+  {
    "id": "b619b5f3669dff4b",
    "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
    "summary": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for…",
@@ -197,10 +212,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Chagger-e1798665368225.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Chagger-e1798665368225.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Chagger-e1798665368225.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Chagger-e1798665368225.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-30T21:46:30+00:00"
@@ -219,9 +234,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/b3bf3466-836e-402d-8181-df701d93f5aa,1798665878666/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C513%2C5472%2C3078%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/b3bf3466-836e-402d-8181-df701d93f5aa,1798665878666/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C513%2C5472%2C3078%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-30T21:46:30+00:00"
@@ -405,9 +420,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1.4093622,1717187830732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C155%2C3000%2C1687%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1.4093622,1717187830732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C155%2C3000%2C1687%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-30T19:42:05+00:00"
@@ -6574,28 +6589,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-27T22:20:12+00:00"
-  },
-  {
-   "id": "9fce2e3392d8cbe9",
-   "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-   "summary": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox News Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-   "date": "2026-12-27T21:47:29+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Ernesto Mastrascusa/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=700&quality=85&auto=format&fit=max&s=3f30702ea310fdfb6fc046e3efbf8216",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-27T19:59:12+00:00"
   }
  ]
 }

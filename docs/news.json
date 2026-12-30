@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T13:21:29+00:00",
+ "generatedAt": "2026-12-30T13:31:13+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "af7437a912bdb0ce",
+   "title": "First Thing: UN security council members denounce US attack on Cuba",
+   "summary": "US diplomatically isolated as world powers unite in calling attack on Cuba a breach of international law. Plus, the recruits who say they were tricked into enlisting in Russian military • Don’t already get First Thing in your inbox? Sign up here Good morning.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/30/first-thing-un-security-council-members-denounce-us-attack-on-cuba",
+   "date": "2026-12-30T13:16:09+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Bianca Otero/ZUMA Press Wire/Shutterstock",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/27a8326ebf2a702d4900629b3072926e65098606/474_0_4723_3781/master/4723.jpg?width=700&quality=85&auto=format&fit=max&s=647d79325f9b5efbfce70086c1f17aec",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T12:43:42+00:00"
+  },
   {
    "id": "bea7d6216f2b83cd",
    "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
@@ -219,10 +241,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b7263a42a854a9a9a6848ef04271445ec1b5abfa/415_0_4151_3321/master/4151.jpg?width=700&quality=85&auto=format&fit=max&s=b833822b4992487cd79c3bf9ce8a23ff",
-    "w": 700,
+    "credit": "Photograph: Angela Weiss/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Angela Weiss/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/b7263a42a854a9a9a6848ef04271445ec1b5abfa/415_0_4151_3321/master/4151.jpg?width=700&quality=85&auto=format&fit=max&s=b833822b4992487cd79c3bf9ce8a23ff",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-30T13:21:29+00:00"
@@ -248,9 +270,29 @@
    "addedAt": "2026-12-30T13:02:21+00:00"
   },
   {
+   "id": "d3eb8bf621479b38",
+   "title": "New Dune film to be released in China despite cancellation of premiere",
+   "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T12:51:21+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg",
+    "w": 1200,
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T13:31:13+00:00"
+  },
+  {
    "id": "0ffa67861da81e1d",
-   "title": "Glasgow police investigate assault on woman at protest over US attack on Cuba",
-   "summary": "Scuffles broke out in Glasgow between pro-Cuba demonstrators and masked counter-protesters after US strikes on Havana Police are investigating the suspected assault of a woman in Glasgow after disorder during protests over the US’s attack on Cuba.",
+   "title": "Glasgow police investigate alleged assault on woman at protest over US attack on Cuba",
+   "summary": "Scuffles broke out in Glasgow between pro-Cuba demonstrators and masked counter-protesters Police are investigating the suspected assault of a woman in Glasgow after disorder during protests over the US’s attack on Cuba.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/uk-news/2026/dec/30/glasgow-police-investigate-assault-woman-protest-us-attack-on-cuba",
    "date": "2026-12-30T12:45:42+00:00",
@@ -279,10 +321,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/321ddd049b0ea6803382d10bafc107ed09a450e5/286_306_4596_3678/master/4596.jpg?width=700&quality=85&auto=format&fit=max&s=20c597533a5bf7a2d681acedef3c1945",
-    "w": 700,
+    "credit": "Photograph: Jonas Weiland/SOPA Images/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Jonas Weiland/SOPA Images/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/321ddd049b0ea6803382d10bafc107ed09a450e5/286_306_4596_3678/master/4596.jpg?width=700&quality=85&auto=format&fit=max&s=20c597533a5bf7a2d681acedef3c1945",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-30T09:07:01+00:00"
@@ -305,28 +347,6 @@
     "small": "https://globalnews.ca/wp-content/uploads/2026/12/c3ae11b5d30ff4e7c7dfa4d1b8a48f0753c7421a6eab7957e4902f29d50e8fea.jpg?w=640&h=427&crop=1&quality=70&strip=all",
     "url": "https://globalnews.ca/wp-content/uploads/2026/12/c3ae11b5d30ff4e7c7dfa4d1b8a48f0753c7421a6eab7957e4902f29d50e8fea.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
     "w": 1024
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T12:43:42+00:00"
-  },
-  {
-   "id": "af7437a912bdb0ce",
-   "title": "First Thing: UN security council members denounce US attack on Cuba",
-   "summary": "The US was diplomatically isolated as world powers united in calling the attack on Cuba a breach of international law. Plus, the recruits who say they were tricked into enlisting in the Russian military Good morning.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/30/first-thing-un-security-council-members-denounce-us-attack-on-cuba",
-   "date": "2026-12-30T12:31:01+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Bianca Otero/ZUMA Press Wire/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/27a8326ebf2a702d4900629b3072926e65098606/474_0_4723_3781/master/4723.jpg?width=700&quality=85&auto=format&fit=max&s=647d79325f9b5efbfce70086c1f17aec",
-    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-30T12:43:42+00:00"
@@ -482,9 +502,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/52dc593f-3849-4217-a3bf-7f42e3da1d3a,1798628373220/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C599%2C7988%2C4493%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/52dc593f-3849-4217-a3bf-7f42e3da1d3a,1798628373220/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C599%2C7988%2C4493%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-30T11:28:27+00:00"
@@ -501,9 +521,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/d6e73880-502d-4d62-b8b7-9afffee9e3b0,1798626968058/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C141%2C2684%2C1509%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/d6e73880-502d-4d62-b8b7-9afffee9e3b0,1798626968058/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C141%2C2684%2C1509%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-30T11:18:49+00:00"

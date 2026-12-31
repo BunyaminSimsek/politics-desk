@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T19:02:09+00:00",
+ "generatedAt": "2026-12-31T19:11:24+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,27 @@
  ],
  "items": [
   {
+   "id": "45e3b52ceaafb39f",
+   "title": "Canadian bishop in U.K. offers Ukrainian refugees taste of home and peace",
+   "summary": "Bishop Kenneth Nowakowski — the Ukrainian Catholic Bishop in Great Britain who just happens to be from North Battleford, Sask. — says Russian offensives have made his congregants tense this holiday season.",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/canadian-ukrainian-bishop-in-london-uk-new-years-9.7478018?cmp=rss",
+   "date": "2026-12-31T19:02:19+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/f755ec36-ae9c-44ca-ad00-62ae026a4d92,1798737603811/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T19:11:24+00:00"
+  },
+  {
    "id": "ae1adae15cd5c603",
    "title": "Ottawa not offering flights for Canadians in Cuba after U.S. strikes",
    "summary": "A total of 1,694 Canadians are registered in Cuba, as of Thursday, according to Global Affairs Canada, which says that this number is only an estimate.",
@@ -177,10 +198,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/cuba-protests-us-strikes.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/cuba-protests-us-strikes.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/cuba-protests-us-strikes.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/cuba-protests-us-strikes.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-31T19:02:09+00:00"
@@ -5022,11 +5043,11 @@
    "id": "9754a0b79ccfe263",
    "title": "U.S. strike on Cuba draws criticism at UN Security Council emergency meeting",
    "summary": "",
-   "source": "CBC World",
+   "source": "CBC News",
    "url": "https://www.cbc.ca/news/world/livestory/trump-us-cuba-strike-international-response-9.7476232?cmp=rss",
    "date": "2026-12-29T14:31:25+00:00",
-   "topic": "latam",
-   "region": "world",
+   "topic": "federal",
+   "region": "local",
    "tags": [],
    "kind": "news",
    "image": {

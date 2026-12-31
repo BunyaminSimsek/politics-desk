@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T08:08:00+00:00",
+ "generatedAt": "2026-12-31T08:17:18+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "5ca7e747a8fc8e7e",
+   "title": "Ukrainians hope for respite ahead of new year ceasefire",
+   "summary": "Russia and Ukraine traded deadly strikes before a two-day ceasefire came into effect over the new year.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T08:16:11+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c41f/live/62ff1740-047b-11f2-857b-116d6e26972c.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c41f/live/62ff1740-047b-11f2-857b-116d6e26972c.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T18:45:12+00:00"
+  },
+  {
    "id": "37feba94e0e59ed6",
    "title": "‘We miss her every day’: anger grows in Cameroon over soaring femicide rates",
    "summary": "Bereaved families and activists call for justice in a country typifying Africa’s dismal record of violence against women Three months after her sister was killed, Marie Beguel still finds herself reaching for her phone to call her.",
@@ -177,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/2347a69c2e581c2b575fc8fabf559bca206823a2/337_0_1439_1152/master/1439.jpg?width=700&quality=85&auto=format&fit=max&s=3a427db8ab9f26c8cef89d82dedcc5f1",
-    "w": 700,
+    "credit": "Photograph: Nalova Akua",
     "h": 560,
-    "credit": "Photograph: Nalova Akua"
+    "url": "https://i.guim.co.uk/img/media/2347a69c2e581c2b575fc8fabf559bca206823a2/337_0_1439_1152/master/1439.jpg?width=700&quality=85&auto=format&fit=max&s=3a427db8ab9f26c8cef89d82dedcc5f1",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-31T08:08:00+00:00"
@@ -1188,28 +1210,6 @@
     "caption": "",
     "credit": "",
     "url": "https://i.cbc.ca/ais/7ca10b34-10cc-4fbd-b99d-40a3aa8b5fde,1794327732341/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C100%2C1920%2C1080%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T18:45:12+00:00"
-  },
-  {
-   "id": "5ca7e747a8fc8e7e",
-   "title": "Ukrainians hope for respite ahead of new year ceasefire",
-   "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-30T18:33:47+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c41f/live/62ff1740-047b-11f2-857b-116d6e26972c.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c41f/live/62ff1740-047b-11f2-857b-116d6e26972c.jpg",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-30T18:45:12+00:00"

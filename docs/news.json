@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T05:28:34+00:00",
+ "generatedAt": "2026-12-31T05:37:40+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=700&quality=85&auto=format&fit=max&s=7b93df7cea15bcbc07dd14f9ff8de720",
-    "w": 700,
+    "credit": "Photograph: Kevin Frayer/Getty Images",
     "h": 560,
-    "credit": "Photograph: Kevin Frayer/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=700&quality=85&auto=format&fit=max&s=7b93df7cea15bcbc07dd14f9ff8de720",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-31T05:28:34+00:00"
@@ -1099,7 +1099,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",

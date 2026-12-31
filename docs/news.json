@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T11:53:10+00:00",
+ "generatedAt": "2026-12-31T12:02:47+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -143,7 +143,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/americas/rss",
    "ok": true,
-   "kept": 15
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/0316e0b599637d06672c86abfc6afd28ea9ecb2d/107_0_3518_2815/master/3518.jpg?width=700&quality=85&auto=format&fit=max&s=006bff68504b5412de43d53a43a73fbe",
-    "w": 700,
+    "credit": "Photograph: Abedin Taherkenareh/EPA",
     "h": 560,
-    "credit": "Photograph: Abedin Taherkenareh/EPA"
+    "url": "https://i.guim.co.uk/img/media/0316e0b599637d06672c86abfc6afd28ea9ecb2d/107_0_3518_2815/master/3518.jpg?width=700&quality=85&auto=format&fit=max&s=006bff68504b5412de43d53a43a73fbe",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-31T02:40:18+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2295492595-1789897578-1798710120.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2295492595-1789897578-1798710120.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2295492595-1789897578-1798710120.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2295492595-1789897578-1798710120.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-31T11:53:10+00:00"
@@ -448,6 +448,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-31T10:28:46+00:00"
+  },
+  {
+   "id": "ec9385e9ef60220f",
+   "title": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
+   "summary": "Consultancy says millions in Great Britain facing steeper rises from 1 January may only see 1% fall in spring Business live – latest updates Millions of people who are already bracing for a steep rise in energy costs from New Year’s Day have been warned that…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
+   "date": "2026-12-31T09:14:13+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/bf895d419b661bb8e452da929fdd018e71fffbe0/1248_526_6163_4931/master/6163.jpg?width=700&quality=85&auto=format&fit=max&s=544ce3d8ae64487a6d9636ef30c190d1",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Christopher Thomond/The Guardian"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T12:02:47+00:00"
   },
   {
    "id": "f5576865611ac075",
@@ -6817,26 +6837,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T13:12:36+00:00"
-  },
-  {
-   "id": "8164ee95b8e1161e",
-   "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
-   "summary": "Israel continues to attack the strip despite the 'ceasefire' as fuel shortages shut off generators at two hospitals.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
-   "date": "2026-12-28T11:53:44+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T14:38:30+00:00"
   }
  ]
 }

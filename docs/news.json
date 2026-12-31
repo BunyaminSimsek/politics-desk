@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T01:05:29+00:00",
+ "generatedAt": "2026-12-31T01:15:00+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -281,10 +281,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/db98602bbdd10f519203d8c97c2798da406cec6b81c4634966d5cbceb2d5ec1e.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 697,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/db98602bbdd10f519203d8c97c2798da406cec6b81c4634966d5cbceb2d5ec1e.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/db98602bbdd10f519203d8c97c2798da406cec6b81c4634966d5cbceb2d5ec1e.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/db98602bbdd10f519203d8c97c2798da406cec6b81c4634966d5cbceb2d5ec1e.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-12-31T01:05:29+00:00"
@@ -832,7 +832,7 @@
   {
    "id": "c658be76f53b5d4e",
    "title": "Doug Ford repeats call for Carney to ‘toughen up’ laws on home invasions, youth criminals",
-   "summary": "Ford's government requested a number of a changes to the Criminal Code during a news conference in Mississauga on Wednesday.",
+   "summary": "Ford requested a number of a changes to the Criminal Code during a news conference in Mississauga on Wednesday.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
@@ -6580,26 +6580,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-27T20:18:04+00:00"
-  },
-  {
-   "id": "0eb6b66894eab2d1",
-   "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-   "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-28T01:13:42+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T06:47:29+00:00"
   }
  ]
 }

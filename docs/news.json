@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T16:43:35+00:00",
+ "generatedAt": "2026-12-31T16:52:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -179,13 +179,35 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Auto-tariffs.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Auto-tariffs.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Auto-tariffs.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Auto-tariffs.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-31T16:43:35+00:00"
+  },
+  {
+   "id": "ecc06bccdbdb9b91",
+   "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
+   "summary": "Experts say critics of Nicaragua's repressive government have come under attack while seeking safety abroad.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
+   "date": "2026-12-31T16:33:09+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/DSC01229-1797395710.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/DSC01229-1797395710.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T16:52:37+00:00"
   },
   {
    "id": "f16a854959cdd5ab",
@@ -651,9 +673,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/1901ac1d-7ff6-47b4-af32-dba457bc30d7,1798719791506/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C208%2C5000%2C2812%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/1901ac1d-7ff6-47b4-af32-dba457bc30d7,1798719791506/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C208%2C5000%2C2812%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-31T12:49:26+00:00"

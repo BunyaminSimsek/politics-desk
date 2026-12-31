@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T19:39:19+00:00",
+ "generatedAt": "2026-12-31T19:48:55+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2025/04/648a4bf11ca86d9b8f037dfabf8be0947a3540ae45a04d1b42c4f9f2aeba337a.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2025/04/648a4bf11ca86d9b8f037dfabf8be0947a3540ae45a04d1b42c4f9f2aeba337a.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2025/04/648a4bf11ca86d9b8f037dfabf8be0947a3540ae45a04d1b42c4f9f2aeba337a.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2025/04/648a4bf11ca86d9b8f037dfabf8be0947a3540ae45a04d1b42c4f9f2aeba337a.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2026-12-31T19:39:19+00:00"
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798745081.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798745081.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798745081.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798745081.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-31T19:39:19+00:00"
@@ -422,9 +422,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/19559f06-4830-4ea8-8b35-f89dcb25320b,1798664180984/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/19559f06-4830-4ea8-8b35-f89dcb25320b,1798664180984/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-31T17:39:08+00:00"
@@ -1525,9 +1525,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/c4f78d93-c9c0-49c8-ab0d-eb20613e42f9,1798675135738/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2048%2C1152%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/c4f78d93-c9c0-49c8-ab0d-eb20613e42f9,1798675135738/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2048%2C1152%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-31T17:39:08+00:00"
@@ -2666,7 +2666,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6741,26 +6741,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T16:59:21+00:00"
-  },
-  {
-   "id": "c283edf02a1d11d1",
-   "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-   "summary": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-   "date": "2026-12-28T19:41:14+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Ramón Espinosa/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ff042518b45d8e80ee8998174ee93bbab7c9728e/1294_0_6471_5176/master/6471.jpg?width=700&quality=85&auto=format&fit=max&s=0be0224ef37f28fd947e7bf116e83085",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T11:57:29+00:00"
   }
  ]
 }

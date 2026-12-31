@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T16:52:37+00:00",
+ "generatedAt": "2026-12-31T17:02:34+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,70 @@
  ],
  "items": [
   {
+   "id": "d3404a8a1d9dfa50",
+   "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
+   "summary": "Washingtonians have opposed overhauling the golf course and a lawsuit sought to stop the meeting",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T17:01:14+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5f45/live/2e40d500-048c-11f2-8bbd-1fb17f04c9ed.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/5f45/live/2e40d500-048c-11f2-8bbd-1fb17f04c9ed.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T16:15:31+00:00"
+  },
+  {
+   "id": "ee0fac90fb55489a",
+   "title": "Does Canada need self-defence law reform in 2027?",
+   "summary": "While experts say the recent spike in home invasions seems to be concentrated in Toronto, increasingly people across the country are feeling less safe in their communities.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12196697/canada-self-defence-law/",
+   "date": "2026-12-31T16:56:32+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/11/0c68a125a50ddb16041144ce2f4faf49a5d4bf01e8e89a09a07d24dde0ed79b1.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024,
+    "h": 752,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/11/0c68a125a50ddb16041144ce2f4faf49a5d4bf01e8e89a09a07d24dde0ed79b1.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T17:02:34+00:00"
+  },
+  {
+   "id": "59ee6d0d242c5ba2",
+   "title": "Spy service dismisses watchdog's call for curbs on use of hacked, stolen information",
+   "summary": "OTTAWA - The Canadian Security Intelligence Service is rejecting a spy watchdog's recommendation that it stop accessing hacked, leaked and stolen information without a warrant unless it can show compliance with the Charter of Rights.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/spy-service-dismisses-watchdog-s-call-for-curbs-on-use-of-hacked-stolen-information/article_91b81a72-118e-5ae3-b967-d3e96b0833b9.html",
+   "date": "2026-12-31T16:47:16+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/df/4df85500-35d1-59a2-9105-38ae2fe89c40/6b1b1781e392b.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 861,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/df/4df85500-35d1-59a2-9105-38ae2fe89c40/6b1b1781e392b.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T17:02:34+00:00"
+  },
+  {
    "id": "30307b9634fee0a4",
    "title": "U.S. tariff uncertainty looms over Canadian auto, steel sectors",
    "summary": "Canadian automakers and steel producers are ringing in the new year with the threat of additional U.S. tariffs as a new trade deal between the two countries remains out of reach.",
@@ -201,10 +265,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/DSC01229-1797395710.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/DSC01229-1797395710.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/DSC01229-1797395710.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/DSC01229-1797395710.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-31T16:52:37+00:00"
@@ -252,7 +316,7 @@
   {
    "id": "8253e7c0a9ec932c",
    "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-   "summary": "As conflict nears fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks…",
+   "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
    "date": "2026-12-31T15:55:50+00:00",
@@ -673,9 +737,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/1901ac1d-7ff6-47b4-af32-dba457bc30d7,1798719791506/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C208%2C5000%2C2812%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/1901ac1d-7ff6-47b4-af32-dba457bc30d7,1798719791506/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C208%2C5000%2C2812%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-31T12:49:26+00:00"
@@ -692,10 +756,10 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
+    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg",
-    "w": 1200
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-31T12:40:04+00:00"
@@ -819,26 +883,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-31T02:40:18+00:00"
-  },
-  {
-   "id": "d3404a8a1d9dfa50",
-   "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
-   "summary": "Washingtonians have opposed overhauling the golf course and a lawsuit seeks to stop the meeting",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T11:37:27+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5f45/live/2e40d500-048c-11f2-8bbd-1fb17f04c9ed.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/5f45/live/2e40d500-048c-11f2-8bbd-1fb17f04c9ed.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-31T16:15:31+00:00"
   },
   {
    "id": "643e63f936f3b02f",
@@ -2275,7 +2319,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6655,48 +6699,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T12:25:50+00:00"
-  },
-  {
-   "id": "e8145dd4002c15fd",
-   "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
-   "summary": "Greece's migration minister defends his country’s policy to crackdown on asylum seekers and undocumented migrants.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
-   "date": "2026-12-28T17:00:00+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [
-    "immigration"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798475126.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798475126.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T17:18:41+00:00"
-  },
-  {
-   "id": "b19761b6476640e8",
-   "title": "Why has the US attacked Cuba, and what might happen next?",
-   "summary": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba , marking the most dramatic escalation…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
-   "date": "2026-12-28T16:58:45+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Composite: Joe Raedle/Getty Images; Adalberto Roque/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ec07b0852fe6360c042fc61bbd9008345b0ddc11/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=0c1e65165046fe3ac28a0ab571b745f0",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T11:48:11+00:00"
   }
  ]
 }

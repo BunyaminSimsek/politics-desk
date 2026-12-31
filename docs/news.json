@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T20:25:36+00:00",
+ "generatedAt": "2026-12-31T20:34:49+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "8dd571177b26fe39",
+   "title": "Trump says US working to get stranded Americans out of Cuba",
+   "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+   "date": "2026-12-31T20:27:00+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/9a06316a7fd1bd59aa65824463ca8cbda7302eae/315_0_3136_2510/master/3136.jpg?width=700&quality=85&auto=format&fit=max&s=7701ed4b930ca2f5ea6cf96f96eb5171",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Tasos Katopodis/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T20:34:49+00:00"
+  },
+  {
    "id": "68928dad3707fc0c",
    "title": "No evidence Cuba is developing missiles cited by Trump, Reuters sources say",
    "summary": "On Wednesday, Cuban President Miguel Diaz-Canel also dismissed the claims ​as \"ridiculous\" and \"completely slanderous and false.\"",
@@ -179,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Cuba-2-e1798747722537.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Cuba-2-e1798747722537.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/Cuba-2-e1798747722537.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/Cuba-2-e1798747722537.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-31T20:25:36+00:00"
@@ -668,7 +688,7 @@
   {
    "id": "f16a854959cdd5ab",
    "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-   "summary": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
+   "summary": "Ukraine's military says three people killed while Russia reports a reduction in fighting along the front line.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
    "date": "2026-12-31T16:05:31+00:00",
@@ -6701,26 +6721,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T21:05:17+00:00"
-  },
-  {
-   "id": "6be292d9ba6a4a89",
-   "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
-   "summary": "Ousted prime minister seeks to return despite facing death sentence at home.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
-   "date": "2026-12-28T20:28:14+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798486778.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798486778.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T21:15:09+00:00"
   }
  ]
 }

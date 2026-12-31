@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T15:38:28+00:00",
+ "generatedAt": "2026-12-31T15:47:36+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -29,7 +29,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/toronto/feed/",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "source": "CTV News",
@@ -94,8 +94,8 @@
   {
    "source": "Global News",
    "url": "https://globalnews.ca/tag/ontario-politics/feed/",
-   "ok": true,
-   "kept": 10
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -2109,7 +2109,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6636,26 +6636,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T14:09:36+00:00"
-  },
-  {
-   "id": "e0be2d9bab63243a",
-   "title": "‘Finally the Americans came – and I slept through it’: limited attack baffles and angers Cubans",
-   "summary": "After days of reports of a large US military buildup, many in Havana did not notice their country had been bombed US attacks Cuba – live updates Why has the US attacked Cuba?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/28/us-limited-attack-baffles-cubans",
-   "date": "2026-12-28T15:38:45+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Ramón Espinosa/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/ab281d596d74dfe12b9b9382ec8ba68a2c1bf44a/189_0_4438_3551/master/4438.jpg?width=700&quality=85&auto=format&fit=max&s=b1a44d595633aceef763c37299f56d46",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T15:44:05+00:00"
   }
  ]
 }

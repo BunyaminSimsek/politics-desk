@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T13:37:39+00:00",
+ "generatedAt": "2026-12-31T13:46:51+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-INDIA-3112-1798723659.png?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-INDIA-3112-1798723659.png?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-INDIA-3112-1798723659.png?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-INDIA-3112-1798723659.png?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-31T13:37:39+00:00"
@@ -197,13 +197,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/befe92f51a17fccb83948d1197244a9b795168aa/421_236_1085_868/master/1085.jpg?width=700&quality=85&auto=format&fit=max&s=2d7385631734742dee51dfa17c9c270c",
-    "w": 700,
+    "credit": "Photograph: Jenna Hassan",
     "h": 560,
-    "credit": "Photograph: Jenna Hassan"
+    "url": "https://i.guim.co.uk/img/media/befe92f51a17fccb83948d1197244a9b795168aa/421_236_1085_868/master/1085.jpg?width=700&quality=85&auto=format&fit=max&s=2d7385631734742dee51dfa17c9c270c",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-31T13:37:39+00:00"
+  },
+  {
+   "id": "10944b545a86e663",
+   "title": "Reform UK challenged over BBC paywall plans",
+   "summary": "Zia Yusuf questioned over claim broadcaster is suffering from a lack of public trust Reform UK has been challenged over its plan to put BBC services including Radio 4 behind a paywall, as Nigel Farage’s party placed the future of the broadcaster at the heart…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf",
+   "date": "2026-12-31T13:20:43+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/35ad656208256e83d1fab79ed4575184173aa5b4/516_0_5160_4128/master/5160.jpg?width=700&quality=85&auto=format&fit=max&s=ba8a1c62aeabb619c828fe7460460e1d",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Ben Montgomery/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T13:46:51+00:00"
   },
   {
    "id": "8253e7c0a9ec932c",
@@ -301,10 +321,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b35fedc-1798700764.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b35fedc-1798700764.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b35fedc-1798700764.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b35fedc-1798700764.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-31T13:37:39+00:00"
@@ -1967,7 +1987,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6899,47 +6919,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T20:56:00+00:00"
-  },
-  {
-   "id": "5d95527bde7308f1",
-   "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
-   "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss",
-   "date": "2026-12-28T13:45:59+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/92f66585-f6d1-4458-9f9b-d3f58b8b335a,1798462753395/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C209%2C4025%2C2264%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T14:28:27+00:00"
-  },
-  {
-   "id": "b6d3259fa7a300ff",
-   "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
-   "summary": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
-   "date": "2026-12-28T13:41:11+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Doug Blane/Peak District Pictures/Alamy Stock Photo/Alamy Live News.",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/c84a9dbf79be2c6eb6c9862be7de75e668d851cc/0_0_4860_3888/master/4860.jpg?width=700&quality=85&auto=format&fit=max&s=3cee75186db8346cf438ff9bec2edeca",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T14:00:07+00:00"
   }
  ]
 }

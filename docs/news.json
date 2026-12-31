@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T17:20:48+00:00",
+ "generatedAt": "2026-12-31T17:30:03+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -186,12 +186,34 @@
    "addedAt": "2026-12-31T16:15:31+00:00"
   },
   {
+   "id": "06619128ca0c3ba8",
+   "title": "2026 in review: Wars, elections and the year’s biggest stories",
+   "summary": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+   "date": "2026-12-31T17:06:28+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "elections"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798736726.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798736726.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T17:30:03+00:00"
+  },
+  {
    "id": "c2b0ad074917bc69",
    "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
    "summary": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-   "date": "2026-12-31T17:04:11+00:00",
+   "date": "2026-12-31T17:05:15+00:00",
    "topic": "mideast",
    "region": "world",
    "tags": [
@@ -219,10 +241,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b36763a7d13-1798731322.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b36763a7d13-1798731322.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b36763a7d13-1798731322.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b36763a7d13-1798731322.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-31T17:20:48+00:00"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T10:28:46+00:00",
+ "generatedAt": "2026-12-31T10:38:04+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/cms-wide-thumb-gaza-3112-1798710610.png?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/cms-wide-thumb-gaza-3112-1798710610.png?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/cms-wide-thumb-gaza-3112-1798710610.png?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/cms-wide-thumb-gaza-3112-1798710610.png?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-31T10:28:46+00:00"
@@ -542,10 +542,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-31T10:28:46+00:00"
@@ -6796,45 +6796,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T08:02:14+00:00"
-  },
-  {
-   "id": "b9995de1eec15152",
-   "title": "Trump says the U.S. has carried out a 'precision strike' on Cuba",
-   "summary": "President Donald Trump says the U.S. has launched a military strike on Cuba, a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that has dramatically worsened living conditions for ordinary…",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/trump-us-cuba-9.7475509?cmp=rss",
-   "date": "2026-12-28T10:29:35+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/6fc580f8-2127-4f99-814b-5af8a0e3e8e2,1798455395681/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C23%2C4896%2C2754%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T10:41:48+00:00"
-  },
-  {
-   "id": "6016a272b7424989",
-   "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
-   "summary": "Cuba’s ambassador to Qatar tells Al Jazeera he strongly condemns US military strikes on Cuba as a ‘crime'.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
-   "date": "2026-12-28T10:29:32+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798453749.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798453749.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T10:51:32+00:00"
   }
  ]
 }

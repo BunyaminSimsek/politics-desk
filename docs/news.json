@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T07:30:52+00:00",
+ "generatedAt": "2026-12-31T07:40:10+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "122b45287864420c",
+   "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+   "summary": "Sudanese families want to return home, reopen businesses and get their children back to school.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+   "date": "2026-12-31T07:14:10+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/4U0A3218-1798564492.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/4U0A3218-1798564492.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T07:40:10+00:00"
+  },
+  {
    "id": "282561547783bf17",
    "title": "Shamans in Peru urge peace, warn of natural disasters in 2027",
    "summary": "A group of Shamans in Peru called for peace particularly between the United States and Cuba.",
@@ -208,7 +228,7 @@
   {
    "id": "d299b0234e43f90d",
    "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
-   "summary": "Crash occurred as coach bound for George to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday…",
+   "summary": "Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
    "date": "2026-12-31T06:57:46+00:00",
@@ -1263,7 +1283,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

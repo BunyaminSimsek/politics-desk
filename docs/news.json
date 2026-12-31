@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T02:40:18+00:00",
+ "generatedAt": "2026-12-31T02:49:26+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "0dfde6ad9e8364ca",
+   "title": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
+   "summary": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+   "date": "2026-12-31T02:33:12+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26335326427116-1798683446.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26335326427116-1798683446.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T02:49:26+00:00"
+  },
+  {
    "id": "422bd13d4dbb87cf",
    "title": "Trump reportedly mulling new attacks on Iran",
    "summary": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes against Iran, several US media outlets reported on Wednesday, just days after…",
@@ -179,13 +199,75 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/630265380230bfd440f87704926c0b69d4e15532/511_0_2917_2334/master/2917.jpg?width=700&quality=85&auto=format&fit=max&s=3a57231c3a62e6e53d9cec4ed1b3d325",
-    "w": 700,
+    "credit": "Photograph: Stefan Jeremiah/AP",
     "h": 560,
-    "credit": "Photograph: Stefan Jeremiah/AP"
+    "url": "https://i.guim.co.uk/img/media/630265380230bfd440f87704926c0b69d4e15532/511_0_2917_2334/master/2917.jpg?width=700&quality=85&auto=format&fit=max&s=3a57231c3a62e6e53d9cec4ed1b3d325",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-31T02:40:18+00:00"
+  },
+  {
+   "id": "8962c93aa51eea4d",
+   "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+   "summary": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+   "date": "2026-12-31T02:27:02+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b35adaf-1798679983.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b35adaf-1798679983.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T02:49:26+00:00"
+  },
+  {
+   "id": "e915ec895242e8b2",
+   "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+   "summary": "The New Mexico Survivors Truth Commission blasts law enforcement for failures that helped Epstein evade scrutiny.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+   "date": "2026-12-31T02:26:07+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b3598a3-1798674595.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b3598a3-1798674595.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T02:49:26+00:00"
+  },
+  {
+   "id": "db2495a48c675b4d",
+   "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+   "summary": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+   "date": "2026-12-31T02:25:41+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/russia-ukraine-horizontal-thumb-1798683886.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/russia-ukraine-horizontal-thumb-1798683886.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T02:49:26+00:00"
   },
   {
    "id": "e8334d76031d10ed",

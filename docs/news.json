@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T11:25:15+00:00",
+ "generatedAt": "2026-12-31T11:34:34+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 4
+   "kept": 6
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,68 @@
  ],
  "items": [
   {
+   "id": "e06989c87ddc1570",
+   "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+   "summary": "Prime Minister Peter Magyar says man suspected of shooting dead a nine-year-old Roma girl posted racist threats online.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
+   "date": "2026-12-31T11:28:13+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/04/getty_69dd2276b4-1776099958.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/04/getty_69dd2276b4-1776099958.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T11:34:34+00:00"
+  },
+  {
+   "id": "3d7a537499796dae",
+   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+   "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T11:25:36+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-30T21:18:23+00:00"
+  },
+  {
+   "id": "b765ea7d7683f7c1",
+   "title": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
+   "summary": "The Trump administration claims to be in talks with Cuba's leaders, but won't be drawn on who.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
+   "date": "2026-12-31T11:18:21+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/s222-1798714178.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/s222-1798714178.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T11:34:34+00:00"
+  },
+  {
    "id": "6ad1c26528a40efe",
    "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
    "summary": "Prime minister, Péter Magyar, returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats on social media shot and killed a nine-year-old Roma girl in Hungary, the country’s prime…",
@@ -177,10 +239,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/88fa283cedb2e4c65ec397a5e5d3835f95796ecf/0_379_3862_3089/master/3862.jpg?width=700&quality=85&auto=format&fit=max&s=d93a2c7f7c8a7ae0136618128db9df71",
-    "w": 700,
+    "credit": "Photograph: Robert Hegedus/MTI/AP",
     "h": 560,
-    "credit": "Photograph: Robert Hegedus/MTI/AP"
+    "url": "https://i.guim.co.uk/img/media/88fa283cedb2e4c65ec397a5e5d3835f95796ecf/0_379_3862_3089/master/3862.jpg?width=700&quality=85&auto=format&fit=max&s=d93a2c7f7c8a7ae0136618128db9df71",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-31T11:25:15+00:00"
@@ -266,6 +328,26 @@
    },
    "breaking": false,
    "addedAt": "2026-12-31T05:28:34+00:00"
+  },
+  {
+   "id": "d2b470348b1f2b8f",
+   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T10:11:44+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1a84/live/c75d7ee0-04e2-11f2-8a76-153b45d63ab9.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1a84/live/c75d7ee0-04e2-11f2-8a76-153b45d63ab9.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T11:34:34+00:00"
   },
   {
    "id": "1900bc4639fd8bd5",
@@ -547,28 +629,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-31T07:02:13+00:00"
-  },
-  {
-   "id": "3d7a537499796dae",
-   "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-   "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T06:49:42+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T21:18:23+00:00"
   },
   {
    "id": "ef9f4ac83fe9e73d",

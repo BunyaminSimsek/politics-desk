@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T19:30:08+00:00",
+ "generatedAt": "2026-12-31T19:39:19+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 14
+   "kept": 13
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 28
+   "kept": 27
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,46 @@
   }
  ],
  "items": [
+  {
+   "id": "adcdc932267c3f2b",
+   "title": "After announcing cuts, Parks Canada funding boost will spare 800 jobs",
+   "summary": "Parks Canada says employees still awaiting a decision should not assume the delay means bad news, since not all decisions about individual positions have been finalized.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12211323/parks-canada-jobs/",
+   "date": "2026-12-31T19:35:26+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2025/04/648a4bf11ca86d9b8f037dfabf8be0947a3540ae45a04d1b42c4f9f2aeba337a.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024,
+    "h": 682,
+    "small": "https://globalnews.ca/wp-content/uploads/2025/04/648a4bf11ca86d9b8f037dfabf8be0947a3540ae45a04d1b42c4f9f2aeba337a.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T19:39:19+00:00"
+  },
+  {
+   "id": "3a810d83d715b696",
+   "title": "Could the war in Sudan spread beyond its borders?",
+   "summary": "Tensions between Khartoum and Addis Ababa are surging.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+   "date": "2026-12-31T19:24:50+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798745081.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798745081.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T19:39:19+00:00"
+  },
   {
    "id": "45e3b52ceaafb39f",
    "title": "Canadian bishop in U.K. offers Ukrainian refugees taste of home and peace",
@@ -382,9 +422,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/19559f06-4830-4ea8-8b35-f89dcb25320b,1798664180984/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/19559f06-4830-4ea8-8b35-f89dcb25320b,1798664180984/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-31T17:39:08+00:00"
@@ -1485,9 +1525,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/c4f78d93-c9c0-49c8-ab0d-eb20613e42f9,1798675135738/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2048%2C1152%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/c4f78d93-c9c0-49c8-ab0d-eb20613e42f9,1798675135738/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2048%2C1152%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-31T17:39:08+00:00"
@@ -6721,48 +6761,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T11:57:29+00:00"
-  },
-  {
-   "id": "b84ae4d27648d987",
-   "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-   "summary": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could change that.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-   "date": "2026-12-28T19:30:58+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 740,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3622x2234+1274+628/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd8%2F1d%2Fe1ec77824c43bda5214667164437%2Fap26362537771986.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3622x2234+1274+628/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd8%2F1d%2Fe1ec77824c43bda5214667164437%2Fap26362537771986.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T19:41:06+00:00"
-  },
-  {
-   "id": "29aa499d80c0c620",
-   "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
-   "summary": "There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attack US attacks Cuba - live updates Why has the US attacked Cuba, and what might happen next?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
-   "date": "2026-12-28T19:30:29+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Yamil Lage/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b8ea7523e34f9d7b48ad7ae32b12ac6ba4e323a2/1009_0_4383_3507/master/4383.jpg?width=700&quality=85&auto=format&fit=max&s=2fb70684eb83a2fa0032a09da0ada8d2",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T15:34:35+00:00"
   }
  ]
 }

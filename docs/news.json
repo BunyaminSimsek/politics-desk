@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T17:11:49+00:00",
+ "generatedAt": "2026-12-31T17:20:48+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -70,8 +70,8 @@
   {
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -199,13 +199,33 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=700&quality=85&auto=format&fit=max&s=8e7e466a6b3553971548588c2b8da3a9",
-    "w": 700,
+    "credit": "Photograph: Amirhosein Khorgooi/ISNA/Reuters",
     "h": 560,
-    "credit": "Photograph: Amirhosein Khorgooi/ISNA/Reuters"
+    "url": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=700&quality=85&auto=format&fit=max&s=8e7e466a6b3553971548588c2b8da3a9",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-31T17:11:49+00:00"
+  },
+  {
+   "id": "3f62249e3655624a",
+   "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+   "summary": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+   "date": "2026-12-31T16:58:52+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b36763a7d13-1798731322.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b36763a7d13-1798731322.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T17:20:48+00:00"
   },
   {
    "id": "ee0fac90fb55489a",
@@ -2341,7 +2361,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6701,26 +6721,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T18:14:49+00:00"
-  },
-  {
-   "id": "26cf87c73fa284cd",
-   "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
-   "summary": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-   "date": "2026-12-28T17:16:46+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Emily Curiel/EPA/Shutterstock",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/37da827a7fde9fcc45f2f360ef8b15fba09a9804/0_87_5606_4487/master/5606.jpg?width=700&quality=85&auto=format&fit=max&s=991b60c7d390de736534580a52ddd2a7",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T12:25:50+00:00"
   }
  ]
 }

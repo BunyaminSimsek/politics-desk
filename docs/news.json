@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T11:15:25+00:00",
+ "generatedAt": "2026-12-31T11:25:15+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 21
+   "kept": 22
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "6ad1c26528a40efe",
+   "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+   "summary": "Prime minister, Péter Magyar, returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats on social media shot and killed a nine-year-old Roma girl in Hungary, the country’s prime…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
+   "date": "2026-12-31T11:05:31+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/88fa283cedb2e4c65ec397a5e5d3835f95796ecf/0_379_3862_3089/master/3862.jpg?width=700&quality=85&auto=format&fit=max&s=d93a2c7f7c8a7ae0136618128db9df71",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Robert Hegedus/MTI/AP"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T11:25:15+00:00"
+  },
+  {
    "id": "56d0ec3aec7e534f",
    "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
    "summary": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate…",
@@ -197,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/71163f8ab5bda5342a2f4cdee75e3a2733642a26/375_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=6fb53de875cbd3119acf2b25c1fa4382",
-    "w": 700,
+    "credit": "Photograph: Jonathan Ernst/Reuters",
     "h": 560,
-    "credit": "Photograph: Jonathan Ernst/Reuters"
+    "url": "https://i.guim.co.uk/img/media/71163f8ab5bda5342a2f4cdee75e3a2733642a26/375_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=6fb53de875cbd3119acf2b25c1fa4382",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-31T11:15:25+00:00"
@@ -340,9 +360,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/b7b4a077-4ded-4ada-ab14-3bf84edc66a5,1797959616034/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C2%2C2614%2C1470%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/b7b4a077-4ded-4ada-ab14-3bf84edc66a5,1797959616034/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C2%2C2614%2C1470%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-31T09:13:23+00:00"
@@ -359,9 +379,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/23f10f2f-a851-4c4e-9aba-2e1d17fcc5e2,1798580064674/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3264%2C1836%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/23f10f2f-a851-4c4e-9aba-2e1d17fcc5e2,1798580064674/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3264%2C1836%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-31T09:13:23+00:00"
@@ -6756,26 +6776,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T12:07:10+00:00"
-  },
-  {
-   "id": "4401484799edaf3b",
-   "title": "Bernie Sanders calls for urgent guardrails on AI",
-   "summary": "Senator Bernie Sanders has renewed his calls for the US Congress to pass an immediate AI ‘guardrail regulation’ bill.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
-   "date": "2026-12-28T11:24:12+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798456908.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798456908.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T11:38:51+00:00"
   }
  ]
 }

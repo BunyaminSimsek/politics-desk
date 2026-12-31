@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T11:43:57+00:00",
+ "generatedAt": "2026-12-31T11:53:10+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,46 @@
  ],
  "items": [
   {
+   "id": "422bd13d4dbb87cf",
+   "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+   "summary": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+   "date": "2026-12-31T11:43:09+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/0316e0b599637d06672c86abfc6afd28ea9ecb2d/107_0_3518_2815/master/3518.jpg?width=700&quality=85&auto=format&fit=max&s=006bff68504b5412de43d53a43a73fbe",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Abedin Taherkenareh/EPA"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T02:40:18+00:00"
+  },
+  {
+   "id": "643e63f936f3b02f",
+   "title": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
+   "summary": "Egyptian striker has helped Turkish Super League team Trabzonspor in their title challenge.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
+   "date": "2026-12-31T11:31:33+00:00",
+   "topic": "turkey",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2295492595-1789897578-1798710120.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2295492595-1789897578-1798710120.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T11:53:10+00:00"
+  },
+  {
    "id": "9d8e263673c2617b",
    "title": "Turkiye expects return to F-35 programme after removal of S-400s",
    "summary": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia's S-400 systems left the country.",
@@ -177,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ad93dbdd2-1792622013.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ad93dbdd2-1792622013.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ad93dbdd2-1792622013.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ad93dbdd2-1792622013.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-31T11:43:57+00:00"
@@ -893,28 +933,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-31T02:49:26+00:00"
-  },
-  {
-   "id": "422bd13d4dbb87cf",
-   "title": "Trump reportedly mulling new attacks on Iran",
-   "summary": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes against Iran, several US media outlets reported on Wednesday, just days after…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-   "date": "2026-12-31T02:29:02+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Stefan Jeremiah/AP",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/630265380230bfd440f87704926c0b69d4e15532/511_0_2917_2334/master/2917.jpg?width=700&quality=85&auto=format&fit=max&s=3a57231c3a62e6e53d9cec4ed1b3d325",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-31T02:40:18+00:00"
   },
   {
    "id": "8962c93aa51eea4d",
@@ -6819,21 +6837,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T14:38:30+00:00"
-  },
-  {
-   "id": "f1c3451bf730c00f",
-   "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
-   "summary": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
-   "date": "2026-12-28T11:48:20+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-28T13:50:40+00:00"
   }
  ]
 }

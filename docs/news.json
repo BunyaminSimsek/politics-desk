@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T10:38:04+00:00",
+ "generatedAt": "2026-12-31T10:47:21+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 22
+   "kept": 21
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "dfae56851528bb13",
+   "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+   "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+   "date": "2026-12-31T10:27:05+00:00",
+   "topic": "asia",
+   "region": "world",
+   "tags": [
+    "trade"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Kevin Frayer/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=700&quality=85&auto=format&fit=max&s=7b93df7cea15bcbc07dd14f9ff8de720",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T05:28:34+00:00"
+  },
   {
    "id": "1900bc4639fd8bd5",
    "title": "Pierre Poilievre's year went sideways, and his caucus is asking what comes next",
@@ -591,26 +613,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-31T06:14:52+00:00"
-  },
-  {
-   "id": "dfae56851528bb13",
-   "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-   "summary": "Lawmakers and automotive giants had sounded ​the alarm over national security and job concerns President Donald Trump has signed legislation to ban Chinese ⁠car sales in the US until at least 2042 after ⁠lawmakers sounded ​the alarm on national security and…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-   "date": "2026-12-31T05:15:51+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kevin Frayer/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=700&quality=85&auto=format&fit=max&s=7b93df7cea15bcbc07dd14f9ff8de720",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-31T05:28:34+00:00"
   },
   {
    "id": "2310d90c2e23f05c",

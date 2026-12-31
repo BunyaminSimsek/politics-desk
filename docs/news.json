@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T11:34:34+00:00",
+ "generatedAt": "2026-12-31T11:43:57+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "9d8e263673c2617b",
+   "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+   "summary": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia's S-400 systems left the country.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+   "date": "2026-12-31T11:29:04+00:00",
+   "topic": "turkey",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ad93dbdd2-1792622013.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ad93dbdd2-1792622013.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T11:43:57+00:00"
+  },
+  {
    "id": "e06989c87ddc1570",
    "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
    "summary": "Prime Minister Peter Magyar says man suspected of shooting dead a nine-year-old Roma girl posted racist threats online.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/04/getty_69dd2276b4-1776099958.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/04/getty_69dd2276b4-1776099958.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/04/getty_69dd2276b4-1776099958.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/04/getty_69dd2276b4-1776099958.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-31T11:34:34+00:00"
@@ -219,10 +239,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/s222-1798714178.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/s222-1798714178.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/s222-1798714178.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/s222-1798714178.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-31T11:34:34+00:00"
@@ -341,10 +361,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1a84/live/c75d7ee0-04e2-11f2-8a76-153b45d63ab9.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1a84/live/c75d7ee0-04e2-11f2-8a76-153b45d63ab9.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1a84/live/c75d7ee0-04e2-11f2-8a76-153b45d63ab9.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1a84/live/c75d7ee0-04e2-11f2-8a76-153b45d63ab9.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-31T11:34:34+00:00"
@@ -451,7 +471,7 @@
   },
   {
    "id": "23dec12a6e8ec579",
-   "title": "What would it take to unseat Doug Ford as premier? Opposition leaders weigh in",
+   "title": "Ontario opposition leaders outline battle ahead to take on Doug Ford in 2027",
    "summary": "Two of Ontario’s main political leaders hope to be the ones to replace Premier Doug Ford in the next election. But they’ve got their work cut out for them in 2027.",
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/player/play/9.7476693?cmp=rss",
@@ -6814,28 +6834,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-28T13:50:40+00:00"
-  },
-  {
-   "id": "77caa65f1d4affa2",
-   "title": "World reacts to US military attack on Cuba",
-   "summary": "Several officials condemn US strikes as a violation of international law and an attack on Cuba's sovereignty.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
-   "date": "2026-12-28T11:43:04+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T094628Z_886674171_RC2RGPA7MHS1_RTRMADP_3_CUBA-CRISIS-USA-1798452177.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T094628Z_886674171_RC2RGPA7MHS1_RTRMADP_3_CUBA-CRISIS-USA-1798452177.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T12:07:10+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T01:15:00+00:00",
+ "generatedAt": "2026-12-31T01:24:27+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 21
+   "kept": 22
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "481f9cccf43bfcf0",
+   "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
+   "summary": "Commission delivers scathing attack on officials for not following up on reports of trafficking and sexual abuse Interviews with workers at Jeffrey Epstein’s sprawling ranch in New Mexico reveal they saw young women coming and going but did not believe they…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+   "date": "2026-12-31T01:09:30+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/107c723b9a9c8259cf36f0bff5cc7a8c1a394f2b/603_0_6666_5335/master/6666.jpg?width=700&quality=85&auto=format&fit=max&s=1550e0e4d3716872418b110191507d2d",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Rebecca Noble/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T01:24:27+00:00"
+  },
   {
    "id": "57eab4d41096697c",
    "title": "Why does Gadarif matter in Sudan’s war?",

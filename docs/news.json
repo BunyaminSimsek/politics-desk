@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T15:00:58+00:00",
+ "generatedAt": "2026-12-31T15:10:16+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -199,10 +199,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/4e823dd0dd6682496a2c4b2b243f3d9d1754304f/357_0_2560_2047/master/2560.jpg?width=700&quality=85&auto=format&fit=max&s=39c0d0f2e6462760b06a1f3ae348d2d1",
-    "w": 700,
+    "credit": "Photograph: Ritesh Shukla/Getty Images",
     "h": 560,
-    "credit": "Photograph: Ritesh Shukla/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/4e823dd0dd6682496a2c4b2b243f3d9d1754304f/357_0_2560_2047/master/2560.jpg?width=700&quality=85&auto=format&fit=max&s=39c0d0f2e6462760b06a1f3ae348d2d1",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-31T15:00:58+00:00"
@@ -6716,26 +6716,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T15:34:35+00:00"
-  },
-  {
-   "id": "354b82b7a6879912",
-   "title": "Indian students detained during protest against US strike on Cuba",
-   "summary": "Indian police detained students in New Delhi as they protested the US attack on Cuba.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
-   "date": "2026-12-28T15:04:43+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798470239.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798470239.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T15:15:57+00:00"
   }
  ]
 }

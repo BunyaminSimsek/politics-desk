@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T11:05:50+00:00",
+ "generatedAt": "2026-12-31T11:15:25+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -53,7 +53,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "BBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,13 +177,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/8f6c1a7dbf5bb806cee03d4c9e919b9d0ca8b309/458_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=dfb19a2fb1c086c9aa21d16e40f24bb0",
-    "w": 700,
+    "credit": "Photograph: Eric Lee/Reuters",
     "h": 560,
-    "credit": "Photograph: Eric Lee/Reuters"
+    "url": "https://i.guim.co.uk/img/media/8f6c1a7dbf5bb806cee03d4c9e919b9d0ca8b309/458_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=dfb19a2fb1c086c9aa21d16e40f24bb0",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2026-12-31T11:05:50+00:00"
+  },
+  {
+   "id": "74aa5d77c12e228f",
+   "title": "Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects",
+   "summary": "National Capital Planning Commission, made up of Trump-friendly members, to review proposals for Washington DC A federal commission that approves construction projects in and around Washington is meeting on New Year’s Eve to discuss several of Donald Trump’s…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-construction-projects-special-meeting",
+   "date": "2026-12-31T11:00:48+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/71163f8ab5bda5342a2f4cdee75e3a2733642a26/375_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=6fb53de875cbd3119acf2b25c1fa4382",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Jonathan Ernst/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T11:15:25+00:00"
   },
   {
    "id": "55844adc2bf7f189",
@@ -197,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/canada-us-relations.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/canada-us-relations.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/canada-us-relations.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/canada-us-relations.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-31T11:05:50+00:00"
@@ -301,9 +321,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/8582cf24-af38-4350-8c0f-43f5d8d762ed,1798677586429/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C444%2C8527%2C4796%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/8582cf24-af38-4350-8c0f-43f5d8d762ed,1798677586429/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C444%2C8527%2C4796%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-31T09:03:35+00:00"
@@ -320,9 +340,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/b7b4a077-4ded-4ada-ab14-3bf84edc66a5,1797959616034/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C2%2C2614%2C1470%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/b7b4a077-4ded-4ada-ab14-3bf84edc66a5,1797959616034/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C2%2C2614%2C1470%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-31T09:13:23+00:00"
@@ -339,9 +359,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/23f10f2f-a851-4c4e-9aba-2e1d17fcc5e2,1798580064674/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3264%2C1836%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/23f10f2f-a851-4c4e-9aba-2e1d17fcc5e2,1798580064674/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3264%2C1836%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-31T09:13:23+00:00"
@@ -6756,26 +6776,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T11:38:51+00:00"
-  },
-  {
-   "id": "923da9d9b320de91",
-   "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
-   "summary": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the port of Havana…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
-   "date": "2026-12-28T11:09:04+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Cristóbal Herrera/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/0c1cdcfcfb03575a4829d8be469fc29c31192a9d/409_0_4100_3281/master/4100.jpg?width=700&quality=85&auto=format&fit=max&s=f598cbe6c2e80c1fb29b32685e13cb7f",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T11:10:42+00:00"
   }
  ]
 }

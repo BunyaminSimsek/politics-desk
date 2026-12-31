@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T09:13:23+00:00",
+ "generatedAt": "2026-12-31T09:23:25+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 22
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/34/9348493d-cd02-5375-82cd-7952f373dadf/6b361abf2d32c.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/34/9348493d-cd02-5375-82cd-7952f373dadf/6b361abf2d32c.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/34/9348493d-cd02-5375-82cd-7952f373dadf/6b361abf2d32c.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/34/9348493d-cd02-5375-82cd-7952f373dadf/6b361abf2d32c.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-31T09:13:23+00:00"
@@ -218,9 +218,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/b7b4a077-4ded-4ada-ab14-3bf84edc66a5,1797959616034/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C2%2C2614%2C1470%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/b7b4a077-4ded-4ada-ab14-3bf84edc66a5,1797959616034/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C2%2C2614%2C1470%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-31T09:13:23+00:00"
@@ -237,9 +237,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/23f10f2f-a851-4c4e-9aba-2e1d17fcc5e2,1798580064674/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3264%2C1836%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/23f10f2f-a851-4c4e-9aba-2e1d17fcc5e2,1798580064674/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3264%2C1836%29%3B"
    },
    "breaking": false,
    "addedAt": "2026-12-31T09:13:23+00:00"

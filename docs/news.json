@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T00:37:04+00:00",
+ "generatedAt": "2026-12-31T00:46:21+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -6578,28 +6578,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T06:47:29+00:00"
-  },
-  {
-   "id": "be0c899e3043db53",
-   "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-   "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-   "date": "2026-12-28T00:39:46+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "trade"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Nathan Howard/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/634b07731a7bd14b647795759c27b7457c96c66c/316_0_4547_3640/master/4547.jpg?width=700&quality=85&auto=format&fit=max&s=2258d7383fdb16bfed710e2a7d17de4d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T00:59:59+00:00"
   }
  ]
 }

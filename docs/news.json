@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T02:21:13+00:00",
+ "generatedAt": "2026-12-31T02:30:31+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -11,7 +11,7 @@
    "source": "CBC Toronto",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "source": "CBC World",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -184,6 +184,25 @@
    },
    "breaking": false,
    "addedAt": "2026-12-31T01:52:34+00:00"
+  },
+  {
+   "id": "c08771696162a4d3",
+   "title": "'Enough is Enough': Ford repeats calls for tougher home invasion laws | Hanomansing Live",
+   "summary": "Ontario Premier Doug Ford is urging Prime Minister Mark Carney to amend the Criminal Code to provide stronger protections for residents who defend themselves using force during a home invasion.",
+   "source": "CBC Toronto",
+   "url": "https://www.cbc.ca/player/play/9.7477775?cmp=rss",
+   "date": "2026-12-31T01:11:01+00:00",
+   "topic": "ontario",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/c71a27be-64cf-4dbc-9944-2ba49a9bd93c,1798679388373/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C208%2C4000%2C2250%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T02:30:31+00:00"
   },
   {
    "id": "481f9cccf43bfcf0",
@@ -876,7 +895,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

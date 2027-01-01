@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T05:56:05+00:00",
+ "generatedAt": "2027-01-01T06:05:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 14
+   "kept": 15
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "3336272d02be582a",
+   "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+   "summary": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "date": "2027-01-01T05:54:42+00:00",
+   "topic": "ukraine",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798782865.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798782865.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T06:05:37+00:00"
+  },
   {
    "id": "b4c96393ef75dc80",
    "title": "California high court rejects governor's request to commute hundreds of death row sentences",
@@ -1980,9 +2000,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/35f29e61-c56d-4fb7-b44a-4d089eeb4410,1798716576873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5500%2C3093%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/35f29e61-c56d-4fb7-b44a-4d089eeb4410,1798716576873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5500%2C3093%29%3B"
    },
    "breaking": false,
    "addedAt": "2027-01-01T01:53:06+00:00"
@@ -6732,28 +6752,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T06:38:37+00:00"
-  },
-  {
-   "id": "bae43cbc4ba512a8",
-   "title": "Ukraine on track to connect most renewable energy in almost five years",
-   "summary": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in any year since Russia’s full-scale invasion almost five years ago, according to…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
-   "date": "2026-12-29T06:00:42+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "climate"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: DTEK",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/579cfd43e1451f955bcf0f6d4753433180f76fc8/161_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=eb362dd9c3d6ecea6bbca6a023443f0d",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T06:19:23+00:00"
   }
  ]
 }

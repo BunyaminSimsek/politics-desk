@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T22:17:43+00:00",
+ "generatedAt": "2027-01-01T22:26:54+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "f712e67b9f040c5b",
+   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T22:20:53+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T11:19:55+00:00"
+  },
   {
    "id": "79730323f917c2d1",
    "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
@@ -260,26 +280,6 @@
    },
    "breaking": false,
    "addedAt": "2027-01-01T19:21:21+00:00"
-  },
-  {
-   "id": "f712e67b9f040c5b",
-   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T20:09:27+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2027-01-01T11:19:55+00:00"
   },
   {
    "id": "d63e5259781f3c8c",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T14:15:00+00:00",
+ "generatedAt": "2027-01-01T14:24:06+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,13 +177,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/d58ff28864d16388e1305fd5edc10d14b160b6df/0_0_4114_3293/master/4114.jpg?width=700&quality=85&auto=format&fit=max&s=123b9f27b643b82b360af437ddad27f8",
-    "w": 700,
+    "credit": "Photograph: Ryan Murphy/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Ryan Murphy/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/d58ff28864d16388e1305fd5edc10d14b160b6df/0_0_4114_3293/master/4114.jpg?width=700&quality=85&auto=format&fit=max&s=123b9f27b643b82b360af437ddad27f8",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-01T14:15:00+00:00"
+  },
+  {
+   "id": "7257c30ee6111f43",
+   "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+   "summary": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+   "date": "2027-01-01T13:54:17+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-at-13.49.40-1798811484.png?resize=1200%2C800",
+    "w": 1200,
+    "h": 799,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-at-13.49.40-1798811484.png?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T14:24:06+00:00"
   },
   {
    "id": "e34d40f6cdea3ca4",
@@ -197,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/getty_6b37a335b7-1798808373.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/getty_6b37a335b7-1798808373.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/getty_6b37a335b7-1798808373.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/getty_6b37a335b7-1798808373.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-01T14:15:00+00:00"
@@ -534,7 +554,7 @@
   {
    "id": "51e7d945427aa2d8",
    "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-   "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+   "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
    "date": "2027-01-01T10:41:37+00:00",
@@ -4266,7 +4286,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6697,28 +6717,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T16:07:42+00:00"
-  },
-  {
-   "id": "81c13290abf45793",
-   "title": "Canadian Forces says no military members in Cuba or part of U.S. airstrikes",
-   "summary": "In a statement, the Canadian Armed Forces said none of its personnel on exchange with the U.S. were involved in the planning or execution of Cuban strikes.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12208881/canadian-forces-cuba-no-personnel-involved-us-strikes/",
-   "date": "2026-12-29T14:21:54+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/d650960e98cb8a1c46931d80b9ba1265eaf0a15ae0094017aec466fa43ab1818.jpg?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/d650960e98cb8a1c46931d80b9ba1265eaf0a15ae0094017aec466fa43ab1818.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T14:23:59+00:00"
   }
  ]
 }

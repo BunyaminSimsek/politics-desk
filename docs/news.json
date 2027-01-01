@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T00:56:37+00:00",
+ "generatedAt": "2027-01-01T01:06:00+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -143,7 +143,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/americas/rss",
    "ok": true,
-   "kept": 14
+   "kept": 15
   },
   {
    "source": "The Guardian",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "75bea70008d1f0bb",
+   "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+   "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+   "date": "2027-01-01T01:02:27+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=700&quality=85&auto=format&fit=max&s=2387f5b0e1d0db380b9f4949575cfd34",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Eric Lee/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T01:06:00+00:00"
+  },
   {
    "id": "437437fec3469c34",
    "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
@@ -6715,26 +6735,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-28T17:46:43+00:00"
-  },
-  {
-   "id": "eed1caffdd002122",
-   "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-   "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-29T01:01:47+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b248/live/7bad9c00-0357-11f2-b462-6bbda1ac84cb.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b248/live/7bad9c00-0357-11f2-b462-6bbda1ac84cb.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T05:32:21+00:00"
   }
  ]
 }

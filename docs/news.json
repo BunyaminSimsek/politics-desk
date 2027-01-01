@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T11:56:39+00:00",
+ "generatedAt": "2027-01-01T12:05:47+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 14
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "190a07ebe9b7467c",
+   "title": "‘It’s history repeating’: Donald Trump is not the first US president to want to control Cuba",
+   "summary": "From Thomas Jefferson to JFK, Washington has had an obsession with conquering the Caribbean island Donald Trump has vowed to “take over” Cuba and this week launched military strikes on Havana to bring him closer to that goal.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/01/its-history-repeating-donald-trump-is-not-the-first-us-president-to-want-to-control-cuba",
+   "date": "2027-01-01T12:00:20+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/3b54db81c5c62469a22aaa8be984c201700d9646/840_0_4040_3232/master/4040.jpg?width=700&quality=85&auto=format&fit=max&s=dfd96a6b0f7d6ed1c5691529d70c0a1b",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Yassine Mahjoub/SIPA/Shutterstock"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T12:05:47+00:00"
+  },
   {
    "id": "e35c63fc0a8fd29d",
    "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
@@ -6704,26 +6724,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T10:55:27+00:00"
-  },
-  {
-   "id": "34c458773a31380c",
-   "title": "Eating 12 grapes for good luck in 2027? Inside New Year’s Eve rituals tied to Venezuelan culture",
-   "summary": "Venezuelans in the US connect to their homeland through various superstitions on the last night of the year Harianned Chaurel has long rung in the new year by wearing yellow underwear beneath new clothes and shoes.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/29/venezuelan-new-years-eve-rituals",
-   "date": "2026-12-29T12:00:51+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Bloomberg Creative/Getty Images/Bloomberg Creative Photos",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/28993c31dbdf9537ce249ecc4935b2deda4cb689/250_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=880481f619ec94be32544ae6885256a1",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T12:11:31+00:00"
   }
  ]
 }

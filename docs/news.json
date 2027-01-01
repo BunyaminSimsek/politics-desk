@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T18:07:39+00:00",
+ "generatedAt": "2027-01-01T18:17:17+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b34e36e0681-1798628206.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b34e36e0681-1798628206.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b34e36e0681-1798628206.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b34e36e0681-1798628206.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-01T18:07:39+00:00"
@@ -4793,7 +4793,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6863,26 +6863,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T07:33:33+00:00"
-  },
-  {
-   "id": "26b295a4abdcf81d",
-   "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
-   "summary": "Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risks Five of the world’s most prominent technology executives, including Elon Musk , Mark Zuckerberg and Sam Altman , will testify before US lawmakers in…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
-   "date": "2026-12-29T18:11:47+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Composite: Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/dc78004d494fd54b683c1575f0828645d8e13701/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=641972e21968cc0da2092d09b0cc151e",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T18:28:39+00:00"
   }
  ]
 }

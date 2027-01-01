@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T07:27:55+00:00",
+ "generatedAt": "2027-01-01T07:37:02+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 16
+   "kept": 15
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,68 @@
   }
  ],
  "items": [
+  {
+   "id": "4d8f7e82929112a1",
+   "title": "Eisenkot is carrying on Netanyahu’s settlement project",
+   "summary": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+   "date": "2027-01-01T07:10:41+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b375153ee98-1798787411.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b375153ee98-1798787411.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T07:37:02+00:00"
+  },
+  {
+   "id": "6bdcf7f9b7f5b15f",
+   "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+   "summary": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+   "date": "2027-01-01T07:10:27+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [
+    "immigration"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b351622bab7-1798641186.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b351622bab7-1798641186.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T07:37:02+00:00"
+  },
+  {
+   "id": "ca98751bd3e8244a",
+   "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
+   "summary": "By acquiescing to US military interventionism, Latin American governments are putting their own sovereignty at risk.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+   "date": "2027-01-01T07:06:38+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-30T023256Z_1189346308_RC20IPARZMPP_RTRMADP_3_CUBA-CRISIS-TRUMP-SECURITY-1798603438.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-30T023256Z_1189346308_RC20IPARZMPP_RTRMADP_3_CUBA-CRISIS-TRUMP-SECURITY-1798603438.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T07:37:02+00:00"
+  },
   {
    "id": "909be5ab5b8c6d4b",
    "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T01:53:06+00:00",
+ "generatedAt": "2027-01-01T02:02:58+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "3e36fea51153e24f",
+   "title": "Trump tariffs live updates: Carney says increased levy on Canadian vehicles, auto parts are ‘entirely unjustified’; U.S. adds new duty on refined copper",
+   "summary": "Ottawa has been seeking relief from those tariffs as part of broader trade negotiations with the United States.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/trump-canada-tariffs-live/article_2f92bbcc-34a8-4e9f-8703-9d7e13f21f4b.html",
+   "date": "2027-01-01T01:45:00+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "trade"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 799,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/23/d23ff582-4c4a-51d3-877d-f8f812795bb0/6b35363b264cb.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/23/d23ff582-4c4a-51d3-877d-f8f812795bb0/6b35363b264cb.image.jpg?resize=1200%2C",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T22:36:22+00:00"
+  },
+  {
    "id": "a7749593784f4e0f",
    "title": "At least 60 dead after avalanche buries Kashmir village",
    "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
@@ -177,13 +199,35 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-01T01:53:06+00:00"
+  },
+  {
+   "id": "81265eae61019e9e",
+   "title": "Trump announces 15 percent tariff on copper imports to US",
+   "summary": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+   "date": "2027-01-01T01:41:26+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "trade"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26349842324456-1798766216.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26349842324456-1798766216.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T02:02:58+00:00"
   },
   {
    "id": "38561bdfc9f60fd1",
@@ -204,28 +248,6 @@
    },
    "breaking": false,
    "addedAt": "2027-01-01T01:43:28+00:00"
-  },
-  {
-   "id": "3e36fea51153e24f",
-   "title": "Trump tariffs live updates: Carney says increased levy on Canadian vehicles, auto parts are ‘entirely unjustified’; U.S. adds new duty on refined copper",
-   "summary": "Ottawa has been seeking relief from those tariffs as part of broader trade negotiations with the United States.",
-   "source": "Toronto Star",
-   "url": "https://www.thestar.com/politics/federal/trump-canada-tariffs-live/article_2f92bbcc-34a8-4e9f-8703-9d7e13f21f4b.html",
-   "date": "2027-01-01T01:15:00+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "trade"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 799,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/23/d23ff582-4c4a-51d3-877d-f8f812795bb0/6b35363b264cb.image.jpg?resize=640%2C",
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/23/d23ff582-4c4a-51d3-877d-f8f812795bb0/6b35363b264cb.image.jpg?resize=1200%2C",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-31T22:36:22+00:00"
   },
   {
    "id": "b0ce6f3acb2ba5a3",
@@ -1817,9 +1839,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/35f29e61-c56d-4fb7-b44a-4d089eeb4410,1798716576873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5500%2C3093%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/35f29e61-c56d-4fb7-b44a-4d089eeb4410,1798716576873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5500%2C3093%29%3B"
    },
    "breaking": false,
    "addedAt": "2027-01-01T01:53:06+00:00"
@@ -3298,7 +3320,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6771,48 +6793,6 @@
     "caption": "",
     "credit": "",
     "url": "https://i.cbc.ca/ais/80c51cdd-3e30-4757-9180-47175db2a3b2,1798510477350/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C305%2C5845%2C3287%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T02:24:27+00:00"
-  },
-  {
-   "id": "0f4a682a86e74273",
-   "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
-   "summary": "Eastern Libya’s new military commander Saddam Haftar takes oath",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
-   "date": "2026-12-29T01:57:06+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/Haftar-horizontal-thumb-1798509329.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Haftar-horizontal-thumb-1798509329.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T02:24:27+00:00"
-  },
-  {
-   "id": "5f93d6b2c2f6f1dc",
-   "title": "What does the US stand to gain from attacking Cuba?",
-   "summary": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
-   "date": "2026-12-29T01:54:56+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b32f111d39c-1798500625.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b32f111d39c-1798500625.jpg?resize=1200%2C800",
-    "w": 1200
    },
    "breaking": false,
    "addedAt": "2026-12-29T02:24:27+00:00"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T01:06:00+00:00",
+ "generatedAt": "2027-01-01T01:15:23+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,13 +177,33 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=700&quality=85&auto=format&fit=max&s=2387f5b0e1d0db380b9f4949575cfd34",
-    "w": 700,
+    "credit": "Photograph: Eric Lee/Reuters",
     "h": 560,
-    "credit": "Photograph: Eric Lee/Reuters"
+    "url": "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=700&quality=85&auto=format&fit=max&s=2387f5b0e1d0db380b9f4949575cfd34",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-01T01:06:00+00:00"
+  },
+  {
+   "id": "864cc8e88d453dba",
+   "title": "Betting on the Cuba strike: What we know",
+   "summary": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+   "date": "2027-01-01T00:58:06+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33d4fea986-1798558974.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33d4fea986-1798558974.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T01:15:23+00:00"
   },
   {
    "id": "437437fec3469c34",
@@ -1247,9 +1267,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/a01bb24f-fea1-4630-9774-b10a2c7f840c,1798743314026/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6555%2C3687%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/a01bb24f-fea1-4630-9774-b10a2c7f840c,1798743314026/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6555%2C3687%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-31T21:11:28+00:00"
@@ -3197,7 +3217,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",

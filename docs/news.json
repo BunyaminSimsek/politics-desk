@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T16:52:11+00:00",
+ "generatedAt": "2027-01-01T17:01:20+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 26
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "036cbc52a8fcb01e",
+   "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+   "summary": "Groom reportedly wore blue tuxedo and union flag shoes and guests were not told in advance that it was a wedding Nigel Farage has married his longtime partner, Laure Ferrari, on New Year’s Eve, with his close ally the convicted fraudster George Cottrell as…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+   "date": "2027-01-01T16:54:55+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Kate Green/Photo by Kate Green/Getty Images)",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/b88495d8437b219046b7aea397d8ebf9d8ea6663/185_0_3145_2515/master/3145.jpg?width=700&quality=85&auto=format&fit=max&s=09e545e1f2ed5837cfeca4a93fd96fba",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T15:47:18+00:00"
+  },
+  {
    "id": "8d60ee47b77b12ac",
    "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
    "summary": "DSA supporters push back after president directs officials to use 1954 Communist Control Act The authorization of a cold war-era anti-communist law that could potentially be used to investigate leftists and members of the Democratic Socialists of America got…",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/5ccc0c41554e89fafb7511ffad1a47cc3e8e36ec/408_0_4080_3264/master/4080.jpg?width=700&quality=85&auto=format&fit=max&s=85fe7bf579399aafee261e3ee3310d29",
-    "w": 700,
+    "credit": "Photograph: Alex Brandon/AP",
     "h": 560,
-    "credit": "Photograph: Alex Brandon/AP"
+    "url": "https://i.guim.co.uk/img/media/5ccc0c41554e89fafb7511ffad1a47cc3e8e36ec/408_0_4080_3264/master/4080.jpg?width=700&quality=85&auto=format&fit=max&s=85fe7bf579399aafee261e3ee3310d29",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-01T16:52:11+00:00"
@@ -344,26 +364,6 @@
     "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b379bb5478e-1798806453.jpg?resize=640%2C427",
     "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b379bb5478e-1798806453.jpg?resize=1200%2C800",
     "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2027-01-01T15:47:18+00:00"
-  },
-  {
-   "id": "036cbc52a8fcb01e",
-   "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
-   "summary": "Groom reportedly wore blue tuxedo and union flag shoes and guests were not told in advance that it was a wedding Nigel Farage has married his longtime partner, Laure Ferrari, on New Year’s Eve, with his close ally the convicted fraudster George Cottrell as…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
-   "date": "2027-01-01T15:21:39+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Kate Green/Photo by Kate Green/Getty Images)",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b88495d8437b219046b7aea397d8ebf9d8ea6663/185_0_3145_2515/master/3145.jpg?width=700&quality=85&auto=format&fit=max&s=09e545e1f2ed5837cfeca4a93fd96fba",
-    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-01T15:47:18+00:00"
@@ -6862,47 +6862,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T17:23:17+00:00"
-  },
-  {
-   "id": "255a0f8d15ce8bcc",
-   "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
-   "summary": "Lower court had earlier denied housing department’s push to reassign funds within the ‘Continuum of Care’ program The Trump administration is asking the supreme court for permission to overhaul a more than $4bn program to combat homelessness after a lower…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
-   "date": "2026-12-29T16:59:41+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "housing"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Patrick T Fallon/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b86cf5e8fefa7e59ccead46dea02cc56c32aa3b0/1205_0_6025_4820/master/6025.jpg?width=700&quality=85&auto=format&fit=max&s=5b670d4c9e522ecc886e904c531ffbbc",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T17:13:57+00:00"
-  },
-  {
-   "id": "ebe37b9557eb448e",
-   "title": "South Korea set to end year without any foreign adoptions for 1st time in decades",
-   "summary": "South Korea is set to end 2026 without sending a single child abroad for adoption, a first in seven decades, government officials said Tuesday, as it moves to shut down a foreign adoption program tarnished by widespread fraud and wrongful family separations.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/south-korea-foreign-adoptions-drop-9.7476363?cmp=rss",
-   "date": "2026-12-29T16:55:00+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/c31e3823-a054-4a8c-8563-6c3c3a3776dd,1798557730177/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T17:04:16+00:00"
   }
  ]
 }

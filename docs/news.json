@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T04:05:33+00:00",
+ "generatedAt": "2027-01-01T04:15:05+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,28 @@
   }
  ],
  "items": [
+  {
+   "id": "24809cbc963cae25",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T04:10:27+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "trade"
+   ],
+   "kind": "news",
+   "image": {
+    "h": 674,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T23:22:36+00:00"
+  },
   {
    "id": "3e36fea51153e24f",
    "title": "Trump tariffs recap, highlights: Carney says increased levy on Canadian vehicles, auto parts are ‘entirely unjustified’; U.S. also adds new duty on refined copper",
@@ -433,28 +455,6 @@
    },
    "breaking": false,
    "addedAt": "2027-01-01T00:19:22+00:00"
-  },
-  {
-   "id": "24809cbc963cae25",
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T23:49:15+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "trade"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-31T23:22:36+00:00"
   },
   {
    "id": "200b1b3a5bfccbfe",

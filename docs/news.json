@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T10:51:22+00:00",
+ "generatedAt": "2027-01-01T11:00:26+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 14
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 24
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=700&quality=85&auto=format&fit=max&s=bca86d65c6eded7f2eded022293adc1c",
-    "w": 700,
+    "credit": "Photograph: Arlette Bashizi/Reuters",
     "h": 560,
-    "credit": "Photograph: Arlette Bashizi/Reuters"
+    "url": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=700&quality=85&auto=format&fit=max&s=bca86d65c6eded7f2eded022293adc1c",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-01T10:51:22+00:00"
@@ -219,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20261227__E3FP39E__v2__HighRes__ComboCubaUsDiplomacy-1798442919-1798793300.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20261227__E3FP39E__v2__HighRes__ComboCubaUsDiplomacy-1798442919-1798793300.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20261227__E3FP39E__v2__HighRes__ComboCubaUsDiplomacy-1798442919-1798793300.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20261227__E3FP39E__v2__HighRes__ComboCubaUsDiplomacy-1798442919-1798793300.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-01T10:51:22+00:00"
@@ -259,10 +259,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b3764a88e47-1798792360.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b3764a88e47-1798792360.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b3764a88e47-1798792360.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b3764a88e47-1798792360.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-01T10:51:22+00:00"
@@ -3922,7 +3922,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6700,26 +6700,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T11:14:04+00:00"
-  },
-  {
-   "id": "52ac8d4d37c17465",
-   "title": "Toronto’s mayor warns of cuts and challenges in year ahead without funding help",
-   "summary": "The political year may have been taken up by the election, but as 2026 closes out, Toronto Mayor Olivia Chow tells Global News battles for funding will dominate the year ahead.",
-   "source": "Global News",
-   "url": "https://globalnews.ca/news/12202005/torontos-mayor-warns-of-cuts-and-challenges-in-year-ahead-without-funding-help/",
-   "date": "2026-12-29T11:00:15+00:00",
-   "topic": "toronto",
-   "region": "local",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/chow-year-ender-2026.png?w=640&h=427&crop=1&quality=70&strip=all",
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/chow-year-ender-2026.png?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T11:04:45+00:00"
   }
  ]
 }

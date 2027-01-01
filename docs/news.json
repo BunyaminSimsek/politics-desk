@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T23:40:29+00:00",
+ "generatedAt": "2027-01-01T23:50:08+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -171,18 +171,16 @@
    "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "date": "2027-01-01T23:31:29+00:00",
+   "date": "2027-01-01T23:38:55+00:00",
    "topic": "mideast",
    "region": "world",
-   "tags": [
-    "defence"
-   ],
+   "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/e01bb42c9859a7020b0813b2d6f900c6104889d5/1000_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=b27c969d405ae61d390094f1d50fb17f",
-    "w": 700,
+    "credit": "Photograph: Majid Asgaripour/Reuters",
     "h": 560,
-    "credit": "Photograph: Majid Asgaripour/Reuters"
+    "url": "https://i.guim.co.uk/img/media/e01bb42c9859a7020b0813b2d6f900c6104889d5/1000_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=b27c969d405ae61d390094f1d50fb17f",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-01T23:40:29+00:00"
@@ -202,10 +200,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2026/12/d27711e67ef4e4948cc30e32205e2ca39d836daa908750553d90263789777a3b_abbbe2.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1024,
     "h": 682,
-    "small": "https://globalnews.ca/wp-content/uploads/2026/12/d27711e67ef4e4948cc30e32205e2ca39d836daa908750553d90263789777a3b_abbbe2.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/d27711e67ef4e4948cc30e32205e2ca39d836daa908750553d90263789777a3b_abbbe2.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/d27711e67ef4e4948cc30e32205e2ca39d836daa908750553d90263789777a3b_abbbe2.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2027-01-01T23:40:29+00:00"
@@ -224,10 +222,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b6a2802aae92c4fa1a50530a23c7cdd26ff016a1/477_0_4773_3819/master/4773.jpg?width=700&quality=85&auto=format&fit=max&s=a90a5d86478c9d2ea40823ade75e07f9",
-    "w": 700,
+    "credit": "Photograph: Majid Asgaripour/Reuters",
     "h": 560,
-    "credit": "Photograph: Majid Asgaripour/Reuters"
+    "url": "https://i.guim.co.uk/img/media/b6a2802aae92c4fa1a50530a23c7cdd26ff016a1/477_0_4773_3819/master/4773.jpg?width=700&quality=85&auto=format&fit=max&s=a90a5d86478c9d2ea40823ade75e07f9",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-01T23:40:29+00:00"
@@ -318,9 +316,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/de3be40d-5b4b-459f-baf0-343151663291,1798836691336/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C262%2C5035%2C2832%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/de3be40d-5b4b-459f-baf0-343151663291,1798836691336/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C262%2C5035%2C2832%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2027-01-01T21:49:47+00:00"
@@ -6674,26 +6672,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T00:11:55+00:00"
-  },
-  {
-   "id": "d7abaf818ef956d6",
-   "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-   "summary": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-   "date": "2026-12-29T23:42:03+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20090303__Hkg2160206__v2__HighRes__SkoreaSomaliaUnrestPiracy-1795400902.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20090303__Hkg2160206__v2__HighRes__SkoreaSomaliaUnrestPiracy-1795400902.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T23:52:33+00:00"
   }
  ]
 }

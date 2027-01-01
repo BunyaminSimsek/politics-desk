@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T12:33:19+00:00",
+ "generatedAt": "2027-01-01T12:42:24+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "943c9b2e424cae68",
+   "title": "Digested week: The joy of missing out and 88 returned wigs help 2026 end on a high",
+   "summary": "Why dwell on political events when a chow chow has entered the Vatican and there is a nice slice of schadenfreude to enjoy? Like massages and like sex, Christmas is lovely when it stops.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/digested-week-joy-of-missing-out-returned-wigs-2026-end-on-a-high",
+   "date": "2027-01-01T12:25:31+00:00",
+   "topic": "toronto",
+   "region": "local",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/9b292ed15e1988df015ae4cf451aec620bdd5c88/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=14ce8b26a8caad176e6e6af8c396c63d",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Toby Shepheard/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T12:42:24+00:00"
+  },
   {
    "id": "190a07ebe9b7467c",
    "title": "‘It’s history repeating’: Donald Trump is not the first US president to want to control Cuba",
@@ -4064,7 +4084,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

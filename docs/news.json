@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T05:37:27+00:00",
+ "generatedAt": "2027-01-01T05:47:02+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4877x3251+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F13%2Fb9%2F72e507334200a778c6b8ed0ef4b8%2Fap26348633649472.jpg",
-    "w": 1200,
     "h": 800,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4877x3251+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F13%2Fb9%2F72e507334200a778c6b8ed0ef4b8%2Fap26348633649472.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4877x3251+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F13%2Fb9%2F72e507334200a778c6b8ed0ef4b8%2Fap26348633649472.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4877x3251+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F13%2Fb9%2F72e507334200a778c6b8ed0ef4b8%2Fap26348633649472.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-01T05:37:27+00:00"
@@ -301,9 +301,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/561f1753-b880-43c0-b45d-3df207ba0c9e,1798773220053/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5547%2C3120%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/561f1753-b880-43c0-b45d-3df207ba0c9e,1798773220053/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5547%2C3120%29%3B"
    },
    "breaking": false,
    "addedAt": "2027-01-01T03:37:07+00:00"
@@ -3461,7 +3461,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6774,26 +6774,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T14:42:48+00:00"
-  },
-  {
-   "id": "1cec2484c3bdceaa",
-   "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
-   "summary": "Iran's Foreign Minister Abbas Araghchi calls the US a 'significant and urgent threat' to global peace.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
-   "date": "2026-12-29T05:45:00+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261121__D89A3MJ__v3__HighRes__TopshotWarIranUsIsraelOmanEnvironmentSwim-2-1-1797513698_e4ee40-1798014878.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261121__D89A3MJ__v3__HighRes__TopshotWarIranUsIsraelOmanEnvironmentSwim-2-1-1797513698_e4ee40-1798014878.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T06:09:48+00:00"
   }
  ]
 }

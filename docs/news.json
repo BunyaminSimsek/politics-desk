@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T10:14:22+00:00",
+ "generatedAt": "2027-01-01T10:23:25+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,9 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://static.files.bbci.co.uk/core/website/assets/static/news/images/metadata/poster-1024x576.5f404a8b8b.png",
-    "w": 1024,
-    "h": 576
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
+    "w": 1200,
+    "h": 800,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg"
    },
    "breaking": false,
    "addedAt": "2026-12-31T21:49:18+00:00"

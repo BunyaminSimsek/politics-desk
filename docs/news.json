@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T16:15:31+00:00",
+ "generatedAt": "2027-01-01T16:24:34+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "f712e67b9f040c5b",
+   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T16:22:45+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T11:19:55+00:00"
+  },
+  {
    "id": "571eec72d6d082eb",
    "title": "Trump is more dangerous than ever. Cuba shows his presidency cannot simply be waited out | Steve Bloomfield",
    "summary": "Midterm voters have constrained Trump at home – so now he looks to shape his legacy through adventurism on the world stage.",
@@ -197,10 +217,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/b86dfd1103d04f34efa204f3e088530acda02d60/293_0_5040_4032/master/5040.jpg?width=700&quality=85&auto=format&fit=max&s=cfe79209f9e2bfb5723e63b8c37dc14c",
-    "w": 700,
+    "credit": "Photograph: Ghawam Kouchaki/ZUMA Press Wire/Reuters Connect",
     "h": 560,
-    "credit": "Photograph: Ghawam Kouchaki/ZUMA Press Wire/Reuters Connect"
+    "url": "https://i.guim.co.uk/img/media/b86dfd1103d04f34efa204f3e088530acda02d60/293_0_5040_4032/master/5040.jpg?width=700&quality=85&auto=format&fit=max&s=cfe79209f9e2bfb5723e63b8c37dc14c",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-01T16:15:31+00:00"
@@ -208,7 +228,7 @@
   {
    "id": "614c0a7df7350fd1",
    "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
-   "summary": "At least seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day…",
+   "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day since the…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
    "date": "2027-01-01T15:56:35+00:00",
@@ -259,10 +279,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b36e272aac7f-1798759026.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b36e272aac7f-1798759026.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b36e272aac7f-1798759026.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b36e272aac7f-1798759026.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-01T16:15:31+00:00"
@@ -287,26 +307,6 @@
    },
    "breaking": false,
    "addedAt": "2027-01-01T15:56:24+00:00"
-  },
-  {
-   "id": "f712e67b9f040c5b",
-   "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
-   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T15:39:51+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2027-01-01T11:19:55+00:00"
   },
   {
    "id": "1358c34f9f2b3432",
@@ -6925,26 +6925,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T16:54:58+00:00"
-  },
-  {
-   "id": "2322d4560697b4fa",
-   "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
-   "summary": "Analysts say PM Dbeibah and eastern military chief Saddam Haftar are acting to strengthen their own power.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
-   "date": "2026-12-29T16:15:34+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/06/AP26166348007107-1782765981.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/06/AP26166348007107-1782765981.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T16:27:02+00:00"
   }
  ]
 }

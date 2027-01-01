@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T17:38:42+00:00",
+ "generatedAt": "2027-01-01T17:48:12+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,27 @@
   }
  ],
  "items": [
+  {
+   "id": "28e51e03f4b785fe",
+   "title": "LeBlanc calls U.S. tariff hikes 'not helpful,' with talks expected to continue over weekend",
+   "summary": "Minister for Canada-U.S. Trade Dominic LeBlanc made the remarks in an interview with CBC Power & Politics host David Cochrane, following U.S.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/leblanc-trump-tariff-hikes-not-helpful-9.7478911?cmp=rss",
+   "date": "2027-01-01T17:37:31+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "trade"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/06123057-15a6-4b73-becf-f524d26528cf,1798819383282/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C589%2C5655%2C3180%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T17:48:12+00:00"
+  },
   {
    "id": "d9a056c4e24f4bfe",
    "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
@@ -1870,7 +1891,7 @@
   {
    "id": "8020f86b46e27ef9",
    "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-   "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday…",
+   "summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
    "date": "2026-12-31T23:20:27+00:00",

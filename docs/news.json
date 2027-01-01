@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T14:05:58+00:00",
+ "generatedAt": "2027-01-01T14:15:00+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,19 +71,19 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 22
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/us-politics/rss",
    "ok": true,
-   "kept": 16
+   "kept": 17
   },
   {
    "source": "NPR",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,9 +166,49 @@
  ],
  "items": [
   {
+   "id": "08fc30d67229a687",
+   "title": "Mamdani’s first year: what the New York mayor delivered on – and where he stumbled",
+   "summary": "The democratic socialist expanded free childcare and strengthened worker protections – but his first year in office was not without criticism Zohran Mamdani has been mayor of New York City for just one year.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/zohran-mamdani-first-year-mayor",
+   "date": "2027-01-01T14:00:22+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/d58ff28864d16388e1305fd5edc10d14b160b6df/0_0_4114_3293/master/4114.jpg?width=700&quality=85&auto=format&fit=max&s=123b9f27b643b82b360af437ddad27f8",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Ryan Murphy/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T14:15:00+00:00"
+  },
+  {
+   "id": "e34d40f6cdea3ca4",
+   "title": "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain",
+   "summary": "UK’s Labour government continues to implement sweeping employment law reforms, but stalls on flagship zero-hours reform.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
+   "date": "2027-01-01T13:46:44+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/getty_6b37a335b7-1798808373.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/getty_6b37a335b7-1798808373.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T14:15:00+00:00"
+  },
+  {
    "id": "5e46dc99333bf405",
-   "title": "Russia violated New Year ceasefire killing six people, says Ukraine",
-   "summary": "Army reports local attacks across frontline, as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in…",
+   "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+   "summary": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
    "date": "2027-01-01T13:26:36+00:00",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T12:15:00+00:00",
+ "generatedAt": "2027-01-01T12:24:08+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -184,6 +184,26 @@
    },
    "breaking": false,
    "addedAt": "2027-01-01T12:05:47+00:00"
+  },
+  {
+   "id": "9cc1a3d86117952c",
+   "title": "Ethiopia’s elusive quest for regional hegemony",
+   "summary": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
+   "date": "2027-01-01T11:59:41+00:00",
+   "topic": "africa",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b356d560cd3-1798663510.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b356d560cd3-1798663510.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T12:24:08+00:00"
   },
   {
    "id": "e35c63fc0a8fd29d",
@@ -6682,26 +6702,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T12:58:46+00:00"
-  },
-  {
-   "id": "165d06ab17f45c29",
-   "title": "How is China reacting to US strikes on Cuba?",
-   "summary": "The Chinese Foreign Minister Wang Yi told press in Beijing \"we oppose any arbitrary use of force by the United States against Cuba\".",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/c61kkj8rkx1zo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-29T12:16:21+00:00",
-   "topic": "asia",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/bb90/live/49153da0-0381-11f2-b462-6bbda1ac84cb.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/bb90/live/49153da0-0381-11f2-b462-6bbda1ac84cb.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T15:39:25+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T02:22:03+00:00",
+ "generatedAt": "2027-01-01T02:31:41+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 30
+   "kept": 29
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "96a7c6996a5362ec",
+   "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+   "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+   "date": "2027-01-01T02:18:25+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b36f88d19e0f-1798764685.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b36f88d19e0f-1798764685.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T02:31:41+00:00"
+  },
   {
    "id": "3e36fea51153e24f",
    "title": "Trump tariffs live updates: Carney says increased levy on Canadian vehicles, auto parts are ‘entirely unjustified’; U.S. adds new duty on refined copper",
@@ -355,8 +375,8 @@
   },
   {
    "id": "9489287deb5477f9",
-   "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
-   "summary": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
+   "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
+   "summary": "Trump says ‘nothing imminent’ on Iran, accusing Tehran of ‘misbehaving’ as US officials weigh their next steps.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
    "date": "2027-01-01T00:00:00+00:00",

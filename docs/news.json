@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T00:37:58+00:00",
+ "generatedAt": "2027-01-01T00:47:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,8 +166,50 @@
  ],
  "items": [
   {
+   "id": "437437fec3469c34",
+   "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+   "summary": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+   "date": "2027-01-01T00:17:15+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "trade"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b36e14a-1798758730.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b36e14a-1798758730.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T00:47:09+00:00"
+  },
+  {
+   "id": "45473ae1d4d647dd",
+   "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+   "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+   "date": "2027-01-01T00:16:17+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b36dd9a-1798757786.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b36dd9a-1798757786.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T00:47:09+00:00"
+  },
+  {
    "id": "3e36fea51153e24f",
-   "title": "Trump tariffs live updates: U.S. increases tariff on Canadian vehicles, auto parts to 35 per cent; adds new duty on refined copper parts",
+   "title": "Trump tariffs live updates: Carney says increased tariffs on Canadian vehicles, auto parts are ‘entirely unjustified’; U.S. adds new duty on refined copper",
    "summary": "Ottawa has been seeking relief from those tariffs as part of broader trade negotiations with the United States.",
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/federal/trump-canada-tariffs-live/article_2f92bbcc-34a8-4e9f-8703-9d7e13f21f4b.html",
@@ -6693,43 +6735,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T05:32:21+00:00"
-  },
-  {
-   "id": "3a359fbc55ed9e92",
-   "title": "Meet the first Hmong American elected to statewide office in the U.S.",
-   "summary": "Wisconsin's new state treasurer is the children of Hmong refugees who has quickly risen to manage billions of dollars in the state's trust funds.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6089041/meet-the-first-hmong-american-elected-to-statewide-office-in-the-u-s",
-   "date": "2026-12-29T00:45:06+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-29T00:50:35+00:00"
-  },
-  {
-   "id": "351fff8460b7a3fc",
-   "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
-   "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-   "date": "2026-12-29T00:42:34+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Tasos Katopodis/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/8099853c06e02d649ed570a425ed6cb366efe74b/317_0_3402_2721/master/3402.jpg?width=700&quality=85&auto=format&fit=max&s=d0980ed0cbe8082f6ee27476d19debd2",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T14:00:07+00:00"
   }
  ]
 }

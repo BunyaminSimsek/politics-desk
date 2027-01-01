@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T22:45:03+00:00",
+ "generatedAt": "2027-01-01T22:54:14+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "79730323f917c2d1",
+   "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+   "summary": "Britain withdraws staff fro Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+   "date": "2027-01-01T22:48:52+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/75fa25631f66a357b3977345ea74113f0bc7a7ce/683_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=5746e4cf6ee089894a1a7879c759b6fc",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T20:45:37+00:00"
+  },
+  {
    "id": "d06405c2b964c133",
    "title": "Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island",
    "summary": "NPR's Ailsa Chang speaks with American University Professor William LeoGrande about the Trump administration's pressure on the Cuban economy and government through the years.",
@@ -199,26 +221,6 @@
    },
    "breaking": false,
    "addedAt": "2027-01-01T11:19:55+00:00"
-  },
-  {
-   "id": "79730323f917c2d1",
-   "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-   "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-   "date": "2027-01-01T21:56:51+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/75fa25631f66a357b3977345ea74113f0bc7a7ce/683_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=5746e4cf6ee089894a1a7879c759b6fc",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2027-01-01T20:45:37+00:00"
   },
   {
    "id": "4267c9906f8e7752",

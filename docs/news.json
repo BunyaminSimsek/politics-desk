@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T22:08:31+00:00",
+ "generatedAt": "2027-01-01T22:17:43+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 26
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,26 @@
   }
  ],
  "items": [
+  {
+   "id": "79730323f917c2d1",
+   "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+   "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+   "date": "2027-01-01T21:56:51+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/75fa25631f66a357b3977345ea74113f0bc7a7ce/683_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=5746e4cf6ee089894a1a7879c759b6fc",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T20:45:37+00:00"
+  },
   {
    "id": "4267c9906f8e7752",
    "title": "Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes",
@@ -240,26 +260,6 @@
    },
    "breaking": false,
    "addedAt": "2027-01-01T19:21:21+00:00"
-  },
-  {
-   "id": "79730323f917c2d1",
-   "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-   "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-   "date": "2027-01-01T20:35:00+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/75fa25631f66a357b3977345ea74113f0bc7a7ce/683_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=5746e4cf6ee089894a1a7879c759b6fc",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2027-01-01T20:45:37+00:00"
   },
   {
    "id": "f712e67b9f040c5b",
@@ -6573,21 +6573,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T23:52:33+00:00"
-  },
-  {
-   "id": "5e4475b35ad9792b",
-   "title": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
-   "summary": "Scholars say President Trump is unique among leaders of superpowers in undermining the sources of his nation's global strength.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say",
-   "date": "2026-12-29T22:10:55+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": null,
-   "breaking": false,
-   "addedAt": "2026-12-29T22:17:53+00:00"
   }
  ]
 }

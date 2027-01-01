@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T12:05:47+00:00",
+ "generatedAt": "2027-01-01T12:15:00+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 25
+   "kept": 23
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/3b54db81c5c62469a22aaa8be984c201700d9646/840_0_4040_3232/master/4040.jpg?width=700&quality=85&auto=format&fit=max&s=dfd96a6b0f7d6ed1c5691529d70c0a1b",
-    "w": 700,
+    "credit": "Photograph: Yassine Mahjoub/SIPA/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Yassine Mahjoub/SIPA/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/3b54db81c5c62469a22aaa8be984c201700d9646/840_0_4040_3232/master/4040.jpg?width=700&quality=85&auto=format&fit=max&s=dfd96a6b0f7d6ed1c5691529d70c0a1b",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-01T12:05:47+00:00"
@@ -4044,7 +4044,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6702,28 +6702,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T15:39:25+00:00"
-  },
-  {
-   "id": "fe1d756f51e5d37e",
-   "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
-   "summary": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
-   "date": "2026-12-29T12:08:45+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mikhail Metzel/SPUTNIK/KREMLIN POOL/EPA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/680ac02a363b1eac77ce47bc2f1f96e0ff7e7afc/89_0_4804_3846/master/4804.jpg?width=700&quality=85&auto=format&fit=max&s=175c4894e233e77b32e4b3cf74e362d2",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T10:55:27+00:00"
   }
  ]
 }

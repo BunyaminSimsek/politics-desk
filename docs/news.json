@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T23:31:12+00:00",
+ "generatedAt": "2027-01-01T23:40:29+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -29,7 +29,7 @@
    "source": "Global News Toronto",
    "url": "https://globalnews.ca/toronto/feed/",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "source": "CTV News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 23
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -165,6 +165,73 @@
   }
  ],
  "items": [
+  {
+   "id": "f247b8fef8561205",
+   "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+   "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "date": "2027-01-01T23:31:29+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/e01bb42c9859a7020b0813b2d6f900c6104889d5/1000_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=b27c969d405ae61d390094f1d50fb17f",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Majid Asgaripour/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T23:40:29+00:00"
+  },
+  {
+   "id": "f807ac68ba0d19b6",
+   "title": "Premier Danielle Smith gears up for 2027 Alberta election",
+   "summary": "Danielle Smith is up for re-election, running on four years that saw her deliver hope for a future pipeline, a tax cut and a big budget surplus – alongside stuff nobody saw coming.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12208381/alberta-premier-2026-in-review/",
+   "date": "2027-01-01T23:30:51+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "elections",
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2026/12/d27711e67ef4e4948cc30e32205e2ca39d836daa908750553d90263789777a3b_abbbe2.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1024,
+    "h": 682,
+    "small": "https://globalnews.ca/wp-content/uploads/2026/12/d27711e67ef4e4948cc30e32205e2ca39d836daa908750553d90263789777a3b_abbbe2.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T23:40:29+00:00"
+  },
+  {
+   "id": "5bb84ed341b54e9e",
+   "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad The United States and Israel launched a new round of strikes on Iran early on Saturday morning, Donald Trump confirmed on social media.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "date": "2027-01-01T23:28:45+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/b6a2802aae92c4fa1a50530a23c7cdd26ff016a1/477_0_4773_3819/master/4773.jpg?width=700&quality=85&auto=format&fit=max&s=a90a5d86478c9d2ea40823ade75e07f9",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Majid Asgaripour/Reuters"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T23:40:29+00:00"
+  },
   {
    "id": "25b5ac21ec7ade4f",
    "title": "Veteran reporter wants SCOTUS to hear case on protecting confidential sources",
@@ -327,10 +394,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/3f/c3f38911-7a31-5975-aa2b-1cac8aa68648/6b380a73ee013.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 909,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/3f/c3f38911-7a31-5975-aa2b-1cac8aa68648/6b380a73ee013.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/3f/c3f38911-7a31-5975-aa2b-1cac8aa68648/6b380a73ee013.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/3f/c3f38911-7a31-5975-aa2b-1cac8aa68648/6b380a73ee013.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-01T23:31:12+00:00"

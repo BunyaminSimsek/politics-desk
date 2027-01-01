@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T01:33:56+00:00",
+ "generatedAt": "2027-01-01T01:43:28+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 14
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "38561bdfc9f60fd1",
+   "title": "Nigeria recalls UN ambassador over Cuba remarks",
+   "summary": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+   "date": "2027-01-01T01:34:18+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b36f7c4-1798764484.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b36f7c4-1798764484.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T01:43:28+00:00"
+  },
+  {
    "id": "3e36fea51153e24f",
    "title": "Trump tariffs live updates: Carney says increased levy on Canadian vehicles, auto parts are ‘entirely unjustified’; U.S. adds new duty on refined copper",
    "summary": "Ottawa has been seeking relief from those tariffs as part of broader trade negotiations with the United States.",
@@ -186,6 +206,28 @@
    },
    "breaking": false,
    "addedAt": "2026-12-31T22:36:22+00:00"
+  },
+  {
+   "id": "b0ce6f3acb2ba5a3",
+   "title": "European leaders address war, economic challenges in New Year messages",
+   "summary": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+   "date": "2027-01-01T01:05:39+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [
+    "economy"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6aea00ec-1793720556.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6aea00ec-1793720556.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T01:43:28+00:00"
   },
   {
    "id": "75bea70008d1f0bb",
@@ -542,9 +584,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/d00c48ac-e10c-4b21-bcda-61d78c6636cd,1798759518937/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/d00c48ac-e10c-4b21-bcda-61d78c6636cd,1798759518937/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2026-12-31T22:26:37+00:00"
@@ -6735,26 +6777,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T02:24:27+00:00"
-  },
-  {
-   "id": "08fc61e8b932428c",
-   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-   "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-29T01:41:10+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 674,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-28T17:46:43+00:00"
   }
  ]
 }

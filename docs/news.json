@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T10:05:16+00:00",
+ "generatedAt": "2027-01-01T10:14:22+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 28
+   "kept": 24
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,25 @@
  ],
  "items": [
   {
+   "id": "51e7d945427aa2d8",
+   "title": "US working to get stranded Americans out of Cuba, Trump says",
+   "summary": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T10:08:20+00:00",
+   "topic": "latam",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://static.files.bbci.co.uk/core/website/assets/static/news/images/metadata/poster-1024x576.5f404a8b8b.png",
+    "w": 1024,
+    "h": 576
+   },
+   "breaking": false,
+   "addedAt": "2026-12-31T21:49:18+00:00"
+  },
+  {
    "id": "ccb2c206a2f29549",
    "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
    "summary": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
@@ -177,10 +196,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b377414ae8cd-1798796308.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b377414ae8cd-1798796308.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b377414ae8cd-1798796308.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b377414ae8cd-1798796308.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-01T10:05:16+00:00"
@@ -359,26 +378,6 @@
    },
    "breaking": false,
    "addedAt": "2027-01-01T08:14:22+00:00"
-  },
-  {
-   "id": "51e7d945427aa2d8",
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T07:43:07+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-31T21:49:18+00:00"
   },
   {
    "id": "4d8f7e82929112a1",
@@ -6658,26 +6657,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T10:46:07+00:00"
-  },
-  {
-   "id": "1b63593dbf553965",
-   "title": "UK hasn't seen evidence to justify US strikes on Cuba, says Ed Miliband – video",
-   "summary": "The UK foreign secretary said on Tuesday that Britain could not support Donald Trump’s attack on Cuba and the government had not seen any evidence to justify it.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/video/2026/dec/29/uk-hasnt-seen-evidence-to-justify-us-strikes-on-cuba-says-ed-miliband-video",
-   "date": "2026-12-29T10:09:14+00:00",
-   "topic": "europe",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/afbd4fb6d79b25012c38410fd4039c8aa54e6ba4/320_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=01b5be157f22feec9d303837cf28250b",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-29T10:18:08+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T09:13:06+00:00",
+ "generatedAt": "2027-01-02T09:22:15+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,13 +71,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 24
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "a79fe86c2339d48c",
+   "title": "Iran pledges military response after new US-Israel attacks on key officials",
+   "summary": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+   "date": "2027-01-02T09:03:12+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b38a7ce-1798875086.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b38a7ce-1798875086.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T09:22:15+00:00"
+  },
+  {
    "id": "847f2a777e6c87a1",
    "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
    "summary": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him far more…",
@@ -186,6 +208,26 @@
    },
    "breaking": false,
    "addedAt": "2027-01-02T09:03:36+00:00"
+  },
+  {
+   "id": "941fd9932b6e7d8e",
+   "title": "Nationwide lobbies UK to let building societies sell potentially risky products to businesses",
+   "summary": "Exclusive: Executives said being able to offer commodity hedging products would help level playing field with banks Nationwide has been lobbying the government for changes to UK laws that would allow building societies to start selling potentially risky…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2027/jan/02/nationwide-lobbies-uk-building-societies-businesses-commodity-hedging",
+   "date": "2027-01-02T09:00:43+00:00",
+   "topic": "europe",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/d278334e79ea58da68fccd5e19fb119638f8354e/681_0_4266_3415/master/4266.jpg?width=700&quality=85&auto=format&fit=max&s=834f71699d24e31aae24b57f910220da",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Michael Kemp/Alamy"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T09:22:15+00:00"
   },
   {
    "id": "b49b923b90208bed",
@@ -240,10 +282,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a0dc/live/bacf13f0-fef2-11f1-83aa-1be806eb3ef7.png",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a0dc/live/bacf13f0-fef2-11f1-83aa-1be806eb3ef7.png"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a0dc/live/bacf13f0-fef2-11f1-83aa-1be806eb3ef7.png",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a0dc/live/bacf13f0-fef2-11f1-83aa-1be806eb3ef7.png",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-02T09:13:06+00:00"
@@ -533,7 +575,7 @@
   {
    "id": "5bb84ed341b54e9e",
    "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
-   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations…",
+   "summary": "US president announces ‘missile, aerial, and drone attack’, with Iran responding.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
    "date": "2027-01-02T02:14:50+00:00",
@@ -544,10 +586,10 @@
    ],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Atta Kenare/AFP/Getty Images",
+    "url": "https://i.guim.co.uk/img/media/0483e14cd4f2530a6516add2c002fee262311124/908_0_6248_4998/master/6248.jpg?width=700&quality=85&auto=format&fit=max&s=327ea2a31ef7aafb66268c20449d1d1d",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/39709c03daa0a36e153bdcc5bae73dbba9f5f15d/292_0_2917_2334/master/2917.jpg?width=700&quality=85&auto=format&fit=max&s=a328ac6653dac803e6b6e5b8f0940e8d",
-    "w": 700
+    "credit": "Photograph: U.S. Central Command/AP"
    },
    "breaking": false,
    "addedAt": "2027-01-01T23:40:29+00:00"
@@ -615,7 +657,7 @@
   {
    "id": "d7f364073d77d32e",
    "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
-   "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as…",
+   "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ US and Israel attack Iran – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
    "date": "2027-01-02T00:30:16+00:00",

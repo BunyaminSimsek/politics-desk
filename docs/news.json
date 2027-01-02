@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T00:09:05+00:00",
+ "generatedAt": "2027-01-02T00:18:16+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -171,15 +171,37 @@
    "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "date": "2027-01-01T23:49:25+00:00",
+   "date": "2027-01-02T00:10:03+00:00",
    "topic": "mideast",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
+    "url": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=700&quality=85&auto=format&fit=max&s=154e2bd8aa2b326a7f8c951ae174cada",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Atta Kenare/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T23:40:29+00:00"
+  },
+  {
+   "id": "5bb84ed341b54e9e",
+   "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The United States and Israel launched a new round of strikes on Iran early on Saturday morning, Donald Trump confirmed on…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "date": "2027-01-01T23:53:12+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
     "credit": "Photograph: Majid Asgaripour/Reuters",
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/e01bb42c9859a7020b0813b2d6f900c6104889d5/1000_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=b27c969d405ae61d390094f1d50fb17f",
+    "url": "https://i.guim.co.uk/img/media/b6a2802aae92c4fa1a50530a23c7cdd26ff016a1/477_0_4773_3819/master/4773.jpg?width=700&quality=85&auto=format&fit=max&s=a90a5d86478c9d2ea40823ade75e07f9",
     "w": 700
    },
    "breaking": false,
@@ -197,10 +219,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798846951.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798846951.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798846951.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798846951.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-02T00:09:05+00:00"
@@ -266,28 +288,6 @@
     "small": "https://globalnews.ca/wp-content/uploads/2026/12/d27711e67ef4e4948cc30e32205e2ca39d836daa908750553d90263789777a3b_abbbe2.jpg?w=640&h=427&crop=1&quality=70&strip=all",
     "url": "https://globalnews.ca/wp-content/uploads/2026/12/d27711e67ef4e4948cc30e32205e2ca39d836daa908750553d90263789777a3b_abbbe2.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
     "w": 1024
-   },
-   "breaking": false,
-   "addedAt": "2027-01-01T23:40:29+00:00"
-  },
-  {
-   "id": "5bb84ed341b54e9e",
-   "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
-   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The United States and Israel launched a new round of strikes on Iran early on Saturday morning, Donald Trump confirmed on…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-   "date": "2027-01-01T23:28:45+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Majid Asgaripour/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b6a2802aae92c4fa1a50530a23c7cdd26ff016a1/477_0_4773_3819/master/4773.jpg?width=700&quality=85&auto=format&fit=max&s=a90a5d86478c9d2ea40823ade75e07f9",
-    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-01T23:40:29+00:00"
@@ -5196,7 +5196,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

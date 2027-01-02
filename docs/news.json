@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T13:41:48+00:00",
+ "generatedAt": "2027-01-02T13:50:54+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "Global News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/95e6729d5cf1fc3123770e266752f684ee186da5/325_0_2536_2029/master/2536.jpg?width=700&quality=85&auto=format&fit=max&s=fd3010f463faa71ccd023e280c876c64",
-    "w": 700,
+    "credit": "Photograph: US NAVY/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: US NAVY/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/95e6729d5cf1fc3123770e266752f684ee186da5/325_0_2536_2029/master/2536.jpg?width=700&quality=85&auto=format&fit=max&s=fd3010f463faa71ccd023e280c876c64",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-01T23:40:29+00:00"
@@ -931,6 +931,25 @@
    },
    "breaking": false,
    "addedAt": "2027-01-02T00:27:26+00:00"
+  },
+  {
+   "id": "86fde84ad670e620",
+   "title": "Trump to hold news conference on U.S. and Israel's renewed war with Iran",
+   "summary": "",
+   "source": "CBC World",
+   "url": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-jan-2-9.7479106?cmp=rss",
+   "date": "2027-01-02T00:25:55+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/79fba9b1-b223-43c3-a554-43158a56e291,1798854266520/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T13:50:54+00:00"
   },
   {
    "id": "aa377f0248243f45",
@@ -5985,7 +6004,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

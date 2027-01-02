@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T17:25:01+00:00",
+ "generatedAt": "2027-01-02T17:34:07+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,7 +41,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 11
+   "kept": 8
   },
   {
    "source": "BBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "f247b8fef8561205",
+   "title": "Trump says US will ‘continue until we have destroyed Iran’s war machine’ as he rails against Democrats and his predecessors – live",
+   "summary": "US president says ‘we’re not leaving’ Iran and attacks previous presidents and domestic critics after US-Israel strikes on Iran lead to retaliation across the Middle East Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "date": "2027-01-02T17:17:10+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Eric Lee/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/755ef0b99a6ce951cddf20d631ef20aede8c9776/274_0_4394_3515/master/4394.jpg?width=700&quality=85&auto=format&fit=max&s=42b21f890bb5e9f1deb6e8beb5d19ed4",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T23:40:29+00:00"
+  },
+  {
    "id": "573e048cca8dc594",
    "title": "Tehran retaliates: which countries have been targeted by Iran after US-Israel strikes?",
    "summary": "US embassies and military bases among targets in countries including Saudi Arabia, Oman and Bahrain US-Israel attacks on Iran – latest updates A huge wave of US-Israeli strikes on Iran has prompted a fierce backlash from Iran, with at least eight countries in…",
@@ -186,26 +206,6 @@
    },
    "breaking": false,
    "addedAt": "2027-01-02T15:15:09+00:00"
-  },
-  {
-   "id": "f247b8fef8561205",
-   "title": "Trump says US will ‘continue until we have destroyed Iran’s war machine’ as he rails against Democrats and his predecessors – live",
-   "summary": "US president says ‘we’re not leaving’ Iran and attacks previous presidents and domestic critics after US-Israel strikes on Iran lead to retaliation across the Middle East Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "date": "2027-01-02T17:05:30+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Eric Lee/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/755ef0b99a6ce951cddf20d631ef20aede8c9776/274_0_4394_3515/master/4394.jpg?width=700&quality=85&auto=format&fit=max&s=42b21f890bb5e9f1deb6e8beb5d19ed4",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2027-01-01T23:40:29+00:00"
   },
   {
    "id": "c9c2198a8855faa6",
@@ -454,7 +454,7 @@
   {
    "id": "5baea45022515392",
    "title": "Republicans rally around Trump after fresh military strikes in Iran",
-   "summary": "Support for military action in Iran overwhelmed dissent in Republican ranks following midterm election wipeout Middle East crisis – latest updates What next for Cuba’s government and could Trump’s attack backfire?",
+   "summary": "Support for military action in Iran overwhelms dissent in Republican ranks following midterm election wipeout Middle East crisis – latest updates What next for Cuba’s government and could Trump’s attack backfire?",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2027/jan/02/republicans-trump-iran-attacks",
    "date": "2027-01-02T15:36:33+00:00",
@@ -734,10 +734,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F00%2F4f%2F59beb31b4ccd91704dc33fdcb204%2Fgettyimages-2311959103-1.jpg",
-    "w": 1024,
     "h": 683,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F00%2F4f%2F59beb31b4ccd91704dc33fdcb204%2Fgettyimages-2311959103-1.jpg"
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F00%2F4f%2F59beb31b4ccd91704dc33fdcb204%2Fgettyimages-2311959103-1.jpg",
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F00%2F4f%2F59beb31b4ccd91704dc33fdcb204%2Fgettyimages-2311959103-1.jpg",
+    "w": 1024
    },
    "breaking": false,
    "addedAt": "2027-01-02T13:14:04+00:00"

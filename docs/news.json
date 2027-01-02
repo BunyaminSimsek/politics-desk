@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T17:43:22+00:00",
+ "generatedAt": "2027-01-02T17:52:24+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -41,13 +41,13 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "BBC News",
@@ -59,7 +59,7 @@
    "source": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
    "ok": true,
-   "kept": 18
+   "kept": 19
   },
   {
    "source": "BBC News",
@@ -166,15 +166,37 @@
  ],
  "items": [
   {
-   "id": "f247b8fef8561205",
-   "title": "Trump says US will ‘continue until we have destroyed Iran’s war machine’ as he rails against Democrats and his predecessors – live",
-   "summary": "US president says ‘we’re not leaving’ Iran and attacks previous presidents and domestic critics after US-Israel strikes on Iran lead to retaliation across the Middle East Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "date": "2027-01-02T17:34:22+00:00",
-   "topic": "us",
+   "id": "a2c324bd1b511236",
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "summary": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T17:48:09+00:00",
+   "topic": "mideast",
    "region": "world",
    "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T17:52:24+00:00"
+  },
+  {
+   "id": "f247b8fef8561205",
+   "title": "Trump says Iran’s supreme leader is dead as he says US military action will continue – live",
+   "summary": "US president says Mojtaba Khamenei and ‘numerous of his high-ranking generals’ were killed as he adds US is ‘not leaving’ Iran Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "date": "2027-01-02T17:35:47+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
    "kind": "news",
    "image": {
     "credit": "Photograph: Eric Lee/Reuters",
@@ -210,7 +232,7 @@
   {
    "id": "c9c2198a8855faa6",
    "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
-   "summary": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year US and Israel attack Iran – latest updates It bears the hallmarks of regime change revisited – and for…",
+   "summary": "US president has not articulated objective for strikes, but repeated complaints from Operation Epic Fury last year US and Israel attack Iran – latest updates It bears the hallmarks of regime change revisited – and for Iran’s revamped leadership, an attempted…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
    "date": "2027-01-02T17:03:41+00:00",
@@ -6413,28 +6435,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T18:26:48+00:00"
-  },
-  {
-   "id": "bea7d6216f2b83cd",
-   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-30T17:46:28+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T11:38:09+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T15:05:59+00:00",
+ "generatedAt": "2027-01-02T15:15:09+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -17,7 +17,7 @@
    "source": "CBC World",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "Global News",
@@ -166,6 +166,48 @@
  ],
  "items": [
   {
+   "id": "f247b8fef8561205",
+   "title": "Trump rails against Tehran, Democrats and former presidents after US-Israel strikes on Iran – live",
+   "summary": "US president takes aim at his predecessors and domestic critics after US-Israel strikes on Iran lead to retaliation across the Middle East Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "date": "2027-01-02T15:04:54+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/824c2c936fa1cac16f24f60a8ec82380f156d239/1598_1787_3964_3171/master/3964.jpg?width=700&quality=85&auto=format&fit=max&s=33c73c7dd40140c0a619395ca803b60e",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T23:40:29+00:00"
+  },
+  {
+   "id": "573e048cca8dc594",
+   "title": "Tehran retaliates: more than eight countries hit after US-Israel attacks on Iran",
+   "summary": "US embassies and military bases among targets in countries including Saudi Arabia, Oman and Bahrain US-Israel attacks on Iran – latest updates A huge wave of US-Israeli strikes on Iran has prompted a fierce backlash with at least eight countries in the Middle…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+   "date": "2027-01-02T14:56:23+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/4489f8e9fc0ed675d40b0bfcaa7f394b8658754e/716_0_6035_4827/master/6035.jpg?width=700&quality=85&auto=format&fit=max&s=8556ba8df201ff823970a73a9d34df22",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Atta Kenare/AFP/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T15:15:09+00:00"
+  },
+  {
    "id": "104af669cba9201d",
    "title": "Eisenkot says joint US-Israel campaign against Iran was long planned",
    "summary": "Israeli Prime Minister Gadi Eisenkot says the joint US-Israeli military campaign against Iran was planned.",
@@ -179,33 +221,13 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798901122.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798901122.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798901122.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798901122.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-02T15:05:59+00:00"
-  },
-  {
-   "id": "f247b8fef8561205",
-   "title": "Trump rails against Tehran, Democrats and former presidents after US-Israel strikes on Iran – live",
-   "summary": "Iran claims Mojtaba Khamenei not dead after Donald Trump says 50-70% chance assassination attempt was successful Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far about the…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "date": "2027-01-02T14:45:09+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/824c2c936fa1cac16f24f60a8ec82380f156d239/1598_1787_3964_3171/master/3964.jpg?width=700&quality=85&auto=format&fit=max&s=33c73c7dd40140c0a619395ca803b60e",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2027-01-01T23:40:29+00:00"
   },
   {
    "id": "43f91c1787bdc055",
@@ -6146,7 +6168,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6379,26 +6401,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T16:03:59+00:00"
-  },
-  {
-   "id": "a68762be1798f6ac",
-   "title": "Cuban Americans in Miami optimistic after US attack: ‘A free Cuba will start new businesses’",
-   "summary": "Some celebrated the Trump administration’s military strike as they looked forward to potential economic openings Why has the US attacked Cuba, and what might happen next?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/30/cuban-americans-miami-military-strike-economy",
-   "date": "2026-12-30T15:13:56+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Richard Luscombe/The Guardian",
-    "h": 559,
-    "url": "https://i.guim.co.uk/img/media/0b6d682fa915c86286e4c34435e8d0f6d83f86c9/17_401_2795_2234/master/2795.jpg?width=700&quality=85&auto=format&fit=max&s=e68207299f500925b5484e0da6884ce2",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T11:09:12+00:00"
   }
  ]
 }

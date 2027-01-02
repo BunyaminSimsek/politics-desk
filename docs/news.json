@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T00:45:50+00:00",
+ "generatedAt": "2027-01-02T00:55:04+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,12 +166,34 @@
  ],
  "items": [
   {
+   "id": "5bb84ed341b54e9e",
+   "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The United States and Israel launched a new round of strikes on Iran early on Saturday morning, Donald Trump confirmed on…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "date": "2027-01-02T00:48:25+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Majid Asgaripour/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/b6a2802aae92c4fa1a50530a23c7cdd26ff016a1/477_0_4773_3819/master/4773.jpg?width=700&quality=85&auto=format&fit=max&s=a90a5d86478c9d2ea40823ade75e07f9",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T23:40:29+00:00"
+  },
+  {
    "id": "f247b8fef8561205",
    "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
    "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "date": "2027-01-02T00:30:33+00:00",
+   "date": "2027-01-02T00:45:03+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -224,28 +246,6 @@
    },
    "breaking": false,
    "addedAt": "2027-01-02T00:27:26+00:00"
-  },
-  {
-   "id": "5bb84ed341b54e9e",
-   "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
-   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The United States and Israel launched a new round of strikes on Iran early on Saturday morning, Donald Trump confirmed on…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-   "date": "2027-01-01T23:53:12+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Majid Asgaripour/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b6a2802aae92c4fa1a50530a23c7cdd26ff016a1/477_0_4773_3819/master/4773.jpg?width=700&quality=85&auto=format&fit=max&s=a90a5d86478c9d2ea40823ade75e07f9",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2027-01-01T23:40:29+00:00"
   },
   {
    "id": "c949e077f869c4b3",
@@ -443,7 +443,7 @@
   {
    "id": "d8783deaea09b194",
    "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
-   "summary": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row California’s supreme court has blocked the outgoing governor, Gavin Newsom, from carrying out mass commutations for hundreds of people with death…",
+   "summary": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row California ’s supreme court has blocked the outgoing governor, Gavin Newsom , from carrying out mass commutations for hundreds of people with death…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
    "date": "2027-01-01T21:32:45+00:00",

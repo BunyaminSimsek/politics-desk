@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T23:59:55+00:00",
+ "generatedAt": "2027-01-02T00:09:05+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,28 +166,6 @@
  ],
  "items": [
   {
-   "id": "5bb84ed341b54e9e",
-   "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
-   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The United States and Israel launched a new round of strikes on Iran early on Saturday morning, Donald Trump confirmed on…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-   "date": "2027-01-01T23:53:12+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Majid Asgaripour/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/b6a2802aae92c4fa1a50530a23c7cdd26ff016a1/477_0_4773_3819/master/4773.jpg?width=700&quality=85&auto=format&fit=max&s=a90a5d86478c9d2ea40823ade75e07f9",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2027-01-01T23:40:29+00:00"
-  },
-  {
    "id": "f247b8fef8561205",
    "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
    "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat",
@@ -208,6 +186,26 @@
    "addedAt": "2027-01-01T23:40:29+00:00"
   },
   {
+   "id": "c949e077f869c4b3",
+   "title": "Trump says US and Israel have resumed strikes on Iran",
+   "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+   "date": "2027-01-01T23:42:40+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798846951.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798846951.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T00:09:05+00:00"
+  },
+  {
    "id": "c3a294437610453f",
    "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
    "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
@@ -221,10 +219,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b38240ed38b5-1798841358.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b38240ed38b5-1798841358.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b38240ed38b5-1798841358.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b38240ed38b5-1798841358.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-01T23:59:55+00:00"
@@ -241,10 +239,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/Dani-Dilu19-1-1798839853.jpeg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/Dani-Dilu19-1-1798839853.jpeg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/Dani-Dilu19-1-1798839853.jpeg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/Dani-Dilu19-1-1798839853.jpeg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-01T23:59:55+00:00"
@@ -268,6 +266,28 @@
     "small": "https://globalnews.ca/wp-content/uploads/2026/12/d27711e67ef4e4948cc30e32205e2ca39d836daa908750553d90263789777a3b_abbbe2.jpg?w=640&h=427&crop=1&quality=70&strip=all",
     "url": "https://globalnews.ca/wp-content/uploads/2026/12/d27711e67ef4e4948cc30e32205e2ca39d836daa908750553d90263789777a3b_abbbe2.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
     "w": 1024
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T23:40:29+00:00"
+  },
+  {
+   "id": "5bb84ed341b54e9e",
+   "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The United States and Israel launched a new round of strikes on Iran early on Saturday morning, Donald Trump confirmed on…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "date": "2027-01-01T23:28:45+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Majid Asgaripour/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/b6a2802aae92c4fa1a50530a23c7cdd26ff016a1/477_0_4773_3819/master/4773.jpg?width=700&quality=85&auto=format&fit=max&s=a90a5d86478c9d2ea40823ade75e07f9",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-01T23:40:29+00:00"
@@ -540,10 +560,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/46/446ed458-071e-56e5-bb89-e263e641794e/6b37eacd677f1.image.jpg?resize=1200%2C",
-    "w": 1200,
     "h": 800,
-    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/46/446ed458-071e-56e5-bb89-e263e641794e/6b37eacd677f1.image.jpg?resize=640%2C"
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/46/446ed458-071e-56e5-bb89-e263e641794e/6b37eacd677f1.image.jpg?resize=640%2C",
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/46/446ed458-071e-56e5-bb89-e263e641794e/6b37eacd677f1.image.jpg?resize=1200%2C",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-01T23:59:55+00:00"
@@ -6696,46 +6716,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-29T07:25:18+00:00"
-  },
-  {
-   "id": "c3a2f1b77fb692c5",
-   "title": "'Trump did his duty' by ordering strike on Cuba, says US ambassador to the UN – video",
-   "summary": "At an emergency meeting of the UN security council, the US ambassador to the UN, Mike Waltz, said Donald Trump 'did his duty as commander in chief' and 'acted to protect the American homeland' in ordering the strike.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/video/2026/dec/29/video-mike-waltz-un-cuba-attack-trump",
-   "date": "2026-12-30T00:03:19+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/88cb3b79c5735eeb7357c066912f99f38c74eff0/593_0_3980_3184/master/3980.jpg?width=700&quality=85&auto=format&fit=max&s=fed6259d8c3236bd1ade54a633ccb099",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T00:11:55+00:00"
-  },
-  {
-   "id": "726bb41b7806429b",
-   "title": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
-   "summary": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-   "date": "2026-12-30T00:00:00+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b33bf8165ab-1798553473.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b33bf8165ab-1798553473.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T00:11:55+00:00"
   }
  ]
 }

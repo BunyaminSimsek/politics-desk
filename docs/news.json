@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T01:50:04+00:00",
+ "generatedAt": "2027-01-02T01:59:13+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -171,7 +171,7 @@
    "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "date": "2027-01-02T01:34:33+00:00",
+   "date": "2027-01-02T01:40:08+00:00",
    "topic": "us",
    "region": "world",
    "tags": [],
@@ -199,10 +199,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/13613d64b2cf793f4a7f076b89f6241a72498b09/706_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=2aa3290d11025b3f40c169f8d96fcd83",
-    "w": 700,
+    "credit": "Photograph: Vahid Salemi/AP",
     "h": 560,
-    "credit": "Photograph: Vahid Salemi/AP"
+    "url": "https://i.guim.co.uk/img/media/13613d64b2cf793f4a7f076b89f6241a72498b09/706_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=2aa3290d11025b3f40c169f8d96fcd83",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-02T01:50:04+00:00"
@@ -482,9 +482,9 @@
    ],
    "kind": "news",
    "image": {
-    "caption": "",
+    "url": "https://i.cbc.ca/ais/de3be40d-5b4b-459f-baf0-343151663291,1798836691336/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C262%2C5035%2C2832%29%3B",
     "credit": "",
-    "url": "https://i.cbc.ca/ais/de3be40d-5b4b-459f-baf0-343151663291,1798836691336/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C262%2C5035%2C2832%29%3B"
+    "caption": ""
    },
    "breaking": false,
    "addedAt": "2027-01-01T21:49:47+00:00"
@@ -5300,7 +5300,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T01:40:54+00:00",
+ "generatedAt": "2027-01-02T01:50:04+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -184,6 +184,28 @@
    },
    "breaking": false,
    "addedAt": "2027-01-01T23:40:29+00:00"
+  },
+  {
+   "id": "b476db83888236b5",
+   "title": "US and Israel launch joint attack on Iran: what we know so far about latest strikes",
+   "summary": "Donald Trump announced strikes against Iran, marking a return to major operations after a months-long lull in the conflict Middle East crisis live Full report: US and Israel launch airstrikes against Iran as Trump reignites conflict The US and Israel launched…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/02/us-and-israel-launch-joint-attack-on-iran-what-we-know-so-far-about-latest-strikes",
+   "date": "2027-01-02T01:26:08+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/13613d64b2cf793f4a7f076b89f6241a72498b09/706_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=2aa3290d11025b3f40c169f8d96fcd83",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Vahid Salemi/AP"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T01:50:04+00:00"
   },
   {
    "id": "c0e30de24bfdc7fb",
@@ -366,10 +388,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/04/AFP__20260407__A6ZE6L2__v2__HighRes__TopshotIranUsIsraelWar-1775587530.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/04/AFP__20260407__A6ZE6L2__v2__HighRes__TopshotIranUsIsraelWar-1775587530.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/04/AFP__20260407__A6ZE6L2__v2__HighRes__TopshotIranUsIsraelWar-1775587530.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/04/AFP__20260407__A6ZE6L2__v2__HighRes__TopshotIranUsIsraelWar-1775587530.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-02T01:40:54+00:00"

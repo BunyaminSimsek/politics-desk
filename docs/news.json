@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T15:24:19+00:00",
+ "generatedAt": "2027-01-02T15:33:28+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,12 +166,34 @@
  ],
  "items": [
   {
+   "id": "2f3ed163cb1c844e",
+   "title": "Ottawa invites NATO chief to Arctic after decades of pushing back on European involvement",
+   "summary": "The federal government invited the head of the North Atlantic Treaty Organization to visit the Canadian Arctic more than once, documents obtained by The Canadian Press indicate.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12212632/canada-nato-arctic/",
+   "date": "2027-01-02T15:32:49+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://globalnews.ca/wp-content/uploads/2027/01/Carney-and-Rutte-e1798903930950.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200,
+    "h": 800,
+    "small": "https://globalnews.ca/wp-content/uploads/2027/01/Carney-and-Rutte-e1798903930950.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T15:33:28+00:00"
+  },
+  {
    "id": "f247b8fef8561205",
    "title": "Trump rails against Tehran, Democrats and former presidents after US-Israel strikes on Iran – live",
    "summary": "US president takes aim at his predecessors and domestic critics after US-Israel strikes on Iran lead to retaliation across the Middle East Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "date": "2027-01-02T15:04:54+00:00",
+   "date": "2027-01-02T15:19:29+00:00",
    "topic": "mideast",
    "region": "world",
    "tags": [],
@@ -186,9 +208,51 @@
    "addedAt": "2027-01-01T23:40:29+00:00"
   },
   {
+   "id": "04d4caf5222d0d2c",
+   "title": "Qatar condemns Iranian drone attack on learning disabilities school in Doha",
+   "summary": "Qatar’s foreign ministry says attack on school for students with learning difficulties 'violation of international law'.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss",
+   "date": "2027-01-02T15:14:25+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b390cad-1798900909.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b390cad-1798900909.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T15:33:28+00:00"
+  },
+  {
+   "id": "9da7163d5b9808c9",
+   "title": "UK does not support Iran strikes, says Burnham after urging Trump to consider ‘alternatives’",
+   "summary": "British PM shares ‘deep frustration’ with regime but argues that more conflict does not serve anyone’s interests US and Israel attack Iran – latest updates Full report Andy Burnham has said the UK does not support the strikes on Iran by the US and Israel, and…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+   "date": "2027-01-02T15:06:31+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Henry Nicholls/PA",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=623c67f614e21b86621652396f8b86b9",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T07:04:02+00:00"
+  },
+  {
    "id": "573e048cca8dc594",
-   "title": "Tehran retaliates: more than eight countries hit after US-Israel attacks on Iran",
-   "summary": "US embassies and military bases among targets in countries including Saudi Arabia, Oman and Bahrain US-Israel attacks on Iran – latest updates A huge wave of US-Israeli strikes on Iran has prompted a fierce backlash with at least eight countries in the Middle…",
+   "title": "Tehran retaliates: which countries have been targeted by Iran after US-Israel strikes?",
+   "summary": "US embassies and military bases among targets in countries including Saudi Arabia, Oman and Bahrain US-Israel attacks on Iran – latest updates A huge wave of US-Israeli strikes on Iran has prompted a fierce backlash from Iran, with at least eight countries in…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
    "date": "2027-01-02T14:56:23+00:00",
@@ -228,6 +292,28 @@
    },
    "breaking": false,
    "addedAt": "2027-01-02T15:05:59+00:00"
+  },
+  {
+   "id": "92d3b50926ccc602",
+   "title": "Trump says military strikes on Iran will continue until ‘total victory’",
+   "summary": "Trump said the renewed strikes \"dwarfed\" the strikes on Iran that began the conflict in February.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+   "date": "2027-01-02T14:43:40+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26362594027182-1798898487.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26362594027182-1798898487.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T15:33:28+00:00"
   },
   {
    "id": "43f91c1787bdc055",
@@ -410,26 +496,6 @@
    },
    "breaking": false,
    "addedAt": "2027-01-02T13:23:11+00:00"
-  },
-  {
-   "id": "9da7163d5b9808c9",
-   "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
-   "summary": "British leader reiterated need for ‘meaningful diplomacy’ and ‘restraint’ in call with US president, No 10 says US and Israel attack Iran – latest updates Full report Andy Burnham attempted to persuade Donald Trump to consider “alternatives” to attacking Iran…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
-   "date": "2027-01-02T12:46:06+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Henry Nicholls/PA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=623c67f614e21b86621652396f8b86b9",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2027-01-02T07:04:02+00:00"
   },
   {
    "id": "cb313a3416056d03",
@@ -6359,48 +6425,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T15:44:56+00:00"
-  },
-  {
-   "id": "fd83c70f6e519fc6",
-   "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-   "summary": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-   "date": "2026-12-30T15:31:35+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798644606.jpg?quality=80&resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798644606.jpg?quality=80&resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T16:03:59+00:00"
-  },
-  {
-   "id": "2e214669d97607d8",
-   "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-   "summary": "Sudan's foreign minister told Al Jazeera that they have 'neutralised' the group that attacked its border with Ethiopia.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-   "date": "2026-12-30T15:25:56+00:00",
-   "topic": "africa",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3513ce93bf-1798640590.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3513ce93bf-1798640590.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T16:03:59+00:00"
   }
  ]
 }

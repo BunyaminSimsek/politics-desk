@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T16:57:24+00:00",
+ "generatedAt": "2027-01-02T17:06:41+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -177,10 +177,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/15f97d2b7b43aa47aa09452e9e24ee71a76836a1/389_0_4417_3532/master/4417.jpg?width=700&quality=85&auto=format&fit=max&s=858ad260e92b56f713cb0a7e45a51800",
-    "w": 700,
+    "credit": "Photograph: Ashish Vaishnav/Shutterstock",
     "h": 560,
-    "credit": "Photograph: Ashish Vaishnav/Shutterstock"
+    "url": "https://i.guim.co.uk/img/media/15f97d2b7b43aa47aa09452e9e24ee71a76836a1/389_0_4417_3532/master/4417.jpg?width=700&quality=85&auto=format&fit=max&s=858ad260e92b56f713cb0a7e45a51800",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-02T16:01:26+00:00"
@@ -224,6 +224,26 @@
    },
    "breaking": false,
    "addedAt": "2027-01-02T13:32:41+00:00"
+  },
+  {
+   "id": "ebb6b436bc063551",
+   "title": "Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes",
+   "summary": "Civilians and security personnel were among the casualties of attacks in 10 provinces, Iraqi army said.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes?traffic_source=rss",
+   "date": "2027-01-02T16:28:14+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T121939Z_1617214905_RC2CKPA6SIVA_RTRMADP_3_IRAN-CRISIS-IRAQ-1-1798902840.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T121939Z_1617214905_RC2CKPA6SIVA_RTRMADP_3_IRAN-CRISIS-IRAQ-1-1798902840.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T17:06:41+00:00"
   },
   {
    "id": "46d44c40ec731026",

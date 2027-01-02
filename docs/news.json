@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T15:33:28+00:00",
+ "generatedAt": "2027-01-02T15:42:37+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 9
+   "kept": 8
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "f247b8fef8561205",
+   "title": "Trump rails against Tehran, Democrats and former presidents after US-Israel strikes on Iran – live",
+   "summary": "US president takes aim at his predecessors and domestic critics after US-Israel strikes on Iran lead to retaliation across the Middle East Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "date": "2027-01-02T15:34:00+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/824c2c936fa1cac16f24f60a8ec82380f156d239/1598_1787_3964_3171/master/3964.jpg?width=700&quality=85&auto=format&fit=max&s=33c73c7dd40140c0a619395ca803b60e",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T23:40:29+00:00"
+  },
+  {
    "id": "2f3ed163cb1c844e",
    "title": "Ottawa invites NATO chief to Arctic after decades of pushing back on European involvement",
    "summary": "The federal government invited the head of the North Atlantic Treaty Organization to visit the Canadian Arctic more than once, documents obtained by The Canadian Press indicate.",
@@ -179,33 +199,33 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2027/01/Carney-and-Rutte-e1798903930950.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2027/01/Carney-and-Rutte-e1798903930950.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2027/01/Carney-and-Rutte-e1798903930950.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2027/01/Carney-and-Rutte-e1798903930950.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-02T15:33:28+00:00"
   },
   {
-   "id": "f247b8fef8561205",
-   "title": "Trump rails against Tehran, Democrats and former presidents after US-Israel strikes on Iran – live",
-   "summary": "US president takes aim at his predecessors and domestic critics after US-Israel strikes on Iran lead to retaliation across the Middle East Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "date": "2027-01-02T15:19:29+00:00",
+   "id": "459554535277d7d2",
+   "title": "Trump says massive US strikes on Iran aim to ‘demolish’ its threat",
+   "summary": "Trump has announced an expanded US offensive against Iran, involving an unprecedented concentration of military assets",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss",
+   "date": "2027-01-02T15:32:11+00:00",
    "topic": "mideast",
    "region": "world",
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/824c2c936fa1cac16f24f60a8ec82380f156d239/1598_1787_3964_3171/master/3964.jpg?width=700&quality=85&auto=format&fit=max&s=33c73c7dd40140c0a619395ca803b60e",
-    "w": 700
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798903924.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798903924.jpg?quality=80&resize=640%2C427"
    },
    "breaking": false,
-   "addedAt": "2027-01-01T23:40:29+00:00"
+   "addedAt": "2027-01-02T15:42:37+00:00"
   },
   {
    "id": "04d4caf5222d0d2c",
@@ -221,10 +241,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b390cad-1798900909.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b390cad-1798900909.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b390cad-1798900909.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b390cad-1798900909.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-02T15:33:28+00:00"
@@ -307,10 +327,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26362594027182-1798898487.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26362594027182-1798898487.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26362594027182-1798898487.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26362594027182-1798898487.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-02T15:33:28+00:00"
@@ -6405,26 +6425,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T16:23:19+00:00"
-  },
-  {
-   "id": "c08a7f44fcbbf4ad",
-   "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
-   "summary": "Democratic socialist group extolled the Cuban government while condemning the US’s illegal military strike A statement by the Democratic Socialists of America (DSA) extolling the virtues of Cuba’s communist government as an alternative to “US capitalism and…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
-   "date": "2026-12-30T15:37:27+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Angelo Mastrascusa/Anadolu/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/0aa0e53a4fe707f79f1d726a4cdceb736508fe28/961_341_4574_3659/master/4574.jpg?width=700&quality=85&auto=format&fit=max&s=178e6931f48413bdcd90ea9cc5293370",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T15:44:56+00:00"
   }
  ]
 }

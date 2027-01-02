@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T14:29:03+00:00",
+ "generatedAt": "2027-01-02T14:38:11+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -167,7 +167,7 @@
  "items": [
   {
    "id": "f247b8fef8561205",
-   "title": "Trump gives update after US-Israel strikes on Iran prompt retaliation across the Middle East – live",
+   "title": "Trump to give update after US-Israel strikes on Iran prompt retaliation across the Middle East – live",
    "summary": "Iran claims Mojtaba Khamenei not dead after Donald Trump says 50-70% chance assassination attempt was successful Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far about the…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
@@ -237,10 +237,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/ac11646e73271de1141b94f774cdc1412dd30a22/0_0_4518_3614/master/4518.jpg?width=700&quality=85&auto=format&fit=max&s=5267dc5c08594ef4a1b9ce7b058e9b7f",
-    "w": 700,
+    "credit": "Photograph: Eric Lee/Reuters",
     "h": 560,
-    "credit": "Photograph: Eric Lee/Reuters"
+    "url": "https://i.guim.co.uk/img/media/ac11646e73271de1141b94f774cdc1412dd30a22/0_0_4518_3614/master/4518.jpg?width=700&quality=85&auto=format&fit=max&s=5267dc5c08594ef4a1b9ce7b058e9b7f",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-02T14:29:03+00:00"
@@ -257,10 +257,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/c31aa1e602bfe1c3969fff71b5eac60d2abf6f16/521_0_5001_4002/master/5001.jpg?width=700&quality=85&auto=format&fit=max&s=0f936f7cabe524a64fc238d56d26be90",
-    "w": 700,
+    "credit": "Photograph: Suzanne Kreiter/The Boston Globe via Getty Images",
     "h": 560,
-    "credit": "Photograph: Suzanne Kreiter/The Boston Globe via Getty Images"
+    "url": "https://i.guim.co.uk/img/media/c31aa1e602bfe1c3969fff71b5eac60d2abf6f16/521_0_5001_4002/master/5001.jpg?width=700&quality=85&auto=format&fit=max&s=0f936f7cabe524a64fc238d56d26be90",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-02T14:29:03+00:00"
@@ -307,7 +307,7 @@
   },
   {
    "id": "758cab9402de2436",
-   "title": "Trump to hold news conference on renewed attacks on Iran",
+   "title": "Trump holds news conference on renewed attacks on Iran",
    "summary": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert and drew criticism from incoming Democratic leadership in Congress.",
    "source": "NPR",
    "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
@@ -317,10 +317,10 @@
    "tags": [],
    "kind": "news",
    "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F21%2F31%2Fc4ab75ca4079a3160e18985dc231%2Fgettyimages-2311959165.jpg",
+    "w": 1024,
     "h": 683,
-    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F98%2F6fb1a32e4362b659b595e5d0cd3d%2Fgettyimages-2311918865.jpg",
-    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F98%2F6fb1a32e4362b659b595e5d0cd3d%2Fgettyimages-2311918865.jpg",
-    "w": 1024
+    "small": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/640/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F21%2F31%2Fc4ab75ca4079a3160e18985dc231%2Fgettyimages-2311959165.jpg"
    },
    "breaking": false,
    "addedAt": "2027-01-02T13:14:04+00:00"
@@ -6104,7 +6104,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "federal",
+   "topic": "ontario",
    "region": "local",
    "tags": [],
    "kind": "news",

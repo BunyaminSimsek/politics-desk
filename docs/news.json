@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T17:52:24+00:00",
+ "generatedAt": "2027-01-02T18:01:28+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -166,6 +166,26 @@
  ],
  "items": [
   {
+   "id": "b705dbbf69ec558d",
+   "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+   "summary": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T17:56:26+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7c5d/live/1125e6d0-069f-11f2-857b-116d6e26972c.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7c5d/live/1125e6d0-069f-11f2-857b-116d6e26972c.jpg",
+    "w": 1200
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T14:00:42+00:00"
+  },
+  {
    "id": "a2c324bd1b511236",
    "title": "What we know about US and Israel's latest strikes on Iran",
    "summary": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
@@ -177,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
-    "w": 1200,
     "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg"
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-02T17:52:24+00:00"
@@ -206,6 +226,46 @@
    },
    "breaking": false,
    "addedAt": "2027-01-01T23:40:29+00:00"
+  },
+  {
+   "id": "ed0f990e080e5282",
+   "title": "Trump’s strategy for the third phase of the Iran war",
+   "summary": "The US president knows he has to finish the job in Iran, and Democrats may find it hard to stop him.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2027/1/2/trumps-strategy-for-the-third-phase-of-the-iran-war?traffic_source=rss",
+   "date": "2027-01-02T17:28:48+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T145109Z_1342947731_RC2EKPA1PXU6_RTRMADP_3_IRAN-CRISIS-1798910789_304c19-1798910919.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T145109Z_1342947731_RC2EKPA1PXU6_RTRMADP_3_IRAN-CRISIS-1798910789_304c19-1798910919.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T18:01:28+00:00"
+  },
+  {
+   "id": "0ce81bb89f1b2af3",
+   "title": "White House dismisses claims Cuba poses a ‘small’ threat to US",
+   "summary": "White House spokesperson Mike Waltz said President Donald Trump acted against Cuba due to ‘drone and maritime threats’.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/white-house-dismisses-claims-cuba-poses-a-small-threat-to-us?traffic_source=rss",
+   "date": "2027-01-02T17:24:46+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798910674.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798910674.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T18:01:28+00:00"
   },
   {
    "id": "573e048cca8dc594",
@@ -372,7 +432,7 @@
   {
    "id": "6b180c757167659f",
    "title": "Two Democrats call for Trump’s impeachment over US military strikes in Iran",
-   "summary": "Representative Ro Khanna and representative-elect Angela Gonzales-Torres said they’d work with fellow Democrats to impeach US president Middle East crisis – latest updates What next for Cuba’s government and could Trump’s attack backfire?",
+   "summary": "Representative Ro Khanna and representative-elect Angela Gonzales-Torres say they will work with other Democrats Middle East crisis – latest updates What next for Cuba’s government and could Trump’s attack backfire?",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2027/jan/02/democrats-call-for-trump-impeachment-us-strikes-iran",
    "date": "2027-01-02T16:10:06+00:00",
@@ -723,26 +783,6 @@
    },
    "breaking": false,
    "addedAt": "2027-01-02T14:29:03+00:00"
-  },
-  {
-   "id": "b705dbbf69ec558d",
-   "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
-   "summary": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-02T13:33:15+00:00",
-   "topic": "mideast",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "h": 675,
-    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7c5d/live/1125e6d0-069f-11f2-857b-116d6e26972c.jpg",
-    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7c5d/live/1125e6d0-069f-11f2-857b-116d6e26972c.jpg",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2027-01-02T14:00:42+00:00"
   },
   {
    "id": "758cab9402de2436",

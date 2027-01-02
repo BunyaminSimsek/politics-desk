@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T18:20:00+00:00",
+ "generatedAt": "2027-01-02T18:29:32+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 13
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -179,13 +179,34 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://globalnews.ca/wp-content/uploads/2027/01/Fuhr.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
-    "w": 1200,
     "h": 800,
-    "small": "https://globalnews.ca/wp-content/uploads/2027/01/Fuhr.jpg?w=640&h=427&crop=1&quality=70&strip=all"
+    "small": "https://globalnews.ca/wp-content/uploads/2027/01/Fuhr.jpg?w=640&h=427&crop=1&quality=70&strip=all",
+    "url": "https://globalnews.ca/wp-content/uploads/2027/01/Fuhr.jpg?w=1200&h=800&crop=1&quality=70&strip=all",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-02T18:20:00+00:00"
+  },
+  {
+   "id": "7ff1e1f17600ec60",
+   "title": "Carney calls for 'immediate ceasefire,' as U.S. and Israel resume war on Iran",
+   "summary": "Prime Minister Mark Carney has called for an \"immediate ceasefire,\" as the United States and Israel resume major strikes on Iran.",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/carney-calls-for-immediate-ceasefire-us-israel-iran-war-9.7479352?cmp=rss",
+   "date": "2027-01-02T18:15:36+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://i.cbc.ca/ais/fe89458e-b9e1-4b55-8dac-cada87b2faf2,1798907387909/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C302%2C8251%2C4641%29%3B",
+    "credit": "",
+    "caption": ""
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T18:29:32+00:00"
   },
   {
    "id": "f909630134e7e569",
@@ -199,10 +220,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b38f1c2-1798894018.jpg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b38f1c2-1798894018.jpg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b38f1c2-1798894018.jpg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b38f1c2-1798894018.jpg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-02T18:20:00+00:00"
@@ -1545,9 +1566,9 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/03ce2ae0-6330-45c5-8fab-7f240261adc9,1798912005751/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C308%2C5902%2C3319%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/03ce2ae0-6330-45c5-8fab-7f240261adc9,1798912005751/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C308%2C5902%2C3319%29%3B"
    },
    "breaking": false,
    "addedAt": "2027-01-02T13:50:54+00:00"
@@ -6535,26 +6556,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T16:42:31+00:00"
-  },
-  {
-   "id": "d3f18851af69c8ce",
-   "title": "Trump designates site of Tulsa race massacre as a national monument",
-   "summary": "Location under federal protection after 1921 attack on Greenwood’s Black Wall Street, one of worst racial violence outbreaks in US Donald Trump has designated the site of the 1921 Tulsa race massacre as a national monument, putting the location of one of the…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
-   "date": "2026-12-30T18:24:29+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Universal History Archive/Universal Images Group/Getty Images",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/bcd4192d86becc655312f6b2729574f1ae0591fe/0_0_4360_3489/master/4360.jpg?width=700&quality=85&auto=format&fit=max&s=995f19dd9a65a86332ffdc70783e36e2",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T18:26:48+00:00"
   }
  ]
 }

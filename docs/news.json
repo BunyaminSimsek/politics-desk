@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T11:03:56+00:00",
+ "generatedAt": "2027-01-02T11:13:30+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -77,7 +77,7 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
-   "kept": 24
+   "kept": 25
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -171,7 +171,7 @@
    "summary": "Iran claims Mojtaba Khamenei not dead, though no independent confirmation is available Full report: US and Israel launch airstrikes against Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "date": "2027-01-02T10:46:32+00:00",
+   "date": "2027-01-02T11:01:01+00:00",
    "topic": "mideast",
    "region": "world",
    "tags": [],
@@ -184,6 +184,48 @@
    },
    "breaking": false,
    "addedAt": "2027-01-01T23:40:29+00:00"
+  },
+  {
+   "id": "b6f56f833d476b16",
+   "title": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
+   "summary": "‘We did some good things, made the tax cuts permanent, but in the end, I give us a D,’ congressman Don Bacon says When Donald Trump returned to the White House, Congress’s Republican majorities appeared primed to work hand-in-hand with him on realizing a…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership",
+   "date": "2027-01-02T11:00:47+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/02ddb48cacb4f5b8a90d65492597424779370011/336_0_5001_4000/master/5001.jpg?width=700&quality=85&auto=format&fit=max&s=baeae0c465372fa09f1969a471766d58",
+    "w": 700,
+    "h": 560,
+    "credit": "Photograph: Tom Williams/CQ-Roll Call, Inc/Getty Images"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T11:13:30+00:00"
+  },
+  {
+   "id": "cff2683eb90926c3",
+   "title": "Ottawa invites NATO chief to Arctic as it seeks to head off threats to sovereignty",
+   "summary": "OTTAWA - The federal government has invited the head of the North Atlantic Treaty Organization to visit the Canadian Arctic more than once, documents obtained by The Canadian Press indicate.",
+   "source": "Toronto Star",
+   "url": "https://www.thestar.com/politics/federal/ottawa-invites-nato-chief-to-arctic-as-it-seeks-to-head-off-threats-to-sovereignty/article_b0df4331-2cac-56b2-8129-dc1949252ba8.html",
+   "date": "2027-01-02T11:00:10+00:00",
+   "topic": "federal",
+   "region": "local",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "url": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/10/51079ada-92e6-5a30-8638-8c9d2f6eda82/6b38d9dedb551.image.jpg?resize=1200%2C",
+    "w": 1200,
+    "h": 800,
+    "small": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/10/51079ada-92e6-5a30-8638-8c9d2f6eda82/6b38d9dedb551.image.jpg?resize=640%2C"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T11:13:30+00:00"
   },
   {
    "id": "9da7163d5b9808c9",
@@ -323,9 +365,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/e5d2d689-2108-4d41-8b3b-14118dc9f56d,1797445729806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5507%2C3097%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/e5d2d689-2108-4d41-8b3b-14118dc9f56d,1797445729806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5507%2C3097%29%3B"
    },
    "breaking": false,
    "addedAt": "2027-01-02T09:03:36+00:00"
@@ -5767,7 +5809,7 @@
    "source": "Toronto Star",
    "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
    "date": "2026-12-30T17:15:00+00:00",
-   "topic": "ontario",
+   "topic": "federal",
    "region": "local",
    "tags": [],
    "kind": "news",
@@ -6483,25 +6525,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T11:28:27+00:00"
-  },
-  {
-   "id": "e5c1c3e58bd43044",
-   "title": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
-   "summary": "Urgent talks between the United States and Cuba are needed following U.S.",
-   "source": "CBC World",
-   "url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss",
-   "date": "2026-12-30T11:10:14+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/d6e73880-502d-4d62-b8b7-9afffee9e3b0,1798626968058/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C141%2C2684%2C1509%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T11:18:49+00:00"
   }
  ]
 }

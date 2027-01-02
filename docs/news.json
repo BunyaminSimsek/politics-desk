@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T01:13:30+00:00",
+ "generatedAt": "2027-01-02T01:22:40+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -197,10 +197,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/PHOTO-1-1797665960.jpeg?resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/PHOTO-1-1797665960.jpeg?resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/PHOTO-1-1797665960.jpeg?resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/PHOTO-1-1797665960.jpeg?resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-02T01:13:30+00:00"
@@ -219,10 +219,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/39709c03daa0a36e153bdcc5bae73dbba9f5f15d/292_0_2917_2334/master/2917.jpg?width=700&quality=85&auto=format&fit=max&s=a328ac6653dac803e6b6e5b8f0940e8d",
-    "w": 700,
+    "credit": "Photograph: Atta Kenare/AFP/Getty Images",
     "h": 560,
-    "credit": "Photograph: Atta Kenare/AFP/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/39709c03daa0a36e153bdcc5bae73dbba9f5f15d/292_0_2917_2334/master/2917.jpg?width=700&quality=85&auto=format&fit=max&s=a328ac6653dac803e6b6e5b8f0940e8d",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-01T23:40:29+00:00"

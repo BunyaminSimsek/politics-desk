@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T18:29:32+00:00",
+ "generatedAt": "2027-01-02T18:39:04+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 12
+   "kept": 13
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -201,9 +201,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/fe89458e-b9e1-4b55-8dac-cada87b2faf2,1798907387909/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C302%2C8251%2C4641%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/fe89458e-b9e1-4b55-8dac-cada87b2faf2,1798907387909/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C302%2C8251%2C4641%29%3B"
    },
    "breaking": false,
    "addedAt": "2027-01-02T18:29:32+00:00"
@@ -272,7 +272,7 @@
   },
   {
    "id": "88f5e52e0004e147",
-   "title": "Trump claims Iran’s supreme leader Mojtaba Khamenei killed in strikes",
+   "title": "Trump claims Iran’s Supreme Leader Mojtaba Khamenei killed in strikes",
    "summary": "Iran has not confirmed the death.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss",
@@ -6515,47 +6515,6 @@
    },
    "breaking": false,
    "addedAt": "2026-12-30T18:54:55+00:00"
-  },
-  {
-   "id": "ec69686f585b611f",
-   "title": "Ford's year in review: Spending scandals, private jets and a polling reality check",
-   "summary": "Three political strategists weigh in on the year in Ontario provincial politics, including Premier Doug Ford's major moments, new tariffs rolling in, and the selection of a new Liberal leader.",
-   "source": "CBC Toronto",
-   "url": "https://www.cbc.ca/player/play/9.7477334?cmp=rss",
-   "date": "2026-12-30T18:35:41+00:00",
-   "topic": "ontario",
-   "region": "local",
-   "tags": [
-    "economy"
-   ],
-   "kind": "news",
-   "image": {
-    "caption": "",
-    "credit": "",
-    "url": "https://i.cbc.ca/ais/7ca10b34-10cc-4fbd-b99d-40a3aa8b5fde,1794327732341/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C100%2C1920%2C1080%29%3B"
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T18:45:12+00:00"
-  },
-  {
-   "id": "6b563946bf008c81",
-   "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
-   "summary": "Tory and Reform leaders accused of being ‘remarkably relaxed’ about violation of national sovereignty Full report: Cuban president vows never to surrender Kemi Badenoch and Nigel Farage have been criticised for their silence over Donald Trump’s attack on Cuba…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
-   "date": "2026-12-30T18:30:32+00:00",
-   "topic": "latam",
-   "region": "world",
-   "tags": [],
-   "kind": "news",
-   "image": {
-    "credit": "Composite: Carl Court/Getty Images; Will Colebourne/PA",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/66d95439eb583b9dbfca50c1a75684f185a8443f/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=fa30554302e63c89da54d99aff74e11c",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T16:42:31+00:00"
   }
  ]
 }

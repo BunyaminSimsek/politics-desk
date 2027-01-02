@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T18:01:28+00:00",
+ "generatedAt": "2027-01-02T18:10:54+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 50
   },
   {
    "source": "BBC News",
@@ -166,6 +166,28 @@
  ],
  "items": [
   {
+   "id": "f247b8fef8561205",
+   "title": "Trump says Iran’s supreme leader is dead and that US military action will continue – live",
+   "summary": "US president says Mojtaba Khamenei and ‘numerous of his high-ranking generals’ were killed as he adds US is ‘not leaving’ Iran Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far…",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "date": "2027-01-02T17:57:26+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [
+    "defence"
+   ],
+   "kind": "news",
+   "image": {
+    "credit": "Photograph: Eric Lee/Reuters",
+    "h": 560,
+    "url": "https://i.guim.co.uk/img/media/755ef0b99a6ce951cddf20d631ef20aede8c9776/274_0_4394_3515/master/4394.jpg?width=700&quality=85&auto=format&fit=max&s=42b21f890bb5e9f1deb6e8beb5d19ed4",
+    "w": 700
+   },
+   "breaking": false,
+   "addedAt": "2027-01-01T23:40:29+00:00"
+  },
+  {
    "id": "b705dbbf69ec558d",
    "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
    "summary": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
@@ -184,6 +206,46 @@
    },
    "breaking": false,
    "addedAt": "2027-01-02T14:00:42+00:00"
+  },
+  {
+   "id": "88f5e52e0004e147",
+   "title": "Trump claims Iran’s supreme leader Mojtaba Khamenei killed in strikes",
+   "summary": "Iran has not confirmed the death.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss",
+   "date": "2027-01-02T17:55:42+00:00",
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b3939ec85c78-1798912492.jpg?resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b3939ec85c78-1798912492.jpg?resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T18:10:54+00:00"
+  },
+  {
+   "id": "ed0b272ea40e4f1e",
+   "title": "What the new Congress means for Donald Trump",
+   "summary": "Al Jazeera’s Ahmed Ghoneim explains how the new US Congress could reshape Donald Trump’s final two years in office.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/what-the-new-congress-means-for-donald-trump?traffic_source=rss",
+   "date": "2027-01-02T17:49:02+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798912091.jpg?quality=80&resize=1200%2C800",
+    "w": 1200,
+    "h": 800,
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798912091.jpg?quality=80&resize=640%2C427"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T18:10:54+00:00"
   },
   {
    "id": "a2c324bd1b511236",
@@ -206,28 +268,6 @@
    "addedAt": "2027-01-02T17:52:24+00:00"
   },
   {
-   "id": "f247b8fef8561205",
-   "title": "Trump says Iran’s supreme leader is dead as he says US military action will continue – live",
-   "summary": "US president says Mojtaba Khamenei and ‘numerous of his high-ranking generals’ were killed as he adds US is ‘not leaving’ Iran Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "date": "2027-01-02T17:35:47+00:00",
-   "topic": "us",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "credit": "Photograph: Eric Lee/Reuters",
-    "h": 560,
-    "url": "https://i.guim.co.uk/img/media/755ef0b99a6ce951cddf20d631ef20aede8c9776/274_0_4394_3515/master/4394.jpg?width=700&quality=85&auto=format&fit=max&s=42b21f890bb5e9f1deb6e8beb5d19ed4",
-    "w": 700
-   },
-   "breaking": false,
-   "addedAt": "2027-01-01T23:40:29+00:00"
-  },
-  {
    "id": "ed0f990e080e5282",
    "title": "Trump’s strategy for the third phase of the Iran war",
    "summary": "The US president knows he has to finish the job in Iran, and Democrats may find it hard to stop him.",
@@ -239,10 +279,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T145109Z_1342947731_RC2EKPA1PXU6_RTRMADP_3_IRAN-CRISIS-1798910789_304c19-1798910919.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T145109Z_1342947731_RC2EKPA1PXU6_RTRMADP_3_IRAN-CRISIS-1798910789_304c19-1798910919.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T145109Z_1342947731_RC2EKPA1PXU6_RTRMADP_3_IRAN-CRISIS-1798910789_304c19-1798910919.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T145109Z_1342947731_RC2EKPA1PXU6_RTRMADP_3_IRAN-CRISIS-1798910789_304c19-1798910919.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-02T18:01:28+00:00"
@@ -259,10 +299,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798910674.jpg?quality=80&resize=1200%2C800",
-    "w": 1200,
     "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798910674.jpg?quality=80&resize=640%2C427"
+    "small": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798910674.jpg?quality=80&resize=640%2C427",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798910674.jpg?quality=80&resize=1200%2C800",
+    "w": 1200
    },
    "breaking": false,
    "addedAt": "2027-01-02T18:01:28+00:00"
@@ -1341,10 +1381,10 @@
    "tags": [],
    "kind": "news",
    "image": {
-    "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
+    "url": "https://i.guim.co.uk/img/media/343eab5122426444776ebaf9020a2fed70aa877d/500_0_3056_2445/master/3056.jpg?width=700&quality=85&auto=format&fit=max&s=72422ef56a4b4ca5a118eddd43675a28",
+    "w": 700,
     "h": 560,
-    "url": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=700&quality=85&auto=format&fit=max&s=9a1ba12a6908ef026011957981c3edb8",
-    "w": 700
+    "credit": "Photograph: Eric Lee/Reuters"
    },
    "breaking": false,
    "addedAt": "2027-01-02T02:27:17+00:00"
@@ -1453,16 +1493,14 @@
   },
   {
    "id": "86fde84ad670e620",
-   "title": "Carney calls for 'immediate ceasefire' after U.S. and Israel resume war with Iran",
+   "title": "Trump, Eisenkot say Iran's supreme leader killed in joint strikes, Tehran yet to confirm",
    "summary": "",
    "source": "CBC World",
    "url": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-jan-2-9.7479106?cmp=rss",
    "date": "2027-01-02T00:25:55+00:00",
-   "topic": "federal",
-   "region": "local",
-   "tags": [
-    "defence"
-   ],
+   "topic": "mideast",
+   "region": "world",
+   "tags": [],
    "kind": "news",
    "image": {
     "caption": "",

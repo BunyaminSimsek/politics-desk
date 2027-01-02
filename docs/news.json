@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T09:03:36+00:00",
+ "generatedAt": "2027-01-02T09:13:06+00:00",
  "feeds": [
   {
    "source": "CBC News",
@@ -71,7 +71,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "The Guardian",
@@ -118,8 +118,8 @@
   {
    "source": "Toronto Star",
    "url": "https://www.thestar.com/search/?f=rss&t=article&c=politics*&l=50&s=start_time&sd=desc",
-   "ok": true,
-   "kept": 50
+   "ok": false,
+   "kept": 0
   },
   {
    "source": "BBC News",
@@ -168,7 +168,7 @@
   {
    "id": "847f2a777e6c87a1",
    "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
-   "summary": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries If there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and dangerous on the world stage…",
+   "summary": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him far more…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
    "date": "2027-01-02T09:01:35+00:00",
@@ -179,10 +179,10 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.guim.co.uk/img/media/9d8baac94c4cf3508c0f80fb2b97eb35188f5fcf/553_0_4855_3884/master/4855.jpg?width=700&quality=85&auto=format&fit=max&s=fd51776511b53da218c5e3cad450e2b2",
-    "w": 700,
+    "credit": "Photograph: Mehmet Eser/Anadolu/Getty Images",
     "h": 560,
-    "credit": "Photograph: Mehmet Eser/Anadolu/Getty Images"
+    "url": "https://i.guim.co.uk/img/media/9d8baac94c4cf3508c0f80fb2b97eb35188f5fcf/553_0_4855_3884/master/4855.jpg?width=700&quality=85&auto=format&fit=max&s=fd51776511b53da218c5e3cad450e2b2",
+    "w": 700
    },
    "breaking": false,
    "addedAt": "2027-01-02T09:03:36+00:00"
@@ -201,9 +201,9 @@
    ],
    "kind": "news",
    "image": {
-    "url": "https://i.cbc.ca/ais/e5d2d689-2108-4d41-8b3b-14118dc9f56d,1797445729806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5507%2C3097%29%3B",
+    "caption": "",
     "credit": "",
-    "caption": ""
+    "url": "https://i.cbc.ca/ais/e5d2d689-2108-4d41-8b3b-14118dc9f56d,1797445729806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5507%2C3097%29%3B"
    },
    "breaking": false,
    "addedAt": "2027-01-02T09:03:36+00:00"
@@ -227,6 +227,26 @@
    },
    "breaking": false,
    "addedAt": "2027-01-01T23:40:29+00:00"
+  },
+  {
+   "id": "90cde2f3cf9e2a62",
+   "title": "Smokejumping and other unusual career paths to new US Congress",
+   "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T08:45:58+00:00",
+   "topic": "us",
+   "region": "world",
+   "tags": [],
+   "kind": "news",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a0dc/live/bacf13f0-fef2-11f1-83aa-1be806eb3ef7.png",
+    "w": 1200,
+    "h": 675,
+    "small": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a0dc/live/bacf13f0-fef2-11f1-83aa-1be806eb3ef7.png"
+   },
+   "breaking": false,
+   "addedAt": "2027-01-02T09:13:06+00:00"
   },
   {
    "id": "a9a63e572f9744e7",
@@ -493,11 +513,11 @@
   {
    "id": "7ebcc50266b891a8",
    "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
-   "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy…",
+   "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant US and Israel attack Iran – latest updates They used to call it the madman theory of diplomacy…",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
    "date": "2027-01-02T02:24:40+00:00",
-   "topic": "us",
+   "topic": "mideast",
    "region": "world",
    "tags": [],
    "kind": "news",
@@ -6604,28 +6624,6 @@
    "image": null,
    "breaking": false,
    "addedAt": "2026-12-30T09:53:54+00:00"
-  },
-  {
-   "id": "607a9e9b25d8e981",
-   "title": "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
-   "summary": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-   "date": "2026-12-30T09:10:03+00:00",
-   "topic": "ukraine",
-   "region": "world",
-   "tags": [
-    "defence"
-   ],
-   "kind": "news",
-   "image": {
-    "h": 800,
-    "small": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b34a7eff0126-1798612975.jpg?resize=640%2C427",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b34a7eff0126-1798612975.jpg?resize=1200%2C800",
-    "w": 1200
-   },
-   "breaking": false,
-   "addedAt": "2026-12-30T09:44:37+00:00"
   }
  ]
 }
